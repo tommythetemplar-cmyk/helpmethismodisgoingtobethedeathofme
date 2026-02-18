@@ -1,0 +1,113 @@
+characters={
+
+	### Country Leaders ###
+	JFR_arnold_schwarzenegger = {
+		name = JFR_arnold_schwarzenegger
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Arnold.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/PRA/Arnold_Schwarzenegger_General.dds"
+				large = "gfx/leaders/PRA/Arnold.tga"
+			}
+		}
+		country_leader = {
+			traits = { governator shadow_of_reagan }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits={ media_personality } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 10027
+			visible = { NOT = { has_cosmetic_tag = Yreka_AZ } }
+		}
+	}
+	JFR_regency_council = {
+		name = JFR_regency_council
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/NORTON_REGENCY.tga"
+			}
+		}
+		country_leader = {
+			traits = { elected_regency_council cabinet_crisis }
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	JFR_norton_II = {
+		name = JFR_norton_II
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/NORTON_II.tga"
+			}
+		}
+		country_leader = {
+			traits = { legitimate_heir inexperienced_imperialist }
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	JFR_xuzev_foxkin = { #PRA Anarchist Collapse Leader
+		name = JFR_xuzev_foxkin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Generic_ANTIFA_1.tga"
+			}
+		}
+		country_leader = {
+			traits = { revolutionary_general anarchist_zeal }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	JFR_scott_m_witt = {
+		name = JFR_scott_m_witt
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Scott_M_Witt_General.dds"
+				large = "gfx/leaders/PRA/Scott_Witt.tga"
+			}
+		}
+		field_marshal = {
+			traits = { career_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 10028
+			visible = { NOT = { has_cosmetic_tag = Yreka_AZ } }
+		}
+	}
+	JFR_hank_the_tank = {
+		name = JFR_hank_the_tank
+		portraits = {
+			army = {
+				small = "GFX_idea_POL_wojtek"
+				large = "gfx/leaders/PRA/Scott_Witt.tga"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_country_flag = JFR_hank_commander }
+		}
+	}
+}

@@ -1,0 +1,18 @@
+characters={
+
+	### Country Leaders ###
+	MIS_bennie_thompson = {
+		name = MIS_bennie_thompson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MIS/thompson.tga"
+			}
+		}
+		country_leader = {
+			traits = { }
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

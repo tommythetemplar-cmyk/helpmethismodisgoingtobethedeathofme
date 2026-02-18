@@ -1,0 +1,169 @@
+﻿
+
+
+##########################
+
+units = {
+	division = {
+		name = "1st Richmond Police"
+		location = 4426
+		division_template = "Militarized Police"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "2nd Richmond Police"
+		location = 4426
+		division_template = "Militarized Police"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "1st Arlington Police"
+		location = 5752
+		division_template = "Militarized Police"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "1st Alexandria Police"
+		location = 9291
+		division_template = "Militarized Police"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Charlottesville Militia"
+		location = 9438
+		division_template = "Virginian Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Norfolk Militia"
+		location = 4567
+		division_template = "Virginian Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "1st Virginian National Guard"
+		location = 9555
+		division_template = "National Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "2nd Virginian National Guard"
+		location = 5208
+		division_template = "National Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "3rd Virginian National Guard"
+		location = 6065
+		division_template = "National Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "4th Virginian National Guard"
+		location = 5752
+		division_template = "National Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "5th Virginian National Guard"
+		location = 4426
+		division_template = "National Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "V.M.I Elite Recruits"
+		location = 9223
+		division_template = "Special Forces Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Virginia Beach Militia"
+		location = 9637
+		division_template = "Virginian Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.9
+		start_manpower_factor = 1
+	}
+	
+	division = {
+		name = "Volunteer Brigade"
+		location = 9484
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Volunteer Brigade"
+		location = 2219
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Volunteer Brigade"
+		location = 5335
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Volunteer Brigade"
+		location = 9397
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Volunteer Brigade"
+		location = 9602
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Volunteer Brigade"
+		location = 9397
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "Volunteer Brigade"
+		location = 9602
+		division_template = "Volunteer Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+		start_manpower_factor = 1
+	}
+}
+	

@@ -1,0 +1,31 @@
+
+state={
+	id=37
+	name="STATE_37"
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = {
+			10874 2 
+		}
+		victory_points = {
+			4562 1 
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 2
+
+		}
+
+	}
+
+	provinces={
+		1967 1983 3523 3870 4130 4562 10773 10874 10934 
+	}
+	manpower=179890
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

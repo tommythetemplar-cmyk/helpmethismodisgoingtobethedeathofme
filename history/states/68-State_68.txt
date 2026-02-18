@@ -1,0 +1,21 @@
+
+state={
+	id=68
+	name="STATE_68"
+	provinces={
+		2458 3157 6756 6791 6826 6847 6883 6896 6915 12057 12058 12059 12060 12061 12062 12065 12067 12070 12074 
+	}
+	history={
+		owner = CAN
+		add_core_of = CAN
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+ 
+ 
+ state_category=tiny_island
+ manpower=5400
+	buildings_max_level_factor=1.000
+}

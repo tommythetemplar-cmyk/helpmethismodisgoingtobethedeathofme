@@ -1,0 +1,2512 @@
+characters={
+
+	### Country Leaders ###
+	## Starting Leaders ##
+	IDA_jeff_stankiewicz = {
+		name = IDA_jeff_stankiewicz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Jeff_Stankiewicz_Leader.dds"
+			}
+			army = {
+				small = "GFX_idea_Jeff_Stankiewicz_Chief"
+				large = "gfx/leaders/IDA/Jeff_Stankiewicz_General.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JEFF_STANKIEWICZ"
+			ideology = trumpist
+			traits = { militia_leader cornered_fox }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Jeff_Stankiewicz_Chief
+			cost = 50
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+			
+			}
+			available = {
+			
+			}
+			traits = {
+				army_chief_planning_1 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist guerilla_fighter }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 19500
+		}
+	}
+	IDA_gary_l_sayler = {
+		name = IDA_gary_l_sayler
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Gary_L_Sayler.dds"
+			}
+			army = {
+				small = "GFX_idea_Gary_L_Sayler_Chief"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_GARY_L_SAYLER"
+			traits = { retired_officer }
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_LEADER_GARY_L_SAYLER"
+			traits = { retired_officer }
+			ideology = Authoritative_Democracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = IDA_Gary_Sayler_Chief
+			cost = 50
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				OR = {
+					has_country_flag = wcz_air_force_generals_allowed
+					has_country_flag = wcz_military_allowed_to_operate
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_old_guard 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_susan_gore = {
+		name = IDA_susan_gore
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Susan_Gore.png"
+			}
+			army = {
+				small = "GFX_idea_Susan_Gore_Advisor"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_SUSAN_GORE"
+			traits = { secretive_billionaire }
+			ideology = populist_conservatism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Susan_Gore_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				always = yes
+			}
+			available = {
+				has_intelligence_agency = yes
+			}
+			traits = {
+				head_of_intelligence 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_melissa_sue_robinson = {
+		name = IDA_melissa_sue_robinson
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Melissa_Sue_Robinson.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_MELISSA_SUE_ROBINSON"
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_nate_martin = {
+		name = IDA_nate_martin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Nate_Martin.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_NATE_MARTIN"
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_john_earle_sullivan = {
+		name = IDA_john_earle_sullivan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/John_Earle_Sullivan.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JOHN_EARLE_SULLIVAN"
+			traits = { militia_leader controversial }
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	## Alternate Country Leaders ##
+	# Republicans #
+	IDA_brad_little = {
+		name = IDA_brad_little
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Brad_Little.png"
+			}
+			army = {
+				small = "GFX_idea_Brad_Little_Advisor"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_BRAD_LITTLE"
+			traits = { efficient_industrialist }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Brad_Little_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				NOT = {
+					IDA_brad_little = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				efficient_industrialist 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_mark_gordon = {
+		name = IDA_mark_gordon
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Mark_Gordon.png"
+			}
+			army = {
+				small = "GFX_idea_Mark_Gordon_Advisor"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_MARK_GORDON"
+			traits = { deficit_hawk }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Mark_Gordon_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				NOT = {
+					IDA_mark_gordon = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				deficit_hawk 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_evan_mcmullin = {
+		name = IDA_evan_mcmullin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Evan_McMullin.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_EVAN_MCMULLIN"
+			traits = { intelligence_background }
+			ideology = neocon
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_brian_boquist = {
+		name = IDA_brian_boquist
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Brian_Boquist.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_BRIAN_BOQUIST"
+			traits = { conservative_grandee }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Trumpists #
+	IDA_janice_mcgeachin = {
+		name = IDA_janice_mcgeachin
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Janice_McGeachin.png"
+			}
+			army = {
+				small = "GFX_idea_Janice_McGeachin_Advisor"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JANICE_MCGEACHIN"
+			traits = { tea_party_politician }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Janice_McGeachin_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+					has_government = autocratic
+				}
+				NOT = {
+					IDA_janice_mcgeachin = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				tea_party_politician 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_harriet_hageman = {
+		name = IDA_harriet_hageman
+		gender = female
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/IDA/Harriet_Hageman_Advisor.dds"
+				large = "gfx/leaders/IDA/Harriet_Hageman.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_HARRIET_HAGEMAN"
+			traits = { wicked_witch_of_the_west trait_terrifying_presence }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Harriet_Hageman_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+					has_government = autocratic
+				}
+				NOT = {
+					IDA_harriet_hageman = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				wicked_witch_of_the_west 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_joe_arpaio = {
+		name = IDA_joe_arpaio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Joe_Arpaio.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JOE_ARPAIO"
+			traits = { americas_toughest_sheriff controversial }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_larry_elder = {
+		name = IDA_larry_elder
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Larry_Elder.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_LARRY_ELDER"
+			traits = {}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Democrats #
+	IDA_paulette_jordan = {
+		name = IDA_paulette_jordan
+		gender = female
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/IDA/Paulette_Jordan_Advisor.dds"
+				large = "gfx/leaders/IDA/Paulette_Jordan.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_PAULETTE_JORDAN"
+			traits = { rural_progressive }
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Paulette_Jordan_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = democrat
+					has_government = libertarian_left
+					has_government = authoritarian_left
+					has_government = libertarian_right
+				}
+				NOT = {
+					IDA_paulette_jordan = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				rural_progressive 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_chris_rothfuss = {
+		name = IDA_chris_rothfuss
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/IDA/Chris_Rothfuss_Advisor.dds"
+				large = "gfx/leaders/IDA/Chris_Rothfuss.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_CHRIS_ROTHFUSS"
+			traits = { silent_workhorse }
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Chris_Rothfuss_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = democrat
+					has_government = libertarian_left
+					has_government = authoritarian_left
+					has_government = libertarian_right
+				}
+				NOT = {
+					IDA_chris_rothfuss = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				silent_workhorse 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_steve_schmidt = {
+		name = IDA_steve_schmidt
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Steve_Schmidt.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_STEVE_SCHMIDT"
+			traits = { controversial }
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_jay_inslee = { #He's also a potential leader of Cascadia, but the Union of Lincoln shouldn't (theoretically) exist if Cascadia exists
+		name = IDA_jay_inslee
+		portraits = {
+			civilian = {
+				large = "GFX/leaders/IDA/Jay_Inslee_Alternative.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JAY_INSLEE"
+			ideology = neoliberal
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Libertarians #
+	IDA_marshall_burt = {
+		name = IDA_marshall_burt
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Marshall_Burt_Civilian.png"
+			}
+			army = {
+				small = "GFX_idea_Marshall_Burt_Command"
+				large = "gfx/leaders/IDA/Marshall_Burt.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_MARSHALL_BURT"
+			ideology = libertarian_ideology
+			traits = { militia_leader }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { naval_invader guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 19508
+		}
+	}
+	IDA_ammon_bundy = { #Creating a unique character for him instead of transferring him from Utah
+		name = IDA_ammon_bundy
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/bundy.dds"
+			}
+			army = {
+				small = "GFX_idea_Ammon_Bundy_Chief"
+				large = "gfx/leaders/UTA/bundy.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_AMMON_BUNDY"
+			ideology = Christian_Libertarianism
+			traits = { militia_leader }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Ammon_Bundy_Chief
+			cost = 200
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				has_country_flag = wcz_bundys_recruited
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+				army_chief_maneuver_3 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal  = {
+			traits = { cavalry_officer cavalry_expert cavalry_leader organisational_leader inspirational_leader guerilla_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4 
+			logistics_skill = 3
+			visible = { has_country_flag = wcz_bundys_recruited }
+		}
+	}
+	IDA_daniel_cottam = {
+		name = IDA_daniel_cottam
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Daniel_Cottam.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_DANIEL_COTTAM"
+			ideology = libertarian_ideology
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Autocrats (Just the Constitution Party) #
+	IDA_pro_life = {
+		name = IDA_pro_life
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Pro_Life.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_PRO_LIFE"
+			ideology = fundamentalism
+			traits = { pro_life }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_rex_rammell = {
+		name = IDA_rex_rammell
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Rex_Rammell.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_REX_RAMMELL"
+			ideology = fundamentalism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_scott_bradley = { #This dude is from Logan, Utah, so he'll always be available
+		name = IDA_scott_bradley
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Scott_Bradley.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_SCOTT_BRADLEY"
+			ideology = fundamentalism
+			traits = { staunch_constitutionalist }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_chuck_baldwin = { 
+		name = IDA_chuck_baldwin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Chuck_Baldwin.png"
+			}
+			army = {
+				small = "GFX_idea_Chuck_Baldwin_Advisor"
+			}
+		}
+		country_leader = { #He's a Trumpist in the Montana uprising for coding reasons 
+			desc = "DESC_LEADER_CHUCK_BALDWIN"
+			ideology = fundamentalism
+			traits = { pastor }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Chuck_Baldwin_Advisor
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = IDA
+					original_tag = MON
+				}
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					controls_state = 118
+					any_allied_country	= {
+						controls_state = 118
+					}
+				}
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+					has_government = autocratic
+				}
+				NOT = {
+					IDA_chuck_baldwin = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				pastor
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Rocky Mountain Revolution #
+	IDA_fallen_government = { #Takes over if Stankiewicz dies in the revolt, replaced after the revolt ends
+		name = IDA_fallen_government
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/fallen_government.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_FALLEN_GOVERNMENT"
+			traits = { total_government_collapse }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_john_tiegen = { #Stankiewicz Replacement Leader
+		name = IDA_john_tiegen
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/John_Tiegen.tga"
+			}
+			army = {
+				small = "GFX_idea_John_Tiegen_Command"
+				large="gfx/leaders/IDA/John_Tiegen.tga"
+			}
+		}
+		country_leader = {
+			desc = "DESC_GENERAL_JOHN_TIEGEN"
+			traits = { militia_leader }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_John_Tiegen_Command
+			cost = 100
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				army_commando_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { old_guard media_personality war_hero guerilla_fighter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 19501
+			visible = { NOT = { has_country_flag = wcz_rmlf_victory }}
+		}
+	}
+	IDA_eric_parker = { #Stankiewicz Replacement Leader
+		name = IDA_eric_parker
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Eric_Parker.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/IDA/Eric_Parker_General.dds"
+				large = "gfx/leaders/IDA/Eric_Parker.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_GENERAL_ERIC_PARKER"
+			traits = { militia_leader }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 19506
+			visible = { NOT = { has_country_flag = wcz_rmlf_victory }}
+		}
+	}
+	IDA_boone_tidwell = { #Stankiewicz Replacement Leader
+		name = IDA_boone_tidwell
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Boone_Tidwell.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/IDA/Boone_Tidwell_General.dds"
+				large = "gfx/leaders/IDA/Boone_Tidwell.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_GENERAL_BOONE_TIDWELL"
+			traits = { militia_leader }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { old_guard cavalry_officer guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 19503
+			visible = { NOT = { has_country_flag = wcz_rmlf_victory }}
+		}
+	}
+	IDA_sam_brown = { #Stankiewicz Replacement Leader
+		name = IDA_sam_brown
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FIR/brown.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/FIR/Sam_Brown_General.dds"
+				large = "gfx/leaders/FIR/brown.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_SAM_BROWN"
+			traits = { FIR_War_Hero }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Sam_Brown_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_country_flag = wcz_sam_brown_arrives
+			}
+			available = {
+				NOT = {
+					has_country_flag = wcz_rmlf_victory
+				}
+			}
+			traits = {
+				army_chief_organizational_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal = {
+			traits={ war_hero media_personality infantry_officer trickster ranger } 
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 1
+			visible = { 
+				has_country_flag = wcz_sam_brown_arrives
+				NOT = {
+					has_country_flag = wcz_rmlf_victory
+				}
+			}
+		}
+	}
+	IDA_john_earle_sullivan_trumpist = { #Sullivan can turn Trumpist in the Rocky Mountain Revolution Path
+		name = IDA_john_earle_sullivan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/John_Earle_Sullivan_Trumpist.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JOHN_EARLE_SULLIVAN"
+			traits = { HOP_Turncoat militia_leader controversial }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_rocky_mountain_soviet = { #Replacement leader if Sullivan gets couped by the Guard
+		name = IDA_rocky_mountain_soviet
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOL/portrait_SOV_supreme_soviet.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Trumpist Exiles #
+	IDA_donald_trump_jr = {
+		name = IDA_donald_trump_jr
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/Donald_Trump_Jr.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_DONALD_TRUMP_JR"
+			traits = { sins_of_the_father }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_LEADER_DONALD_TRUMP_JR"
+			traits = {}
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_gavin_mcinnes = {
+		name = IDA_gavin_mcinnes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/mcinnes.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_GAVIN_MCINNES"
+			traits = {}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_LEADER_GAVIN_MCINNES"
+			traits = {}
+			ideology = fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	IDA_brett_kavanaugh = {
+		name = IDA_brett_kavanaugh
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/Brett_Kavanaugh.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_BRETT_KAVANAUGH"
+			traits = { supreme_court_justice }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_LEADER_BRETT_KAVANAUGH"
+			traits = { supreme_court_justice }
+			ideology = populist_conservatism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	IDA_james_wesley_rawles = {
+		name = IDA_james_wesley_rawles
+		portraits = {
+			army = {
+				small = "GFX_idea_James_Wesley_Rawles_Advisor"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_James_Wesley_Rawles_Advisor
+			cost = 120
+			allowed = {
+				OR = {
+					original_tag = IDA	
+				}
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+					has_government = autocratic
+				}
+			}
+			traits = {
+				survival_blogger 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_mike_adams = {
+		name = IDA_mike_adams
+		portraits = {
+			army = {
+				small = "GFX_idea_Mike_Adams_Advisor"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Mike_Adams_Advisor
+			cost = 120
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+				pseudoscience_advocate 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_radio_free_redoubt = {
+		name = IDA_radio_free_redoubt
+		portraits = {
+			army = {
+				small = "GFX_idea_Radio_Free_Redoubt_Advisor"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Radio_Free_Redoubt_Advisor
+			cost = 120
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+				voice_of_the_redoubt 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Gained Advisors #
+	IDA_greg_gianforte = {
+		name = IDA_greg_gianforte
+		portraits = {
+			army = {
+				small = "GFX_idea_Greg_Gianforte_Advisor"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Greg_Gianforte_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				
+			}
+			available = {
+				MON = {
+					exists = no
+				}
+			}
+			traits = {
+				savy_entrepreneur 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_spencer_cox = {
+		name = IDA_spencer_cox
+		portraits = {
+			army = {
+				small = "GFX_idea_Spencer_Cox_Advisor"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Spencer_Cox_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			available = {
+				UTA = {
+					exists = no
+				}
+			}
+			traits = {
+				career_politician 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_morgan_philpot = {
+		name = IDA_morgan_philpot
+		portraits = {
+			army = {
+				small = "GFX_idea_Morgan_Philpot_Advisor"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Morgan_Philpot_Advisor
+			cost = 150
+			allowed = {
+				original_tag = IDA	
+			}
+			available = {
+				controls_state = 411
+			}
+			traits = {
+				sharp_tongued_lawyer 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Theorists #
+	IDA_alpine_services_llc = { #Company instead of a person
+		name = IDA_alpine_services_llc
+		portraits = {
+			army = {
+				small = "GFX_idea_Alpine_Services_LLC_Theorist"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = IDA_Alpine_Services_LLC_Theorist
+			cost = 150
+			ledger = army
+			allowed = {
+				original_tag = IDA	
+			}
+			traits = {
+				security_training_corporation 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_dugway_proving_ground = { #Place instead of a person
+		name = IDA_dugway_proving_ground
+		portraits = {
+			army = {
+				small = "GFX_idea_Dugway_Proving_Ground_Theorist"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = IDA_Dugway_Proving_Ground_Theorist
+			cost = 150
+			ledger = army
+			allowed = {
+				original_tag = IDA	
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country	= {
+						controls_state = 411
+					}
+				}
+			}
+			traits = {
+				us_army_testing_area 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Dugway_Proving_Ground_Army_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA	
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country	= {
+						controls_state = 411
+					}
+				}
+			}
+			traits = {
+				us_army_training_area 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = IDA_Dugway_Proving_Ground_Air_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA	
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country = {
+						controls_state = 411
+					}
+				}
+			}
+			traits = {
+				us_air_force_training_area 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_blue_air_training = { #Company instead of a person
+		name = IDA_blue_air_training
+		portraits = {
+			army = {
+				small = "GFX_idea_Blue_Air_Training_Theorist"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = IDA_Blue_Air_Training_Theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				original_tag = IDA	
+			}
+			available = {
+				OR = {
+					controls_state = 46
+					any_allied_country	 = {
+						controls_state = 46
+					}
+				}
+			}
+			traits = {
+				close_air_support_training_company 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_international_flight_training_school = { #Company instead of a person
+		name = IDA_international_flight_training_school
+		portraits = {
+			army = {
+				small = "GFX_idea_IFTS_Theorist"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = IDA_IFTS_Theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				has_country_flag = wcz_pmc_air_contracts
+			}
+			traits = {
+				fighter_training_company 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_airborne_tactical_advantage_company = { #Company instead of a person
+		name = IDA_airborne_tactical_advantage_company
+		portraits = {
+			army = {
+				small = "GFX_idea_ATAC_Theorist"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = IDA_ATAC_Theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				has_country_flag = wcz_pmc_air_contracts
+			}
+			available = {
+				
+			}
+			traits = {
+				general_aircraft_training_company 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_top_aces = { #Company instead of a person
+		name = IDA_top_aces
+		portraits = {
+			army = {
+				small = "GFX_idea_Top_Aces_Theorist"
+			}
+		}
+		allowed_civil_war = {
+			always = yes
+		}
+
+		advisor = {
+			slot = theorist
+			idea_token = IDA_Top_Aces_Theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				original_tag = IDA	
+			}
+			visible = {
+				has_country_flag = wcz_pmc_air_contracts
+			}
+			available = {
+				
+			}
+			traits = {
+				bomber_training_company 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Military Staff (Some double as military leaders) #
+	# High Command #
+	IDA_corey_coon = {
+		name = IDA_corey_coon
+		portraits = {
+			army = {
+				small = "GFX_idea_Corey_Coon_Command"
+				large = "gfx/leaders/IDA/Corey_Coon.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Corey_Coon_Command
+			cost = 100
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				army_infantry_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer urban_assault_specialist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 19505
+		}
+	}
+	# Gained Military Staff #
+	# Chiefs - Idaho and Wyoming National Guard # 
+	IDA_michael_garshak = {
+		name = IDA_michael_garshak
+		portraits = {
+			army = {
+				small = "GFX_idea_Michael_Garshak_Chief"
+				large = "gfx/leaders/IDA/Michael_Garshak.png"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Michael_Garshak_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_country_flag = wcz_military_allowed_to_operate
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_defensive_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { career_officer defensive_doctrine combined_arms_expert paratrooper }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 5 
+			logistics_skill = 4
+			visible = { has_country_flag = wcz_military_allowed_to_operate }
+		}
+	}
+	IDA_gregory_porter = {
+		name = IDA_gregory_porter
+		portraits = {
+			army = {
+				small = "GFX_idea_Gregory_C_Porter_Chief"
+				large = "gfx/leaders/IDA/Gregory_Porter.png"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Gregory_C_Porter_Chief
+			cost = 120
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_country_flag = wcz_military_allowed_to_operate
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_offensive_3 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { career_officer bearer_of_artillery offensive_doctrine desert_fox }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 5
+			visible = { has_country_flag = wcz_military_allowed_to_operate }
+		}
+	}
+	IDA_timothy_donnellan = {
+		name = IDA_timothy_donnellan
+		portraits = {
+			army = {
+				small = "GFX_idea_Timothy_Donnellan_Chief"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = IDA_Timothy_Donnellan_Chief
+			cost = 200
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_country_flag = wcz_air_force_generals_allowed
+				has_country_flag = wcz_military_allowed_to_operate
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_ground_support_3 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_barry_deibert = {
+		name = IDA_barry_deibert
+		portraits = {
+			army = {
+				small = "GFX_idea_Barry_Deibert_Chief"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = IDA_Barry_Deibert_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				OR = {
+					has_country_flag = wcz_air_force_generals_allowed
+					has_country_flag = wcz_military_allowed_to_operate
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_all_weather_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Chiefs - Militia # 
+	IDA_john_trochmann = {
+		name = IDA_john_trochmann
+		portraits = {
+			army = {
+				small = "GFX_idea_John_Trochmann_Chief"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_John_Trochmann_Chief
+			cost = 50
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				controls_state = 118
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+				army_chief_old_guard 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_eric_moutsos = {
+		name = IDA_eric_moutsos
+		portraits = {
+			army = {
+				small = "GFX_idea_Eric_Moutsos_Chief"
+				large = "gfx/leaders/IDA/Eric_Moutsos.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Eric_Moutsos_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				has_country_flag = wcz_utah_militias_recruited
+			}
+			traits = {
+				army_chief_morale_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal = {
+			traits = { media_personality infantry_officer urban_assault_specialist }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1 
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_utah_militias_recruited }
+		}
+	}
+	# Chiefs - Coast Guard # 
+	IDA_michael_f_mcallister = {
+		name = IDA_michael_f_mcallister
+		portraits = {
+			navy = {
+				small = "GFX_idea_Michael_F_McAllister_Chief"
+				large = "gfx/leaders/IDA/Michael_F_McAllister.png"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = IDA_Michael_F_McAllister_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			available = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			traits = {
+				navy_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader  = {
+			traits = { ironside search_pattern_expert green_water_expert }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 3
+			visible = { has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals }
+		}
+	}
+	IDA_peter_gautier = {
+		name = IDA_peter_gautier
+		portraits = {
+			navy = {
+				small = "GFX_idea_Peter_Gautier_Chief"
+				large = "gfx/leaders/IDA/Peter_Gautier.png"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = IDA_Peter_Gautier_Chief
+			cost = 100
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			available = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			traits = {
+				navy_chief_maneuver_2
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader  = {
+			traits = { chief_engineer crisis_magician green_water_expert }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 5
+			visible = { has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals }
+		}
+	}
+	# High Command #
+	# Idaho and Wyoming National Guard #
+	IDA_farin_schwartz = {
+		name = IDA_farin_schwartz
+		portraits = {
+			army = {
+				small = "GFX_idea_Farin_Schwartz_Command"
+				large = "gfx/leaders/IDA/Farin_Schwartz.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Farin_Schwartz_Command
+			cost = 200
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_country_flag = wcz_military_allowed_to_operate
+			}
+			available = {
+				
+			}
+			traits = {
+				army_armored_3 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { career_officer armor_officer bearer_of_artillery desert_fox combined_arms_expert }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			visible = { has_country_flag = wcz_military_allowed_to_operate }
+		}
+	}
+	IDA_brian_nesvik = {
+		name = IDA_brian_nesvik
+		portraits = {
+			army = {
+				small = "GFX_idea_Brian_Nesvik_Command"
+				large = "gfx/leaders/IDA/Brian_Nesvik.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Brian_Nesvik_Command
+			cost = 100
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_country_flag = wcz_military_allowed_to_operate
+			}
+			available = {
+				
+			}
+			traits = {
+				army_artillery_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { career_officer bearer_of_artillery desert_fox }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { has_country_flag = wcz_military_allowed_to_operate }
+		}
+	}
+	IDA_kyle_e_carpenter = {
+		name = IDA_kyle_e_carpenter
+		portraits = {
+			army = {
+				small = "GFX_idea_Kyle_E_Carpenter_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Kyle_E_Carpenter_Command
+			cost = 100
+			ledger = air
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				OR = {
+					has_country_flag = wcz_air_force_generals_allowed
+					has_country_flag = wcz_military_allowed_to_operate
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_superiority_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_kelly_bongiovi = {
+		name = IDA_kelly_bongiovi
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_Kelly_Bongiovi_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Kelly_Bongiovi_Command
+			cost = 100
+			ledger = air
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				OR = {
+					has_country_flag = wcz_air_force_generals_allowed
+					has_country_flag = wcz_military_allowed_to_operate
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_combat_training_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_michelle_mulberry = {
+		name = IDA_michelle_mulberry
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_Michelle_Mulberry_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Michelle_Mulberry_Command
+			cost = 100
+			ledger = air
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				OR = {
+					has_country_flag = wcz_air_force_generals_allowed
+					has_country_flag = wcz_military_allowed_to_operate
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				air_pilot_training_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	IDA_darren_nogle = {
+		name = IDA_darren_nogle
+		portraits = {
+			army = {
+				small = "GFX_idea_Darren_Nogle_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Darren_Nogle_Command
+			cost = 100
+			ledger = air
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				OR = {
+					has_country_flag = wcz_air_force_generals_allowed
+					has_country_flag = wcz_military_allowed_to_operate
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				air_airborne_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Militia #
+	IDA_ryan_payne = {
+		name = IDA_ryan_payne
+		portraits = {
+			army = {
+				small = "GFX_idea_Ryan_Payne_Command"
+				large = "gfx/leaders/IDA/Ryan_Payne.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Ryan_Payne_Command
+			cost = 50
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				has_country_flag = wcz_montana_militias_recruited
+			}
+			traits = {
+				army_logistics_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal = {
+			traits = { organisational_leader guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_montana_militias_recruited }
+		}
+	}
+	IDA_ryan_bundy = {
+		name = IDA_ryan_bundy
+		portraits = {
+			army = {
+				small = "GFX_idea_Ryan_Bundy_Command"
+				large = "gfx/leaders/IDA/Ryan_Bundy.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Ryan_Bundy_Command
+			cost = 200
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				has_country_flag = wcz_bundys_recruited
+			}
+			traits = {
+				army_cavalry_3 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander  = {
+			traits = { cavalry_officer cavalry_expert cavalry_leader trickster guerilla_fighter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2 
+			logistics_skill = 2
+			visible = { has_country_flag = wcz_bundys_recruited }
+		}
+	}
+	IDA_james_arroyo = { 
+		name = IDA_james_arroyo
+		portraits = {
+			army = {
+				small = "GFX_idea_James_Arroyo_Command"
+				large = "gfx/leaders/IDA/James_Arroyo.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_James_Arroyo_Command
+			cost = 100
+			ledger = army
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				
+			}
+			available = {
+				has_country_flag = wcz_arizona_militias_recruited
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+				army_concealment_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal  = {
+			traits = { organisational_leader trickster guerilla_fighter }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3 
+			logistics_skill = 2
+			visible = { has_country_flag = wcz_arizona_militias_recruited }
+		}
+	}
+	# Coast Guard #
+	IDA_brian_penoyer = {
+		name = IDA_brian_penoyer
+		portraits = {
+			navy = {
+				small = "GFX_idea_Brian_Penoyer_Command"
+				large = "gfx/leaders/IDA/Brian_Penoyer.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Brian_Penoyer_Command
+			cost = 200
+			ledger = navy
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			available = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			traits = {
+				navy_amphibious_assault_3
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader  = {
+			traits = { ground_pounder crisis_magician green_water_expert }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+			visible = { has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals }
+		}
+	}
+	IDA_melvin_bouboulis = {
+		name = IDA_melvin_bouboulis
+		portraits = {
+			navy = {
+				small = "GFX_idea_Melvin_Bouboulis_Command"
+				large = "gfx/leaders/IDA/Melvin_Bouboulis.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Melvin_Bouboulis_Command
+			cost = 200
+			ledger = navy
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			available = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			traits = {
+				navy_carrier_3
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader  = {
+			traits = { spotter fighter_director green_water_expert }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+			visible = { has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals }
+		}
+	}
+	IDA_matthew_w_sibley = {
+		name = IDA_matthew_w_sibley
+		portraits = {
+			navy = {
+				small = "GFX_idea_Matthew_W_Sibley_Command"
+				large = "gfx/leaders/IDA/Matthew_W_Sibley.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Matthew_W_Sibley_Command
+			cost = 100
+			ledger = navy
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			available = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			traits = {
+				navy_submarine_2
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader  = {
+			traits = { seawolf spotter green_water_expert }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 1
+			visible = { has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals }
+		}
+	}
+	IDA_nathan_a_moore = {
+		name = IDA_nathan_a_moore
+		portraits = {
+			navy = {
+				small = "GFX_idea_Nathan_A_Moore_Command"
+				large = "gfx/leaders/IDA/Nathan_A_Moore.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Nathan_A_Moore_Command
+			cost = 200
+			ledger = navy
+			allowed = {
+				original_tag = IDA
+			}
+			visible = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			available = {
+				has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals
+			}
+			traits = {
+				navy_fleet_logistics_3
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		navy_leader  = {
+			traits = { chief_engineer destroyer_leader green_water_expert }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 3
+			visible = { has_completed_focus = IDA_Reach_Out_To_Coast_Guard_Admirals }
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	IDA_brandon_curtiss = {
+		name = IDA_brandon_curtiss
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Brandon_Curtiss_General.dds"
+				large = "gfx/leaders/IDA/Brandon_Curtiss.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality Trickster guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 19504
+			visible = { NOT = { has_country_flag = wcz_rmlf_victory }}
+		}
+	}
+	IDA_joshua_wheeler = {
+		name = IDA_joshua_wheeler
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Joshua_Wheeler_General.dds"
+				large = "gfx/leaders/IDA/Joshua_Wheeler.dds"
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 19507
+			visible = { NOT = { has_country_flag = wcz_rmlf_victory }}
+		}
+	}
+	# Gained Military Leaders #
+	# Utah #
+	IDA_casey_robertson = {
+		name = IDA_casey_robertson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Casey_Robertson_General.dds"
+				large = "gfx/leaders/IDA/Casey_Robertson.dds"
+			}
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_utah_militias_recruited }
+		}
+	}
+	IDA_thad_cisneros = {
+		name = IDA_thad_cisneros
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Thad_Cisneros_General.dds"
+				large = "gfx/leaders/IDA/Thad_Cisneros.dds"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1 
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_utah_militias_recruited }
+		}
+	}
+	IDA_dylan_wade_anderson = {
+		name = IDA_dylan_wade_anderson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Dylan_Wade_Anderson_General.dds"
+				large = "gfx/leaders/IDA/Dylan_Wade_Anderson.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1 
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_utah_militias_recruited }
+		}
+	}
+	IDA_william_keebler = {
+		name = IDA_william_keebler
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/William_Keebler_General.dds"
+				large = "gfx/leaders/IDA/William_Keebler.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1 
+			logistics_skill = 2
+			visible = { has_country_flag = wcz_utah_militias_recruited }
+		}
+	}
+	# Nevada #
+	IDA_corey_lequieu = {
+		name = IDA_corey_lequieu
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Corey_Lequieu_General.dds"
+				large = "gfx/leaders/IDA/Corey_Lequieu.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality desert_fox guerilla_fighter }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1 
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_nevada_militias_recruited }
+		}
+	}
+	IDA_brian_cavalier = {
+		name = IDA_brian_cavalier
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Brian_Cavalier_General.dds"
+				large = "gfx/leaders/IDA/Brian_Cavalier.dds"
+			}
+		}
+		corps_commander = {
+			traits = { winter_specialist trickster guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1 
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_nevada_militias_recruited }
+		}
+	}
+	# Arizona #
+	IDA_joseph_donald_oshaughnessy = {
+		name = IDA_joseph_donald_oshaughnessy
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Joseph_Donald_OShaughnessy_General.dds"
+				large = "gfx/leaders/IDA/Joseph_Donald_OShaughnessy.dds"
+			}
+		}
+		corps_commander  = {
+			traits = { desert_fox guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1 
+			logistics_skill = 2
+			visible = { has_country_flag = wcz_arizona_militias_recruited }
+		}
+	}
+	IDA_jon_ritzheimer = {
+		name = IDA_jon_ritzheimer
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/IDA/Jon_Ritzheimer_General.dds"
+				large = "gfx/leaders/IDA/Jon_Ritzheimer.dds"
+			}
+		}
+		corps_commander  = {
+			traits = { trait_reckless aggressive_assaulter guerilla_fighter }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2 
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_arizona_militias_recruited }
+		}
+	}
+	# Cascadia #
+	IDA_jospeh_rice = {
+		name = IDA_jospeh_rice
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Joseph_Rice_General.dds"
+				large = "gfx/leaders/LIB/Joseph_Rice.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer expert_improviser guerilla_fighter } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			visible = { has_country_flag = wcz_cascadia_militias_recruited }
+		}
+	}
+	IDA_joey_gibson = {
+		name = IDA_joey_gibson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Joey_Gibson_General.dds"
+				large = "gfx/leaders/LIB/Joey_Gibson.dds"
+			}
+		}
+		corps_commander = {
+			traits = { ambusher expert_improviser guerilla_fighter }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_country_flag = wcz_cascadia_militias_recruited }
+		}
+	}
+	IDA_matt_marshall = {
+		name = IDA_matt_marshall
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Matt_Marshall_General.dds"
+				large = "gfx/leaders/LIB/Matt_Marshal.dds"
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox expert_improviser guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_country_flag = wcz_cascadia_militias_recruited }
+		}
+	}
+}

@@ -1,0 +1,34 @@
+
+state={
+	id=355
+	name="STATE_355"
+	resources={
+		oil=13.000
+	}
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+		victory_points = {
+			2275 35
+		}
+		victory_points = {
+			4283 7
+		}
+		victory_points = {
+			431 5
+		}
+		buildings = {
+			infrastructure = 2
+		}
+
+	}
+
+	provinces={
+		431 1659 2068 2275 2833 3123 3537 4155 4283 5599 5748 6162 11573 11584 11589 11627 
+	}
+	manpower=2320898
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

@@ -1,0 +1,610 @@
+
+###THIS IS THE STATION FOR ACTUAL SONGS. AMBIENT TRACKS GO IN ANOTHER FILE.
+
+music_station = "maa_radio"
+
+#music = {
+#	song = "maintheme"
+#	chance = {
+#		modifier = {
+#			factor = 0.5
+#		}		
+#	}
+#}
+
+# le radio
+music = {
+	song = "donald_vs_joe"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			OR = {
+				has_country_leader = { name = "Joe Biden" ruling_only = yes }
+				has_country_leader = { name = "Donald Trump" ruling_only = yes }
+			}
+		}		
+	}	
+}
+music = {
+	song = "when_johnny_comes_marching_home"
+
+	chance = {
+		modifier = {
+			factor = 5
+		}
+	}
+}
+music = {
+	song = "kiss_me_again"
+
+	chance = {
+		modifier = {
+			factor = 3
+		}
+	}
+}
+music = {
+	song = "battle_cry_of_freedom"
+
+	chance = {
+		modifier = {
+			factor = 5
+		}
+	}
+}
+music = {
+	song = "fortunate_son"
+
+	chance = {
+		modifier = {
+			factor = 10
+			has_country_leader = { name = "Jo Jorgensen" ruling_only = yes }
+		}
+	}
+}
+music = {
+	song = "battle_hymn_of_the_republic"
+
+	chance = {
+		modifier = {
+			factor = 10
+			has_country_leader = { name = "Joe Biden" ruling_only = yes }
+		}
+	}
+}
+music = {
+	song = "the_internationale"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			OR = {
+				has_country_leader = { name = "Bernie Sanders" ruling_only = yes }
+				has_country_leader = { name = "Alexandria Ocasio Cortez" ruling_only = yes }
+			}
+		}		
+	}	
+}
+music = {
+	song = "hail_to_the_chief"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			OR = {
+				has_country_leader = { name = "Joe Biden" ruling_only = yes }
+				has_country_leader = { name = "Donald Trump" ruling_only = yes }
+			}
+		}		
+	}	
+}
+music = {
+	song = "two_tribes"
+
+	chance = {
+		modifier = {
+			factor = 5
+		}
+	}
+}
+music = {
+	song = "i_need_a_pinochet"
+
+	chance = {
+		modifier = {
+			factor = 10
+			has_government = libertarian_right
+		}
+	}
+}
+music = {
+	song = "southern_wagon"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			OR = {
+				original_tag = CSA
+				original_tag = KKK
+				original_tag = CSB
+				original_tag = VIR
+			}
+			NOT = {
+				OR = {
+					has_country_leader = { name = "Kanye West" ruling_only = yes }
+					has_government = democrat
+				}
+			}
+		}
+	}
+}
+music = {
+	song = "when_they_dropped_the_atomic_bomb"
+
+	chance = {
+		modifier = {
+			factor = 10
+			NOT = {
+				OR = {
+					has_government = libertarian_left
+					has_government = authoritarian_left
+					has_government = democrat
+				}
+			}
+		}
+	}
+}
+music = {
+	song = "the_american_dream_is_killing_me"
+
+	chance = {
+		modifier = {
+			factor = 10
+			NOT = {
+				OR = {
+					has_government = libertarian_right
+					has_government = autocratic
+					has_government = republican
+				}
+			}
+		}
+	}
+}
+music = {
+	song = "fuck_the_system"
+
+	chance = {
+		modifier = {
+			factor = 10
+			NOT = {
+				OR = {
+					has_government = democrat
+					has_government = republican
+				}
+			}
+		}
+	}
+}
+music = {
+	song = "two_plus_two_equals_five"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			NOT = {
+				OR = {
+					has_government = libertarian_right
+					has_government = libertarian_left
+					has_government = democrat
+					has_government = republican
+				}
+			}
+		}
+	}
+}
+music = {
+	song = "nuclear_song"
+	
+	chance = {
+		modifier = {
+			factor = 8
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "paranoid"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = "myr"
+	
+	chance = {
+		modifier = {
+			factor = 8
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = "Sabotage"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "we_didnt_start_the_fire"
+	
+	chance = {
+		modifier = {
+			factor = 6
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = "sweet_child_o_mine"
+	
+	chance = {
+		modifier = {
+			factor = 4
+		}
+	}
+}
+music = {
+	song = "well_have_our_home"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "little_dark_age"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "immigrant_song"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "ohio"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "cali_dreamin"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "welcome_to_the_jungle"
+	
+	chance = {
+		modifier = {
+			factor = 5
+		}
+	}
+}
+music = {
+	song = "keep_your_rifle_by_your_side"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "everybody_wants_to_rule_the_world"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "the_catalyst"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "rebellion"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "praise_the_lord"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "marching_through_georgia"
+	
+	chance = {
+		modifier = {
+			factor = 8
+			NOT = {
+				original_tag = CSA
+			}
+		}
+	}
+}
+music = {
+	song = "paradise_city"
+	
+	chance = {
+		modifier = {
+			factor = 8
+		}
+	}
+}
+music = {
+	song = "knights_of_cydonia"
+	
+	chance = {
+		modifier = {
+			factor = 6
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = "two_minutes_to_midnight"
+	
+	chance = {
+		modifier = {
+			factor = 10
+			OR = {
+				has_war = yes
+				is_major = yes
+				AND = {
+					original_tag = HOP
+					has_government = autocratic
+				}
+				AND = {
+					original_tag = FLO
+					has_government = autocratic
+				}
+				has_country_leader = { name = "Walt Disney" ruling_only = yes }
+			}
+		}
+	}
+}
+music = {
+	song = "breaking_the_boom_metre"
+	
+	chance = {
+		modifier = {
+			factor = 6
+		}
+	}
+}
+music = {
+	song = "all_within_my_hands"
+	
+	chance = {
+		modifier = {
+			factor = 3
+		}
+	}
+}
+music = {
+	song = "highway_to_hell"
+	
+	chance = {
+		modifier = {
+			factor = 5
+		}
+	}
+}
+music = {
+	song = the_kids_need_guns
+	
+	chance = {
+		modifier = {
+			factor = 12
+			OR = {
+				has_government = libertarian_left
+				has_government = libertarian_right
+			}
+		}
+	}
+}
+music = {
+	song = tears_of_autumn
+	
+	chance = {
+		modifier = {
+			factor = 9
+			has_war = yes
+		}
+		modifier = {
+			factor = 15
+			OR = {
+				has_country_leader = { character = ALA_alaskan_soviet ruling_only = yes }
+				has_country_leader = { character = ALA_yevgeny_prigozhin ruling_only = yes }
+				has_country_leader = { character = ALA_dmitry_utkin ruling_only = yes }
+				has_country_leader = { character = ALA_arkady_rotenberg ruling_only = yes }
+				has_country_leader = { character = ALA_vladimir_putin ruling_only = yes }
+				has_country_leader = { character = ALA_aleksandr_lukashenko ruling_only = yes }
+				has_country_leader = { character = ALA_gennady_zyuganov ruling_only = yes }
+				has_country_leader = { character = ALA_maria_vladimirovna ruling_only = yes }
+			}
+		}
+	}
+}
+music = {
+	song = airshot_bride
+	
+	chance = {
+		modifier = {
+			factor = 8
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = eye_of_the_tiger
+	
+	chance = {
+		modifier = {
+			factor = 5
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = california_uber_alles
+	chance = {
+		modifier = {
+			factor = 9
+		}
+		modifier = {
+			factor = 7
+			original_tag = PRA
+		}
+	}
+}
+music = {
+	song = hardcore_american_cowboy
+	chance = {
+		modifier = {
+			factor = 8
+			OR = {
+				original_tag = TEX
+				original_tag = IDA
+				original_tag = UTA
+				original_tag = MOL
+				original_tag = NAV
+				original_tag = BLA
+				original_tag = RIO
+			}
+		}
+	}
+}
+music = {
+	song = live_and_learn_movie_ver
+	chance = {
+		modifier = {
+			factor = 7
+		}
+	}
+}
+music = {
+	song = hate_speech
+	chance = {
+		modifier = {
+			factor = 7
+		}
+	}
+}
+music = {
+	song = american_idiot
+	chance = {
+		modifier = {
+			factor = 10
+		}
+	}
+}
+music = {
+	song = lazystep
+	chance = {
+		modifier = {
+			factor = 5
+		}
+	}
+}
+music = {
+	song = "the_globalist"
+	
+	chance = {
+		modifier = {
+			factor = 5
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = "are_you_ready_for_ze_new_vorld_order"
+
+	chance = {
+		modifier = {
+			factor = 2
+		}
+	}
+}
+music = {
+	song = automation
+	chance = {
+		modifier = {
+			factor = 7
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = rotten_to_the_core
+	chance = {
+		modifier = {
+			factor = 7
+			has_war = yes
+		}
+	}
+}
+music = {
+	song = "the_joker_is_me"
+	
+	chance = {
+		modifier = {
+			factor = 9
+			OR = {
+				has_war = no
+				has_government = autocratic
+			}
+		}
+	}
+}

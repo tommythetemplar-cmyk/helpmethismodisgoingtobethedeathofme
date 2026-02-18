@@ -1,0 +1,352 @@
+﻿l_english:
+ ##FOCUSES##
+
+ DIX_Cotton_is_King:0 "Cotton is King!"
+
+ DIX_Solidify_the_Confederacy:0 "Solidify the South"
+
+ DIX_Captain_Cotton:0 "Captain Cotton"
+
+ DIX_Rebuild_our_Schools:0 "Rebuild Southern Schools"
+
+ DIX_The_New_Generation:0 "Care for the Scarred Generation"
+
+ DIX_Mandate_Lower_College_Tuition:0 "Mandate Lower College Tuition"
+
+ DIX_Grant_Full_rides_for_Lawyers:0 "Full Rides for Lawyers"
+
+ DIX_Meet_with_the_Generals:0 "Meet with the High Command"
+
+ DIX_Reorganize_the_State_Guard:0 "Reorganize the National Guard"
+
+ DIX_Increase_Police_Hours:0 "Increase Police Hours"
+
+ DIX_Use_the_State_Guard:0 "Use the State Guards"
+
+ DIX_Meet_with_the_SOTS:0 "Meet with the Sons of the South"
+
+ DIX_Ignore_the_Federalists:0 "Curtail the Federalists"
+
+ DIX_The_Old_is_The_New:0 "The Old is the New"
+
+ DIX_The_Two_Americas:0 "The Two America Doctrine"
+
+ DIX_Align_with_the_Moderate_Republicans:0 "Align Towards Moderate Republicans"
+
+ DIX_Distance_ourselves_from_Reunification:0 "Distance Dixie from Unification"
+
+ DIX_A_Future_For_Dixie:0 "A Future for Dixie"
+
+ DIX_Intervene_in_Florida:0 "Operation Floridian Freedom"
+
+ DIX_The_Texan_Question:0 "Integrate Texas"
+
+ DIX_A_Unified_Confederacy:0 "A Unified Confederacy"
+
+ DIX_Honor_those_who_died:0 "Honor Those Who Died"
+
+ DIX_Only_our_Boys_deserve_Honor:0 "Only Our Boys Deserve Honor"
+
+ DIX_Regardless_of_side:0 "All Vets Deserve Honor"
+
+ DIX_Fire_up_Confederate_Patriotism:0 "Confederate Patriotism"
+
+ DIX_Speak_Against_Radicalism_in_Dixie:0 "Speak Against Radicalism"
+
+ DIX_Exemplify_the_Confederate_Marine_Corps:0 "Rebirth of the Confederate Marine Corps"
+
+ DIX_Hand_out_Confederate_Purple_Heart:0 "Hand out Purple Hearts"
+
+ DIX_Ordain_the_Confederate_Medal_of_Honor:0 "Ordain the Confederate Medal of Honor"
+
+ DIX_A_Better_VA:0 "A Better V.A"
+
+ DIX_A_Life_worth_fighting_for:0 "A Life Worth Fighting For"
+
+ DIX_Mandatory_Military_Service:0 "Mandatory Military Service"
+
+ DIX_Militarize_Police:0 "Militarize Police"
+
+ DIX_Keep_the_Peace:0 "Keep the Peace"
+
+ DIX_Create_the_Confederate_Legion:0 "Create the Confederate Legion"
+
+ DIX_Prepare_Dixie_for_War:0 "Prepare Dixie for the Future"
+
+ DIX_End_Fascism_in_Florida:0 "End Fascism in Florida"
+
+ DIX_Absord_Texas_Peacefully:0 "Offer Texas a Peaceful Solution"
+
+ DIX_Fortify_Ourselves:0 "Fortify our Borders"
+
+ DIX_Reach_out_to_the_Legitimists:0 "Reach out to the Legitimists"
+
+ DIX_Keep_Dixie_Independent:0 "Proclaim Confederate Independence"
+
+ DIX_Offer_Biden_Virginia:0 "A Quid Pro Quo"
+
+ DIX_President_of_the_Southern_States:0 "President of the Southern States"
+
+ DIX_Ban_Chinese_Imports:0 "Ban Chinese Imports"
+
+ DIX_Bring_Back_Capitol_Punishment:0 "Let Killers Swing Quickly"
+
+ DIX_Put_That_Capital_Back_in_Alabama:0 "Put The Capital Back in Alabama"
+
+ DIX_Invite_Texan_Judges_to_sit:0 "Invite Texan Judges"
+
+ DIX_Show_our_Southern_Pride:0 "Show Our Southern Pride"
+
+ DIX_The_Finest_Exports_Money_Can_Buy:0 "Sell Products of Ol' Dixie"
+
+ DIX_Steal_Virginian_Fiddle_Secrets:0 "Steal Virginian Fiddle Secrets"
+
+ DIX_Sell_Tennessee_Whiskey:0 "Smooth as Tennessee Whiskey"
+
+ DIX_Move_Treasury_to_Tupelo:0 "Move Treasury to Tupelo, Mississippi"
+
+ DIX_Put_Hank_on_100_Dollar_Bills:0 "Put Hank Williams on 100 Dollar Bills"
+
+ DIX_Southern_Irredentism:0 "If Heaven Ain't A Lot Like Dixie..."
+
+ DIX_Gain_More_Exports:0 "Hankism Economics"
+
+ DIX_Cuban_Cigars:0 "Cuban Cigars"
+
+ DIX_Bananas:0 "Restore the Banana Republics"
+
+ DIX_Reach_out_to_the_True_President:0 "Reach out to the True President"
+
+ DIX_Texlahoma_For_Independence:0 "Texlahoma for Independence"
+
+ DIX_Invite_Trumpist_Militias:0 "Dixie-U.S. Military Cooperation"
+
+ DIX_Force_Texas_into_the_Fold:0 "Force Texas Into the Fold"
+
+ DIX_Take_Miami_Back:0 "Take Miami Back!"
+
+ DIX_Put_Drug_Peddlers_In_Jail:0 "Put the Pushers in the Slammer!"
+
+ DIX_Rebuild_Southern_Infrastructure:0 "Rebuild Southern Infrastructure"
+
+ DIX_Isolate_Republicans:0 "Isolate the Republican Party"
+
+ DIX_Isolate_Federalists:0 "Shut Out the Federalist Party"
+
+ DIX_Solidify_Dixiecrat_Supremacy:0 "Dixiecrat Supremacy"
+
+ DIX_Legacy_of_the_Senior:0 "Honor Dear Ol' Dad"
+
+ DIX_Good_Roads_Good_Schools:0 "Good Roads and Good Schools"
+
+ DIX_Christian_Irredentism:0 "Empower Christian Leagues"
+
+ DIX_Jim_Pheonix:0 "Jim Pheonix"
+
+ DIX_Open_the_Door_To_The_Klan:0 "Welcome the Klan Remnants"
+
+ DIX_Pardon_All_Klan_Members:0 "Pardon All Klan Members"
+
+ DIX_Pardon_Duke_and_Spencer:0 "Pardon Duke and Spencer"
+
+ DIX_Allow_Duke_Back_Into_The_Government:0 "Reinvite Duke back into Government"
+
+ DIX_Segregation_Now_Segregation_Tomorrow_Segregation_Forever:0 "Segregation Now, Segregation Forever!"
+
+ DIX_Seperate_Not_Equal:0 "Seperate, and NOT Equal"
+
+ DIX_A_Home_For_Supremacy:0 "A Home of Supremacy"
+
+ DIX_Segragate_the_South:0 "Push for Full Segregation"
+
+ DIX_Keep_them_out_of_Voting_Booths:0 "Disenfranchise Non-Whites"
+
+ DIX_Encourage_A_White_Revolution_in_Texas:0 "Stoke a White Revolt in Texas"
+
+ DIX_Work_with_White_Supremacists_in_Florida:0 "Work with Floridian Supremacists"
+
+ DIX_Bring_Home_Ol_Virginny:0 "Bring Home Virginia"
+
+ DIX_Not_my_South:0 "This isn't the South I Remember"
+
+ DIX_Honor_Essie_Mae:0 "Honor Martin Luther King Jr."
+
+ DIX_Honor_Pinckney:0 "The Flame of Democracy Is Not Extinguished"
+
+ DIX_Strom_was_Wrong:0 "Strom was Wrong"
+
+ DIX_Rebrand_the_Sons_of_the_South:0 "We need some Rebranding"
+
+ DIX_Absorb_Republicans:0 "Work with the Republicans"
+
+ DIX_Isolate_Racists:0 "Isolate Racist Elements"
+
+ DIX_Everyone_can_be_Dixiecrats:0 "Open the Party to Everyone"
+
+ DIX_A_Confederate_Civil_Rights_Bill:0 "A Confederate Civil Rights Bill"
+
+ DIX_A_Friendly_Face:0 "A Friendly Face"
+
+ DIX_Keep_Elections_Fair:0 "Maintain Electoral Fairness"
+
+ DIX_Shut_Down_the_Two_Party_System:0 "Introduce Ranked Choice"
+
+ DIX_Encourage_Minority_Voters:0 "Encourage Minority Voting"
+
+ DIX_The_US_Model:0 "Adopt the U.S Model"
+
+ DIX_The_Southern_Union_of_States:0 "A New Union"
+
+ DIX_Invite_Texas_to_Our_Union:0 "Invite Texas"
+
+ DIX_Invite_Florida:0 "Invite Florida"
+
+ DIX_Invite_Virginia:0 "Invite Virginia"
+
+ DIX_Shake_Hands_with_Legitimists:0 "Meet with the Legitimists"
+
+ DIX_Shake_Hands_with_Loyalists:0 "Meet with the Loyalists"
+
+ DIX_Keep_Dixie_Free_of_War:0 "The Second Good Friday Agreement"
+
+ DIX_The_Sovereignty_Party:0 "Birth of the Sovereignty Party"
+
+ DIX_The_Second_Davis_Administration:0 "The Second Davis Administration"
+
+ DIX_The_Old_South:0 "A Return to the Old South"
+
+ DIX_Bring_back_the_Honorable_Klan:0 "A Return to the Honorable Clan"
+
+ DIX_The_Rebirth_of_a_Nation:0 "The Rebirth of a Nation"
+
+ DIX_Restore_the_Planters_Class:0 "Restore the Planter Class"
+
+ DIX_Revive_the_Cotton_Industry:0 "Revive the Cotton Industry"
+
+ DIX_A_Return_to_Servitude:0 "Return them to Servitude"
+
+ DIX_Use_Servitude_to_bring_them_to_God:0 "The Biblical Reason"
+
+ DIX_War_of_Northern_Aggression:0 "War of Northern Aggression"
+
+ DIX_Stoke_Lost_Cause_Idealism:0 "Stoke Lost Cause Idealism"
+
+ DIX_Glorify_Honor:0 "Glorify Honor"
+
+ DIX_Glorify_Family_Values:0 "Glorify Family Values"
+
+ DIX_Blame_the_Union_for_Everything:0 "Blame the Union for Liberalism"
+
+ DIX_Stoke_Anti_Unionism:0 "Anti-Unionism"
+
+ DIX_Dixie_is_Forever:0 "Dixie is Forever"
+
+ DIX_Isolation_from_the_Yanks:0 "Mo' Yankee, Mo' Problem"
+
+ DIX_Home_of_Lee:0 "Return the Home of Lee"
+
+ DIX_Home_is_in_Tallahassee:0 "Talk with Florida"
+
+ DIX_Texas_Come_Home:0 "Texas, Come Home!"
+
+ DIX_The_Southern_FDR:0 "The Southern F.D.R."
+
+ DIX_A_Brand_New_Deal:0 "A Brand New Deal"
+
+ DIX_Freedom_from_Fear:0 "Freedom from Fear"
+
+ DIX_Pack_the_Supreme_Court:0 "Pack the Court"
+
+ DIX_Restart_the_Arsenal_of_Democracy:0 "Restart the Arsenal of Democracy"
+
+ DIX_Guard_Civil_Rights:0 "Guard Civil Rights"
+
+ DIX_Entrench_Social_Justice:0 "Entrench Social Justice"
+
+ DIX_Three_Rs:0 "The Three R's"
+
+ DIX_Cut_down_Unemployment:0 "Cut Down on Unemployment"
+
+ DIX_Dixies_Booming_Economy:0 "An Economic Boom!"
+
+ DIX_Dixies_Middle_Man:0 "The Middle Man"
+
+ DIX_Work_with_Republicans:0 "Work With Republicans"
+
+ DIX_Relegalize_Unions:0 "Re-Legalize Unions"
+
+ DIX_Reorganize_the_2_party_system:0 "Reorganize the Two-Party System"
+
+ DIX_Adopt_the_Electoral_College:0 "Adopt the Electoral College"
+
+ DIX_Give_up_Greater_Claims:0 "Give Up Greater Claims"
+
+ DIX_Help_the_Feds_retake_Texas:0 "Help the Feds Retake Texas"
+
+ DIX_Target_Trump:0 "Target Trump"
+
+ DIX_Work_with_the_Federalists:0 "Work with the Feds"
+
+ DIX_The_Best_Cause_in_the_Continent:0 "The Best Cause in the Continent"
+
+ DIX_Isolate_Republicans_FED:0 "Shut Out Hard-Core Republicans"
+
+ DIX_A_Liberal_Confederacy:0 "A Liberal Confederacy"
+
+ DIX_Slander_Confederate_Heroes:0 "Slander Confederate Heroes"
+
+ DIX_Force_General_Resignations:0 "Force Military Resignations"
+
+ DIX_Work_with_RINOs:0 "Work with RINOs"
+
+ DIX_Work_with_DemSocs:0 "Work with Democratic-Socialists"
+
+ DIX_Bidenist_Yes_Men:0 "Install Bidenist Yes-Men"
+
+ DIX_Bend_the_Knee_to_the_Feds:0 "Federalist Acquiescence"
+
+ DIX_Implement_Biden_Care:0 "Implement BidenCare"
+
+ DIX_Implement_Stimulus_Payments:0 "Send out Stimmies"
+
+ DIX_Place_Nationalists_in_Supermax_Prisons:0 "Place Nationalists in Supermax Prisons"
+
+ DIX_Pass_the_Traitor_Act:0 "The Traitor Act"
+
+ DIX_Cede_power_to_The_Federalists:0 "Cede Power to the True President"
+
+ DIX_All_is_Quiet_on_the_Homefront:0 "Deafening Silence"
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+ #EVENTS
+ 
+
+
+ #IDEAS
+ 
+
+ #TRAITS
+ 
+ #DECISIONS
+ 

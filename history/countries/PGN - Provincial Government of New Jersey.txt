@@ -1,0 +1,202 @@
+capital = 627
+
+oob = "PGN_2021"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_train = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	infantry_AT_equipment_1 = 1
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	#For navy ( ammo)
+	experimental_rockets = 1
+	cruise_missile_equipment_0 = 1
+	cruise_missile_equipment_1 = 1
+	improve_war_heads = 1
+	sam_missile_equipment = 1
+	anti_ship_missile_equipment_1 = 1
+	anti_ship_missile_equipment_2 = 1
+}
+set_convoys = 0
+set_stability = 0.30
+set_war_support = 0.1
+set_research_slots = 3
+complete_special_project = sp:sp_naval_rocket_launching_submarine
+#Missile ammo stockpile.
+add_equipment_to_stockpile = {
+    type = anti_ship_missile_equipment
+    amount = 0
+}
+add_equipment_to_stockpile = {
+    type = cruise_missile_equipment
+    amount = 15
+}
+add_equipment_to_stockpile = {
+    type = sam_missile_equipment
+    amount = 20
+}
+add_equipment_to_stockpile = {
+    type = nav_bomber_equipment_1
+    amount = 0
+}
+
+
+
+
+
+#THE PROVISIONAL GOVERNMENT
+
+
+
+diplomatic_relation = {
+    country = CSA
+    relation = embargo
+    active = yes
+}
+diplomatic_relation = {
+    country = AFS
+    relation = embargo
+    active = yes
+}
+diplomatic_relation = {
+    country = GLA
+    relation = embargo
+    active = yes
+}
+
+
+set_politics = {
+	ruling_party = Democrat
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 0
+	republican = 5
+	Democrat = 80
+	authoritarian_left = 10
+	libertarian_right = 0
+	libertarian_left = 5
+}
+
+
+
+
+
+
+
+
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+}
+
+### Country Leaders ###
+recruit_character = PGN_phil_murphy
+### Political Advisors ###
+# Vice Presidents #
+
+# Presidential Cabinet  #
+
+# Other Advisors #
+
+# Theorists #
+
+
+### Military Staff ###
+# Army #
+
+# Navy #
+
+# Air Force #
+
+### Generals ###
+
+## National Guard ##
+
+
+
+#Scientists
+
+
+#spy
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Bill 'Big Guy' Wilson"
+		GFX = GFX_portrait_bill_big_guy_wilson
+		traits = { operative_master_interrogator operative_tough }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { PGN }
+	}
+}
+
+
+add_ideas = {
+	
+}
+add_timed_idea = {
+
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_secondary_battery = 1
+		basic_fire_control_system = 1
+		ship_hull_coast_1 = 1
+		ship_hull_coast_2 = 1
+		ship_hull_assult_1 = 1
+		ship_hull_assult_2 = 1
+	}
+
+
+}

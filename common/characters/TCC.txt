@@ -1,0 +1,18 @@
+characters={
+	TCC_Chris_Christie = {
+		name = TCC_Chris_Christie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TCC/Chris.dds"
+			}
+		}
+
+		country_leader = {
+			ideology = Authoritative_Democracy
+			traits = { dictator }
+			expire = "2060.1.1.1"
+			id = -1
+			
+		}
+	}
+}

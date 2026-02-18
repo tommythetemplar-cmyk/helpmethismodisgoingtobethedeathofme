@@ -1,0 +1,18 @@
+characters={
+
+	### Country Leaders ###
+	ALT_maxime_bernier = {
+		name = ALT_maxime_bernier
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PPC/Bernier.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,669 @@
+GEN_Political_Allignment = {
+
+	NAV_join_biden_dec = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_meet_in_middle
+		}
+
+		available = {
+			is_in_faction = no
+			NOT = {
+				has_war_with = FRA
+			}
+			FRA = {
+				is_faction_leader = yes
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			FRA = {
+				country_event = hoya_heya.14
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	NAV_join_bernie_dec = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_meet_in_middle
+		}
+
+		available = {
+			is_in_faction = no
+			NOT = {
+				has_war_with = PRA
+			}
+			PRA = {
+				is_faction_leader = yes
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			PRA = {
+				country_event = hoya_heya.14
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+
+	#INVITATION DECISIONS
+	NAV_invite_commie_montana = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_national_front
+		}
+
+		available = {
+			is_faction_leader = yes
+			NOT = {
+				has_war_with = MON
+			}
+			country_exists = MON
+			MON = {
+				is_in_faction = no
+				has_government = authoritarian_left
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 15
+		
+		complete_effect = {
+			MON = {
+				country_event = _zzz.3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+	NAV_invite_commie_detroit = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_national_front
+		}
+
+		available = {
+			is_faction_leader = yes
+			NOT = {
+				has_war_with = DET
+			}
+			country_exists = DET
+			DET = {
+				is_in_faction = no
+				has_government = authoritarian_left
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 15
+		
+		complete_effect = {
+			DET = {
+				country_event = _zzz.3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+	NAV_invite_commie_vancouver = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_national_front
+		}
+
+		available = {
+			is_faction_leader = yes
+			NOT = {
+				has_war_with = VAN
+			}
+			country_exists = VAN
+			VAN = {
+				is_in_faction = no
+				has_government = authoritarian_left
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 15
+		
+		complete_effect = {
+			VAN = {
+				country_event = _zzz.3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+	NAV_invite_commie_nicaraugua = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_national_front
+		}
+
+		available = {
+			is_faction_leader = yes
+			NOT = {
+				has_war_with = NIC
+			}
+			country_exists = NIC
+			NIC = {
+				is_in_faction = no
+				has_government = authoritarian_left
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 15
+		
+		complete_effect = {
+			NIC = {
+				country_event = _zzz.3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+	NAV_invite_commie_louisiana = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_national_front
+		}
+
+		available = {
+			is_faction_leader = yes
+			NOT = {
+				has_war_with = LOU
+			}
+			country_exists = LOU
+			LOU = {
+				is_in_faction = no
+				has_government = authoritarian_left
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 15
+		
+		complete_effect = {
+			LOU = {
+				country_event = _zzz.3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+	NAV_invite_commie_hawaii = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_completed_focus = NAV_national_front
+		}
+
+		available = {
+			is_faction_leader = yes
+			NOT = {
+				has_war_with = PAC
+			}
+			country_exists = PAC
+			PAC = {
+				has_country_flag = HAW_Pacific_Collapse
+				is_in_faction = no
+				has_government = authoritarian_left
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 15
+		
+		complete_effect = {
+			PAC = {
+				country_event = _zzz.3
+			}
+		}
+		
+		ai_will_do = {
+			factor = 45
+		}
+	}
+}
+American_reunification = {
+	NAV_gliebe_world_conquest_when = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_government = autocratic
+		}
+
+		available = {
+			has_country_leader = {
+				character = HOP_erich_gliebe
+				ruling_only = yes
+			}
+			owns_state = 46
+		}
+
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			if = {
+				limit = {
+					AND = {
+						46 = { is_owned_by = ROOT }
+						NOT = {
+							46 = { 
+								
+								is_core_of = ROOT
+							}
+						}
+					}
+				}
+				add_state_core = 46
+			}
+			set_capital = {
+			  state = 46
+			  remember_old_capital = no
+			}
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}	
+}
+NAV_wolverines_dec_cat = {
+
+	NAV_fight_wolverines_dec = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			OR = {
+				has_idea = NAV_wolverine_resistance
+				has_idea = NAV_wolverine_resistance_2
+				has_idea = NAV_wolverine_resistance_3
+				has_idea = NAV_wolverine_resistance_4
+				has_idea = NAV_wolverine_resistance_5
+			}
+		}
+
+		available = {
+
+		}
+
+		cost = 100 #note to self- should this also cost command power? ask testers what they think.
+
+		days_re_enable = 21
+
+		days_remove = 14
+		
+		fire_only_once = no
+		
+		complete_effect = {
+			if = {
+				limit = {
+					has_idea = NAV_wolverine_resistance
+				}
+				swap_ideas = {
+					remove_idea = NAV_wolverine_resistance
+					add_idea = NAV_wolverine_resistance_2
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_2
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_2
+						add_idea = NAV_wolverine_resistance_3
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_3
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_3
+						add_idea = NAV_wolverine_resistance_4
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_4
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_4
+						add_idea = NAV_wolverine_resistance_5
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_5
+					}
+					remove_ideas = NAV_wolverine_resistance_5
+					NAV_wolverines_leader = {
+						unit_leader_event = { id = hoya_heya.23 }
+					}
+					set_country_flag = nav_wolverines_have_been_killed_red_dawn_moment_lol
+				}
+			}
+		}
+		remove_effect = {
+			add_manpower = -750
+			if = {
+				limit = {
+					NOT = {
+						OR = {
+							has_country_flag = nav_wolverines_have_been_killed_red_dawn_moment_lol
+							has_idea = NAV_wolverine_resistance_5
+						}
+					}
+				}
+				custom_effect_tooltip = NAV_wolverines_fight_again_in_twenty_one_days_tt
+			}
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+	NAV_wolverine_terror_attack = {
+
+		icon = military_operation
+
+		allowed = {
+			always = no
+		}
+		available = {
+			NOT = {
+				OR = {
+					has_idea = NAV_wolverine_resistance
+					has_idea = NAV_wolverine_resistance_2
+					has_idea = NAV_wolverine_resistance_3
+					has_idea = NAV_wolverine_resistance_4
+					has_idea = NAV_wolverine_resistance_5
+				}
+			}
+		}
+		visible = {
+			OR = {
+				has_idea = NAV_wolverine_resistance
+				has_idea = NAV_wolverine_resistance_2
+				has_idea = NAV_wolverine_resistance_3
+				has_idea = NAV_wolverine_resistance_4
+				has_idea = NAV_wolverine_resistance_5
+			}
+		}
+
+
+		is_good = no
+
+		days_mission_timeout = 100
+
+		timeout_effect = {
+			activate_mission = NAV_wolverine_terror_attack
+			if = {
+				limit = {
+					has_idea = NAV_wolverine_resistance
+				}
+				add_stability = -0.05
+				add_political_power = -15
+				add_manpower = -250
+				add_popularity = {
+					ideology = libertarian_right
+					popularity = 0.02
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_2
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_2
+						add_idea = NAV_wolverine_resistance
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_3
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_3
+						add_idea = NAV_wolverine_resistance_2
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_4
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_4
+						add_idea = NAV_wolverine_resistance_3
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = NAV_wolverine_resistance_5
+					}
+					swap_ideas = {
+						remove_idea = NAV_wolverine_resistance_5
+						add_idea = NAV_wolverine_resistance_4
+					}
+				}
+			}
+			country_event = hoya_heya.22
+		}
+
+		complete_effect = {
+			add_political_power = 150
+		}
+
+
+	}
+}
+
+NAV_ministry_of_compliance_dec_cat = {
+
+	NAV_emergency_political_power = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_government = authoritarian_left
+		}
+
+		available = {
+			has_completed_focus = NAV_institute_marxism_leninism
+		}
+
+		fire_only_once = yes		
+
+		complete_effect = {
+			add_political_power = 100
+			add_stability = -0.20
+		}
+
+	}
+
+	NAV_emergency_stability = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_government = authoritarian_left
+		}
+
+		available = {
+			has_completed_focus = NAV_institute_marxism_leninism
+		}
+
+		fire_only_once = yes	
+
+		cost = 110	
+
+		complete_effect = {
+			add_stability = 0.15
+		}
+
+	}
+
+	NAV_emergency_war_support = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = NAV
+		}
+
+		visible = {
+			has_government = authoritarian_left
+		}
+
+		available = {
+			has_completed_focus = NAV_institute_marxism_leninism
+		}
+
+		fire_only_once = yes	
+
+		cost = 75
+
+		complete_effect = {
+			add_war_support = 0.10
+			FRA = {
+				add_opinion_modifier = {
+				    target = ROOT
+				    modifier = condemn_aggression
+				}
+			}
+			USA = {
+				add_opinion_modifier = {
+				    target = ROOT
+				    modifier = condemn_aggression
+				}
+			}
+			PRA = {
+				add_opinion_modifier = {
+				    target = ROOT
+				    modifier = condemn_aggression
+				}
+			}
+			CSA = {
+				add_opinion_modifier = {
+				    target = ROOT
+				    modifier = condemn_aggression
+				}
+			}
+			GLA = {
+				add_opinion_modifier = {
+				    target = ROOT
+				    modifier = condemn_aggression
+				}
+			}
+		}
+
+	}
+
+}

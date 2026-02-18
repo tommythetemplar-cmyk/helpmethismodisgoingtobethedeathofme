@@ -1,0 +1,186 @@
+characters={
+
+	### Country Leaders ###
+	NEW_resistance_radio = {
+		name = NEW_resistance_radio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEW/RadioStar.tga"
+			}
+		}
+		country_leader = {
+			traits = { Radio_Star }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NEW_rachel_maddow = {
+		name = NEW_rachel_maddow
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEW/Maddow.tga"
+			}
+		}
+		country_leader = {
+			traits = { Annoying_Bitch }
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NEW_cenk_kadir_uygur = {
+		name = NEW_cenk_kadir_uygur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEW/Uygur.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NEW_jackie_chan = {
+		name = NEW_jackie_chan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEW/Chan.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = maoism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NEW_don_black = {
+		name = NEW_don_black
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEW/Don_Black.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = neonazism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NEW_peter_goettler = {
+		name = NEW_peter_goettler
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEW/Don_Black.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = libertarian_ideology
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	NEW_steve_bannon = {
+		name = NEW_steve_bannon
+		portraits = {
+			army = {
+				small = "GFX_idea_Steve_Bannon_Adv"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NEW_Bannon_advisor
+			cost = 150
+			allowed = {
+				tag = NEW
+			}
+			visible = {
+				tag = NEW
+			}
+			available = {
+				
+			}
+			traits = {
+				Bannonator 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	NEW_carroll_conley = {
+		name = NEW_carroll_conley
+		portraits = {
+			army = {
+				small = "GFX_idea_Crowder_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NEW_Christian_advisor
+			cost = 150
+			allowed = {
+				tag = NEW
+			}
+			visible = {
+				tag = NEW
+			}
+			available = {
+				
+			}
+			traits = {
+				Conley 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	NEW_alex_jones = {
+		name = NEW_alex_jones
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NEW/Alex_Jones_General.dds"
+				large = "gfx/leaders/NEW/jones.dds"
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected media_personality guerilla_fighter substance_abuser }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 42061 
+		}
+	}
+	NEW_kaitlin_bennett = {
+		name = NEW_kaitlin_bennett
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NEW/Kaitlin_Bennett_General.dds"
+				large = "gfx/leaders/NEW/Kaitlin_Bennet.tga"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 42062 
+		}
+	}
+}

@@ -1,0 +1,892 @@
+
+
+NAB_Our_War_Against_The_Radio = {
+
+	NAB_White_Peace_With_Trump = {
+		cost = 0
+		
+		days_remove = 30
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+		
+			NEW = {
+				has_capitulated = yes
+			}
+			
+			has_completed_focus =  NAB_Smash_The_Radio
+			
+		}
+	
+		remove_effect = {
+			
+			annex_country = {
+				target = NEW
+				transfer_troops = yes
+			}
+			
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = USA
+						is_in_faction_with = USA
+					}
+				}
+				white_peace = NAB
+			}
+		}	
+	}
+}
+
+NAB_Integrate_New_Territories = {
+	
+	NAB_Gain_Cores_On_Maine = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			has_completed_focus = NAB_Integrate_Maine
+			
+			NOT = { 
+				country_exists = NEW
+			}
+			NOT = { 
+				country_exists = WBK
+			}
+			
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 621
+				state = 622
+				state = 142
+				state = 132
+				state = 628
+				state = 179
+				state = 619
+				state = 172
+				state = 174
+				state = 620
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 621
+			add_state_core = 622
+			add_state_core = 142
+			add_state_core = 132
+			add_state_core = 628
+			add_state_core = 179
+			add_state_core = 619
+			add_state_core = 172
+			add_state_core = 174
+			add_state_core = 620
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_Vermont = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 614
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 171
+				state = 614
+				state = 615
+				state = 613
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 171
+			add_state_core = 614
+			add_state_core = 615
+			add_state_core = 613
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_New_Hampshire = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 168
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 616
+				state = 178
+				state = 617
+				state = 168
+				state = 180
+				state = 618
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 616
+			add_state_core = 178
+			add_state_core = 617
+			add_state_core = 168
+			add_state_core = 180
+			add_state_core = 618 
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_Massachusetts = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 221
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 599
+				state = 193
+				state = 600
+				state = 192
+				state = 181
+				state = 221
+				state = 212
+				state = 601
+				state = 210
+				state = 214
+				state = 216
+				state = 211
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 599
+			add_state_core = 193
+			add_state_core = 600
+			add_state_core = 192
+			add_state_core = 181
+			add_state_core = 221
+			add_state_core = 212
+			add_state_core = 601
+			add_state_core = 210
+			add_state_core = 214
+			add_state_core = 216
+			add_state_core = 211
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_Rhode_Island = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 597
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 597
+				state = 598
+				state = 203
+				state = 217
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 597
+			add_state_core = 598
+			add_state_core = 203
+			add_state_core = 217
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_Connecticut = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 201
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 202
+				state = 595
+				state = 594
+				state = 201
+				state = 200
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 202
+			add_state_core = 595
+			add_state_core = 594
+			add_state_core = 201
+			add_state_core = 200
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_New_Brunswick = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 154
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 175
+				state = 154
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 175
+			add_state_core = 154
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_Nova_Scotia = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 127
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 176
+				state = 173
+				state = 127
+				state = 146
+				state = 182
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 176
+			add_state_core = 173
+			add_state_core = 127
+			add_state_core = 146
+			add_state_core = 182
+		}
+		
+	}
+	
+	NAB_Gain_Cores_On_Prince_Edward_Island = {
+		
+		cost = 90
+		
+		days_remove = 90
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 145
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 145
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			add_state_core = 145
+		}
+		
+	}
+	
+}
+
+NAB_Border_Wars_For_South_Maine = {
+	
+	NAB_Liberate_Rangeley = {
+		
+		cost = 50
+		
+		days_remove = 15
+		
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			owns_state = 623
+			
+			FRA = {
+				owns_state = 619
+			}
+			
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 619
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 623
+					num_provinces = 2
+					on_win = new_abilon.8
+					on_lose = new_abilon.9
+					on_cancel = new_abilon.10
+					modifier = 0.1
+				}	
+				defender = {
+					state = 619
+					num_provinces = 1
+					on_win = new_abilon.11
+					on_lose = new_abilon.12
+					on_cancel = new_abilon.13
+				}
+			}
+			
+		}
+		
+	}
+	
+	NAB_Liberate_Augusta = {
+		
+		cost = 50
+		
+		days_remove = 15
+		
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			owns_state = 622
+			
+			FRA = {
+				owns_state = 174
+			}
+			
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 174
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 622
+					num_provinces = 2
+					on_win = new_abilon.14
+					on_lose = new_abilon.9
+					on_cancel = new_abilon.10
+					modifier = 0.1
+				}	
+				defender = {
+					state = 174
+					num_provinces = 3
+					on_win = new_abilon.11
+					on_lose = new_abilon.12
+					on_cancel = new_abilon.13
+				}
+			}
+			
+		}
+		
+	}
+	
+	NAB_Liberate_The_Midcoast = {
+		
+		cost = 50
+		
+		days_remove = 15
+		
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			owns_state = 174
+			
+			FRA = {
+				owns_state = 620
+			}
+			
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 620
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 174
+					num_provinces = 5
+					on_win = new_abilon.15
+					on_lose = new_abilon.9
+					on_cancel = new_abilon.10
+					modifier = 0.1
+				}	
+				defender = {
+					state = 620
+					num_provinces = 4
+					on_win = new_abilon.11
+					on_lose = new_abilon.12
+					on_cancel = new_abilon.13
+				}
+			}
+			
+		}
+		
+	}
+	
+	NAB_Liberate_Portland = {
+		
+		cost = 50
+		
+		days_remove = 15
+		
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			owns_state = 174
+			
+			FRA = {
+				owns_state = 172
+			}
+			
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 172
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		
+		remove_effect = {
+			
+			start_border_war = {
+				change_state_after_war = no
+				attacker = {
+					state = 174
+					num_provinces = 2
+					on_win = new_abilon.16
+					on_lose = new_abilon.9
+					on_cancel = new_abilon.10
+					modifier = 0.1
+				}	
+				defender = {
+					state = 172
+					num_provinces = 2
+					on_win = new_abilon.11
+					on_lose = new_abilon.12
+					on_cancel = new_abilon.13
+				}
+			}
+			
+		}
+		
+	}
+	
+}
+
+NAB_War_Against_The_Maritimes = {
+	
+	NAB_White_Peace_With_The_Maritimes = {
+		cost = 0
+		
+		days_remove = 30
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+			controls_state = 127
+		}
+	
+		remove_effect = {
+			white_peace = MRT
+			
+			transfer_state = 175
+			transfer_state = 154
+			
+			transfer_state = 176
+			transfer_state = 173
+			transfer_state = 127
+			transfer_state = 146
+			transfer_state = 182
+			
+			transfer_state = 145
+			
+		}
+	}
+	
+}
+
+NAB_The_Battle_On_The_Ice = {
+	
+	NAB_Ice = {
+		activation = {
+			has_defensive_war_with = FRA
+		}
+		available = {
+			has_war = no
+		}
+		days_mission_timeout = 360 
+		ai_will_do = {
+			base = 100
+		}
+		is_good = no
+		cancel_trigger = {
+			has_war = no
+		}
+		timeout_effect  = {
+			country_event = new_abilon.17
+		}
+	}
+	
+	NAB_Ice_Victory = {
+		ai_will_do = {
+			base = 100
+		}
+		available = {
+			controls_state = 221
+		}
+		remove_effect = {
+			country_event = new_abilon.18
+		}
+	}
+	
+}
+
+NAB_Balance_Of_Power_Tom_Category = {
+	
+	NAB_Pro_Wasp_Propaganda = {
+	
+		priority = 100
+		
+
+		allowed = {
+			original_tag = NAB
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		cost = 50
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = NAB_Tom_Nationalism
+				value = -0.1
+				tooltip_side = NAB_Pro_Wasp
+			}
+		}
+	}
+	
+	NAB_Pro_White_Propaganda = {
+	
+		priority = 100
+		
+
+		allowed = {
+			original_tag = NAB
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		cost = 50
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = NAB_Tom_Nationalism
+				value = 0.1
+				tooltip_side = NAB_Pro_Wasp
+			}
+		}
+	}
+	
+}
+
+NAB_Balance_Of_Power_Nick_Category = {
+	
+	NAB_Pro_Dark_Propaganda = {
+	
+		priority = 100
+		
+
+		allowed = {
+			original_tag = NAB
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		cost = 50
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = NAB_Nick_Accelerationism
+				value = -0.1
+				tooltip_side = NAB_Dark
+			}
+		}
+	}
+	
+	NAB_Pro_Fast_Propaganda = {
+	
+		priority = 100
+		
+
+		allowed = {
+			original_tag = NAB
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		cost = 50
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = NAB_Nick_Accelerationism
+				value = 0.1
+				tooltip_side = NAB_Dark
+			}
+		}
+	}
+	
+}
+
+NAB_Balance_Of_Power_Mike_Category = {
+	
+	NAB_Pro_True_Ecology_Propaganda = {
+	
+		priority = 100
+		
+
+		allowed = {
+			original_tag = NAB
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		cost = 50
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = NAB_Mike_Ecologism
+				value = -0.1
+				tooltip_side = NAB_True_Ecology
+			}
+		}
+	}
+	
+	NAB_Pro_Pragmatic_Ecology_Propaganda = {
+	
+		priority = 100
+		
+
+		allowed = {
+			original_tag = NAB
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		
+		days_re_enable = 60
+		
+		cost = 50
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = NAB_Mike_Ecologism
+				value = 0.1
+				tooltip_side = NAB_True_Ecology
+			}
+		}
+	}
+	
+}
+
+
+
+
+
+

@@ -1,0 +1,5231 @@
+add_namespace = texas
+
+#George asks Ted to help Jeb
+country_event = {
+	id = texas.1
+	title = texas.1.t
+	desc = texas.1.d
+	picture = event_jeb_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.1.a
+		hidden_effect = { country_event = { id = texas.2 days = 15 } }
+	}
+}
+#George announces a new party
+country_event = {
+	id = texas.2
+	title = texas.2.t
+	desc = texas.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.2.a
+		add_popularity = { ideology = republican popularity = 0.02 }
+	}
+}
+#Ban the Free Texan Army??
+#country_event = {
+#	id = texas.3
+#	title = texas.3.t
+#	desc = texas.3.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	#ban them
+#	option = {
+#		name = texas.3.a
+#		ai_chance = { factor = 10 }
+#		add_popularity = { ideology = authoritarian_left popularity = -0.05 }
+#		hidden_effect = {
+#			country_event = { id = texas.4 days = 8 }
+#			country_event = { id = texas.8 days = 4 }
+#		}
+#	}
+#	#let them run
+#	option = {
+#		name = texas.3.b
+#		ai_chance = { factor = 90 }
+#		add_popularity = { ideology = authoritarian_left popularity = 0.01 }
+#		hidden_effect = {
+#			country_event = { id = texas.5 days = 5 }
+#		}
+#	}
+#}
+#Texan Army coup
+#country_event = {
+#	id = texas.4
+#	title = texas.4.t
+#	desc = texas.4.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = {
+#		name = texas.4.a
+#		add_popularity = { ideology = authoritarian_left popularity = 0.15 }
+#		set_politics = {
+#			ruling_party = authoritarian_left
+#		}
+#		complete_national_focus = TEX_elections
+#		complete_national_focus = TEX_results
+#		hidden_effect = {
+#			set_country_flag = miller_coup
+#		}
+#	}
+#}
+#Texan elections
+country_event = {
+	id = texas.5
+	title = texas.5.t
+	desc = texas.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Ted Cruz
+	#option = {
+	#	name = texas.5.a
+	#	ai_chance = { factor = 30 }
+	#	set_country_flag = cruz_wins_election
+	#	complete_national_focus = TEX_results
+	#}
+	#Beto Orourke
+	option = {
+		name = texas.5.b
+		ai_chance = {
+  			base = 40
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_TRUMPISTS
+           				}
+				}
+			}
+		}
+		set_country_flag = beto_elected_president
+		complete_national_focus = TEX_results
+		complete_national_focus = TEX_underdog_no_more
+	}
+	#Dan Patrick
+	option = {
+		name = texas.5.c #ON PURPOSE
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BETO
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_WASHINGTON_CANDIDATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+				}
+			}
+		}
+		set_country_flag = patrick_is_president
+		complete_national_focus = TEX_results
+		complete_national_focus = TEX_loyalty_to_trump
+	}
+	#George Bush
+	option = {
+		name = texas.5.e #ON PURPOSE
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BETO
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_WASHINGTON_CANDIDATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_TRUMPISTS
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+				}
+			}
+		}
+		set_country_flag = back_in_black
+		complete_national_focus = TEX_results
+		complete_national_focus = TEX_out_of_retirement
+	}
+}
+#Monarchist party rally
+country_event = {
+	id = texas.6
+	title = texas.6.t
+	desc = texas.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.6.a
+		add_popularity = { ideology = autocratic popularity = 0.15 }
+	}
+}
+#Greg looks into MPUSA
+country_event = {
+	id = texas.7
+	title = texas.7.t
+	desc = texas.7.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.7.a
+		add_popularity = { ideology = autocratic popularity = 0.05 }
+	}
+}
+#Miller is sad
+#country_event = {
+#	id = texas.8
+#	title = texas.8.t
+#	desc = texas.8.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = {
+#		name = texas.8.a
+#	}
+#}
+#Ted Cruz crowned as King
+#country_event = {
+#	id = texas.9
+#	title = texas.9.t
+#	desc = texas.9.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = {
+#		name = texas.9.a
+#	}
+#}
+#the great crusade
+news_event = {
+	id = texas.10
+	title = texas.10.t
+	desc = texas.10.d
+	picture = event_news_trump_bush
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.10.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 3
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "bush_crusade"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+#Pan Monarchist Ambitions, kaiser anounces wishes to create a monarchist states of america
+country_event = {
+	id = texas.11
+	title = texas.11.t
+	desc = texas.11.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.11.a
+	}
+}
+#Anti-Nazi Rhetoric, kaiser hates nazis
+country_event = {
+	id = texas.12
+	title = texas.12.t
+	desc = texas.12.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.12.a
+		add_ideas = TEX_anti_nazi_propaganda
+	}
+}
+#Second Nurenburg Trials, nazis go bye-bye
+country_event = {
+	id = texas.13
+	title = texas.13.t
+	desc = texas.13.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.13.a
+	}
+}
+#Send Guns to Royalist Canada, we like monarchy
+country_event = {
+	id = texas.14
+	title = texas.14.t
+	desc = texas.14.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.14.a
+		send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = ONT
+		}
+	}
+}
+#Send Guns to Hapsburg Mexico, we like monarchy
+country_event = {
+	id = texas.15
+	title = texas.15.t
+	desc = texas.15.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.15.a
+		send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = RIO
+		}
+	}
+}
+#Proposal for dominion of america
+country_event = {
+	id = texas.16
+	title = texas.16.t
+	desc = texas.16.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.16.a
+		mark_focus_tree_layout_dirty = yes
+		set_country_flag = american_plan_ready
+	}
+}
+#Proposal for dominion of america passes
+country_event = {
+	id = texas.17
+	title = texas.17.t
+	desc = texas.17.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.17.a
+		set_country_flag = harry_america_conquest
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#The Dominion of America
+country_event = {
+	id = texas.18
+	title = texas.18.t
+	desc = texas.18.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.18.a
+		set_country_flag = harry_schizo
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#Proposal for assassinating crown prince of britain and his children
+country_event = {
+	id = texas.19
+	title = texas.19.t
+	desc = texas.19.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.19.a
+		set_country_flag = bombed_royal_family
+		hidden_effect = {
+			news_event = texas.90
+			country_event = texas.20 
+		}
+	}
+	option = { #no
+		name = texas.19.b
+	}
+}
+#Assassination succeeds
+country_event = {
+	id = texas.20
+	title = texas.20.t
+	desc = texas.20.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.20.a
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#A visit to london to ask to become crown prince again, king says no, harry gets mad and declares a new british empire in america, and claims all of the UK
+country_event = {
+	id = texas.21
+	title = texas.21.t
+	desc = texas.21.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.21.a
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#Texas demands our submission
+country_event = {
+	id = texas.22
+	title = texas.22.t
+	desc = texas.22.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = no
+	option = { #yes
+		name = texas.22.a
+			TEX = {
+				annex_country = {
+					target = ROOT
+					transfer_troops = yes
+				}
+			}
+	}
+	option = { #no
+		name = texas.22.b
+			TEX = {
+				create_wargoal = {
+					target = ROOT
+					type = annex_everything
+				}
+			}
+	}
+}
+#New British Empire collapses after Harry remembers hes supposed to be a liberal
+#country_event = {
+#	id = texas.23
+#	title = texas.23.t
+#	desc = texas.23.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = {
+#		name = texas.23.a
+#	}
+#}
+
+#Monarchy Referendum
+country_event = {
+	id = texas.24
+	title = texas.24.t
+	desc = texas.24.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Liberal King
+		name = texas.24.a
+		complete_national_focus = TEX_liberal_king
+		ai_chance = {
+  			base = 40
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_EUROKING
+           				}
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_KAISER
+           				}
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_VICEROY
+           				}
+				}
+			}
+		}
+	}
+	option = { #European King
+		name = texas.24.b
+		complete_national_focus = TEX_european_king
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_VICEROY
+           				}
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_BRITISH
+           				}
+				}
+			}
+		}
+	}
+	option = { #Hispanic King
+		name = texas.24.c
+		complete_national_focus = TEX_the_hispanic_candidate
+		ai_chance = {
+  			base = 20
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_EUROKING
+           				}
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_KAISER
+           				}
+					has_game_rule = {
+			               		rule = TEX_monarchy_political_path
+                				option = TEX_PATH_BRITISH
+           				}
+				}
+			}
+		}
+	}
+}
+#The Language bill
+country_event = {
+	id = texas.25
+	title = texas.25.t
+	desc = texas.25.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {#Kaiser's Rule Secured
+		name = texas.25.a
+		hidden_effect = { 
+			country_event = {
+				id = texas.26 
+				days = 70 
+			}
+		}
+		ai_chance = { base = 60 }
+	}
+	#option = { #Civil War! - saved for later :3
+	#	name = texas.25.b
+	#	hidden_effect = { 
+	#		country_event = {
+	#			id = texas.27 
+	#			days = 70 
+	#		}
+	#	}
+	#	ai_chance = { factor = 10 }
+	#}
+	option = { #George Bush Coup Succeeds
+		name = texas.25.c
+		hidden_effect = { 
+			country_event = {
+				id = texas.28 
+				days = 70 
+			}
+		}
+		ai_chance = { base = 40 }
+	}
+}
+#Kaiser's Rule Secured
+country_event = {
+	id = texas.26
+	title = texas.26.t
+	desc = texas.26.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.26.a
+		add_ideas = TEX_german_language
+		set_country_flag = schizo_kaiser
+	}
+}
+#Civil War!
+country_event = {
+	id = texas.27
+	title = texas.27.t
+	desc = texas.27.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			release = OKL
+			release = LOU
+			release = NMX
+			every_owned_state = {
+				limit = { OR = { state = 312  state = 610  state = 28  state = 611  state = 612  state = 316  state = 315  state = 307  state = 317  state = 604  state = 609 } }
+				transfer_state_to = LOU
+				add_core_of = LOU
+			}
+			every_owned_state = {
+				limit = { OR = { state = 272  state = 259  state = 278  state = 251  state = 270 } }
+				transfer_state_to = OKL
+				add_core_of = OKL
+			}
+			every_owned_state = {
+				limit = { OR = { state = 249  state = 310  state = 301  state = 335 } }
+				transfer_state_to = NMX
+				add_core_of = NMX
+			}
+			every_owned_state = {
+				limit = { OR = { state = 286  state = 274  state = 84  state = 80  state = 306 } }
+				transfer_state_to = BSH
+				add_core_of = BSH
+			}
+			every_state = {
+				limit = { is_core_of = TEX }
+				add_core_of = BSH
+			}
+			transfer_units_fraction= {
+			    target = OKL
+			    size = 0.1
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.0
+			    air_ratio = 0.3
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			transfer_units_fraction= {
+			    target = BSH
+			    size = 0.35
+ 			    stockpile_ratio = 0.2
+			    army_ratio = 0.2
+			    navy_ratio = 0.0
+			    air_ratio = 0.3
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			transfer_units_fraction= {
+			    target = LOU
+			    size = 0.05
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.5
+			    air_ratio = 0.0
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			transfer_units_fraction= {
+			    target = NMX
+			    size = 0.1
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.0
+			    air_ratio = 0.0
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			LOU = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+			}
+			NMX = {
+				division_template = {
+				    name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				inherit_technology = TEX
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			BSH = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = BSH
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = BSH
+					}
+				}
+			}
+			OKL = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+			}
+			TEX = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+			}			
+		}
+	}
+	option = { #deal with the breakaways later
+		name = texas.27.a
+		declare_war_on = {
+		    target = BSH
+		    type = annex_everything
+		}
+		set_country_flag = deal_with_breakaways_later
+	}
+	option = { #damn them all!
+		name = texas.27.b
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = BSH
+		    type = annex_everything
+		}
+		country_event = texas.58
+		set_country_flag = schizo_kaiser
+	}
+	option = { #for freedom! (be revolters)
+		name = texas.27.c 
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = BSH
+		    type = annex_everything
+		}
+		country_event = texas.59
+		set_autonomy = {
+			target = RIO
+			autonomous_state = autonomy_free
+			end_wars = yes
+			end_civil_wars = yes
+		}
+	}
+}
+#George Bush Coup Succeeds
+country_event = {
+	id = texas.28
+	title = texas.28.t
+	desc = texas.28.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.28.a
+		set_country_flag = texan_bush_coup
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_bush_coup
+	}
+}
+#Rio Grande Loyalty Question
+country_event = {
+	id = texas.58
+	title = texas.58.t
+	desc = texas.58.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #stay loyal
+		name = texas.58.a
+	}
+	option = { #revolt
+		name = texas.58.b
+		RIO = { 
+			change_tag_from = TEX
+		}
+		RIO = {
+			declare_war_on = {
+				target = TEX
+				type = annex_everything
+			}
+			transfer_state = 314
+			transfer_state = 57
+			transfer_state = 43
+			transfer_state = 50
+			set_country_flag = rio_revolt
+			mark_focus_tree_layout_dirty = yes
+		}
+		every_state = {
+			limit = { is_core_of = TEX }
+			add_core_of = RIO
+		}
+	}
+}
+#Become a Minor Country in Civil War
+country_event = {
+	id = texas.59
+	title = texas.59.t
+	desc = texas.59.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #for freedom! (louisiana)
+		name = texas.59.a  
+		LOU = { change_tag_from = TEX }
+	}
+	option = { #for freedom! (oklahoma)
+		name = texas.59.b 
+		OKL = { change_tag_from = TEX }
+	}
+	option = { #for freedom! (nmx)
+		name = texas.59.c 
+		NMX = { change_tag_from = TEX }
+	}
+	option = { #for freedom! (bush)
+		name = texas.59.e 
+		BSH = { change_tag_from = TEX }
+	}
+}
+#George Bush wants to hold elections, public wants him as monarch
+country_event = {
+	id = texas.29
+	title = texas.29.t
+	desc = texas.29.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.29.a
+		country_event = texas.60
+		set_country_flag = texan_bush_monarchy
+		set_country_flag = texan_monarch
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_a_different_plan
+		complete_national_focus = TEX_texan_king
+	}
+}
+#Cruz's deal with Trump
+country_event = {
+	id = texas.30
+	title = texas.30.t
+	desc = texas.30.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #deal made
+		name = texas.30.a
+		TEX = {
+			annex_country = {
+				target = IDA
+				transfer_troops = yes
+			}
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				IDA = { is_ai = no }
+				factor = 0
+			}
+		}
+	}
+	option = { #deal rejected
+		name = texas.30.b
+		TEX = {
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+		}
+		
+	}
+}
+#Cruz demands 49 and 50 return and hammer city
+country_event = {
+	id = texas.31
+	title = texas.31.t
+	desc = texas.31.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #deal made
+		name = texas.31.a
+		TEX = {
+			annex_country = {
+				target = ROOT
+				transfer_troops = yes
+			}
+		}
+	}
+	option = { #deal rejected
+		name = texas.31.b
+		TEX = {
+			create_wargoal = {
+				target = ROOT
+				type = annex_everything
+			}
+		}
+		
+	}
+}
+#RINOs and Dems extradited
+country_event = {
+	id = texas.32
+	title = texas.32.t
+	desc = texas.32.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Good Riddance
+		name = texas.32.a
+	}
+}
+#Panhandle Treaty, Florida POV
+country_event = {
+	id = texas.321
+	title = texas.321.t
+	desc = texas.321.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Yes
+		name = texas.321.a
+		TEX = {
+				Every_owned_state = {
+                    limit = { is_core_of = flo }
+					transfer_state_to = FLO
+				}
+				puppet = FLO
+		}
+	}
+	option = { #No
+		name = texas.321.b
+	}
+}
+#Treaty with mitt romney
+country_event = {
+	id = texas.33
+	title = texas.33.t
+	desc = texas.33.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Yes
+		name = texas.33.a
+		TEX = { annex_country = SIN }
+	}
+	option = { #No
+		name = texas.33.b
+		TEX = {
+			create_wargoal = {
+				target = SIN
+				type = annex_everything
+			}
+		}
+	}
+}
+#The Oil Bill
+country_event = {
+	id = texas.34
+	title = texas.34.t
+	desc = texas.34.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #We've got work to do 
+		name = texas.34.a
+		set_country_flag = {
+			flag = oil_bill
+			value = 0
+		}
+		country_event = { id = texas.35 days = 5 }
+
+	}
+}
+#Question of New Oil drills
+country_event = {
+	id = texas.35
+	title = texas.35.t
+	desc = texas.35.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Keep Them
+		name = texas.35.a
+		country_event = { id = texas.36 days = 5 }
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = -0.025
+		}
+	}
+	option = { #Discontinue them
+		name = texas.35.b
+		modify_country_flag = {
+			flag = oil_bill
+			value = 1
+		}
+		country_event = { id = texas.36 days = 5 }
+		ai_chance = {
+  			base = 70
+   			modifier = {
+				factor = 0 
+				has_game_rule = {
+			               	rule = TEX_democracy_political_path
+                			option = TEX_PATH_BETO
+           			}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.05
+		}
+
+	}
+}
+#Question of Fracking
+country_event = {
+	id = texas.36
+	title = texas.36.t
+	desc = texas.36.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Continue Fracking
+		name = texas.36.a
+		country_event = { id = texas.37 days = 5 }
+		ai_chance = {
+  			base = 40
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = -0.025
+		}
+	}
+	option = { #End Fracking
+		name = texas.36.b
+		modify_country_flag = {
+			flag = oil_bill
+			value = 1
+		}
+		country_event = { id = texas.37 days = 5 }
+		ai_chance = {
+  			base = 60
+   			modifier = {
+				factor = 0 
+				has_game_rule = {
+		              		rule = TEX_democracy_political_path
+        				option = TEX_PATH_BETO
+   				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.05
+		}
+	}
+}
+#Question of New Gas Cars
+country_event = {
+	id = texas.37
+	title = texas.37.t
+	desc = texas.37.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Allow Production
+		name = texas.37.a
+		country_event = { id = texas.38 days = 5 }
+		ai_chance = {
+  			base = 90
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = -0.025
+		}
+	}
+	option = { #No More
+		name = texas.37.b
+		modify_country_flag = {
+			flag = oil_bill
+			value = 1
+		}
+		country_event = { id = texas.38 days = 5 }
+		ai_chance = {
+  			base = 10
+   			modifier = {
+				factor = 0 
+				has_game_rule = {
+		              		rule = TEX_democracy_political_path
+        				option = TEX_PATH_BETO
+   				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.05
+		}
+	}
+}
+#Carbon Tax?
+country_event = {
+	id = texas.38
+	title = texas.38.t
+	desc = texas.38.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #No
+		name = texas.38.a
+		country_event = { id = texas.39 days = 5 }
+		ai_chance = {
+  			base = 90
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = -0.025
+		}
+	}
+	option = { #Yes 
+		name = texas.38.b
+		modify_country_flag = {
+			flag = oil_bill
+			value = 1
+		}
+		country_event = { id = texas.39 days = 5 }
+		ai_chance = {
+  			base = 70
+   			modifier = {
+				factor = 0 
+				has_game_rule = {
+		              		rule = TEX_democracy_political_path
+        				option = TEX_PATH_BETO
+   				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.05
+		}
+	}
+}
+#Nationalize some oil fields?
+country_event = {
+	id = texas.39
+	title = texas.39.t
+	desc = texas.39.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #No
+		name = texas.39.a
+		country_event = { id = texas.40 days = 5 }
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = -0.025
+		}
+	}
+	option = { #Yes 
+		name = texas.39.b
+		modify_country_flag = {
+			flag = oil_bill
+			value = 1
+		}
+		country_event = { id = texas.40 days = 5 }
+		ai_chance = {
+  			base = 10
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BETO
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.05
+		}
+	}
+}
+#Ban Coal Burning?
+country_event = {
+	id = texas.40
+	title = texas.40.t
+	desc = texas.40.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #No
+		name = texas.40.a
+		country_event = { id = texas.45 days = 5 }
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = -0.025
+		}
+	}
+	option = { #Yes
+		name = texas.40.b
+		modify_country_flag = {
+			flag = oil_bill
+			value = 1
+		}
+		country_event = { id = texas.45 days = 5 }
+		ai_chance = {
+  			base = 10
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BETO
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+				}
+			}
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.05
+		}
+	}
+}
+#Beto Retains Control
+country_event = {
+	id = texas.41
+	title = texas.41.t
+	desc = texas.41.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			release = OKL
+			release = LOU
+			transfer_units_fraction= {
+			    target = OKL
+			    size = 0.2
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.0
+			    air_ratio = 0.3
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			transfer_units_fraction= {
+			    target = LOU
+			    size = 0.3
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.5
+			    air_ratio = 0.0
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			every_owned_state = {
+				limit = { OR = { state = 312  state = 610 } }
+				transfer_state_to = LOU
+				add_core_of = LOU
+			}
+			every_owned_state = {
+				limit = { OR = { state = 272  state = 259  state = 278  state = 251  state = 270 } }
+				transfer_state_to = OKL
+				add_core_of = OKL
+			}
+			LOU = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+			}
+			OKL = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+			}
+			TEX = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = texas.41.a
+		clr_country_flag = oil_bill
+		set_country_flag = beto_held_on
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_Beto_holds_on
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.15
+		}
+	}
+}
+#Republicans Coup
+country_event = {
+	id = texas.42
+	title = texas.42.t
+	desc = texas.42.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+				release = NMX
+				transfer_units_fraction= {
+					target = NMX
+					size = 0.3
+					stockpile_ratio = 0.4
+					army_ratio = 0.3
+					navy_ratio = 0.0
+					air_ratio = 0.0
+					keep_unit_leaders_trigger = {
+						OR = {
+							has_trait = war_hero
+							has_trait = armor_officer
+							has_trait = old_guard
+							has_trait = infantry_officer
+						}
+				   	}
+				}
+			every_owned_state = {
+				limit = { OR = { state = 55  state = 249  state = 310  state = 301  state = 335  state = 274  state = 314  state = 286 } }
+				transfer_state_to = NMX
+				add_core_of = NMX
+			}
+				NMX = {
+					set_cosmetic_tag = TEX_DNMX
+					Every_state = {
+						limit = { is_core_of = TEX }
+						add_core_of = NMX 
+					}
+					create_country_leader = {
+						name = "Ron Nirenberg"
+						picture = "gfx/leaders/TEX/nirenberg.dds"
+						expire = "2060.1.1"
+						ideology = progressive
+						traits = {
+						}
+					}
+				}
+			NMX = {
+				division_template = {
+				    name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				inherit_technology = TEX
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			TEX = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+			}
+		}
+	}
+	option = { #No
+		name = texas.42.a
+		clr_country_flag = oil_bill
+		set_country_flag = cruz_coup
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_Cruz_Coup
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+	}
+}
+#Moderate oil barons coup
+country_event = {
+	id = texas.43
+	title = texas.43.t
+	desc = texas.43.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+				release = LOU
+				release = NMX
+				transfer_units_fraction= {
+					target = LOU
+					size = 0.3
+					stockpile_ratio = 0.1
+					army_ratio = 0.1
+					navy_ratio = 0.5
+					air_ratio = 0.0
+					keep_unit_leaders_trigger = {
+						OR = {
+							has_trait = war_hero
+							has_trait = armor_officer
+						has_trait = old_guard
+						has_trait = infantry_officer
+						}
+				   }
+				}
+				transfer_units_fraction= {
+					target = NMX
+					size = 0.3
+					stockpile_ratio = 0.4
+					army_ratio = 0.3
+					navy_ratio = 0.0
+					air_ratio = 0.0
+					keep_unit_leaders_trigger = {
+						OR = {
+							has_trait = war_hero
+							has_trait = armor_officer
+						has_trait = old_guard
+						has_trait = infantry_officer
+						}
+				   }
+				}
+				set_autonomy = {
+					target = RIO
+					autonomous_state = autonomy_free
+					end_wars = yes
+					end_civil_wars = yes
+				}
+			every_owned_state = {
+				limit = { OR = { state = 55  state = 249  state = 310  state = 301  state = 335  state = 274  state = 314  state = 286 } }
+				transfer_state_to = NMX
+				add_core_of = NMX
+			}
+			every_owned_state = {
+				limit = { OR = { state = 312  state = 610 } }
+				transfer_state_to = LOU
+				add_core_of = LOU
+			}
+				NMX = {
+					set_cosmetic_tag = TEX_DNMX
+					Every_state = {
+						limit = { is_core_of = TEX }
+						add_core_of = NMX 
+					}
+					create_country_leader = {
+						name = "Ron Nirenberg"
+						picture = "gfx/leaders/TEX/nirenberg.dds"
+						expire = "2060.1.1"
+						ideology = progressive
+						traits = {
+						}
+					}
+				}
+			LOU = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+			}
+			NMX = {
+				division_template = {
+				    name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				inherit_technology = TEX
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			OKL = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+			}
+			TEX = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+			}
+		}
+	}
+	option = { #Exxon
+		name = texas.43.a
+		clr_country_flag = oil_bill
+		set_country_flag = oil_barons_moderates
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_red_does_not_stain_the_black_gold
+		complete_national_focus = TEX_the_council
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		create_country_leader = {
+			name = "Exxon"
+			picture = "gfx/leaders/TEX/Exxon_Vanilla.dds"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = LOU }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = OKL }
+			add_core_of = TEX
+		}
+	}
+	option = { #Chevron
+		name = texas.43.a
+		clr_country_flag = oil_bill
+		set_country_flag = oil_barons_moderates
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_red_does_not_stain_the_black_gold
+		complete_national_focus = TEX_the_council
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		
+		create_country_leader = {
+			name = "Chevron"
+			picture = "gfx/leaders/TEX/Chevron_Vanilla.dds"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+		set_cosmetic_tag = TEX_OIL
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = LOU }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = OKL }
+			add_core_of = TEX
+		}
+	}
+}
+#Hardliner oil barons coup
+country_event = {
+	id = texas.44
+	title = texas.44.t
+	desc = texas.44.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			release = OKL
+			release = LOU
+			release = NMX
+			transfer_units_fraction= {
+			    target = OKL
+			    size = 0.2
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.0
+			    air_ratio = 0.3
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			transfer_units_fraction= {
+			    target = LOU
+			    size = 0.2
+ 			    stockpile_ratio = 0.1
+			    army_ratio = 0.1
+			    navy_ratio = 0.5
+			    air_ratio = 0.0
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			transfer_units_fraction= {
+			    target = NMX
+			    size = 0.5
+ 			    stockpile_ratio = 0.4
+			    army_ratio = 0.3
+			    navy_ratio = 0.0
+			    air_ratio = 0.0
+			    keep_unit_leaders_trigger = {
+			    	OR = {
+ 			    		has_trait = war_hero
+ 			    		has_trait = armor_officer
+					has_trait = old_guard
+					has_trait = infantry_officer
+ 			    	}
+			   }
+			}
+			every_owned_state = {
+				limit = { OR = { state = 55  state = 249  state = 310  state = 301  state = 335  state = 274  state = 314  state = 286 } }
+				transfer_state_to = NMX
+				add_core_of = NMX
+			}
+			every_owned_state = {
+				limit = { OR = { state = 312  state = 610  state = 28 } }
+				transfer_state_to = LOU
+				add_core_of = LOU
+			}
+			every_owned_state = {
+				limit = { OR = { state = 272  state = 259  state = 278  state = 251  state = 270 } }
+				transfer_state_to = OKL
+				add_core_of = OKL
+			}
+			LOU = {
+				set_party_name = {
+					ideology = autocratic
+					long_name = LOU_kanye_party_long
+					name = LOU_kanye_party
+				}
+				promote_character = {
+					character = LOU_auth_mike_johnson
+					ideology = theocracy
+				}
+			}
+			NMX = {
+				set_cosmetic_tag = TEX_DNMX
+				Every_state = {
+					limit = { is_core_of = TEX }
+					add_core_of = NMX 
+				}
+				create_country_leader = {
+					name = "Ron Nirenberg"
+					picture = "gfx/leaders/TEX/nirenberg.dds"
+					expire = "2060.1.1"
+					ideology = progressive
+					traits = {
+					}
+				}
+			}	
+			set_autonomy = {
+				target = RIO
+				autonomous_state = autonomy_free
+				end_wars = yes
+				end_civil_wars = yes
+			}
+			LOU = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = LOU
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = LOU
+					}
+				}
+			}
+			NMX = {
+				division_template = {
+				    name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				inherit_technology = TEX
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			310 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+					owner = NMX
+				}
+			}
+			249 = {
+				create_unit = {
+					division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+					owner = NMX
+				}
+			}
+			OKL = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = OKL
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = OKL
+					}
+				}
+			}
+			TEX = {
+				division_template = {
+					name = "Militia"
+				#    division_names_group =
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.6" 
+						owner = TEX
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Volunteer Militia\" division_template = \"Militia\" start_experience_factor = 0.4" 
+						owner = TEX
+					}
+				}
+			}
+			
+		}
+	}
+	option = { 
+		name = texas.44.a
+		clr_country_flag = oil_bill
+		set_country_flag = oil_barons_radicals
+		mark_focus_tree_layout_dirty = yes
+		
+		complete_national_focus = TEX_red_does_not_stain_the_black_gold
+		complete_national_focus = TEX_the_biggest_one_of_all
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		create_country_leader = {
+			name = "Baron Cheney"
+			picture = "gfx/leaders/TEX/Dick_Cheney.tga"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+		set_cosmetic_tag = TEX_OIL
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = LOU }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = OKL }
+			add_core_of = TEX
+		}
+	}
+	option = { #switch to louisiana
+		name = texas.44.b
+		clr_country_flag = oil_bill
+		set_country_flag = oil_barons_radicals
+		mark_focus_tree_layout_dirty = yes
+		
+		complete_national_focus = TEX_red_does_not_stain_the_black_gold
+		complete_national_focus = TEX_the_biggest_one_of_all
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		create_country_leader = {
+			name = "Baron Cheney"
+			picture = "gfx/leaders/TEX/Dick_Cheney.tga"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+		set_cosmetic_tag = TEX_OIL
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = LOU }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = OKL }
+			add_core_of = TEX
+		}
+		LOU = { 
+			change_tag_from = TEX
+			inherit_technology = TEX
+		}
+	}
+	option = { #switch to nmx
+		name = texas.44.c
+		clr_country_flag = oil_bill
+		set_country_flag = oil_barons_radicals
+		mark_focus_tree_layout_dirty = yes
+		
+		complete_national_focus = TEX_red_does_not_stain_the_black_gold
+		complete_national_focus = TEX_the_biggest_one_of_all
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		create_country_leader = {
+			name = "Baron Cheney"
+			picture = "gfx/leaders/TEX/Dick_Cheney.tga"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+		set_cosmetic_tag = TEX_OIL
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = LOU }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = OKL }
+			add_core_of = TEX
+		}
+		NMX = { 
+			change_tag_from = TEX
+			inherit_technology = TEX
+		}
+	}
+	option = { #switch to okl
+		name = texas.44.e
+		clr_country_flag = oil_bill
+		set_country_flag = oil_barons_radicals
+		mark_focus_tree_layout_dirty = yes
+		
+		complete_national_focus = TEX_red_does_not_stain_the_black_gold
+		complete_national_focus = TEX_the_biggest_one_of_all
+		declare_war_on = {
+		    target = OKL
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = LOU
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = NMX
+		    type = annex_everything
+		}
+		create_country_leader = {
+			name = "Baron Cheney"
+			picture = "gfx/leaders/TEX/Dick_Cheney.tga"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+		set_cosmetic_tag = TEX_OIL
+		every_state = {
+			limit = { is_core_of = NMX }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = LOU }
+			add_core_of = TEX
+		}
+		every_state = {
+			limit = { is_core_of = OKL }
+			add_core_of = TEX
+		}
+		OKL = { 
+			change_tag_from = TEX
+			inherit_technology = TEX
+		}
+	}
+}
+#Oil_bill_passes
+country_event = {
+	id = texas.45
+	title = texas.45.t
+	desc = texas.45.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #whats gonna happen now?
+		name = texas.45.a
+		complete_national_focus = TEX_the_oil_bill
+		hidden_effect = {
+			IF = {
+				limit = { 
+					has_country_flag = {
+						flag = oil_bill
+						value = 0
+					}
+				}
+				country_event = { id = texas.41 days = 5 } #progressive anger - leads to new progressive path - NOT IMPLEMENTED YET
+			}
+			IF = {
+				limit = { 
+					has_country_flag = {
+						flag = oil_bill
+						value = 1
+					}
+				}
+				country_event = { id = texas.41 days = 5 } #progressives maintain control
+			}
+			IF = {
+				limit = { 
+					has_country_flag = {
+						flag = oil_bill
+							value = 2
+					}
+				}
+				country_event = { id = texas.42 days = 5 } #cruz coup
+			}
+			IF = {
+				limit = { 
+					has_country_flag = {
+						flag = oil_bill
+							value = 3
+					}
+				}
+				country_event = { id = texas.42 days = 5 } #cruz coup - may change
+			}
+			#IF = {
+			#	limit = { 
+			#		AND = {
+			#			has_country_flag = {
+			#				flag = oil_bill
+			#				value = 4
+			#			}
+			#			has_country_flag = heard_promoted
+			#		}
+			#	}
+			#	country_event = { id = texas.108 days = 5 } #military junta
+			#}
+			IF = {
+				limit = { 
+					#AND = {
+						has_country_flag = {
+							flag = oil_bill
+							value = 4
+						}
+					#	NOT = { has_country_flag = heard_promoted }
+					#}
+				}
+				country_event = { id = texas.42 days = 5 } #cruz coup
+			}
+			IF = {
+				limit = { 
+					has_country_flag = {
+						flag = oil_bill
+							value = 5
+					}
+				}
+				country_event = { id = texas.43 days = 5 } #moderate oil barons
+			}
+			IF = {
+				limit = { 
+					has_country_flag = {
+						flag = oil_bill
+							value = 6
+					}
+				}
+				country_event = { id = texas.44 days = 5 } #dick cheney
+			}
+		}
+	}
+}
+
+
+#PRA/VIR pov: unite with texas?
+country_event = {
+	id = texas.46
+	title = texas.46.t
+	desc = texas.46.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.46.a
+		FROM = {
+			annex_country = {
+				target = ROOT
+				transfer_troops = yes
+			}
+		}
+		ai_chance = { base = 95 }
+	}
+	option = { #no
+		name = texas.46.b
+		FROM = { country_event = texas.47 }
+		ai_chance = { base = 5 }
+	}
+}
+#Texas POV: PRA/VIR rejects
+country_event = {
+	id = texas.47
+	title = texas.47.t
+	desc = texas.47.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #oh well
+		name = texas.47.a
+	}
+}
+
+#Texas Oil baron leaders
+country_event = {
+	id = texas.48
+	title = texas.48.t
+	desc = texas.48.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = no
+	option = { #chevron
+		name = texas.48.a
+		create_country_leader = {
+			name = "Chevron"
+			picture = "gfx/leaders/TEX/Chevron_Vanilla.dds"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+	}
+	option = { #exxon
+		name = texas.48.b
+		create_country_leader = {
+			name = "Exxon"
+			picture = "gfx/leaders/TEX/Exxon_Vanilla.dds"
+			expire = "2060.1.1"
+			ideology = despotism
+			traits = {
+			}
+		}
+	}
+}
+#Chiriqui pov: friendship with OPEC
+country_event = {
+	id = texas.49
+	title = texas.49.t
+	desc = texas.49.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.49.a
+		TEX = {
+			puppet = CHI
+		}
+		ai_chance = { factor = 99 }
+	}
+	option = { #no
+		name = texas.49.b
+		TEX = { 
+				create_wargoal = {
+					type = annex_everything
+					target = CHI
+				}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+#Colombia/Venezuela pov: OPEC Demands military access
+country_event = {
+	id = texas.50
+	title = texas.50.t
+	desc = texas.50.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.50.a
+		TEX = {
+			annex_country = {
+				target = ROOT
+				transfer_troops = yes
+			}
+		}
+		ai_chance = { factor = 99 }
+	}
+	option = { #no
+		name = texas.50.b
+		TEX = { 
+				create_wargoal = {
+					type = annex_everything
+					target = ROOT
+				}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+
+
+#True Intentions of Iraq
+news_event = {
+	id = texas.51
+	title = texas.51.t
+	desc = texas.51.d
+	picture = vets_liberation_event_news_event
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #yes
+		name = texas.51.a
+		trigger = { NOT = { tag = TEX } }
+		
+	}
+	option = { #yes
+		trigger = { tag = TEX }
+		name = texas.51.a
+		add_stability = -0.05
+		add_political_power = 120
+		
+	}
+}
+#dont be sorry for iraq
+news_event = {
+	id = texas.52
+	title = texas.52.t
+	desc = texas.52.d
+	picture = event_RIO_national_guard_border_state
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #yes
+		name = texas.52.a
+		trigger = { NOT = { tag = TEX } }
+		
+	}
+	option = { #yes
+		trigger = { tag = TEX }
+		name = texas.52.a
+		add_stability = -0.05
+		add_political_power = 120
+		
+	}
+}
+#experimental subject goes missing
+country_event = {
+	id = texas.53
+	title = texas.53.t
+	desc = texas.53.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #FIND HIM!
+		name = texas.53.a
+		set_country_flag = the_hunt
+		hidden_effect = {
+			IF = {
+				limit = {has_idea = TEX_secret_experimentation7 }
+				country_event = { id = texas.55 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation6 }
+				country_event = { id = texas.54 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation5 }
+				country_event = { id = texas.54 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation4 }
+				country_event = { id = texas.54 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation3 }
+				country_event = { id = texas.54 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation2 }
+				country_event = { id = texas.54 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation1 }
+				country_event = { id = texas.54 days = 50 }
+			}
+			ELSE_IF = {
+				limit = {has_idea = TEX_secret_experimentation }
+				country_event = { id = texas.54 days = 50 }
+			}
+		}
+	}
+}
+#experimental subject coups cheney
+country_event = {
+	id = texas.55
+	title = texas.55.t
+	desc = texas.55.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.55.a
+		clr_country_flag = oil_barons_radicals
+		clr_country_flag = oil_barons_moderates
+		set_country_flag = schizo_beto
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_OH_NO
+		
+	}
+}
+#experimental subject found
+country_event = {
+	id = texas.54
+	title = texas.54.t
+	desc = texas.54.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #refuses to come quietly
+		name = texas.54.a
+		add_manpower = -1
+	}
+}
+#Cheney Seizes New Orleans
+country_event = {
+	id = texas.56
+	title = texas.56.t
+	desc = texas.56.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.56.a
+		316 = { transfer_state_to = TEX add_core_of = TEX}
+	}
+}
+#execution of cheney
+country_event = {
+	id = texas.57
+	title = texas.57.t
+	desc = texas.57.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #BYE BYE
+		name = texas.57.a
+		add_manpower = -1
+	}
+}
+
+
+#george bush is king
+country_event = {
+	id = texas.60
+	title = texas.60.t
+	desc = texas.60.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.60.a
+	}
+}
+#rescue jeb
+country_event = {
+	id = texas.61
+	title = texas.61.t
+	desc = texas.61.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.61.a
+		add_ideas = TEX_jeb
+	}
+}
+#jeb funeral
+country_event = {
+	id = texas.62
+	title = texas.62.t
+	desc = texas.62.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.62.a
+		add_ideas = TEX_jeb_martyr
+	}
+}
+#negotiate for jeb 
+#country_event = {
+#	id = texas.63
+#	title = texas.63.t
+#	desc = texas.63.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = { #prisoner exchange
+#		name = texas.63.a
+#		FLO = { country_event = texas.64 }
+#	}
+#	option = { #economic concessions
+#		name = texas.63.b
+#		FLO = { country_event = texas.65 }
+#	}
+#	option = { #resource rights
+#		name = texas.63.c
+#		FLO = { country_event = texas.66 }
+#	}
+#}
+#flo pov of prisoner exchange 
+#country_event = {
+#	id = texas.64
+#	title = texas.64.t
+#	desc = texas.64.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = { #yes
+#		name = texas.64.a
+#		add_manpower = 5000
+#		TEX = { country_event = texas.67 }
+#	}
+#	option = { #no
+#		name = texas.64.b 
+#		TEX = { country_event = texas.68 }
+#	}
+#}
+#flo pov of econ concessions 
+#country_event = {
+#	id = texas.65
+#	title = texas.65.t
+#	desc = texas.65.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = { #yes
+#		name = texas.65.a
+#		add_ideas = TEX_econ_concessions_from_tex
+#		TEX = { add_ideas = TEX_econ_concessions_to_flo }
+#		TEX = { country_event = texas.67 }
+#	}
+#	option = { #no
+#		name = texas.65.b 
+#		TEX = { country_event = texas.68 }
+#	}
+#}
+#flo pov of resource rights 
+#country_event = {
+#	id = texas.66
+#	title = texas.66.t
+#	desc = texas.66.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = { #yes
+#		name = texas.66.a
+#		give_resource_rights = { receiver = FLO state = 53 }
+#		TEX = { country_event = texas.67 }
+#	}
+#	option = { #no
+#		name = texas.66.b
+#		TEX = { country_event = texas.68 }
+#	}
+#}
+#jeb released
+#country_event = {
+#	id = texas.67
+#	title = texas.67.t
+#	desc = texas.67.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = { #yes
+#		name = texas.67.a
+#		add_ideas = TEX_jeb
+#	}
+#}
+#negotiations rejected
+#country_event = {
+#	id = texas.68
+#	title = texas.68.t
+#	desc = texas.68.d
+#	#picture =
+#	is_triggered_only = yes
+#	fire_only_once = yes
+#	option = { #womp womp
+#		name = texas.68.a
+#		country_event = { id = texas.61 days = 5 }
+#	}
+#}
+
+#texas demands new mexican lands!
+country_event = {
+	id = texas.69
+	title = texas.69.t
+	desc = texas.69.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #we must give in
+		name = texas.69.a
+		NMX = {
+			transfer_state = 40
+			transfer_state = 352
+			transfer_state = 365
+			transfer_state = 515
+			transfer_state = 61
+			transfer_state = 512
+		}
+	}
+	option = { #over my dead body!
+		name = texas.69.b
+		TEX = {
+			create_wargoal = {
+				target = ROOT
+				type = annex_everything
+			}
+		}
+	}
+}
+
+#bush elections
+country_event = {
+	id = texas.70
+	title = texas.70.t
+	desc = texas.70.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.70.a
+		complete_national_focus = TEX_declare_new_elections
+		complete_national_focus = TEX_green_dem_coalition
+		add_popularity = {
+			ideology = libertarian_left
+			popularity = 0.1
+		}
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.3
+		}
+		set_politics = { ruling_party = democrat }
+	}
+	option = { 
+		name = texas.70.b
+		complete_national_focus = TEX_declare_new_elections
+		complete_national_focus = TEX_dems
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.4
+		}
+		set_politics = { ruling_party = democrat }
+	}
+	option = { 
+		name = texas.70.c
+		complete_national_focus = TEX_declare_new_elections
+		complete_national_focus = TEX_gop
+		add_popularity = {
+			ideology = republican
+			popularity = 0.4
+		}
+		set_politics = { ruling_party = republican }
+	}
+	option = { 
+		name = texas.70.e 
+		complete_national_focus = TEX_declare_new_elections
+		complete_national_focus = TEX_gop_lib_coalition
+		add_popularity = {
+			ideology = republican
+			popularity = 0.3
+		}
+		add_popularity = {
+			ideology = libertarian_right
+			popularity = 0.1
+		}
+		set_politics = { ruling_party = republican }
+	}
+}
+
+#texas declares independence
+news_event = {
+	id = texas.71
+	title = texas.71.t
+	desc = texas.71.d
+	picture = .
+	is_triggered_only = yes
+	#fire_only_once = no
+	option = { 
+		name = texas.71.a
+	}
+}
+
+#victory over insurgents
+country_event = {
+	id = texas.72
+	title = texas.72.t
+	desc = texas.72.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.72.a
+		set_country_flag = tex_victory_question
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_one_problem_leads_to_another
+	}
+}
+
+#Miller's Speech
+country_event = {
+	id = texas.73
+	title = texas.73.t
+	desc = texas.73.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.73.a
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.05
+		}
+	}
+}
+
+#TNM Seizes power
+country_event = {
+	id = texas.74
+	title = texas.74.t
+	desc = texas.74.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.74.a
+		set_politics = {
+			ruling_party = autocratic
+		}
+		complete_national_focus = TEX_national_front
+	}
+}
+#Radical front seizes power
+country_event = {
+	id = texas.75
+	title = texas.75.t
+	desc = texas.75.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.75.a
+		set_politics = {
+			ruling_party = authoritarian_left
+		}
+		complete_national_focus = TEX_Radicalism
+	}
+}
+
+#Concessions for Oklahoma, Trump POV
+country_event = {
+	id = texas.76
+	title = texas.76.t
+	desc = texas.76.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.76.a
+		TEX = {
+			transfer_state = 252
+			transfer_state = 253
+			transfer_state = 254
+			transfer_state = 255
+			transfer_state = 256
+			transfer_state = 257
+		}
+		252 = { add_core_of = TEX }
+		253 = { add_core_of = TEX }
+		254 = { add_core_of = TEX }
+		255 = { add_core_of = TEX }
+		256 = { add_core_of = TEX }
+		257 = { add_core_of = TEX }
+		give_resource_rights = { receiver = USA state = 53 }
+		give_resource_rights = { receiver = USA state = 314 }
+		give_resource_rights = { receiver = USA state = 335 }
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { #no
+		name = texas.76.b
+		TEX = { country_event = texas.77 }
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+#Concessions for Oklahoma rejected
+country_event = {
+	id = texas.77
+	title = texas.77.t
+	desc = texas.77.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #womp womp
+		name = texas.77.a
+	}
+}
+
+#Radicals choose which path
+country_event = {
+	id = texas.78
+	title = texas.78.t
+	desc = texas.78.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #auth
+		name = texas.78.a
+		complete_national_focus = TEX_benevolent_dictator
+		ai_chance = {
+  			base = 50
+   			modifier = {
+				has_game_rule = {
+			  		rule = TEX_radicalss_political_path
+                			option = TEX_PATH_LIB_CORNEL
+           			}
+				factor = 0 
+			}
+		}
+	}
+	option = { #lib
+		name = texas.78.b
+		complete_national_focus = TEX_everyone_deserves_liberty
+		ai_chance = {
+  			base = 50
+   			modifier = {
+				has_game_rule = {
+			  		rule = TEX_radicalss_political_path
+                			option = TEX_PATH_AUTH_CORNEL
+           			}
+				factor = 0 
+			}
+		}
+	}
+}
+
+
+#Royal marriage
+country_event = {
+	id = texas.79
+	title = texas.79.t
+	desc = texas.79.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #cheers!
+		name = texas.79.a
+	}
+}
+
+#Abbott's Recovery
+country_event = {
+	id = texas.80
+	title = texas.80.t
+	desc = texas.80.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #and he walks again
+		name = texas.80.a
+		add_country_leader_trait = TEX_abbott_recovery
+	}
+}
+#Demand UN assistance with Dixie crisis
+country_event = {
+	id = texas.81
+	title = texas.81.t
+	desc = texas.81.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #no assistance
+		name = texas.81.a
+		set_country_flag = no_un_assistance
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#migrant crisis on 2 borders
+country_event = {
+	id = texas.82
+	title = texas.82.t
+	desc = texas.82.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #border patrol will help!
+		name = texas.82.a
+	}
+}
+
+#meeting with brian kemp
+country_event = {
+	id = texas.83
+	title = texas.83.t
+	desc = texas.83.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes Mr. Kemp, we will send more
+		name = texas.83.a
+		add_manpower = -50000
+		CSA = { add_manpower = 50000}
+	}
+}
+
+#dixie in exile
+country_event = {
+	id = texas.84
+	title = texas.84.t
+	desc = texas.84.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.84.a
+		set_country_flag = dixie_in_exile
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+#NDP elections
+country_event = {
+	id = texas.85
+	title = texas.85.t
+	desc = texas.85.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Greg Abbott
+		name = texas.85.a
+	}
+	option = { #Brian Kemp
+		name = texas.85.b
+		create_country_leader = {
+			name = "Brian Kemp"
+			picture = "gfx/leaders/CSA/kemp.dds"
+			expire = "2060.1.1"
+			ideology = conservative
+			traits = {
+			}
+		}
+	}
+	option = { #Mike Johnson
+		name = texas.85.c 
+		promote_character = TEX_mike_johnson
+	}
+}
+
+#ensure rio grande loyalty
+country_event = {
+	id = texas.86
+	title = texas.86.t
+	desc = texas.86.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.86.a
+		add_political_power = 150
+		TEX = { add_manpower = 50000 }
+	}
+}
+
+#Texan Manifest Destiny
+news_event = {
+	id = texas.87
+	title = texas.87.t
+	desc = texas.87.d
+	picture = judd_news_event_image
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas.87.a
+	}
+}
+
+#FRA puppet pov: mike johnson leader
+country_event = {
+	id = texas.89
+	title = texas.89.t
+	desc = texas.89.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = texas.89.a
+		promote_character = TEX_mike_johnson
+	}
+}
+
+#Election Debate
+country_event = {
+	id = texas.88
+	title = texas.88.t
+	desc = texas.88.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Allow the Elections
+		name = texas.88.a
+		complete_national_focus = TEX_allow_the_vote
+		ai_chance = {
+  			base = 50
+   			modifier = {
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_start_political_path
+                				option = TEX_PATH_RADICALS
+           				}
+					has_game_rule = {
+			               		rule = TEX_start_political_path
+                				option = TEX_PATH_MONARCHISM
+           				}
+				}
+				factor = 0 
+			}
+		}
+	}
+	option = { #Delay the Elections
+		name = texas.88.b 
+		complete_national_focus = TEX_different_direction
+		ai_chance = {
+  			base = 50
+   			modifier = {
+				has_game_rule = {
+		               		rule = TEX_start_political_path
+                			option = TEX_PATH_ELECTIONS
+           			}
+				factor = 0 
+			}
+		}
+		if = {
+			limit = {
+				AND = {
+					has_country_flag = TEX_great_frost_recovery_slow_flag
+					NOT = {
+						has_country_flag = TEX_expand_anti_terrorism_efforts_flag
+					}
+				}
+			}
+			hidden_effect = {
+				country_event = {
+					id = alamo.5
+					days = 5
+				}
+			}
+		}
+	}
+}
+#The Assasination of the British Crown Prince
+news_event = {
+	id = texas.90
+	title = texas.90.t
+	desc = texas.90.d
+	picture = news_event_british_royals
+	is_triggered_only = yes
+	fire_only_once = no
+	option = { #assasination of the british crown prince.
+		name = texas.90.a
+	}
+}
+#purchase new orleans, csa rejection and tex pov
+country_event = {
+	id = texas.91
+	title = texas.91.t
+	desc = texas.91.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.91.a
+		
+	}
+}
+#purchase new orleans, csa pov
+country_event = {
+	id = texas.92
+	title = texas.92.t
+	desc = texas.92.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Yes
+		name = texas.92.a
+		TEX = { 
+			transfer_state = 611
+			transfer_state = 612
+			transfer_state = 316
+			transfer_state = 315
+			transfer_state = 307
+			transfer_state = 604
+			transfer_state = 609
+			transfer_state = 317
+			country_event = {
+				id = texas.93
+				days = 5
+			}
+		}
+		add_timed_idea = {
+			idea = TEX_payments_received
+			days = 360
+		}
+	}
+	option = { #No
+		name = texas.92.b 
+		TEX = { 
+			country_event = {
+				id = texas.91
+				days = 5
+			}
+		}
+		ai_chance = {
+           		 base = 0        
+       		 }
+
+	}
+}
+#purchase new orleans, csa acceptance and tex pov
+country_event = {
+	id = texas.93
+	title = texas.93.t
+	desc = texas.93.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.93.a
+		add_timed_idea = {
+			idea = TEX_debt_payment
+			days = 360
+		}
+	}
+}
+#execution of cruz abbott and patrick
+country_event = {
+	id = texas.94
+	title = texas.94.t
+	desc = texas.94.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.94.a
+		add_popularity = {
+			ideology = autocratic
+			popularity = 1
+		}
+	}
+}
+
+#the republican candidate
+country_event = {
+	id = texas.95
+	title = texas.95.t
+	desc = texas.95.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.95.a
+		add_popularity = {
+			ideology = republican
+			popularity = 0.01
+		}
+		country_event = {
+			id = texas.96
+			days = 7
+		}
+	}
+}
+
+#the tnm bid
+country_event = {
+	id = texas.96
+	title = texas.96.t
+	desc = texas.96.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.96.a
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.01
+		}
+		country_event = {
+			id = texas.97
+			days = 7
+		}
+	}
+}
+#greens announce candidate
+country_event = {
+	id = texas.97
+	title = texas.97.t
+	desc = texas.97.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.97.a
+		add_popularity = {
+			ideology = libertarian_left
+			popularity = 0.01
+		}
+		country_event = {
+			id = texas.98
+			days = 7
+		}
+	}
+}
+#cornel west's candidacy
+country_event = {
+	id = texas.98
+	title = texas.98.t
+	desc = texas.98.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.98.a
+		add_popularity = {
+			ideology = authoritarian_left
+			popularity = 0.01
+		}
+		country_event = {
+			id = texas.99
+			days = 7
+		}
+	}
+}
+#the democratic candidate
+country_event = {
+	id = texas.99
+	title = texas.99.t
+	desc = texas.99.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.99.a
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.01
+		}
+		hidden_effect = {
+			country_event = {
+				id = texas.100
+				days = 7
+			}
+		}
+	}
+}
+#washington objects
+country_event = {
+	id = texas.100
+	title = texas.100.t
+	desc = texas.100.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #stay the course
+		name = texas.100.a
+		set_country_flag = beto_is_candidate
+		ai_chance = {
+  			base = 80
+   			modifier = {
+				factor = 0 
+				has_game_rule = {
+			               	rule = TEX_start_political_path
+                			option = TEX_PATH_WASHINGTON_CANDIDATE
+				}
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = texas.104
+				days = 3
+			}
+		}
+	}
+	option = { #change candidate
+		name = texas.100.b
+		set_country_flag = hinojosa
+		ai_chance = {
+  			base = 20
+   			modifier = {
+				factor = 0 
+				has_game_rule = {
+			               	rule = TEX_democracy_political_path
+                			option = TEX_PATH_BETO
+				}
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = texas.103
+				days = 3
+			}
+		}
+	}
+}
+#campaign begins!
+country_event = {
+	id = texas.101
+	title = texas.101.t
+	desc = texas.101.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.101.a
+		country_event = {
+			id = texas.95
+			days = 7
+		}
+	}
+}
+#cruz returns from cancun
+country_event = {
+	id = texas.102
+	title = texas.102.t
+	desc = texas.102.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.102.a
+	}
+}
+#hinojosa wins primary
+country_event = {
+	id = texas.103
+	title = texas.103.t
+	desc = texas.103.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.103.a
+	}
+}
+#beto wins primary
+country_event = {
+	id = texas.104
+	title = texas.104.t
+	desc = texas.104.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas.104.a
+	}
+}
+#Texan elections
+country_event = {
+	id = texas.105
+	title = texas.5.t #ON PURPOSE
+	desc = texas.5.d #ON PURPOSE
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Ted Cruz
+	#option = {
+	#	name = texas.5.a
+	#	ai_chance = { factor = 30 }
+	#	set_country_flag = cruz_wins_election
+	#	complete_national_focus = TEX_results
+	#}
+	#Hinojosa
+	option = {
+		name = texas.105.b 
+		set_country_flag = estbalishment_dems_elected
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_results
+		complete_national_focus = TEX_establishment_dems
+		ai_chance = {
+  			base = 40
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_TRUMPISTS
+           				}
+				}
+			}
+		}
+	}
+	#Dan Patrick
+	option = {
+		name = texas.5.c #ON PURPOSE
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_WASHINGTON_CANDIDATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BETO
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+				}
+			}
+		}
+		set_country_flag = patrick_is_president
+		complete_national_focus = TEX_results
+		complete_national_focus = TEX_loyalty_to_trump
+	}
+	#George Bush
+	option = {
+		name = texas.5.e #ON PURPOSE
+		ai_chance = {
+  			base = 30
+   			modifier = {
+				OR = {
+				factor = 0 
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BETO
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_WASHINGTON_CANDIDATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_TRUMPISTS
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_CRUZ
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_ABBOTT
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_MODERATE
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BUSH
+           				}
+					has_game_rule = {
+			               		rule = TEX_democracy_political_path
+                				option = TEX_PATH_BGB_RADICAL
+           				}
+				}
+			}
+		}
+		set_country_flag = back_in_black
+		complete_national_focus = TEX_results
+		complete_national_focus = TEX_out_of_retirement
+	}
+}
+
+
+#george bush reunification demand event
+country_event = {
+	id = texas.106
+	title = texas.106.t
+	desc = texas.106.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #yes
+		name = texas.106.a
+		ai_chance = { factor = 100 }
+		FROM = { annex_country = { target = ROOT } }
+	}
+	option = { #No
+		name = texas.106.b
+	}
+}
+#progressive issue
+country_event = {
+	id = texas.107
+	title = texas.107.t
+	desc = texas.107.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.107.a
+		set_country_flag = progressive_issue
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+#military junta (get trolled libtard)
+country_event = {
+	id = texas.108
+	title = texas.108.t
+	desc = texas.108.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.108.a
+		set_country_flag = military_junta
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_military_junta
+	}
+}
+
+#promote heard?
+country_event = {
+	id = texas.109
+	title = texas.109.t
+	desc = texas.109.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = texas.109.a
+		set_country_flag = heard_promoted
+	}
+	option = { #no
+		name = texas.109.b
+	}
+}
+
+
+#bush unification
+news_event = {
+	id = texas.110
+	title = News_events.92.t
+	desc = News_events.92.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = News_events.92.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 29
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "george_bush_unification"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#british unification
+news_event = {
+	id = texas.111
+	title = texas.111.t
+	desc = texas.111.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = texas.111.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 30
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "british_texas_unification"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#lolbert unification
+news_event = {
+	id = texas.112
+	title = News_events.92.t
+	desc = News_events.92.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = News_events.92.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 31
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "lolbert_unification"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#beto unification
+news_event = {
+	id = texas.113
+	title = News_events.92.t
+	desc = News_events.92.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = News_events.92.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 32
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "beto_unification"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#2 state unification
+news_event = {
+	id = texas.114
+	title = News_events.92.t
+	desc = News_events.92.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = News_events.92.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 33
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "two_state_unification"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#beta unification
+news_event = {
+	id = texas.115
+	title = News_events.92.t
+	desc = News_events.92.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = News_events.92.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 34
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "beto_insane"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#german unification
+news_event = {
+	id = texas.116
+	title = News_events.92.t
+	desc = News_events.92.d
+	picture = event_news_Generic_American_Reunification
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = News_events.92.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 35
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "german_texas_unification"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#ted cruz wife die
+country_event = {
+	id = texas.117
+	title = texas.117.t
+	desc = texas.117.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.117.a
+		add_manpower = -1
+	}
+}
+
+#texas is weak (for trump event)
+country_event = {
+	id = texas.118
+	title = texas.118.t
+	desc = texas.118.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.118.a
+		set_country_flag = USA_TEX_dislike
+		custom_effect_tooltip = USA_TEX_weak_tt
+	}
+}
+
+#texas betrays us (for trump event)
+country_event = {
+	id = texas.119
+	title = texas.119.t
+	desc = texas.119.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.119.a
+		set_country_flag = USA_TEX_dislike
+		custom_effect_tooltip = USA_TEX_hostile_tt
+	}
+}
+
+#texas is friendly
+country_event = {
+	id = texas.120
+	title = texas.120.t
+	desc = texas.120.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.120.a
+		if = {
+			limit = { has_country_flag = USA_TEX_dislike }
+			clr_country_flag = USA_TEX_dislike
+		}
+		custom_effect_tooltip = USA_TEX_aligned_tt
+	}
+}
+
+#texas is loyal
+country_event = {
+	id = texas.121
+	title = texas.121.t
+	desc = texas.121.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.121.a
+		if = {
+			limit = { has_country_flag = USA_TEX_dislike }
+			clr_country_flag = USA_TEX_dislike
+		}
+		custom_effect_tooltip = USA_TEX_ally_tt
+	}
+}
+
+#great frost  recovery slow
+country_event = {
+	id = texas.122
+	title = texas.122.t
+	desc = texas.122.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.122.a
+		set_country_flag = TEX_great_frost_recovery_slow_flag
+		custom_effect_tooltip = TEX_great_frost_recovery_slow_tt
+		add_stability = -0.15
+		add_war_support = -0.1
+	}
+}
+
+#ppl scared terrorism
+country_event = {
+	id = texas.123
+	title = texas.123.t
+	desc = texas.123.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = texas.123.a
+		custom_effect_tooltip = TEX_ppl_scared_of_terrorism_tt
+		every_owned_state = {
+			limit = {
+				OR = {
+					is_core_of = NMX
+					is_core_of = OKL
+				}
+				NOT = { is_core_of = TEX }
+			}
+			add_resistance = 30
+			add_compliance = -50
+		}
+	}
+}
+
+
+###Rio Grande Cheat Event
+country_event = {
+	id = texas.998
+	title = texas.998.t
+	desc = texas.998.d
+	#picture = .
+	is_triggered_only = yes
+	fire_only_once = no
+	option = { #National Guard
+		name = texas.998.a
+		release_puppet = RIO
+		RIO = {
+			set_cosmetic_tag = RIO_Provisional_Rio_Grande
+			load_focus_tree = rio_grande_national_guard
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.5
+			}
+			set_politics = {
+				ruling_party = autocratic
+			}
+			create_country_leader = {
+				name = "Thomas Suelzer"
+				picture = "gfx/leaders/TEX/Thomas_Suezler.tga"
+				expire = "2060.1.1"
+				ideology = military_dictatorship
+				traits = {
+					RIO_Military_Governor
+					retired_officer
+				}
+			}
+			change_tag_from = ROOT
+		}
+	}
+	option = { #Hapsburg Tree
+		name = texas.998.b 
+		release_puppet = RIO
+		RIO = {
+			load_focus_tree = rio_grande_hapsburg
+			set_cosmetic_tag = RIO_Herzogtum_Rio_Grande
+			add_popularity = {
+			    ideology = libertarian_right
+			    popularity = 0.5
+			}
+			set_politics = {
+				ruling_party = libertarian_right
+			}
+			create_country_leader = {
+				name = "Maximiliano von Hapsburg II"
+				picture = "gfx/leaders/TEX/Frederick_Hapsburg.tga"
+				expire = "2060.1.1"
+				ideology = Jeffersonianism
+				traits = {
+					RIO_Hapsburg_Prince
+				}
+			}
+			change_tag_from = ROOT
+		}
+	}
+}
+#Texas path cheats
+country_event = {
+	id = texas.999
+	title = texas.999.t
+	desc = texas.999.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #oil barons
+		name = texas.999.a
+		set_country_flag = oil_barons_radicals
+		set_country_flag = military_junta
+		set_country_flag = american_plan_ready
+		set_country_flag = harry_schizo
+		set_country_flag = oil_barons_moderates
+		set_country_flag = cruz_coup
+		set_country_flag = beto_held_on
+		set_country_flag = schizo_beto
+		set_country_flag = second_kingfish
+		set_country_flag = abbott_return
+		set_country_flag = tex_victory_question
+		set_country_flag = estbalishment_dems_elected
+		set_country_flag = bombed_royal_family
+		set_country_flag = TEX_the_second_PRA
+		set_country_flag = harry_america_conquest
+		set_country_flag = no_un_assistance
+		set_country_flag = comrades_in_dixie
+		set_country_flag = dixie_in_exile
+		set_country_flag = schizo_kaiser
+		set_country_flag = CSA_dixie
+		set_country_flag = cruise_goes_on
+		set_country_flag = progressive_issue
+		set_country_flag = Tortilla_Treaty
+		mark_focus_tree_layout_dirty = yes
+	}
+	option = { #bush_monarchy
+		name = texas.999.b
+		set_country_flag = texan_bush_coup
+		set_country_flag = texan_monarch
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = TEX_bush_coup
+	}
+	option = { #reveal all DEMOCRATIC paths
+		name = texas.999.c
+		set_country_flag = estbalishment_dems_elected
+		set_country_flag = progressive_issue
+		set_country_flag = TESTING_democracy
+		set_country_flag = cruise_goes_on
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+
+#########################################
+##############FACTION STUFF##############
+#########################################
+
+
+
+add_namespace = texas_foreign
+
+#el generic join faction
+country_event = {
+	id = texas_foreign.1
+	title = texas_foreign.1.t
+	desc = texas_foreign.1.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas_foreign.1.a
+		ai_chance = { factor = 100 }
+		add_to_faction = TEX
+		TEX = { country_event = { id = texas_foreign.2 hours = 3 } }
+	}
+	option = {
+		name = texas_foreign.1.b
+		add_political_power = -200
+		ai_chance = { factor = 0 }
+		TEX = { country_event = { id = texas_foreign.3 hours = 3 } }
+	}
+}
+#generic success
+country_event = {
+	id = texas_foreign.2
+	title = texas_foreign.2.t
+	desc = texas_foreign.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas_foreign.2.a
+		add_political_power = 5
+	}
+}
+#generic fail
+country_event = {
+	id = texas_foreign.3
+	title = texas_foreign.3.t
+	desc = texas_foreign.3.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas_foreign.3.a
+		add_political_power = -10
+		add_war_support = -0.30
+	}
+}
+#Texas wants to join Biden *again* (different locals)
+country_event = {
+	id = texas_foreign.4
+	title = texas_foreign.4.t
+	desc = texas_foreign.4.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas_foreign.4.a
+		ai_chance = { factor = 100 }
+		add_to_faction = TEX
+		TEX = { country_event = { id = texas_foreign.2 hours = 3 } }
+	}
+	option = {
+		name = texas_foreign.4.b
+		add_political_power = -200
+		ai_chance = { factor = 0 }
+		TEX = { country_event = { id = texas_foreign.3 hours = 3 } }
+	}
+}
+#Prince Harry wants to join Biden (different locals)
+country_event = {
+	id = texas_foreign.5
+	title = texas_foreign.5.t
+	desc = texas_foreign.5.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas_foreign.5.a
+		ai_chance = { factor = 100 }
+		add_to_faction = TEX
+		TEX = { country_event = { id = texas_foreign.2 hours = 3 } }
+	}
+	option = {
+		name = texas_foreign.5.b
+		add_political_power = -200
+		ai_chance = { factor = 0 }
+		TEX = { country_event = { id = texas_foreign.3 hours = 3 } }
+	}
+}
+#invite to faction
+country_event = {
+	id = texas_foreign.6
+	title = texas_foreign.6.t
+	desc = texas_foreign.6.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = texas_foreign.6.a
+		ai_chance = { factor = 100 }
+		TEX = {
+			add_to_faction = ROOT
+			country_event = { id = texas_foreign.2 hours = 3 }
+		}
+	}
+	option = {
+		name = texas_foreign.6.b
+		add_political_power = 25
+		ai_chance = { factor = 0 }
+		TEX = { country_event = { id = texas_foreign.3 hours = 3 } }
+	}
+}
+
+
+#########################################
+############## PATH GUIDES ##############
+#########################################
+
+add_namespace = texas_path_guides
+
+#greg abbott and ted cruz
+country_event = {
+	id = texas_path_guides.1
+	title = texas_path_guides.1.t
+	desc = texas_path_guides.1.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.1.a
+	}
+}
+
+#how to get hinojosa
+country_event = {
+	id = texas_path_guides.2
+	title = texas_path_guides.2.t
+	desc = texas_path_guides.2.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.1.a
+	}
+}
+
+#oil barons and redacted
+country_event = {
+	id = texas_path_guides.3
+	title = texas_path_guides.3.t
+	desc = texas_path_guides.3.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.1.a
+	}
+}
+
+#crusader kaiser king bush
+country_event = {
+	id = texas_path_guides.4
+	title = texas_path_guides.4.t
+	desc = texas_path_guides.4.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.1.a
+	}
+}
+
+#schizo harry
+country_event = {
+	id = texas_path_guides.5
+	title = texas_path_guides.5.t
+	desc = texas_path_guides.5.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.1.a
+	}
+}
+
+#how to get collapse
+country_event = {
+	id = texas_path_guides.6
+	title = texas_path_guides.6.t
+	desc = texas_path_guides.6.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.1.a
+	}
+}
+
+#start up event
+country_event = {
+	id = texas_path_guides.7
+	title = texas_path_guides.7.t
+	desc = texas_path_guides.7.d
+	#picture = .
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #
+		name = texas_path_guides.7.a
+	}
+}

@@ -1,0 +1,275 @@
+characters={
+
+	### Country Leaders ###
+	FAL_jose_angel_gutierrez = {
+		name = FAL_jose_angel_gutierrez
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/gutierrez.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/Jose_Angel_Gutierrez_General.dds"
+				large = "gfx/leaders/FAL/gutierrez.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = {}
+			desc = FAL_jose_angel_gutierrez_desc
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits={ war_hero media_personality guerilla_fighter } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+    FAL_stonetoss = {
+		name = FAL_stonetoss
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/stonetoss.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/stonetoss_general.dds"
+				large = "gfx/leaders/FAL/stonetoss.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = {
+				stonetoss
+			}
+			desc = FAL_stonetoss_desc
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality } 
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FAL_carlos_montes = {
+		name = FAL_carlos_montes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/carlos_montes.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/carlos_montes_general.dds"
+				large = "gfx/leaders/FAL/carlos_montes.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = {
+				
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { old_guard } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	FAL_juan_miguel_martinez = {
+		name = FAL_juan_miguel_martinez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/juan_miguel_martinez.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/juan_miguel_martinez_general.dds"
+				large = "gfx/leaders/FAL/juan_miguel_martinez.dds"
+			}
+		}
+	}
+	FAL_carnal_juan_aguirre = {
+		name = FAL_carnal_juan_aguirre
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/carnal_juan_aguirre.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/carnal_juan_aguirre_general.dds"
+				large = "gfx/leaders/FAL/carnal_juan_aguirre.dds"
+			}
+		}
+
+	}
+	FAL_mauricio_garcia = {
+		name = FAL_mauricio_garcia
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/mauricio_garcia.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/mauricio_garcia.dds"
+				large = "gfx/leaders/FAL/mauricio_garcia.dds"
+			}
+		}
+	}
+	FAL_jose_gomez_iii = {
+		name = FAL_jose_gomez_iii
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/jose_gomez_iii.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/jose_gomez_iii.dds"
+				large = "gfx/leaders/FAL/jose_gomez_iii.dds"
+			}
+		}
+	}
+	FAL_valentina_gomez = {
+		name = FAL_valentina_gomez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FAL/valentina_gomez.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FAL/valentina_gomez.dds"
+			}
+		}
+	}
+	FAL_belinda_roman = {
+		name = FAL_belinda_roman
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FAL/belinda_roman.dds"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = belinda_roman
+			allowed = {
+				original_tag = FAL
+			}
+			available = {
+
+			}
+			traits = {
+				captain_of_industry
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 0.50
+			}
+		}
+	}
+	FAL_leticia_van_de_putte = {
+		name = FAL_leticia_van_de_putte
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FAL/leticia_van_de_putte.dds"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = leticia_van_de_putte
+			allowed = {
+				original_tag = FAL
+			}
+			available = {
+
+			}
+			traits = {
+				FAL_healthcare_reformer
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 0.50
+			}
+		}
+	}
+	FAL_hector_yanez = {
+		name = FAL_hector_yanez
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FAL/hector_yanez.dds"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = hector_yanez
+			allowed = {
+				original_tag = FAL
+			}
+			available = {
+
+			}
+			traits = {
+				war_industrialist
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 0.50
+			}
+		}
+	}
+	FAL_ernesto_fraga = {
+		name = FAL_ernesto_fraga
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FAL/ernesto_fraga.dds"
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = ernesto_fraga
+			allowed = {
+				original_tag = FAL
+			}
+			available = {
+
+			}
+			traits = {
+				editor
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 0.50
+			}
+		}
+	}
+	FAL_eduardo_mendez = {
+		name = FAL_eduardo_mendez
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FAL/eduardo_mendez.dds"
+			}
+		}
+		advisor={
+			slot = theorist
+			ledger = army
+			idea_token = eduardo_mendez
+			allowed = {
+				original_tag = FAL
+			}
+			available = {
+
+			}
+			traits = {
+				mobile_warfare_expert
+			}
+			cost = 200
+			ai_will_do = {
+				factor = 0.50
+			}
+		}
+	}
+}

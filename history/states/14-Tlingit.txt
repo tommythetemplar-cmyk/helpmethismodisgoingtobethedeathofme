@@ -1,0 +1,26 @@
+
+state={
+	id=14
+	name="STATE_14"
+	provinces={
+		2321 2765 4432 5815 6465 12017 12018 12019 12020 12022 
+	}
+	history={
+		owner = PAC
+		add_core_of = PAC
+		add_core_of = ALA
+		victory_points = {
+			4432 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			radar_station = 5
+		}
+	}
+ 
+ 
+ state_category=rural
+ manpower=8647
+	buildings_max_level_factor=1.000
+}

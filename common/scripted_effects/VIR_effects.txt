@@ -1,0 +1,326 @@
+VIR_become_free_for_cw_effect_leftist = { 
+	#country_lock_all_division_template = no
+	every_country_division = {
+		destroy_unit = yes
+	}
+	FRA = {
+		set_autonomy = {
+		    target = VIR
+		    autonomy_state = autonomy_free
+		}
+		set_autonomy = {
+		    target = RVR
+		    autonomy_state = autonomy_free
+		}
+		set_autonomy = {
+		    target = OBX
+		    autonomy_state = autonomy_free
+		}
+		remove_from_faction = VIR
+		remove_from_faction = RVR
+		remove_from_faction = OBX
+		white_peace = RVR
+		white_peace = OBX
+	}
+	RVR = {
+		load_focus_tree = Virginia_Republicans
+		inherit_technology = VIR
+		transfer_state = 380
+		transfer_state = 477
+		transfer_state = 169
+		transfer_state = 371
+		transfer_state = 332
+		add_country_leader_trait = cornered_fox
+		every_state = {
+			LIMIT = {
+				IF = {
+					is_core_of = VIR
+				}
+			}
+			add_core_of = RVR
+		}
+		#add_ideas = RVR_Rebellion
+		declare_war_on = {
+		    target = VIR
+		    type = annex_everything
+		}
+	}
+	VIR = {
+		set_province_controller = 9223
+		set_province_controller = 5208
+		set_province_controller = 9602
+		load_oob = "VIR_good_cw"
+		if = {
+			limit = { has_country_flag = VIR_will_get_Fed_units_flag }
+			load_oob = "VIR_feds_volunteer"
+		}
+		if = {
+			limit = { has_country_flag = VIR_will_get_leftist_units_flag }
+			load_oob = "VIR_antifa_blm_cpusa_acp_volunteers"
+		}
+		if = {
+			limit = { has_country_flag = VIR_dem_planning_bonus_flag }
+			add_ideas = VIR_Rebellion_gone_good
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_dem_more_manpower_flag } }
+			add_manpower = 50000
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_gop_few_units_flag } }
+			RVR = { add_ideas = RVR_weak_rebellion }
+		}
+		division_template = {
+			name = "True Virginian National Guard"
+			is_locked = no
+			priority = 1
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			support = {
+				artillery = { x = 0 y = 0 }
+				engineer = { x = 0 y = 1 }
+				military_police = { x = 0 y = 2 }
+			}
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_dem_cw_get_more_troops_flag } }
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = VIR
+				}
+				create_unit = {
+					division = "name = \"2nd True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = VIR
+				}
+				create_unit = {
+					division = "name = \"3rd True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = VIR
+				}
+				create_unit = {
+					division = "name = \"4th True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = VIR
+				}
+			}
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_dems_seized_guns_flag } }
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = VIR
+			}
+		}
+	}
+	RVR = {
+		set_province_controller = 2613
+		set_province_controller = 9522
+		set_province_controller = 1996
+		load_oob = "RVR_bad_cw"
+	}
+}
+
+
+VIR_become_free_for_cw_effect_rightist = {
+	every_country_division = {
+		destroy_unit = yes
+	}
+	FRA = {
+		set_autonomy = {
+		    target = VIR
+		    autonomy_state = autonomy_free
+		}
+		set_autonomy = {
+		    target = RVR
+		    autonomy_state = autonomy_free
+		}
+		remove_from_faction = VIR
+		remove_from_faction = RVR
+		white_peace = RVR
+	}
+	RVR = {
+		load_focus_tree = Virginia_Republicans
+		inherit_technology = VIR
+		add_country_leader_trait = RVR_Great_Uniter
+		set_stability = 0.75
+		set_war_support = 0.75
+		transfer_state = 169
+		transfer_state = 380
+		transfer_state = 477
+		transfer_state = 332
+		transfer_state = 265
+		transfer_state = 516
+		transfer_state = 371
+		transfer_state = 654
+		every_state = {
+			LIMIT = {
+				IF = {
+					is_core_of = VIR
+				}
+			}
+			add_core_of = RVR
+		}
+		declare_war_on = {
+		    target = VIR
+		    type = annex_everything
+		}
+		set_country_flag = VIR_Republicans_Successful
+		division_template = {
+			name = "True Virginian National Guard"
+			is_locked = no
+			priority = 1
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			support = {
+				artillery = { x = 0 y = 0 }
+				engineer = { x = 0 y = 1 }
+				military_police = { x = 0 y = 2 }
+			}
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_gop_reunited_flag } }
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = RVR
+				}
+				create_unit = {
+					division = "name = \"2nd True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = RVR
+				}
+				create_unit = {
+					division = "name = \"3rd True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = RVR
+				}
+				create_unit = {
+					division = "name = \"4th True Virginian National Guard\" division_template = \"True Virginian National Guard\" start_experience_factor = 0.6" 
+					owner = RVR
+				}
+			}
+		}
+	}
+	VIR = {
+		set_province_controller = 667
+		set_province_controller = 9223
+		set_province_controller = 5208
+		set_province_controller = 9278
+		set_province_controller = 9331
+		set_province_controller = 9364
+		set_province_controller = 4567
+		set_province_controller = 1498
+		load_oob = "VIR_bad_cw"
+		if = {
+			limit = { has_country_flag = VIR_crackfederacy_revealed_flag }
+			add_ideas = VIR_Rebellion_gone_bad
+		}
+	}
+	RVR = {
+		set_province_controller = 2613
+		set_province_controller = 9522
+		set_province_controller = 1996
+		load_oob = "RVR_good_Cw"
+		if = {
+			limit = { VIR = { has_country_flag = VIR_guns_at_cw_gop_flag } }
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = VIR
+			}
+		}
+		if = {
+			limit = { VIR = { NOT = { has_country_flag = VIR_gop_biden_dont_want_nova_flag } } }
+			FRA = { transfer_state = 655   add_state_core = 655 }
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_manpower_at_cw_gop_flag } }
+			add_manpower = 50000
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_gop_planning_flag } }
+			add_ideas = RVR_Rebellion_Perfect
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_GOP_received_nazi_militias_flag } }
+			load_oob = "RVR_alt_right_volunteers"
+		}
+		if = {
+			limit = { VIR = { has_country_flag = VIR_GOP_received_lolbert_militias_flag } }
+			load_oob = "RVR_lolbert_volunteers"
+		}
+	}
+}
+
+VIR_right_favored_cw = {
+		hidden_effect = { VIR_become_free_for_cw_effect_rightist = yes }
+		RVR = { change_tag_from = VIR }
+		hidden_effect = {
+			remove_ideas = VIR_Virginias_Bloody_Soil
+			transfer_units_fraction= {
+    			target = RVR
+    			size = 0.0
+    			stockpile_ratio = 0.8
+    			army_ratio = 0.0
+    			navy_ratio = 1
+		 	    air_ratio = 0.6
+			}
+			VIR = { 
+				add_ideas = { VIR_civil_war VIR_Rebellion_bad } 
+				if = {
+					limit = {
+						has_country_flag = VIR_not_steam_flag
+					}
+					load_focus_tree = Virginia_Democrats
+				}
+			}
+			RVR = { add_ideas = VIR_civil_war  }
+		}
+}
+VIR_left_favored_cw = {
+		hidden_effect = { VIR_become_free_for_cw_effect_leftist = yes }
+		hidden_effect = {
+			#transfer_units_fraction= {
+    		#	target = RVR
+    		#	size = 0.0
+    		#	stockpile_ratio = 0.3
+    		#	army_ratio = 0
+    		#	navy_ratio = 0.0
+		 	#   air_ratio = 0.3
+			#}
+			VIR = { add_ideas = { VIR_civil_war VIR_Rebellion } }
+			RVR = { add_ideas = VIR_civil_war  }
+			remove_ideas = VIR_Virginias_Bloody_Soil
+			if = {
+				limit = {
+					has_country_flag = VIR_not_steam_flag
+				}
+				load_focus_tree = Virginia_Democrats
+			}
+		}
+		#if = {                                                 
+			#limit = { ROOT = { is_ai = yes } }
+			#OBX = {
+				#transfer_state = 265
+				#transfer_state = 516
+				#add_state_core = 265
+				#add_state_core = 516
+				#inherit_technology = VIR
+			#}
+			#VIR = { country_event = { id = obx.1 } } 
+		#}
+}
+
+

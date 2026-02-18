@@ -1,0 +1,87 @@
+ideas = {
+	country = {
+		FLA_mansons_anarchists = {
+			allowed = { original_tag = FLA }
+			modifier = {
+				stability_factor = -0.25
+				war_support_weekly = 0.02
+				generate_wargoal_tension = -1
+				resistance_growth = 0.10
+				non_core_manpower = 0.50
+				industrial_capacity_dockyard = -0.05
+				industrial_capacity_factory = -0.05
+				planning_speed = -1
+				org_loss_when_moving = -0.50
+			}
+		}
+		FLA_florida_civil_war_army = {
+			modifier = {
+				army_attack_factor = -0.4
+				army_defence_factor = 0.1
+			}
+		}
+		FLA_florida_civil_war_industry= {
+			modifier = {
+				consumer_goods_factor = 0.4
+				production_speed_buildings_factor = -0.4
+			}
+		}
+		FLA_florida_civil_war_power= {
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.20
+			}
+		}
+		
+		FLA_attack_nasa_idea = {
+			cancel = {
+				OR = {
+					NOT = {
+						country_exists = NSA
+					}
+					has_war = NO
+				}
+			}
+			targeted_modifier = { tag = NSA attack_bonus_against = 0.15 }
+		}
+		FLA_attack_democrats_idea = {
+			cancel = {
+				OR = {
+					NOT = {
+						country_exists = FLD
+					}
+					has_war = NO
+				}
+			}
+			targeted_modifier = { tag = FLD attack_bonus_against = 0.15 }
+		}
+		FLA_attack_seminoles_idea = {
+			cancel = {
+				OR = {
+					NOT = {
+						country_exists = SEM
+					}
+					has_war = NO
+				}
+			}
+			targeted_modifier = { tag = SEM attack_bonus_against = 0.15 }
+		}
+		FLA_final_push_idea = {
+			cancel = {
+				has_war = NO
+			}
+			modifier = { army_attack_factor = 0.10 army_defence_factor = 0.10 }
+		}
+		FLA_attack_anarchists_idea = {
+			cancel = {
+				OR = {
+					NOT = {
+						country_exists = FLA
+					}
+					has_war = NO
+				}
+			}
+			targeted_modifier = { tag = FLA attack_bonus_against = 0.15 }
+		}
+	}	
+}

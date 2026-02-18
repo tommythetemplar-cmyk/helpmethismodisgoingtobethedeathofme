@@ -1,0 +1,25 @@
+capital = 480  
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2018.7.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 0
+	republican = 0
+	democrat = 0
+	authoritarian_left = 2
+	libertarian_right = 0
+	libertarian_left = 98
+}
+
+add_ideas = {
+	service_by_requirement
+
+	MEX_slow_the_fuck_down
+}
+
+### Country Leaders ###
+recruit_character = ZAP_subcomandante_marcos

@@ -1,0 +1,116 @@
+capital = 270
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+add_ideas = {
+	TEX_reclaim_texas
+	BLA_unconventional_army
+
+	#laws
+	service_by_requirement
+	limited_exports
+	partial_economic_mobilisation
+}
+
+### Country Leaders ###
+recruit_character = BLA_david_mckay
+recruit_character = BLA_paul_harpole
+recruit_character = BLA_anarchist_commune
+
+#generals
+recruit_character = BLA_aaron_bushnell
+recruit_character = BLA_manuel_teran
+recruit_character = BLA_jamie_connatser
+recruit_character = BLA_marius_mason
+recruit_character = BLA_nathan_baumann
+recruit_character = BLA_zachary_evetts
+recruit_character = BLA_cameron_arnold
+recruit_character = BLA_samuel_miller
+recruit_character = BLA_skye_elder
+recruit_character = BLA_chris_guillot
+recruit_character = BLA_dillon_alexander_steele
+
+#ADVISORS
+recruit_character = BLA_anti_submarine_naval_council 
+recruit_character = BLA_logistics_naval_council 
+recruit_character = BLA_close_air_support_aviation_council 
+recruit_character = BLA_naval_strike_aviation_council 
+recruit_character = BLA_concealment_military_council 
+recruit_character = BLA_army_regrouping_military_council 
+recruit_character = BLA_infantry_military_council 
+recruit_character = BLA_reform_naval_council 
+recruit_character = BLA_commerce_raiding_naval_council 
+recruit_character = BLA_all_weather_aviation_council 
+recruit_character = BLA_air_safety_aviation_council 
+recruit_character = BLA_organizational_military_council 
+recruit_character = BLA_offensive_military_council 
+recruit_character = BLA_defensive_military_council 
+recruit_character = BLA_council_of_theorists 
+recruit_character = BLA_jimmy_johnson 
+recruit_character = BLA_grayson_path 
+recruit_character = BLA_don_tipps 
+recruit_character = BLA_les_simpson 
+recruit_character = BLA_tim_reid 
+recruit_character = BLA_david_prescott 
+recruit_character = BLA_cole_stanley 
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 14
+	republican = 0
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 0
+	libertarian_left = 86
+}
+
+

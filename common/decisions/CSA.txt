@@ -1,0 +1,1876 @@
+CSA_CW = {
+	CSA_desesperate_defence = {
+		cost = var:csa_exhaustion
+		days_remove = 20
+		days_re_enable = 35
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 10
+				surrender_progress > 0.1
+			}
+		}
+          	modifier = {
+			army_core_defence_factor = 0.2
+			army_core_attack_factor = 0.2
+          	}
+		complete_effect = {
+			add_to_variable = {
+				var = csa_exhaustion
+				value = 5
+			}	
+		}
+	}
+
+	CSA_escavange = {
+		cost = var:csa_exhaustion
+		days_remove = 15
+		days_re_enable = 40
+		ai_will_do = {
+			base = 5
+		}
+		available = {
+			OR = {
+				IF = { 
+					limit = { tag = LOU }
+					has_completed_focus = LOU_seize_weapon_depots
+				}
+				has_completed_focus = CSA_seize_equipment
+			}
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = csa_exhaustion
+				value = 5
+			}	
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = 500
+			}	
+			random_list = {
+				1 = {
+					add_equipment_to_stockpile = {
+    						type = infantry_equipment
+    						amount = 500
+					}
+				}
+				1 = {
+					add_equipment_to_stockpile = {
+    						type = motorized_equipment
+    						amount = 250
+					}
+				}
+				1 = {
+					add_equipment_to_stockpile = {
+    						type = support_equipment 
+    						amount = 500
+					}
+				}
+			}		
+		}
+	}
+
+	CSA_units = { 
+		state_target = yes
+		target_array = ROOT.owned_controlled_states
+		visible = {
+			has_country_flag = CSA_unit
+		 	FROM = {
+				is_controlled_by = ROOT
+			}
+		}
+		cost = var:csa_exhaustion
+		days_remove = 35
+		fire_only_once = yes
+		on_map_mode = map_only
+		ai_will_do = {
+			base = 1
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = csa_exhaustion
+				value = 5
+			}			
+		}
+		remove_effect = {
+			FROM = {
+				create_unit = {
+					division = "division_template = \"militias\"	start_experience_factor = 0	start_equipment_factor = 0.8"
+					owner = ROOT
+					count = 3
+				}
+			}			
+		}
+	}
+
+	CSA_KKK_desesperate_attack = {
+		cost = var:csa_exhaustion
+		days_remove = 25
+		days_re_enable = 30
+		ai_will_do = {
+			base = 0
+		}
+		visible = {
+			has_completed_focus = CSA_KKK_offensive_focus
+		}
+          	modifier = {
+			offence = 0.3
+			army_org_factor = -0.05
+			breakthrough_factor = 0.1
+			dig_in_speed_factor = -1
+			pocket_penalty = 0.35
+          	}
+		complete_effect = {
+			add_to_variable = {
+				var = csa_exhaustion
+				value = 5
+			}	
+		}
+	}
+
+	CSA_bomb_bridges = { 
+		state_target = yes
+		target_array = ROOT.controlled_states
+		visible = {
+			has_country_flag = CSA_boom
+		 	FROM = {
+				is_controlled_by = ROOT
+				any_neighbor_state = {
+					controller = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}
+		cost = var:csa_exhaustion
+		days_remove = 30
+		days_re_enable = 60
+		on_map_mode = map_only
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 5
+				surrender_progress > 0.1
+			}
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = csa_exhaustion
+				value = 5
+			}
+			FROM = {
+				damage_building = {
+    					type = infrastructure
+    					damage = 4
+				}
+				add_dynamic_modifier = { modifier = CSA_ruined_infra } 
+			}			
+		}
+		remove_effect = {
+			FROM = {
+				 remove_dynamic_modifier = { modifier = CSA_ruined_infra } 
+			}			
+		}
+	}
+
+
+	#bomb bridges, for every major
+	#militia creation, for lgb, kkk and afr
+	#restless assult, for kkk only
+
+}
+CSA_strikes = {
+	CSA_anti_terrorism_act = {
+		cost = 100
+
+		ai_will_do = {
+			base = 0
+		}
+		visible = {
+			has_country_flag = condemed_white_terrorism
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = sexy_x
+				value = 25
+			}
+			clamp_variable = {
+				var = sexy_x
+				min = -200
+				max = 50
+			}
+			clr_country_flag = condemed_white_terrorism
+			custom_effect_tooltip = CSA_west_power_growth
+		}
+	}
+
+	CSA_crack_down_on_white_supremecist = {
+		cost = 130
+		days_re_enable = 5
+		ai_will_do = {
+			base = 0
+		}
+		visible = {
+			has_country_flag = army_crack_down
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = sexy_x
+				value = 25
+			}
+			clamp_variable = {
+				var = sexy_x
+				min = -245
+				max = 5
+			}
+			modify_country_flag = {
+    				flag = army_crack_down
+    				value = 1
+			}
+			modify_country_flag = {
+    				flag = kkk_strike
+    				value = 1
+			}
+			if = { limit = {
+					has_country_flag = {
+    						flag = army_crack_down
+    						value = 4
+					}
+				}
+				clr_country_flag = army_crack_down
+			}
+			custom_effect_tooltip = CSA_west_power_growth
+			custom_effect_tooltip = CSA_angy_kkk
+		}
+	}
+
+	CSA_crack_down_on_black_militias = {
+		cost = 130
+		days_re_enable = 5
+		ai_will_do = {
+			base = 0
+		}
+		visible = {
+			has_idea = CSA_goverment_v_militia_figthing
+		}
+		complete_effect = {
+			add_to_variable = {
+				var = sexy_x
+				value = 25
+			}
+			clamp_variable = {
+				var = sexy_x
+				min = -245
+				max = 5
+			}
+			modify_country_flag = {
+    				flag = black_strike
+    				value = 1
+			}
+			add_manpower = -1000
+			modify_timed_idea = {
+    				idea = CSA_goverment_v_militia_figthing
+    				days = -50
+			}
+			custom_effect_tooltip = CSA_west_power_growth
+			custom_effect_tooltip = CSA_angy_bkl
+		}
+	}
+
+	CSA_reunite_the_south = {
+		target_trigger = {
+		 	FROM = {
+				any_owned_state = {
+					OR = {
+						is_core_of = CSA
+						is_claimed_by = CSA
+					}
+				}
+			}
+		}
+		visible = {
+			has_completed_focus = CSA_2_reunite_the_south
+		}
+		days_remove = 15
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		remove_effect = {
+			create_wargoal = {
+    				type = annex_everything
+    				target = FROM
+			}	
+			if = { limit = {FROM = {is_subject_of = CSA}}
+				annex_country = {
+    					target = FROM
+    					transfer_troops = yes
+				}
+			}
+				
+		}
+		
+	}
+}
+
+CSA_recovery = {
+	CSA_extend_loan_time = {
+		cost = 50
+		days_re_enable = 5
+		days_remove = 40
+
+		ai_will_do = {
+			base = 0
+		}
+		visible = {
+			has_idea = CSA_loans
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_timed_idea = {
+   				idea = CSA_loans
+    				days = 62
+			}
+		}
+	}
+	CSA_advance_phase = {
+		ai_will_do = {
+			base = 100
+		}
+		available = {
+			custom_trigger_tooltip = {
+    				tooltip = CSA_progres
+				has_country_flag = {
+    					flag = rebuild_progres
+    					value > 9
+				}
+			}			
+		}
+		complete_effect = {
+			set_country_flag = {
+    				flag = rebuild_progres
+    				value = 0
+			}
+			custom_effect_tooltip = CSA_rebuild
+			hidden_effect = {
+				if = { limit = {has_idea = CSA_ruined_economy_3}
+				remove_ideas = CSA_ruined_economy_3}
+				else_if = {limit = {has_idea = CSA_ruined_economy_2}
+				swap_ideas = {
+    					remove_idea = CSA_ruined_economy_2
+    					add_idea = CSA_ruined_economy_3
+				}}
+				else_if = {limit = {has_idea = CSA_ruined_economy_1}
+				swap_ideas = {
+    					remove_idea = CSA_ruined_economy_1
+    					add_idea = CSA_ruined_economy_2
+				}}
+				else = {
+				swap_ideas = {
+    					remove_idea = CSA_ruined_economy_0
+    					add_idea = CSA_ruined_economy_1
+				}}
+			}
+		}			
+	}
+
+	CSA_rebuild_local_industry_mil = {
+		cost = 35
+		fire_only_once = yes
+		days_remove = 15
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 287
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			287 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}			
+	}
+	CSA_rebuild_local_offmap_mil = {
+		cost = 40
+		fire_only_once = yes
+		days_remove = 15
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_offsite_building = { type = arms_factory level = 1 }
+		}			
+	}
+
+	CSA_rebuild_local_offmap_civ = {
+		cost = 40
+		fire_only_once = yes
+		days_remove = 15
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}			
+	}
+
+	CSA_infra1= {
+		cost = 20
+		fire_only_once = yes
+		days_remove = 15
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 388
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_1
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			388 = {
+				add_building_construction = {
+    					type = infrastructure
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}			
+	}
+
+
+	CSA_infra2= {
+		cost = 20
+		fire_only_once = yes
+		days_remove = 15
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 280
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_1
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			280 = {
+				add_building_construction = {
+    					type = infrastructure
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}			
+	}
+
+
+	CSA_infra3= {
+		cost = 20
+		fire_only_once = yes
+		days_remove = 15
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 324
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_1
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			324 = {
+				add_building_construction = {
+    					type = infrastructure
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}			
+	}
+
+	CSA_port_CSB= {
+		cost = 15
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 322
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_1
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			322 = {
+				add_building_construction = {
+    					type = naval_base
+    					level = 2
+    					instant_build = yes
+					province = 609
+				}
+			}
+		}			
+	}
+
+	CSA_rebuild_local_offmap_civ_1 = {
+		cost = 40
+		fire_only_once = yes
+		days_remove = 15
+
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_1
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}			
+	}
+
+	CSA_poverty_relif = {
+		cost = 60
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_1
+		}
+		complete_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			country_event = {
+    				id = south.30
+    				days = 3
+			}			
+		}			
+	}
+
+	CSA_civs_2_1= {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 271
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_2
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			271 = {
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_civs_2_2= {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 323
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_2
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			323 = {
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_civs_2_3= {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 291
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_2
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			291 = {
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_civs_2_4= {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 307
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_2
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			307 = {
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+
+
+	CSA_docks= {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 264
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_2
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			264 = {
+				add_building_construction = {
+    					type = dockyard
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_restore_banks= {
+		cost = 20
+		fire_only_once = yes
+		days_remove = 30
+
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_2
+		}
+		modifier = {
+			political_power_gain = 1
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_stability = 0.1
+		}			
+	}
+
+	CSA_mils_2_1 = {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 260
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_3
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			260 = {
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_mils_2_2 = {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 315
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_3
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			315 = {
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_mils_2_3 = {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 420
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_3
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			420 = {
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_mils_2_4 = {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 386
+			}
+		}
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_3
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			386 = {
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}			
+	}
+
+	CSA_mils_offmap_2 = {
+		cost = 30
+		fire_only_once = yes
+		days_remove = 25
+
+
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_3
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_offsite_building = { type = arms_factory level = 1 }
+		}			
+	}
+
+	CSA_increase_size_of_the_army = {
+		cost = 25
+		fire_only_once = yes
+		days_remove = 35
+
+
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			has_idea = CSA_ruined_economy_3
+		}
+		remove_effect = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_manpower = 35000
+		}			
+	}
+}
+
+CSA_golde_circle_unification = {
+	CSA_declare_the_golden_circle = {
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		available = {
+			all_state = {
+				OR = {
+					NOT = {
+						is_core_of = COL
+						is_core_of = VEN
+						is_core_of = TAT
+						is_core_of = PAN
+						is_core_of = COS
+						is_core_of = NIC
+						is_core_of = HON
+						is_core_of = ELS
+						is_core_of = GUA
+						is_core_of = BLZ
+						is_core_of = MEX
+						is_core_of = GTB
+						is_core_of = CUB
+						is_core_of = JAM
+						is_core_of = BAH
+						is_core_of = HAI
+						is_core_of = DOM
+					}
+					is_controlled_by = CSA
+				}
+			}
+		}
+		complete_effect = {
+			add_stability = 0.2
+			every_controlled_state = {
+				add_compliance = 25
+				clr_state_flag = part_of_america
+			}
+			set_cosmetic_tag = CSA_gold_circle
+			country_event = {
+    				id = south.54
+			}
+			news_event = {
+    				id = south.81
+			}
+		}
+	}
+}
+CSA_religion = {
+
+	CSA_unite_churches = {
+		cost = 75
+		fire_only_once = yes
+		days_remove = 40
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+
+		remove_effect = {
+			add_to_variable = {
+				var = pop_faith
+				value = 0.1
+			}		
+			custom_effect_tooltip = csa_f_10_plus	
+		}			
+	}
+
+
+	CSA_force_conversions = {
+		cost = 135
+		visible = {
+			has_completed_focus = CSA_ch_form_jesus_eyes
+		}
+		days_remove = 45
+		days_re_enable = 30
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			political_power_gain = -0.2
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = pop_faith
+				value = 0.1
+			}		
+			custom_effect_tooltip = csa_f_10_plus
+			CSA_dynamic_faith = yes	
+		}			
+	}
+
+
+	CSA_purge_non_believers = {
+		cost = 100
+		visible = {
+			has_completed_focus = CSA_ch_form_jesus_eyes
+		}
+		days_remove = 50
+		days_re_enable = 30
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			monthly_population = -0.05
+			stability_factor = -0.2
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = pop_faith
+				value = 0.1
+			}		
+			custom_effect_tooltip = csa_f_10_plus	
+			CSA_dynamic_faith = yes
+		}			
+	}
+
+	CSA_exile_disloyal_preachers = {
+		cost = 125
+		visible = {
+			has_completed_focus = CSA_ch_control_preachers
+		}
+		days_remove = 30
+		days_re_enable = 45
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			political_power_cost = 0.15
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = pop_faith
+				value = -0.1
+			}		
+			custom_effect_tooltip = csa_f_10_minus
+			CSA_dynamic_faith = yes
+			add_to_variable = {
+				var = preach_con
+				value = 0.05
+			}
+			custom_effect_tooltip = csa_p_5_plus
+		}			
+	}
+
+
+	CSA_reducate_preachers = {
+		cost = 225
+		visible = {
+			has_completed_focus = CSA_ch_control_preachers
+		}
+		days_remove = 45
+		days_re_enable = 60
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			political_power_cost = 0.3
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = preach_con
+				value = 0.05
+			}
+			custom_effect_tooltip = csa_p_5_plus
+		}			
+	}
+
+	CSA_invite_foreign_preachers = {
+		cost = 125
+		visible = {
+			has_completed_focus = CSA_ch_control_preachers
+		}
+		days_remove = 50
+		days_re_enable = 40
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			political_power_cost = 0.1
+		}
+		remove_effect = {
+			random_list = {
+				3 = {
+					add_to_variable = {
+						var = preach_con
+						value = 0.05
+					}
+					custom_effect_tooltip = csa_p_5_plus
+				}
+				2 = {
+					add_to_variable = {
+						var = preach_con
+						value = -0.05
+					}
+					custom_effect_tooltip = csa_p_5_minus
+				}
+			}
+		}			
+	}
+
+	CSA_pay_preachers = {
+		cost = 175
+		visible = {
+			has_completed_focus = CSA_ch_control_preachers
+		}
+		days_remove = 50
+		days_re_enable = 25
+
+		ai_will_do = {
+			base = 100
+		}
+		modifier = {
+			consumer_goods_factor = 0.15
+			civilian_factory_use = 7
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = preach_con
+				value = 0.05
+			}
+			custom_effect_tooltip = csa_p_5_plus
+		}			
+	}
+
+	CSA_purge_generals= {
+		cost = 180
+		visible = {
+			has_completed_focus = CSA_ch_purge_the_military
+		}
+		available = {
+			any_unit_leader = { 
+				NOT = {	 has_trait = Loyal_to_west}
+			}
+		}
+		days_remove = 30
+		days_re_enable = 25
+
+		ai_will_do = {
+			base = 100
+		}
+
+		remove_effect = {
+			random_unit_leader = {
+				limit= {NOT = {	 has_trait = Loyal_to_west}}
+				retire = yes
+			}
+			add_to_variable = {
+				var = mil_loyal
+				value = 0.07
+			}		
+			custom_effect_tooltip = csa_m_7_plus
+		}			
+	}
+
+
+	CSA_purge_the_troops= {
+		cost = 230
+		visible = {
+			has_completed_focus = CSA_ch_purge_the_soldiers
+		}
+
+		days_remove = 28
+		days_re_enable = 45
+
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+			weekly_manpower = -5000
+		}
+
+		remove_effect = {
+			
+			add_to_variable = {
+				var = mil_loyal
+				value = 0.05
+			}		
+			custom_effect_tooltip = csa_m_5_plus
+		}			
+	}
+
+	CSA_inoctrinate_troops= {
+		cost = 300
+		visible = {
+			has_completed_focus = CSA_ch_indoctronate_troops
+		}
+
+		days_remove = 45
+		days_re_enable = 60
+
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+			political_power_cost = 0.75
+		}
+
+		remove_effect = {			
+			add_to_variable = {
+				var = mil_loyal
+				value = 0.07
+			}		
+			custom_effect_tooltip = csa_m_7_plus
+		}			
+	}
+
+	CSA_reeducate_generals= {
+		cost = 350
+		visible = {
+			has_completed_focus = CSA_ch_indoctronate_generals
+		}
+
+		days_remove = 45
+		days_re_enable = 75
+
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+			political_power_cost = 0.75
+		}
+
+		remove_effect = {			
+			add_to_variable = {
+				var = mil_loyal
+				value = 0.05
+			}		
+			custom_effect_tooltip = csa_m_5_plus
+			random_unit_leader = {
+				limit = {NOT = {has_trait = loyal_to_west}}
+				add_unit_leader_trait =loyal_to_west
+			}
+		}			
+	}
+}
+
+CSA_ARK = {
+	ARK_influence = {
+		state_target = yes
+
+		cost = 35
+
+		visible = {
+			FROM = {NOT = {has_state_flag = influence}}
+		}
+		ai_will_do = {
+			base = 5
+		}
+		on_map_mode = map_and_decisions_view 
+		days_remove = 30
+		days_re_enable = 30
+		target_trigger = {
+		 	FROM = {
+				is_core_of = ARK
+			}
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = -500
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = csa_influence
+			modify_country_flag = {
+    				flag = ARK_rebelion
+    				value = 1
+			}
+			add_to_variable = {
+				var = ARK.influence
+				value = 43
+			}
+			add_to_variable = {
+				var = ARK.influence_expanded
+				value = 1
+			}
+			add_to_variable = {
+				var = ARK.support_level_var
+				value = 1
+			}
+			FROM = {
+				set_state_flag = influence
+				add_to_variable = {
+					var = has_expanded_influence_in_state
+					value = 1
+				}
+			}
+		}
+
+	}
+
+	ARK_rebellion = {
+		cost = 100
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ARK_has_increased_trumpist_support_tt
+				has_country_flag = {
+						flag = ARK_rebelion
+						value > 0
+				}
+			}
+		}
+	
+		days_remove = 50
+		fire_only_once = yes
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 5
+				check_variable = { ARK.influence_expanded > 0 }
+			}
+			modifier = {
+				factor = 4
+				check_variable = { ARK.influence_expanded > 1 }
+			}
+			modifier = {
+				factor = 4
+				check_variable = { ARK.influence_expanded > 2 }
+			}
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = CSA_ark_sca_warning_tt
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = -2000
+			}
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					is_core_of = ARK 
+					owner = {
+						is_in_array = {
+							array = global.south_collapse
+							value = THIS.id
+						}
+					}
+				}
+				owner = {
+					country_event = {
+    						id = south.79
+					}	
+					#teleport_armies = {
+    				#		limit = {
+        			#			is_core_of = ARK
+    				#		}
+					#}
+				}
+				ARK = {
+					transfer_state = PREV
+					#add_to_array = {
+    					#	array = global.south_collapse
+    					#	value = SCA.id
+					#}
+				}
+				
+			}
+			ARK = {
+				#set_variable = {
+				#	var = influence
+				#	value = 0
+				#}
+				load_oob = "ARK_DCW"
+				load_focus_tree = csa_collapse
+				for_each_scope_loop = {
+					array = global.south_collapse
+					if = { limit = {Not = {tag = ARK}}
+						ARK = {declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}}
+					}
+				}
+			}
+			country_event = south.91
+		}
+
+	}
+}
+
+CSA_SCA = {
+	SCA_influence = {
+		state_target = yes
+
+		cost = 35
+
+		visible = {
+			FROM = {
+				NOT = {
+					OR = {
+						has_state_flag = influence
+						is_owned_by = SCA
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			base = 5
+		}
+		available = {
+			NOT = { 
+				has_global_flag = SCA_rebellion_started_flag_global
+			}
+		}
+		on_map_mode = map_and_decisions_view 
+		days_remove = 30
+		days_re_enable = 30
+		target_trigger = {
+		 	FROM = {
+				is_core_of = SCA
+			}
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = -500
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = csa_influence
+			modify_country_flag = {
+    				flag = SCA_rebelion
+    				value = 1
+			}
+			add_to_variable = {
+				var = SCA.influence
+				value = 43
+			}
+			add_to_variable = {
+				var = SCA.influence_expanded
+				value = 1
+				tooltip = SCA_bidenist_influence_increases_tt
+			}
+			add_to_variable = {
+				var = SCA.support_level_var
+				value = 1
+			}
+			clamp_variable = {
+				var = SCA.support_level_var
+				min = 0
+				max = 6
+			}
+			clamp_variable = {
+				var = SCA.influence_expanded
+				min = 0
+				max = 6
+			}
+			clamp_variable = {
+				var = SCA.influence
+				min = 60
+				max = 190
+			}
+			FROM = {
+				set_state_flag = influence
+				#add_dynamic_modifier = { modifier = SCA_southern_bloodshet }
+				add_to_variable = {
+					var = has_expanded_influence_in_state
+					value = 1
+				}
+			}
+			
+		}
+
+	}
+
+	SCA_rebellion = {
+		cost = 100
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = SCA_has_increased_legitimist_support_tt
+				has_country_flag = {
+						flag = SCA_rebelion
+						value > 0
+				}
+			}
+		}
+	
+		days_remove = 50
+		fire_only_once = yes
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 5
+				check_variable = { SCA.influence_expanded > 0 }
+			}
+			modifier = {
+				factor = 4
+				check_variable = { SCA.influence_expanded > 1 }
+			}
+			modifier = {
+				factor = 4
+				check_variable = { SCA.influence_expanded > 2 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = CSA_ark_sca_warning_tt
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = -2000
+			}
+		}
+		remove_effect = {
+			FRA = {
+				set_country_flag = SCA_rebellion_started_flag
+			}
+			set_global_flag = SCA_rebellion_started_flag_global
+			every_state = {
+				limit = {
+					is_core_of = SCA
+					owner = {
+						is_in_array = {
+							array = global.south_collapse
+							value = THIS.id
+						}
+					}
+				}
+				owner = {
+					country_event = {
+    						id = south.80
+					}
+					#teleport_armies = {
+    				#		limit = {
+        			#			is_core_of = SCA
+    				#		}
+					#}
+				}
+				SCA = {
+					transfer_state = PREV
+					#add_to_array = {
+    					#	array = global.south_collapse
+    					#	value = SCA.id
+					#}
+				}
+				remove_core_of = CSA
+				
+			}
+			SCA = {
+				#transfer_state = PREV
+				load_oob = "SCA_DCW"
+
+				load_focus_tree = csa_collapse
+				for_each_scope_loop = {
+					array = global.south_collapse
+					if = { limit = {Not = {tag = SCA}}
+						SCA = {declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}}
+					}
+				}
+				add_manpower = 75000
+				add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = 2500
+				}
+				inherit_technology = CSA
+			}
+			country_event = south.90
+			
+		}
+
+	}
+}
+
+CSA_supress = {
+	CSA_supresion = {
+		state_target = yes
+
+		cost = 50
+
+		visible = {
+			FROM = {
+				has_state_flag = influence
+				is_owned_by = ROOT
+			}
+		}
+		ai_will_do = {
+			base = 15
+		}
+		on_map_mode = map_and_decisions_view 
+		days_remove = 35
+
+		target_trigger = {
+		 	FROM = {
+				OR = {is_core_of = SCA is_core_of = ARK}
+			}
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = -500
+			}
+		}
+		 modifier = { weekly_manpower = -750 } 
+		remove_effect = {
+			custom_effect_tooltip = csa_supress
+			FROM = {clr_state_flag = influence}
+			if = {
+				limit = { FROM = { is_core_of = SCA } }
+				FRA = {
+					modify_country_flag = {
+							flag = SCA_rebelion
+							value = -1
+					}
+				}
+				add_to_variable = {
+					var = SCA.influence
+					value = -43
+				}
+				add_to_variable = {
+					var = SCA.support_level_var
+					value = -1
+				}
+				add_to_variable = {
+					var = SCA.influence_expanded
+					value = -1
+				}
+				clamp_variable = {
+					var = SCA.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence
+					min = 60
+					max = 190
+				}
+			}
+			else_if = {
+				limit = { FROM = { is_core_of = ARK } } 
+				USA = {
+					modify_country_flag = {
+    					flag = ARK_rebelion
+    					value = -1
+					}
+				}
+				add_to_variable = {
+					var = ARK.influence
+					value = -43
+				}
+				add_to_variable = {
+					var = ARK.influence_expanded
+					value = -1
+				}
+				add_to_variable = {
+					var = ARK.support_level_var
+					value = -1
+				}
+				clamp_variable = {
+					var = ARK.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = ARK.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = ARK.influence
+					min = 60
+					max = 190
+				}
+			}
+		}
+		
+	}
+}
+
+CSA_SCA_influence = {
+	FRA_semd_more_help_sca_decision = {
+
+		cost = 50
+
+		visible = {
+			country_exists = SCA
+			tag = FRA
+		}
+		ai_will_do = {
+			base = 100
+		}
+		fire_only_once = yes
+		days_remove = 35
+		complete_effect = {
+			
+		}
+		remove_effect = {
+			SCA = {
+				country_event = south_carolina.6
+			}
+		}
+		
+	}
+	SCA_subvert_influence_decision = {
+
+		cost = 50
+
+		visible = {
+			country_exists = SCA
+			tag = SCA
+		}
+		ai_will_do = {
+			base = 0
+		}
+		fire_only_once = yes
+		days_remove = 35
+		complete_effect = {
+			
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = SCA.influence
+				value = -43
+			}
+			add_to_variable = {
+				var = SCA.influence_expanded
+				value = -1
+				tooltip = SCA_bidenist_influence_decreases_tt
+			}
+				clamp_variable = {
+					var = SCA.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence
+					min = 60
+					max = 190
+				}
+		}
+		
+	}
+}
+

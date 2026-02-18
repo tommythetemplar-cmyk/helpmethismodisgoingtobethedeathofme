@@ -1,0 +1,1830 @@
+add_namespace = kentucky
+
+#the rebellion
+country_event = {
+	id = kentucky.1
+	title = kentucky.1.t
+	desc = kentucky.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			set_capital = {
+  				state = 288 
+  				remember_old_capital = no
+			}
+			set_party_name = { 
+			    ideology = libertarian_right 
+			    long_name = KFC_resistance_party
+			    name = KFC_resistance_party
+			}
+			create_country_leader = {
+				name = "Bryan Howay"
+				picture = "gfx/leaders/KFC/howay.dds"
+				expire = "2060.1.1"
+				ideology = libertarian_ideology
+				traits = {
+					#
+				}
+			}
+			set_country_flag = KFC_War
+			CSA = {
+				country_event = {
+    				id = kentucky.12
+    				days = 0
+				}
+			}
+			every_country = { limit = {OR = {tag = USA tag = FRA}}
+				country_event = {
+    					id = kentucky.13
+    					days = 0
+				}
+			}
+
+			remove_ideas = KFC_colonels_rule
+			remove_ideas = KFC_united_resistance
+			start_civil_war = {
+			    ruling_party = libertarian_right
+			    ideology = autocratic
+    			size = 0.5
+				capital = 375
+				keep_unit_leaders_trigger = {
+				  has_trait = resistance_sympathies
+	            }
+		    	states = { 
+		    	    330 375 572 573 575
+		    	}
+			}
+			create_field_marshal = {
+				name = "Bryan Howay"
+				portrait_path="gfx/leaders/KFC/howay.dds" 
+				traits={ brilliant_strategist old_guard guerilla_fighter } 
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 5
+				logistics_skill = 3
+			}
+			create_corps_commander = {
+				name = "Norman Arflack"
+				portrait_path="gfx/leaders/KFC/Norman_Arflack.png" 
+				traits={ guerilla_fighter trait_reckless } 
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 2
+			}
+			create_corps_commander = {
+                name = "Haldane B. Lamberton"
+                portrait_path="gfx/leaders/KFC/lamberton.tga" 
+                traits={ old_guard } 
+                skill = 3
+                attack_skill = 2
+                defense_skill = 4
+                planning_skill = 3
+                logistics_skill = 1
+            }
+            create_corps_commander = {
+                name = "Dennis R. Hawthorne"
+                portrait_path="gfx/leaders/KFC/hawthorne.tga" 
+                traits={ guerilla_fighter } 
+                skill = 3
+                attack_skill = 3
+                defense_skill = 2
+                planning_skill = 1
+                logistics_skill = 3
+            }
+			if = {
+				limit = {
+					has_country_flag = KFC_tea_party_allies
+				}
+				add_offsite_building = { type = arms_factory level = 2 }
+			}
+			if = {
+				limit = {
+					has_country_flag = KFC_uscm_connections
+				}
+				add_offsite_building = { type = industrial_complex level = 2 }
+			}
+			if = {
+				limit = {
+					has_country_flag = KFC_fra_connections_flag
+				}
+				add_offsite_building = { type = arms_factory level = 2 }
+			}
+			if = {
+				limit = {
+					has_country_flag = KFC_1776_division
+				}
+				division_template = {
+					name = "Freedom Guard"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						artillery = { x = 1 y = 3 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						artillery = { x = 2 y = 2 }
+						artillery = { x = 2 y = 3 }
+						infantry = { x = 3 y = 0 }
+						infantry = { x = 3 y = 1 }
+						infantry = { x = 3 y = 2 }
+						infantry = { x = 3 y = 3 }
+						artillery = { x = 4 y = 0 }
+					}
+				}
+				250 = {
+					create_unit = {
+						division = "name = \"The 1776 Division\" division_template = \"Freedom Guard\" start_experience_factor = 0.7" 
+						owner = KFC
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = KFC_louisville_police_flag
+				}
+				division_template = {
+					name = "Police Division"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+				}
+				288 = {
+					create_unit = {
+						division = "name = \"1st Louisville Division\" division_template = \"Police Division\" start_experience_factor = 0.0" 
+						owner = KFC
+					}
+					create_unit = {
+						division = "name = \"2nd Louisville Division\" division_template = \"Police Division\" start_experience_factor = 0.0" 
+						owner = KFC
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = KFC_nationalguard_beshear_flag
+				}
+				division_template = {
+					name = "National Guard"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+				}
+				288 = {
+					create_unit = {
+						division = "name = \"Kentucky National Guard\" division_template = \"Kentucky National Guard\" start_experience_factor = 1.0" 
+						owner = KFC
+					}
+					create_unit = {
+						division = "name = \"Kentucky National Guard\" division_template = \"Kentucky National Guard\" start_experience_factor = 1.0" 
+						owner = KFC
+					}
+				}
+			}
+			random_other_country = {
+				limit = {
+					original_tag = KFC
+					has_government = autocratic
+				}
+				keep_unit_leaders_trigger = {
+				  has_trait = kfc_logistics_manager
+	            }
+				division_template = {
+					name = "Slave Army"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+				} 
+			}
+			330 = {
+				create_unit = {
+					division = "name = \"Sellswords\" division_template = \"Slave Army\" start_experience_factor = 0.0" 
+					owner = PREV
+				}
+			}
+			261 = {
+				create_unit = {
+					division = "name = \"Slave Conscripts\" division_template = \"Slave Army\" start_experience_factor = 0.0" 
+					owner = PREV
+				}
+			}
+		}
+	}
+	option = {
+		name = kentucky.1.a
+		add_war_support = 0.10
+		add_popularity = {
+			ideology = autocratic
+			popularity = -0.3
+		}
+		add_ideas = KFC_Proxy_War
+		every_neighbor_country = {
+			limit = {
+				has_completed_focus = KFC_state_beneath_his_feet
+			}
+			uncomplete_national_focus = {
+  				focus = KFC_state_beneath_his_feet
+  				uncomplete_children = yes
+  				refund_political_power = no
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 131
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 132
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 133
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 134
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 135
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 136
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 137
+				}
+				set_nationality = PREV
+			}
+			every_unit_leader = {
+				limit = {
+					has_id = 138
+				}
+				set_nationality = PREV
+			}
+			unlock_national_focus = KFC_a_state_untamed
+			unlock_national_focus = KFC_infiltrate_resistance_groups
+			unlock_national_focus = KFC_hunt_the_partisans
+			unlock_national_focus = KFC_anti_partisan_measures
+			unlock_national_focus = KFC_track_the_rat
+			unlock_national_focus = KFC_harass_merc_supplies
+			unlock_national_focus = KFC_expand_the_coal_mines
+			unlock_national_focus = KFC_mirror_wva_operations
+			unlock_national_focus = KFC_the_colonels_secret_enforcers
+			unlock_national_focus = KFC_hire_more_mercenaries
+			unlock_national_focus = KFC_increase_arms_deliveries
+			unlock_national_focus = KFC_secure_our_supply_lines
+			unlock_national_focus = KFC_a_bucket_of_fried_chicken
+			unlock_national_focus = KFC_annihilate_resistance
+			remove_ideas = KFC_growing_resistance
+			remove_ideas = KFC_growing_resistance2
+			add_ideas = KFC_Proxy_War
+		}
+	}
+}
+#continental congress begins
+country_event = {
+	id = kentucky.2
+	title = kentucky.2.t
+	desc = kentucky.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.2.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+#Tea Party celebrations
+country_event = {
+	id = kentucky.3
+	title = kentucky.3.t
+	desc = kentucky.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.3.a
+		add_popularity = { ideology = libertarian_right popularity = 0.10 }
+	}
+}
+#Liberals demand TWP exclusion
+country_event = {
+	id = kentucky.4
+	title = kentucky.4.t
+	desc = kentucky.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.4.a
+		add_popularity = { ideology = authoritarian_left popularity = 0.10 }
+		add_popularity = { ideology = democrat popularity = 0.10 }
+	}
+}
+#Tea Party defends TWP freedom of speech
+country_event = {
+	id = kentucky.5
+	title = kentucky.5.t
+	desc = kentucky.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.5.a
+		add_popularity = { ideology = libertarian_right popularity = 0.10 }
+		add_popularity = { ideology = republican popularity = 0.10 }
+		add_popularity = { ideology = authoritarian_left popularity = 0.10 }
+	}
+}
+#TWP rallies against Democrats
+country_event = {
+	id = kentucky.6
+	title = kentucky.6.t
+	desc = kentucky.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.6.a
+		add_stability = -0.05
+		add_popularity = { ideology = authoritarian_left popularity = 0.10 }
+		add_popularity = { ideology = democrat popularity = 0.10 }
+	}
+}
+#TWP rallies turn violent
+country_event = {
+	id = kentucky.7
+	title = kentucky.7.t
+	desc = kentucky.7.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.7.a
+		add_stability = -0.15
+		add_political_power = -100
+		add_popularity = { ideology = authoritarian_left popularity = 0.10 }
+		add_popularity = { ideology = republican popularity = -0.02 }
+		add_popularity = { ideology = libertarian_right popularity = -0.03 }
+	}
+}
+#Congress bans TWP
+country_event = {
+	id = kentucky.8
+	title = kentucky.8.t
+	desc = kentucky.8.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.8.a
+		add_stability = 0.05
+		add_war_support = -0.05
+		add_popularity = { ideology = authoritarian_left popularity = -0.20 }
+		add_popularity = { ideology = republican popularity = 0.08 }
+		add_popularity = { ideology = libertarian_right popularity = -0.02 }
+	}
+}
+#Parrott protests the ban
+country_event = {
+	id = kentucky.9
+	title = kentucky.9.t
+	desc = kentucky.9.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.9.a
+		add_popularity = { ideology = democrat popularity = 0.05 }
+		add_popularity = { ideology = republican popularity = 0.05 }
+	}
+}
+#TWP storms congress
+country_event = {
+	id = kentucky.10
+	title = kentucky.10.t
+	desc = kentucky.10.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#lock them out!
+	option = {
+		name = kentucky.10.a
+		add_popularity = { ideology = authoritarian_left popularity = -1.00 }
+	}
+	#Parrott lets them in
+	option = {
+		name = kentucky.10.b
+		add_popularity = { ideology = authoritarian_left popularity = 0.15 }
+		set_politics = {
+			ruling_party = authoritarian_left
+		        elections_allowed = no
+		}
+		set_country_flag = KFC_nazbol_coup_flag
+		mark_focus_tree_layout_dirty = yes
+		complete_national_focus = KFC_rise_of_evil
+	}
+}
+#election
+country_event = {
+	id = kentucky.11
+	title = kentucky.11.t
+	desc = kentucky.11.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			set_party_name = { 
+			    ideology = democrat
+			    long_name = KFC_fischer_party
+			    name = KFC_fischer_party
+			}
+		}
+	}
+	#Tea Party
+	option = {
+		name = kentucky.11.a
+		add_popularity = { ideology = republican popularity = 0.15 }
+		set_politics = {
+			ruling_party = republican
+		        elections_allowed = yes
+		}
+		hold_election = KFC
+	}
+	#Democrat Party
+	option = {
+		name = kentucky.11.b
+		add_popularity = { ideology = democrat popularity = 0.15 }
+		set_politics = {
+			ruling_party = democrat
+		        elections_allowed = yes
+		}
+		unlock_national_focus = KFC_labor_government
+		hold_election = KFC
+		if = {
+			limit = { has_completed_focus = KFC_the_governor }
+			promote_character = KFC_andy_beshear
+			unlock_national_focus = KFC_beshear_government
+		}
+		else = {
+			unlock_national_focus = KFC_fischer_in_command
+		}
+	}
+}
+
+#KFC ask CSA for support
+country_event = {
+	id = kentucky.12
+	title = kentucky.12.t
+	desc = kentucky.12.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = kentucky.12.a
+		add_ideas = KFC_CSA_volunteers 
+	}
+
+}
+
+#KFC rebels ask for support
+country_event = {
+	id = kentucky.13
+	title = kentucky.13.t
+	desc = kentucky.13.d
+	#picture =
+	is_triggered_only = yes
+
+	option = {
+		name = kentucky.13.a
+		add_ideas = KFC_volunteers 
+	}
+
+}
+
+#The cornel wins, CSA puppets hims
+country_event = {
+	id = kentucky.14
+	title = kentucky.14.t
+	desc = kentucky.14.d
+	#picture =
+	is_triggered_only = yes
+	trigger = {
+		FROM = { NOT = {has_civil_war = yes}}
+	}
+	option = {
+		name = kentucky.14.a		
+		set_autonomy = {
+   			target = FROM
+    			autonomy_state = autonomy_dominion
+		    	end_wars = no
+    			end_civil_wars = no
+		} 
+		transfer_state = 261
+	}
+
+}
+#Parrott Kentucky asks Tucker for alliance
+country_event = {
+	id = kentucky.15
+	title = kentucky.15.t
+	desc = kentucky.15.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#yes
+	option = {
+		name = kentucky.15.a
+		ai_chance = {
+			factor = 30
+		}
+		KFC = { 
+			add_to_faction = ROOT
+			if = {
+				limit = { NOT = { has_country_flag = KFC_charleston_pact_flag } }
+				set_country_flag = KFC_charleston_pact_flag
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = global_nazbols_united_flag
+			}
+			add_dynamic_modifier = { modifier = KFC_joint_nazbol_union }
+		}
+		set_country_flag = KFC_charleston_pact_flag
+	}
+	#no
+	option = {
+		name = kentucky.15.b
+		ai_chance = {
+			factor = 70
+		}
+		KFC = { country_event = { id = kentucky.16 } }
+	}
+}
+#Kentucky is rejected
+country_event = {
+	id = kentucky.16
+	title = kentucky.16.t
+	desc = kentucky.16.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.16.a
+		add_war_support = 0.15
+		every_state = {
+			limit = {
+				is_core_of = FROM
+			}
+			add_claim_by = KFC
+		}
+		create_wargoal = {
+			target = FROM
+			type = annex_everything
+		}
+	}
+}
+#Kentucky wants to join the Loyalists
+country_event = {
+	id = kentucky.17
+	title = kentucky.17.t
+	desc = kentucky.17.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.17.a
+		add_to_faction = FROM
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = kentucky.17.b
+		ai_chance = {
+			factor = 0
+		}
+		KFC = {
+			set_country_leader_ideology = conservative
+			drop_cosmetic_tag = yes
+		}
+	}
+}
+#Communists Revolt
+country_event = {
+	id = kentucky.18
+	title = kentucky.18.t
+	desc = kentucky.18.d
+	picture = event_peoples_revolution
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			CSA = {
+				give_military_access = ROOT
+			}
+			create_dynamic_country = {
+    			original_tag = KFC
+				transfer_state = 575
+				every_state = {
+					limit = {is_core_of = KFC}	
+					add_core_of = PREV
+				}
+				load_oob = Commie_Kentucky
+				set_politics = {
+					ruling_party = authoritarian_left
+				}
+				set_political_party = {
+    					ideology = authoritarian_left
+    					popularity = 75
+				}
+				add_popularity = {
+					ideology = libertarian_left
+					popularity = 0.25
+				}
+				set_cosmetic_tag = SKY
+				every_country_with_original_tag = {
+				  	original_tag_to_check = KFC
+					declare_war_on = {
+						target = PREV
+						type = civil_war
+					}
+					add_civil_war_target = PREV	
+				}
+				load_focus_tree = SKY
+				create_country_leader = {
+					name = "Arnold Farr"
+					picture = "gfx/leaders/KFC/farr.dds"
+					expire = "2060.1.1"
+					ideology =  communism
+				    traits = {
+					    cornered_fox
+				    }
+			    }
+				create_field_marshal = {
+					name = "Arnold Farr"
+					portrait_path="gfx/leaders/KFC/farr.dds" 
+					traits={ guerilla_fighter } 
+					skill = 2
+					attack_skill = 1
+					defense_skill = 3
+					planning_skill = 2
+					logistics_skill = 3
+			    }
+				create_corps_commander = {
+					name = "Dean Watts"
+					portrait_path="gfx/leaders/KFC/generic_antifa0.dds" 
+					traits={ guerilla_fighter } 
+					skill = 1
+					attack_skill = 1
+					defense_skill = 2
+					planning_skill = 1
+					logistics_skill = 1
+			    }
+				create_corps_commander = {
+					name = "Otis Lumburro"
+					portrait_path="gfx/leaders/KFC/generic_antifa.dds" 
+					traits={ guerilla_fighter } 
+					skill = 1
+					attack_skill = 1
+					defense_skill = 1
+					planning_skill = 1
+					logistics_skill = 1
+			    }
+				create_corps_commander = {
+					name = "Andy Woods"
+					portrait_path="gfx/leaders/KFC/generic_antifa2.dds" 
+					traits={ guerilla_fighter } 
+					skill = 1
+					attack_skill = 1
+					defense_skill = 1
+					planning_skill = 1
+					logistics_skill = 2
+			    }
+				division_template = {
+					name = "Kentucky Peoples Volunteers"
+					is_locked = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+					}
+				}
+				add_ideas = KFC_Peoples_War
+				add_ideas = KFC_Proxy_War
+				set_country_flag = KFC_Commies
+			}
+		}
+	}
+	option = {	
+		name = kentucky.18.a
+		ai_chance = {
+			factor = 100
+		}
+		KFC = {
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = -0.5
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.5
+			}
+		}
+	}
+	option = {	
+		name = kentucky.18.b
+		ai_chance = {
+			factor = 100
+		}
+		KFC = {
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = -0.5
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.5
+			}
+	    }
+		every_country = {
+  			limit = {has_cosmetic_tag = SKY}
+			change_tag_from = KFC
+		}
+		custom_effect_tooltip = unfinished_content_warning_tooltip
+	}
+}
+country_event = {
+	id = kentucky.19
+	title = kentucky.19.t
+	desc = kentucky.19.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.19.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = kentucky.20
+	title = kentucky.20.t
+	desc = kentucky.20.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			set_party_name = { 
+			    ideology = libertarian_right 
+			    long_name = KFC_resistance_party
+			    name = KFC_resistance_party
+			}
+			
+			set_party_name = { 
+			    ideology = authoritarian_left 
+			    long_name = KFC_Communist_Party_Long
+			    name = KFC_Communist_Party
+			}
+			create_country_leader = {
+				name = "Bryan Howay"
+				picture = "gfx/leaders/KFC/howay.dds"
+				expire = "2060.1.1"
+				ideology = libertarian_ideology
+				traits = {
+					#
+				}
+			}
+			
+			CSA = {
+				country_event = {
+    				id = kentucky.12
+    				days = 0
+				}
+			}
+			every_country = { limit = {OR = {tag = AFS tag = USA tag = FRA tag = PRA}}
+				country_event = {
+    					id = kentucky.13
+    					days = 0
+				}
+			}
+			remove_ideas = KFC_scattered_resistance
+			start_civil_war = {
+			    ruling_party = autocratic
+			    ideology = libertarian_right
+    			size = 0.5
+				capital = 288
+				keep_unit_leaders_trigger = {
+		          has_trait = kfc_logistics_manager
+	            }
+				keep_unit_leaders = {
+                    131 132 133 134 135 136 137 138 139 140
+                }
+		    	states = { 
+		    	    261 574 288 250 576 571
+		    	}
+			}
+			ROOT = {
+				country_event = {
+    				id = kentucky.18
+    				days = 35
+				}
+			}
+		}
+	}
+	option = {
+		name = kentucky.20.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+		    retire_ideology_leader = authoritarian_left
+		    if = {
+				limit = {
+					has_country_flag = KFC_Mercenaries
+				}
+				division_template = {
+					name = "Mercenaries"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+					}
+				}
+				573 = {
+					create_unit = {
+						division = "name = \"Mercenary Division\" division_template = \"Mercenaries\" start_experience_factor = 0.6" 
+						owner = KFC
+					}
+					create_unit = {
+						division = "name = \"Mercenary Division\" division_template = \"Mercenaries\" start_experience_factor = 0.6" 
+						owner = KFC
+					}
+				}
+				set_country_flag = Merc_Commander
+				set_country_flag = Merc_Commander2
+			}
+			if = {
+				limit = {
+					has_country_flag = KFC_Foreign_Arms
+				}
+				
+				CSA = {
+				    country_event = {
+    				    id = kentucky.22
+    				    days = 5
+				    }
+			    }
+			}
+			
+		    KFC = {
+				division_template = {
+					name = "Slave Army"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+				}	
+			}
+		 573 = {
+			create_unit = {
+				division = "name = \"Sellswords\" division_template = \"Slave Army\" start_experience_factor = 0.01" 
+				owner = KFC
+			}
+		 }
+		 573 = {
+			create_unit = {
+				division = "name = \"Slave Conscripts\" division_template = \"Slave Army\" start_experience_factor = 0.01" 
+				owner = KFC
+			}
+		 }
+		}
+		    add_popularity = {
+				ideology = republican
+				popularity = -0.5
+			} 
+			add_popularity = {
+				ideology = democrat
+				popularity = -0.5
+			} 
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = -0.5
+			} 
+		add_war_support = 0.10
+		add_ideas = KFC_Proxy_War
+		every_neighbor_country = {
+			limit = {
+				has_completed_focus = KFC_a_state_untamed
+			}
+			set_country_flag = KFC_War
+			create_field_marshal = {
+				name = "Bryan Howay"
+				portrait_path="gfx/leaders/KFC/howay.dds" 
+				traits={ brilliant_strategist old_guard guerilla_fighter } 
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 5
+				logistics_skill = 3
+			}
+			create_corps_commander = {
+				name = "Norman Arflack"
+				portrait_path="gfx/leaders/KFC/Norman_Arflack.png" 
+				traits={ guerilla_fighter } 
+				skill = 3
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 2
+			}
+			create_corps_commander = {
+                name = "Haldane B. Lamberton"
+                portrait_path="gfx/leaders/KFC/lamberton.tga" 
+                traits={ brilliant_strategist old_guard guerilla_fighter } 
+                skill = 3
+                attack_skill = 2
+                defense_skill = 4
+                planning_skill = 3
+                logistics_skill = 1
+            }
+            create_corps_commander = {
+                name = "Dennis R. Hawthorne"
+                portrait_path="gfx/leaders/KFC/hawthorne.tga" 
+                traits={ guerilla_fighter } 
+                skill = 3
+                attack_skill = 3
+                defense_skill = 2
+                planning_skill = 1
+                logistics_skill = 3
+            }
+			uncomplete_national_focus = {
+  				focus = KFC_a_state_untamed
+  				uncomplete_children = yes
+  				refund_political_power = no
+			}
+			add_ideas = KFC_Proxy_War
+			unlock_national_focus = KFC_state_beneath_his_feet
+			unlock_national_focus = KFC_face_of_kentucky
+			unlock_national_focus = KFC_organising_dissidence
+			unlock_national_focus = KFC_the_mayor
+			unlock_national_focus = KFC_the_traditionalist
+			unlock_national_focus = KFC_harass_merc_supplies
+			unlock_national_focus = KFC_buy_time
+			unlock_national_focus = KFC_the_populist
+			unlock_national_focus = KFC_meet_tea_party
+			unlock_national_focus = KFC_1776
+			unlock_national_focus = KFC_louisville_pd
+			unlock_national_focus = KFC_utilise_connections
+			unlock_national_focus = KFC_time_is_right
+			#set_country_flag = Fischer_Dead
+		}
+	}
+}
+
+#loyalist kentucky wants to join Drumpf
+country_event = {
+	id = kentucky.21
+	title = kentucky.21.t
+	desc = kentucky.21.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#of course
+		name = kentucky.21.a
+		add_to_faction = KFC
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		#no chance buckaroo
+		name = kentucky.21.b
+		ai_chance = {
+			factor = 0
+		}
+		KFC = {
+			add_stability = -0.15
+			hidden_effect = {
+				add_popularity = {
+					ideology = authoritarian_left
+					popularity = 0.175
+				} 
+			}
+		}
+	}
+}
+
+#Chicken farm asks for arms 
+country_event = { 
+	id = kentucky.22
+	title = kentucky.22.t
+	desc = kentucky.22.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#of course
+		name = kentucky.22.a
+		ai_chance = {
+			factor = 100
+		}
+		add_equipment_to_stockpile = {
+            type = infantry_equipment
+            amount = -2750
+            producer = CSA
+		}
+		add_equipment_to_stockpile = {
+            type = artillery_equipment
+            amount = -950
+            producer = CSA
+		}
+		KFC = {
+			country_event = {
+    		    id = kentucky.23
+    			days = 5
+		    }
+	    }
+	}
+}
+
+#Confederate arms arrive
+country_event = {
+	id = kentucky.23
+	title = kentucky.23.t
+	desc = kentucky.23.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#A toast to kanye
+		name = kentucky.23.a
+		ai_chance = {
+			factor = 100
+		}
+		KFC = {
+		    add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 2750
+                producer = CSA
+		    }
+			add_equipment_to_stockpile = {
+                type = artillery_equipment
+                amount = 950
+                producer = CSA
+		    }
+		}
+	}
+}
+
+#Parrott raids
+country_event = {
+	id = kentucky.24
+	title = kentucky.24.t
+	desc = kentucky.24.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.24.a
+		ai_chance = {
+			factor = 100
+		}
+		KFC = {
+		    add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = -453
+                producer = CSA
+		    }
+			add_war_support = -0.05
+			every_state = {
+				limit = {
+					is_owned_by = KFC
+				}
+				damage_building = {
+				    type = infrastructure
+				    damage = 1
+				}
+			}
+			activate_mission = KFC_heimbach_raid_mission
+			set_country_flag = KFC_Heimbach_Raiding_Look_Out
+		}
+	}
+}
+
+#hunting partisans
+country_event = { #I assume this is Parrott raiding thing
+	id = kentucky.25
+	title = kentucky.25.t
+	desc = kentucky.25.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.25.a
+		ai_chance = {
+			factor = 100
+		}
+		add_days_mission_timeout = {
+		    mission = KFC_heimbach_raid_mission
+			days = 15
+		}
+		add_stability = 0.05
+		add_political_power = 20
+	}
+}
+
+#plotting against fischer and ex gov
+country_event = { #something political assasinations
+	id = kentucky.26
+	title = kentucky.26.t
+	desc = kentucky.26.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.26.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = { 
+		country_event = {
+    		id = kentucky.27
+    		days = 4
+		} 
+		}
+	}
+}
+
+#plotting against fischer and ex gov
+country_event = { #something political assasinations
+	id = kentucky.27
+	title = kentucky.27.t
+	desc = kentucky.27.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.27.a
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = 50
+		add_days_mission_timeout = {
+			mission = KFC_uprising_mission2
+			days = -20
+		}
+		swap_ideas = {
+			remove_idea = KFC_growing_resistance2
+			add_idea = KFC_growing_resistance3
+		}
+		news_event = {
+    		id = kentucky.28
+    		days = 8
+		}
+	}
+}
+
+#plotting against fischer and ex gov
+news_event = { #something political assasinations
+	id = kentucky.28
+	title = kentucky.28.t
+	desc = kentucky.28.d
+	#picture =
+	major = yes
+	is_triggered_only = yes
+	option = {
+		#bruh
+		name = kentucky.28.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = {
+				tag = KFC
+			}
+			swap_ideas = {
+				remove_idea = KFC_growing_resistance3
+				add_idea = KFC_growing_resistance4
+			}
+		}
+	}
+}
+
+
+#.29-33 are free
+
+country_event = { #I assume this is for Parrott
+	id = kentucky.34
+	title = kentucky.34.t
+	desc = kentucky.34.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.34.a
+		ai_chance = {
+			factor = 100
+		}
+        set_country_flag = KFC_No_More_Raiding
+	}
+}
+
+#Supply truck Raiding, commie kentucky
+country_event = {
+	id = kentucky.35
+	title = kentucky.35.t
+	desc = kentucky.35.d
+	picture = event_burning_supply_truck
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.35.a
+		ai_chance = {
+			factor = 100
+		}
+        add_timed_idea = {
+			idea = KFC_Supply_Trucks_Raided
+			days = 31
+		}
+		every_country = {
+			limit = {
+				has_cosmetic_tag = SKY
+			}
+			country_event = { 
+				id = kentucky.36
+				days = 0
+			}
+		}
+	}
+}
+
+#Supply truck Raiding, commie kentucky reward
+country_event = {
+	id = kentucky.36
+	title = kentucky.36.t
+	desc = kentucky.36.d
+	picture = event_aks
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.36.a
+		ai_chance = {
+			factor = 100
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 1232
+			producer = KFC
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 125
+			producer = KFC
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 120
+			producer = KFC
+		}
+		add_war_support = 0.01
+		add_political_power = 5
+	}
+}
+
+#Sabotage
+country_event = {
+	id = kentucky.37
+	title = kentucky.37.t
+	desc = kentucky.37.d
+	picture = event_factory_explodes
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.37.a
+		ai_chance = {
+			factor = 100
+		}
+        every_state = {
+		limit = {
+			controller  = {
+				original_tag = KFC
+			}
+		}
+			damage_building = {
+				type = infrastructure
+			    damage = 3
+			}
+			damage_building = {
+				type = rail_way
+			    damage = 3
+			}
+			damage_building = {
+				type = supply_node
+			    damage = 1
+			}
+			damage_building = {
+				type = industrial_complex
+			    damage = 2
+			}
+			damage_building = {
+				type = arms_factory
+			    damage = 2
+			}
+		}
+	}
+}
+
+#Black market
+country_event = {
+	id = kentucky.38
+	title = kentucky.38.t
+	desc = kentucky.38.d
+	picture = event_bazookas
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.38.a
+		ai_chance = {
+			factor = 100
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 1732
+			producer = USA
+		}
+		add_timed_idea = {
+			idea = KFC_Black_Market_Purchases
+			days = 31
+		}
+		
+	}
+	option = {
+		#bruh
+		name = kentucky.38.b
+		ai_chance = {
+			factor = 100
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 989
+			producer = AFS
+		}
+		add_timed_idea = {
+			idea = KFC_Black_Market_Purchases
+			days = 31
+		}
+		
+	}
+	option = {
+		#bruh
+		name = kentucky.38.c
+		ai_chance = {
+			factor = 100
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 727
+			producer = FRA
+		}
+		add_equipment_to_stockpile = { 
+			type = motorized_equipment
+			amount = 120
+			producer = FRA
+		}
+		add_timed_idea = {
+			idea = KFC_Black_Market_Purchases
+			days = 31
+		}
+		
+        
+	}
+	option = {
+		#bruh
+		name = kentucky.38.e
+		ai_chance = {
+			factor = 100
+		}
+		add_equipment_to_stockpile = {
+			type = small_plane_airframe
+			amount = 6
+			producer = USA
+		}
+		add_equipment_to_stockpile = {
+			type = small_plane_cas_airframe
+			amount = 4
+		    producer = FRA
+		}
+		add_timed_idea = {
+			idea = KFC_Black_Market_Purchases
+			days = 31
+		}
+
+        
+	}
+}
+#Post CW Event for SKY
+country_event = {
+	id = kentucky.39
+	title = kentucky.39.t
+	desc = kentucky.39.d
+	picture = event_yellow_gold_burning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#bruh
+		name = kentucky.39.a
+		ai_chance = {
+			factor = 100
+		}
+        add_ideas = KFC_Economic_Disaster
+        add_ideas = civilian_economy 
+		remove_ideas = KFC_Proxy_War
+		remove_ideas = KFC_Peoples_War
+	}
+}
+
+#reopening of mines
+country_event = {
+	id = kentucky.40
+	title = kentucky.40.t
+	desc = kentucky.40.d
+	picture = event_coal_miners
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#welcome to the coal fields mutha fucka
+		name = kentucky.40.a 
+		ai_chance = {
+			factor = 100
+		}
+        add_stability = -0.15
+		add_political_power = -50
+		add_ideas = KFC_mines_reopened
+	}
+}
+
+#a new nation/end of rebuild
+country_event = {
+	id = kentucky.41
+	title = kentucky.41.t
+	desc = kentucky.41.d
+	picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.41.a 
+		ai_chance = {
+			factor = 100
+		}
+        remove_ideas = KFC_Economic_Disaster3
+		add_timed_idea = {
+			idea = KFC_Economic_Disaster4
+			days = 125
+		}
+	}
+}
+
+#Nikocado Avocado loses Glutton
+country_event = {
+	id = kentucky.42
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		original_tag = KFC
+		date > 2024.12.12
+		has_completed_focus = KFC_a_state_untamed
+	}
+	immediate = {
+		KFC_nicholas_perry = {
+			set_portraits = {
+			    army = { large ="GFX_portrait_KFC_skinny_nikocado" }
+			}
+			unit_leader_event = {
+			    id = kentucky.43
+			}
+		}
+	}
+}
+#unit leader event for above
+unit_leader_event = {
+	id = kentucky.43
+	title = kentucky.43.t
+	desc = kentucky.43.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kentucky.43.a
+		remove_unit_leader_trait = glutton
+	}
+}
+
+
+
+add_namespace = fried_chicken
+
+#The West Has Fallen
+country_event = {
+	id = fried_chicken.1
+	title = fried_chicken.1.t
+	desc = fried_chicken.1.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.1.a 
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Legacy of the Querfront
+country_event = {
+	id = fried_chicken.2
+	title = fried_chicken.2.t
+	desc = fried_chicken.2.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.2.a 
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#A New National Dish
+country_event = {
+	id = fried_chicken.3
+	title = fried_chicken.3.t
+	desc = fried_chicken.3.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.3.a 
+		ai_chance = {
+			factor = 100
+		}
+		add_war_support = 0.1
+	}
+}
+
+#The Light
+country_event = {
+	id = fried_chicken.4
+	title = fried_chicken.4.t
+	desc = fried_chicken.4.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.4.a 
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = fried_chicken.5
+				days = 2
+			}
+		}
+	}
+}
+
+#Waking Up
+country_event = {
+	id = fried_chicken.5
+	title = fried_chicken.5.t
+	desc = fried_chicken.5.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.5.a 
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = fried_chicken.6
+				days = 2
+			}
+		}
+	}
+}
+
+#Reality
+country_event = {
+	id = fried_chicken.6
+	title = fried_chicken.6.t
+	desc = fried_chicken.6.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.6.a 
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			PUE = { change_tag_from = ROOT }
+			every_country = {
+				PUE = {
+					annex_country = {
+						target = PREV
+						transfer_troops = no
+					}
+				}
+			}
+			PUE = {
+				country_event = {
+					id = fried_chicken.7
+					days = 4
+				}
+			}
+			every_state = {
+				add_core_of = PUE
+			}
+		}
+	}
+}
+
+#UN Tour of Mental Facility. Subject: Matt Parrott
+country_event = {
+	id = fried_chicken.7
+	title = fried_chicken.7.t
+	desc = fried_chicken.7.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.7.a 
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Kentucky requests return of jackson purchase
+country_event = {
+	id = fried_chicken.8
+	title = fried_chicken.8.t
+	desc = fried_chicken.8.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.8.a #yes
+		ai_chance = {
+			factor = 100
+		}
+		246 = {
+			transfer_state_to = KFC
+			remove_core_of = ROOT
+		}
+	}
+	option = {
+		name = fried_chicken.8.b #no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#loyalist kentucky wants to join GLA
+country_event = {
+	id = fried_chicken.9
+	title = fried_chicken.9.t
+	desc = fried_chicken.9.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		#of course
+		name = fried_chicken.9.a
+		add_to_faction = KFC
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		#no chance buckaroo
+		name = fried_chicken.9.b
+		ai_chance = {
+			factor = 0
+		}
+		KFC = {
+			add_stability = -0.15
+			hidden_effect = {
+				add_popularity = {
+					ideology = authoritarian_left
+					popularity = 0.175
+				} 
+			}
+		}
+	}
+}
+
+#Beshear Legalizes Gambling
+country_event = {
+	id = fried_chicken.10
+	title = fried_chicken.10.t
+	desc = fried_chicken.10.d
+	#picture = event_louisville
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fried_chicken.10.a 
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = KFC_labor_government_modify_tt
+		add_to_variable = {
+			var = var_cg_factor
+			value = -0.1
+			tooltip = consumer_goods_factor_tt
+		}
+		add_to_variable = {
+			var = var_gambling_funds
+			value = 500000
+			tooltip = KFC_gambling_funds_modify_tt
+		}
+	}
+}
+

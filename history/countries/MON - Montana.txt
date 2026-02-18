@@ -1,0 +1,87 @@
+capital = 86
+oob = "MON_2021"
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	infantry_AA_equipment_1 = 1
+	infantry_AA_equipment_2 = 1
+	tech_support = 1		
+	tech_engineers = 1
+}
+
+set_politics = {
+	ruling_party = democrat
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 0
+	republican = 42
+	democrat = 45
+	authoritarian_left = 0
+	libertarian_right = 13
+	libertarian_left = 0
+}
+
+add_ideas = {
+	MON_Rifleland
+	MON_Confused_State
+	International_Vaccines
+}
+
+set_variable = {
+	var = Relation_RUS
+	value = 0
+}
+
+
+### They went balls?
+country_event = {
+	id = montana.1
+	days = 70
+}
+
+### Country Leaders ###
+recruit_character = MON_stephen_bullock
+recruit_character = MON_the_regency_council
+recruit_character = MON_paul_r_mullet
+recruit_character = MON_greg_gianforte
+recruit_character = MON_kathleen_williams
+recruit_character = MON_jon_tester
+recruit_character = MON_sid_daoud
+recruit_character = MON_danny_tenebaum
+recruit_character = MON_creig_falcon
+recruit_character = MON_Edward_Erickson
+recruit_character = MON_chuck_baldwin #Baldwin is used in a WCZ backed uprising
+
+### Political Advisors ###
+recruit_character = MON_dennis_washington
+recruit_character = MON_kristen_juras
+recruit_character = MON_mark_racicot
+recruit_character = MON_mike_cooney
+recruit_character = MON_thomas_mcguane
+recruit_character = MON_steve_daines
+recruit_character = MON_matt_rosendale
+recruit_character = MON_bradley_livingston
+
+### Military Staff ###
+recruit_character = MON_renea_dorvall
+recruit_character = MON_matthew_t_quinn
+recruit_character = MON_john_e_prendergast
+recruit_character = MON_buel_dickinson
+recruit_character = MON_grant_morrison
+recruit_character = MON_matthew_quinn
+recruit_character = MON_jenna_schaack
+recruit_character = MON_janel_wiese
+recruit_character = MON_john_hronek
+
+### Generals ###
+recruit_character = MON_robert_j_oneill
+recruit_character = MON_chad_roudebush
+recruit_character = MON_jon_bodgen
+recruit_character = MON_kaleigh_koeppen
+recruit_character = MON_ben_garrison

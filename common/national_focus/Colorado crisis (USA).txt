@@ -1,0 +1,193 @@
+focus_tree = {
+	id = Colorado_crisis #pre collapse tree :3
+	country = {
+		factor = 0
+		modifier = {
+			tag =USA
+			add = 1 #should be 1
+		}
+	}
+	continuous_focus_position = { x = 650 y = 0}
+	default = no
+	focus = {
+		id = USA_CC_colorado_crisis
+		icon = GFX_goal_USA_CC_DenverCrisis
+		x = 2
+		y = 0
+		cost = 1
+		
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			
+			country_event = {
+    				id = maga.204
+    				days = 0
+    				#random_hours = 3
+			}
+		}
+	}
+
+
+
+	focus = {
+		id = USA_CC_negotiate
+		icon = GFX_goal_USA_CC_Negotiation
+		x = 2
+		y = 1
+		cost = 5
+		 
+		ai_will_do = {
+			factor = 1
+		}
+		prerequisite = {
+			focus = USA_CC_colorado_crisis
+		}
+		completion_reward = {
+			
+			country_event = {
+    				id = maga.205
+    				days = 0
+    				#random_hours = 3
+			}
+		}
+	}
+
+	focus = {
+		id = USA_CC_meat_with_the_Army
+		icon = GFX_goal_USA_CC_MilitaryMeeting
+		x = 0
+		y = 2
+		cost = 5
+		mutually_exclusive = { 
+			focus = USA_CC_meat_with_the_Airforce
+			focus = USA_CC_meat_with_the_russians
+		}	
+		ai_will_do = {
+			factor = 1
+		}
+		prerequisite = {
+			focus = USA_CC_negotiate
+		}
+		completion_reward = {
+			
+			country_event = {
+    				id = maga.206
+    				days = 0
+    				#random_hours = 3
+			}
+		}
+	}
+
+	focus = {
+		id = USA_CC_meat_with_the_Airforce
+		icon = GFX_goal_USA_CC_AirforceMeeting
+		x = 2
+		y = 2
+		cost = 5
+		mutually_exclusive = { 
+			focus = USA_CC_meat_with_the_Army
+			focus = USA_CC_meat_with_the_russians
+		}		
+		ai_will_do = {
+			factor = 1
+		}
+		prerequisite = {
+			focus = USA_CC_negotiate
+		}
+		completion_reward = {
+			
+			country_event = {
+    				id = maga.208
+    				days = 0
+    				#random_hours = 3
+			}
+		}
+	}
+
+
+	focus = {
+		id = USA_CC_meat_with_the_russians
+		icon = GFX_goal_USA_CC_PutinMeeting
+		x = 4
+		y = 2
+		cost = 5
+		mutually_exclusive = { 
+			focus = USA_CC_meat_with_the_Army
+			focus = USA_CC_meat_with_the_Airforce
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+		prerequisite = {
+			focus = USA_CC_negotiate
+		}
+		completion_reward = {
+			
+			country_event = {
+    				id = maga.210
+    				days = 0
+    				#random_hours = 3
+			}
+		}
+	}
+
+	focus = {
+		id = USA_CC_choose_a_capital
+		icon = GFX_goal_USA_CC_ChooseCapital
+		x = 2
+		y = 3
+		cost = 5
+		bypass = { 
+			CPE = { exists = yes }
+		}		
+		ai_will_do = {
+			factor = 1
+		}
+		prerequisite = {
+			focus = USA_CC_meat_with_the_russians
+			focus = USA_CC_meat_with_the_Airforce
+			focus = USA_CC_meat_with_the_Army
+		}
+		completion_reward = {
+			
+			country_event = {
+    				id = maga.212
+    				days = 2
+    				random_hours = 8
+			}
+		}
+	}
+
+}
+
+focus_tree = {
+	id = Trump_collapse #collapse tree >:3
+	country = {
+		factor = 0
+		modifier = {
+			tag =CPE
+			add = 100
+		}
+	}
+	continuous_focus_position = { x = 1200 y = 1000 }
+	default = no
+	focus = {
+		id = USA_CC_secure_the_capital
+		icon = GFX_goal_USA_CC_SecureCapital
+		x = 3
+		y = 0
+		cost = 6
+
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			
+
+		}
+	}
+
+}

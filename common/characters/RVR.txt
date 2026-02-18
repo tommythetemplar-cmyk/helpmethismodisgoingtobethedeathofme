@@ -1,0 +1,536 @@
+characters={
+
+	### Country Leaders ###
+	## Presidents ##
+	# Republicans #
+	RVR_robert_mcdonnell = {
+		name = RVR_robert_mcdonnell
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Rob_Mcdonnel.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/Robert_McDonnell_General.dds"
+				large = "gfx/leaders/RVR/Rob_Mcdonnel.tga"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_ROBERT_MCDONNELL"
+			ideology = rino
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_LEADER_ROBERT_MCDONNELL"
+			ideology = theocracy
+			traits = { RVR_Great_Christian_Uniter }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = {} 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 14051607 #jamestown foundation
+		}
+	}
+	RVR_amanda_batten = {
+		name = RVR_amanda_batten
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Amanda_Batten.tga"
+			}
+		}
+		country_leader = {
+			ideology = neocon
+			traits = { champion_of_peace_5 }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_tommy_norment = {
+		name = "Tommy Norment"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/tommy_norment.tga"
+			}
+		}
+		country_leader = {
+			ideology = neocon
+			traits = { champion_of_peace_5 }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_kirk_cox = {
+		name = RVR_kirk_cox
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Kirk_Cox.tga"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = { education_reformer }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_glenn_youngkin = {
+		name = RVR_glenn_youngkin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Youngkin_Better.tga"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = { Trumps_Bitch }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_Denver_Riggleman = {
+		name = "Denver Riggleman"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Denver_Riggleman.dds"
+			}
+		}
+		country_leader = {
+			ideology = rino
+			traits = {  }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_Barbara_Comstock = {
+		name = "Barbara Comstock"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Barbara_Comstock.dds"
+			}
+		}
+		country_leader = {
+			ideology = neocon
+			traits = {  }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Libertarians #
+	RVR_derrick_maddox = {
+		name = RVR_derrick_maddox
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Derrick_Maddox.tga"
+			}
+		}
+		country_leader = {
+			ideology = libertarian_ideology
+			traits = { Boogaloo_Sympathizer }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_robert_sarvis = {
+		name = RVR_robert_sarvis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Robert_Sarvis.tga"
+			}
+		}
+		country_leader = {
+			ideology = libertarian_ideology
+			traits = { staunch_constitutionalist }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_kurt_santini = {
+		name = RVR_kurt_santini
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Kurt_Santini.tga"
+			}
+		}
+		country_leader = {
+			ideology = populist_conservatism
+			traits = { Fair }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	## Junta ##
+	RVR_william_rapp = {
+		name = RVR_william_rapp
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/William_Rapp_Military.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { RVR_Neutral_in_Civil_War retired_officer }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	## Monarchs ##
+	RVR_jamestowne_society = {
+		name = RVR_jamestowne_society
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Jamestowne_society.tga"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = { RVR_Jamestowne_Society }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_lawrence_shaffner = {
+		name = RVR_lawrence_shaffner
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Lawrence_Washington_Shaffner.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/Lawrence_Shaffner_General.dds"
+				large = "gfx/leaders/RVR/Lawrence_Washington_Shaffner.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Washington_Line }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = RVR_Enlist_Founding_Families }
+		}
+	}
+	RVR_robert_lee_V = {
+		name = RVR_robert_lee_V
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Robert_E_Lee_V.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/Robert_Lee_V_General.dds"
+				large = "gfx/leaders/RVR/Robert_E_Lee_V.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Washington_Lee_Line }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = RVR_Enlist_Founding_Families }
+		}
+	}
+	RVR_malcolm_murray = {
+		name = RVR_malcolm_murray
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Malcolm_Murray.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Twelfth_Earl_of_Dunmore }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_george_I = {
+		name = RVR_george_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Simon_Abney_Hastings.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Plantagenet_Line }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	## Nazis ##
+	RVR_luke_lane = {
+		name = RVR_luke_lane
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Luke_Austin_Lane.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/Luke_Lane_General.dds"
+				large = "gfx/leaders/RVR/Luke_Austin_Lane.png"
+			}
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = { RVR_Savior_of_the_Pure }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_sigismund_steinhauser = {
+		name = RVR_sigismund_steinhauser
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Steinhauser.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/Sigismund_Steinhauser_General.dds"
+				large = "gfx/leaders/RVR/Steinhauser.tga"
+			}
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = { RVR_Savior_of_the_Pure Crazy }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_council_of_american_patriots = {
+		name = RVR_council_of_american_patriots
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Patriot_Front.tga"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = { RVR_Patriotic_Council }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_james_fields_jr = {
+		name = RVR_james_fields_jr
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/James_Alex_Fields_Jr_Himmler.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/James_Fields_Jr_General.dds"
+				large = "gfx/leaders/RVR/James_Alex_Fields_Jr_Himmler.tga"
+			}
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = { RVR_Devout_Anti_Liberal RVR_Murderer }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 14051615
+		}
+	}
+	RVR_thomas_rousseau = {
+		name = RVR_thomas_rousseau
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Thomas_Rousseau.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/RVR/Thomas_Rousseau_General.dds"
+				large = "gfx/leaders/RVR/Thomas_Rousseau.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = { RVR_Patriot_F }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 14051616
+		}
+	}
+	RVR_peter_cvjetanovic = {
+		name = RVR_peter_cvjetanovic
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Peter_Cvjetanovic.tga"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = { RVR_Torchbearer_of_Fascism }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	## Church ##
+	RVR_sergio_de_la_pena = {
+		name = RVR_sergio_de_la_pena
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Sergio_de_la_Pena.tga"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = { generallissimo hawk }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_jerry_prevo = {
+		name = RVR_jerry_prevo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Jerry_Prevo.tga"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = { Pastor_President Liberty_University }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	RVR_pat_robertson = {
+		name = RVR_pat_robertson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RVR/Pat_Robertson.tga"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = { Televangelist smooth_talking_charmer old }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	RVR_jeff_w_mathis_III = { #General descriptions no longer work, so I can't explain why a dead dude is in the mod
+		name = RVR_jeff_w_mathis_III
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/RVR/Jeff_W_Mathis_III_General.dds"
+				large = "gfx/leaders/RVR/Jeff_Mathis_III.tga"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero inspirational_leader desert_fox commando career_officer infantry_officer air_force_ties } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	# Libertarians #
+	RVR_joe_paschal = {
+		name = RVR_joe_paschal
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/RVR/Joe_Paschal_General.dds"
+				large = "gfx/leaders/RVR/Joe_Paschal.tga"
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 14051609
+		}
+	}
+	# Monarchs #
+	RVR_lucian_truscott_IV = {
+		name = RVR_lucian_truscott_IV
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/RVR/Lucian_Truscott_IV_General.dds"
+				large = "gfx/leaders/RVR/Truscott.tga"
+			}
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = RVR_Enlist_Founding_Families }
+		}
+	}
+	# Nazis #
+	RVR_william_bilbrough = {
+		name = RVR_william_bilbrough
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/RVR/William_Bilbrough_General.dds"
+				large = "gfx/leaders/RVR/William_Bilbrough.tga"
+			}
+		}
+		field_marshal = {
+			traits = {} 
+			skill = 1
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
+			legacy_id = 14051614
+		}
+	}
+	#Navy
+	RVR_john_m_richardson = {
+		name = RVR_john_m_richardson
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/RVR/John_M_Richardson_Admiral.dds"
+				large = "gfx/leaders/RVR/John_M_Richardson.png"
+			}
+		}
+		navy_leader = {
+			skill = 4
+			attack_skill = 5
+			defense_skill = 5
+			maneuvering_skill = 4
+			coordination_skill = 5
+		}
+	}
+}

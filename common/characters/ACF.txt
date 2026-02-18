@@ -1,0 +1,267 @@
+characters={
+
+	### Country Leaders ##
+	# Mexico #
+	ACF_maria_elena_durazo = {
+		name = ACF_maria_elena_durazo
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACF/Durazo.tga"
+			}
+		}
+		country_leader = {
+			traits = { education_reformer defeatist }
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ACF_celestino_avila_astudillo = {
+		name = ACF_celestino_avila_astudillo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACF/Celestino.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/ACF/Celestino_Avila_Astudillo_General.dds"
+				large = "gfx/leaders/ACF/Celestino.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { Military_Governor }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits={ career_officer politically_connected } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 10002
+			visible = { NOT = { has_completed_focus = Visigothic_Kingdom }}
+		}
+	}
+	ACF_saul_luna_jaimes = {
+		name = ACF_saul_luna_jaimes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACF/Saul_Luna_Jaimes.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/ACF/Saul_Luna_Jaimes_General.dds"
+				large = "gfx/leaders/ACF/Saul_Luna_Jaimes.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { trait_terrifying_presence }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits={ hill_fighter trait_reckless politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = 10001
+			visible = { NOT = { has_completed_focus = Visigothic_Kingdom }}
+		}
+	}
+	# Goths #
+	ACF_stephen_a_mcnallen = {
+		name = ACF_stephen_a_mcnallen
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACF/Alaric_III_Old.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/ACF/Stephen_A_McNallen_General.dds"
+				large = "gfx/leaders/ACF/Alaric_III_Old.tga"
+			}
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = { old }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { politically_connected cavalry_officer fast_planner aggressive_assaulter } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = 10006
+			visible = { has_completed_focus = Visigothic_Kingdom }
+		}
+	}
+	ACF_alaric_III = {
+		name = ACF_alaric_III
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACF/Alaric_III.tga"
+			}
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = { King_of_the_Goths Reincarnation_of_Tiews old }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Democratic #
+	ACF_george_zamka = {
+		name = ACF_george_zamka
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACF/George_Zamka.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/ACF/George_Zamka_General.dds"
+				large = "gfx/leaders/ACF/George_Zamka.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal
+			traits = { Astronaut }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits={ paratrooper } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 10000
+			visible = { NOT = { has_completed_focus = Visigothic_Kingdom }}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	# Goths #
+	ACF_matthew_flavel = {
+		name = ACF_matthew_flavel
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ACF/Matthew_Flavel_General.dds"
+				large = "gfx/leaders/ACF/Flavel.tga"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_leader organizer skilled_staffer } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = 10007
+			visible = { has_completed_focus = Visigothic_Kingdom }
+		}
+	}
+	ACF_clifford_erickson = {
+		name = ACF_clifford_erickson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ACF/Clifford_Erickson_General.dds"
+				large = "gfx/leaders/ACF/Erickson.tga"
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox trait_engineer } 
+			skill = 2
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 10008
+			visible = { has_completed_focus = Visigothic_Kingdom }
+		}
+	}
+	ACF_svan_herul = {
+		name = ACF_svan_herul
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ACF/Svan_Herul_General.dds"
+				large = "gfx/leaders/ACF/Herul.tga"
+			}
+		}
+		corps_commander = {
+			traits = { commando adaptable } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 10009
+			visible = { has_completed_focus = Visigothic_Kingdom }
+		}
+	}
+	# Democratic #
+	ACF_angela_salinas = {
+		name = ACF_angela_salinas
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Angela_Salinas_General.dds"
+				large = "gfx/leaders/PRA/Angela_Salinas.tga"
+			}
+		}
+		field_marshal = {
+			traits={ career_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = 10005
+			visible = { NOT = { has_completed_focus = Visigothic_Kingdom }}
+		}
+	}
+	ACF_joseph_medina = {
+		name = ACF_joseph_medina
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/PRA/Joseph_Medina_General.dds"
+				large="gfx/leaders/PRA/Joseph_Medina.tga"
+			}
+		}
+		corps_commander = {
+			traits={ career_officer war_hero } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 10004
+			visible = { NOT = { has_completed_focus = Visigothic_Kingdom }}
+		}
+	}
+	ACF_juan_ayala = {
+		name = ACF_juan_ayala
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Juan_Ayala_General.dds"
+				large = "gfx/leaders/PRA/Juan_Ayala.tga"
+			}
+		}
+		corps_commander = {
+			traits={ career_officer trait_cautious } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 10003
+			visible = { NOT = { has_completed_focus = Visigothic_Kingdom }}
+		}
+	}
+}

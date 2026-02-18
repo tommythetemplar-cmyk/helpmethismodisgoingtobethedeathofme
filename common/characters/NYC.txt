@@ -1,0 +1,225 @@
+characters={
+
+	### Country Leaders ###
+	NYC_eric_adams = {
+		name = NYC_eric_adams
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NYC/adams.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		#country_leader = {
+		#	traits = {}
+		#	ideology = kemalism #hm?
+		#}
+	}
+	NYC_bill_de_blasio = {
+		name = NYC_bill_de_blasio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NYC/Bill_de_Blasio.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NYC_curtis_sliwa = {
+		name = NYC_curtis_sliwa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NYC/sliwa.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/NYC/Curtis_Sliwa_General.dds"
+				large = "gfx/leaders/NYC/sliwa.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Progressive_Republicans
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { militias_officer politically_connected brilliant_strategist guerilla_fighter urban_assault_specialist } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			#should he only be visible if Republican? thoughts?
+		}
+	}
+	NYC_jordan_belfort = {
+		name = NYC_jordan_belfort
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NYC/belfort.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/NYC/Jordan_Belfort_General.dds"
+				large = "gfx/leaders/NYC/belfort.dds"
+			}
+		}
+		country_leader = {
+			traits = { NYC_wolf_of_wall_street }
+			ideology = Minarchism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { media_personality substance_addict } 
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { #he was only ever given Field Marshal role in the first place cus of the OG Wall Street Block
+				has_government = libertarian_right
+			}
+		}
+	}
+	NYC_zohran_mamdani = {
+		name = "Zohran Mamdani"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/NYC/Zohran_Mamdani_ADvisor.dds"
+				large = "gfx/leaders/NYC/mamdani.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/NYC/Zohran_Mamdani_ADvisor.dds"
+				large = "gfx/leaders/NYC/mamdani.tga"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = democratic_socialism
+		}
+	}
+	NYC_paul_mailhot = {
+		name = "Paul Mailhot"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NYC/paul_mailhot.tga"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = communism
+		}
+	}
+	NYC_richard_a_dietl = {
+		name = "Bo Dietl"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NYC/bo_dietl.tga"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = social_nationalism
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	NYC_rodney_harrison = {
+		name = NYC_rodney_harrison
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NYC/Rodney_Harrison_General.dds"
+				large = "gfx/leaders/NYC/harrison.dds"
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist urban_assault_specialist } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	NYC_dermot_shea = {
+		name = NYC_dermot_shea
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NYC/Dermot_Shea_General.dds"
+				large = "gfx/leaders/NYC/shea.dds"
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist urban_assault_specialist } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	#guardian angels
+	NYC_smoker = {
+		name = "Smoker" #real name unknown
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NYC/Smoker_General.dds"
+				large = "gfx/leaders/NYC/smoker.tga"
+			}
+		}
+		corps_commander = {
+			traits = { militias_officer politically_connected urban_assault_specialist trickster } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			#should he only be visible if Republican? thoughts?
+		}
+	}
+	NYC_valerie_clark = {
+		name = "Valerie Clark"
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NYC/Valerie_Clark_General.dds"
+				large = "gfx/leaders/NYC/valerie_clark.tga"
+			}
+		}
+		corps_commander = {
+			traits = { militias_officer politically_connected urban_assault_specialist trickster } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			#should she only be visible if Republican? thoughts?
+		}
+	}
+	NYC_josh_penner = {
+		name = "Josh Penner"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NYC/Josh_Penner_General.dds"
+				large = "gfx/leaders/NYC/josh_penner.tga"
+			}
+		}
+		corps_commander = {
+			traits = { militias_officer politically_connected urban_assault_specialist trickster } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			#should he only be visible if Republican? thoughts?
+		}
+	}
+}

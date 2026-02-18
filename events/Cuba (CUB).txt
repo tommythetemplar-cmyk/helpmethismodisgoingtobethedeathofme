@@ -1,0 +1,124 @@
+add_namespace = cub
+
+
+#Bin Laden prison revolt
+country_event = {
+	id = cub.1
+	title = cub.1.t
+	desc = cub.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = cub.1.a
+		news_event = { id = cub.2 hours = 1 }
+		swap_ideas = {
+		    remove_idea = Guantanamo_Bay
+		    add_idea = Guantanamo_Bay_Jihad
+		}
+		create_country_leader = {
+			name = "Osama Bin Laden"
+			picture = "gfx/leaders/GTB/binladen.dds"
+			expire = "2060.1.1"
+			ideology = theocracy
+			traits = {
+				mad_mullah	
+			}
+		}
+		set_party_name = { 
+		    ideology = autocratic
+		    long_name = GTB_islamic_party_long 
+		    name = GTB_islamic_party
+		}
+		ISA = {
+			every_unit_leader = {
+	   			limit = {
+					OR = {
+       					has_id = 1018574
+						has_id = 1018571
+						has_id = 1018572
+						has_id = 1018573
+					}
+        		}
+        		set_nationality = ROOT
+        	}
+        }
+		set_cosmetic_tag = GTB_caliphate
+	}
+}
+#news
+news_event = {
+	id = cub.2
+	title = cub.2.t
+	desc = cub.2.d
+	picture = event_news_guantanamo
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = cub.2.a
+	}
+}
+#Raul Castro steps down (historical)
+country_event = {
+	id = cub.3
+	title = cub.3.t
+	desc = cub.3.d
+	picture = event_news_cuba_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = cub.3.a
+		retire_country_leader = yes
+		effect_tooltip = {
+			create_country_leader = { #now handled with the Character system.
+				name = "Miguel Díaz-Canel"
+				desc = "DESC_LEADER_MIGUEL_DIAZ_CANEL"
+				picture = "gfx/leaders/CUB/diazcanel.dds"
+				expire = "2060.1.1"
+				ideology = communism
+				traits = {
+			
+				}
+			}
+		}
+		news_event = { id = cub.4 }
+	}
+}
+news_event = {
+	id = cub.4
+	title = cub.4.t
+	desc = cub.4.d
+	picture = event_news_Raul_Castro
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = cub.4.a
+	}
+}
+
+#Luis Lopez dies
+country_event = {
+	id = cub.5
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		CUB_luis_alberto_rodriguez_lopez_calleja = {
+			unit_leader_event = {
+				id = cub.6
+				hours = 3
+			}
+		}
+	}
+}
+unit_leader_event = {
+	id = cub.6
+	title = cub.6.t
+	desc = cub.6.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = cub.6.a
+		retire_character = CUB_luis_alberto_rodriguez_lopez_calleja 
+	}
+}

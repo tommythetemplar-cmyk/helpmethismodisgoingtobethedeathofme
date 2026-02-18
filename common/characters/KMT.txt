@@ -1,0 +1,1312 @@
+characters={
+
+	### Country Leaders ###
+	KMT_Paul_Ryan = {
+		name = KMT_Paul_Ryan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Paul_Ryan.dds"
+				small = "GFX_idea_advisor_Paul_Ryan"
+			}
+			army = {
+				large = "gfx/leaders/KMT/Paul_Ryan.dds"
+			}
+
+		}
+		country_leader = {
+			traits = { KMT_coalition_leader }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				has_country_flag = KMT_lead_from_the_front_flag
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Paul_Ryan
+			cost = 200
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_wsc_coup
+				}	
+			}
+			traits = { KMT_advisor_shrewd_politician }
+			ai_will_do = {
+				factor = 100
+			}
+		}
+	}
+
+	KMT_Ron_Johnson = {
+		name = KMT_Ron_Johnson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Ron_Johnson.dds"
+				small = "GFX_idea_advisor_Ron_Johnson"
+			}
+		}
+		country_leader = {
+			traits = { KMT_populist_businessman }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Ron_Johnson
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_join_the_legitimists
+					has_completed_focus = KMT_wsc_coup
+					has_completed_focus = KMT_let_him_cook
+				}	
+			}
+			traits = { KMT_advisor_republican_senator }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Tammy_Baldwin = {
+		name = KMT_Tammy_Baldwin
+		gender = female
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Tammy_Baldwin.dds"
+				small = "GFX_idea_advisor_Tammy_Baldwin"
+			}
+		}
+		country_leader = {
+			traits = { KMT_progressive_voice }
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Tammy_Baldwin
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_join_the_loyalists
+					has_completed_focus = KMT_wsc_coup
+					has_completed_focus = KMT_let_him_cook
+				}	
+			}
+			traits = { KMT_advisor_democrat_senator }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Annette_Ziegler = {
+		name = KMT_Annette_Ziegler
+		gender = female
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Annette_Ziegler.dds"
+				small = "GFX_idea_advisor_Annette_Ziegler"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Oligarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Annette_Ziegler
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_let_him_cook
+				}	
+			}	
+			traits = { KMT_advisor_chief_justice_of_wsc }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_SCOTUS = {
+		name = KMT_SCOTUS
+
+		portraits = {
+			civilian = {
+				large = #TODO
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Oligarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+
+	KMT_Raymond_Leo_Burke = {
+		name = KMT_Raymond_Leo_Burke
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Raymond_Leo_Burke.dds"
+				small = "GFX_idea_advisor_Raymond_Leo_Burke"
+			}
+		}
+		country_leader = {
+			traits = { KMT_secundum_cor_tuum }
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Raymond_Leo_Burke
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_government = authoritarian_left
+					has_government = libertarian_left
+					has_completed_focus = KMT_wsc_coup
+				}	
+			}
+			traits = { KMT_advisor_traditionalist_cardinal }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Robert_Prevost = {
+		name = KMT_Robert_Prevost
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Robert_Prevost.dds"
+				small = "GFX_idea_advisor_Robert_Prevost"
+			}
+		}
+		country_leader = {
+			traits = { KMT_in_illo_uno_unum }
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Robert_Prevost
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_wsc_coup
+				}
+				has_country_flag = KMT_papal_plan_accepted
+			}	
+			traits = { KMT_advisor_bergolian_cardinal }
+			ai_will_do = {
+				factor = 1
+			}
+		}	
+	}
+
+	KMT_Paul_Nehlen = {
+		name = KMT_Paul_Nehlen
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Paul_Nehlen.dds"
+				small = "GFX_idea_advisor_Paul_Nehlen"
+			}
+		}
+		country_leader = {
+			traits = { KMT_controversial_figure }
+			ideology = neonazism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Paul_Nehlen
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_country_leader = {
+						name = "Paul Ryan"
+						ruling_only = yes
+					}
+				}
+				OR = {
+					has_government = republican
+					has_completed_focus = KMT_start_the_counter_revolution
+				}
+			}
+			traits = { KMT_advisor_fringe_politician }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Satya_Rhodes_Conway = {
+		name = KMT_Satya_Rhodes_Conway
+		gender = female
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Satya_Rhodes_Conway.dds"
+				small = "GFX_idea_advisor_Satya_Rhodes_Conway"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Satya_Rhodes_Conway
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_join_the_loyalists
+					has_completed_focus = KMT_wsc_coup
+					has_completed_focus = KMT_let_him_cook
+				}	
+			}
+			traits = { KMT_advisor_progressive_dane }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Brandon_Johnson = {
+		name = KMT_Brandon_Johnson
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Brandon_Johnson.dds"
+				small = "GFX_idea_advisor_Brandon_Johnson"
+			}
+		}
+		country_leader = {
+			traits = { KMT_puppet_figure KMT_teachers_union_organizer }
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Brandon_Johnson
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+					has_completed_focus = KMT_join_the_loyalists
+					has_completed_focus = KMT_wsc_coup
+					has_completed_focus = KMT_let_him_cook
+				}	
+			}
+			traits = { KMT_advisor_teachers_union_organizer }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Bill_Ayers = {
+		name = KMT_Bill_Ayers
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Bill_Ayers.dds"
+				small = "GFX_idea_advisor_Bill_Ayers"
+			}
+			army = {
+				large = "gfx/leaders/KMT/Bill_Ayers.dds"
+			}
+		}
+		country_leader = {
+			traits = { KMT_old_guard_marxist }
+			ideology = communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { militias_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Bill_Ayers
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+				}
+				has_completed_focus = KMT_weathermen_coup
+			}
+			traits = { KMT_advisor_militia_leader }
+			ai_will_do = {
+				factor = 100
+			}
+		}
+	}
+
+	KMT_Bernardine_Dohrn = {
+		name = KMT_Bernardine_Dohrn
+		gender = female
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Bernardine_Dohrn.dds"
+				small = "GFX_idea_advisor_Bernardine_Dohrn"
+			}
+			army = {
+				large = "gfx/leaders/KMT/Bernardine_Dohrn.dds"
+			}
+		}
+		country_leader = {
+			traits = { KMT_old_guard_marxist }
+			ideology = communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { militias_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Bernardine_Dohrn
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+				}
+				has_completed_focus = KMT_weathermen_coup
+			}
+			traits = { KMT_advisor_militia_ideologue }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Zack_Snyder = {
+		name = KMT_Zack_Snyder
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/KMT_snyderverse.tga"
+				small = "gfx/interface/ideas/KMT/advisor_zack_snyder.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Zack_Snyder
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+				}
+				NOT = {
+					has_government = authoritarian_left
+				}
+			}
+			traits = { KMT_advisor_great_cinematographer }
+			ai_will_do = {
+				factor = 100
+			}
+		}
+	}
+
+	KMT_Selena_Fox = {
+		name = KMT_Selena_Fox
+		gender = female
+
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KMT/Selena_Fox.dds"
+				small = "GFX_idea_advisor_Selena_Fox"
+			}
+		}
+		country_leader = {
+			traits = { KMT_wiccan_elder }
+			ideology = anarchism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Selena_Fox
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = {
+					is_country_leader = yes
+				}
+				NOT = {
+					has_government = authoritarian_left
+					has_government = republican
+					has_government = autocratic
+				}
+			}
+			traits = { KMT_advisor_interfaith_minister }
+			ai_will_do = {
+				factor = 100
+			}
+		}
+	}
+
+	# Advisors Only
+
+	KMT_Gwen_Moore = {
+		name = KMT_Gwen_Moore
+		gender = female
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Gwen_Moore"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Gwen_Moore
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				OR = {
+					has_government = democrat
+					has_completed_focus = KMT_black_power
+				}
+			}
+			traits = { KMT_advisor_black_progressive }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Bob_Dylan = {
+		name = KMT_Bob_Dylan
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Bob_Dylan"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Bob_Dylan
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				has_completed_focus = KMT_great_lakes_culture
+			}
+			traits = { KMT_advisor_humanist_figure }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Mark_Ruffalo = {
+		name = KMT_Mark_Ruffalo
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Mark_Ruffalo"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Mark_Ruffalo
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				OR = {
+					has_completed_focus = KMT_great_lakes_culture
+					has_completed_focus = KMT_individual_freedoms
+				}
+			}
+			traits = { KMT_advisor_progressive_actor }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Callista_Gingrich = {
+		name = KMT_Callista_Gingrich
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Callista_Gingrich"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Callista_Gingrich
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = { 
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_join_the_legitimists
+					has_completed_focus = KMT_wsc_coup
+				}
+			}
+			traits = { KMT_advisor_ambassador_to_the_holy_see }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Sean_Duffy = {
+		name = KMT_Sean_Duffy
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Sean_Duffy"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Sean_Duffy
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = { 
+					has_completed_focus = KMT_weathermen_coup
+					has_completed_focus = KMT_join_the_legitimists
+					has_completed_focus = KMT_wsc_coup
+				}
+			}
+			traits = { KMT_advisor_conservative_media_figure }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Ron_Kovic = {
+		name = KMT_Ron_Kovic
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Ron_Kovic"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Ron_Kovic
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				NOT = { 
+					has_completed_focus = KMT_hold_elections
+					has_completed_focus = KMT_wsc_coup
+					has_completed_focus = KMT_in_nehlen_we_trust
+				}
+			}
+			traits = { KMT_advisor_anti_war_activist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Andrew_Anglin = {
+		name = KMT_Andrew_Anglin
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Andrew_Anglin"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Andrew_Anglin
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				has_completed_focus = KMT_control_the_media
+			}
+			traits = { KMT_advisor_daily_stormer_editor }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Kevin_MacDonald = {
+		name = KMT_Kevin_MacDonald
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Kevin_MacDonald"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Kevin_MacDonald
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				has_completed_focus = KMT_destroy_the_jewish_conspiracy
+			}
+			traits = { KMT_advisor_antisemite_psychologist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Ellen_Johnson = {
+		name = KMT_Ellen_Johnson
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_advisor_Ellen_Johnson"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Ellen_Johnson
+			cost = 150
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				OR = {
+					has_completed_focus = KMT_separate_church_and_state
+					has_completed_focus = KMT_permanent_revolution
+					has_government = democrat
+				}
+				
+			}
+			traits = { KMT_advisor_president_of_american_atheists }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Rick_Snyder = {
+		name = KMT_Rick_Snyder
+
+		portraits = {
+			civilian = {
+				small = TODO
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Rick_Snyder
+			cost = 0
+			removal_cost = -1
+			can_be_fired = no
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				has_idea = advisor_Rick_Snyder				
+			}
+			traits = { KMT_advisor_rs_vp }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_John_Boehner = {
+		name = KMT_John_Boehner
+
+		portraits = {
+			civilian = {
+				small = TODO
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_John_Boehner
+			cost = 0
+			removal_cost = -1
+			can_be_fired = no
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				has_idea = advisor_John_Boehner				
+			}
+			traits = { KMT_advisor_jb_vp }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	KMT_Scott_Walker = {
+		name = KMT_Scott_Walker
+
+		portraits = {
+			civilian = {
+				small = TODO
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = advisor_Scott_Walker
+			cost = 0
+			removal_cost = -1
+			can_be_fired = no
+			allowed = {
+				tag = KMT
+			}
+			visible = {
+				tag = KMT
+			}
+			available = {
+				has_idea = advisor_Scott_Walker				
+			}
+			traits = { KMT_advisor_sw_vp }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	
+
+	### Military Leaders ###
+	# Army #
+	KMT_steven_m_anderson = {
+		name = KMT_steven_m_anderson
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Steven_M_Anderson"
+				large = "gfx/leaders/KMT/Steven_M_Anderson.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality veteran_of_siege harsh_leader ranger } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = theorist
+			idea_token = theorist_Steven_M_Anderson
+			ledger = navy
+			cost = 150
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	KMT_micheal_hagee = {
+		name = KMT_micheal_hagee
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Micheal_Hagee"
+				large = "gfx/leaders/KMT/Micheal_Hagee.dds"
+			}
+		}
+		corps_commander = {
+			traits = { veteran_of_siege old_guard infantry_leader commando ambusher } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = chief_Micheal_Hagee
+			ledger = army
+			cost = 150
+			available = {
+			}
+			traits = { army_chief_organizational_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	KMT_hope_skibitsky = {
+		name = KMT_hope_skibitsky
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Hope_Skibitsky"
+				large = "gfx/leaders/KMT/Hope_Skibitsky.dds"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_leader trait_reckless ranger } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = command_Hope_Skibitsky
+			ledger = army
+			cost = 100
+			available = {
+			}
+			traits = { army_CombinedArms_1 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	KMT_Mark_E_Anderson = {
+		name = KMT_Mark_E_Anderson
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Mark_E_Anderson"
+				large = "gfx/leaders/KMT/Mark_E_Anderson.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = command_Mark_E_Anderson
+			ledger = army
+			cost = 100
+			available = {
+			}
+			traits = { army_infantry_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	KMT_Sandra_A_Gregory = {
+		name = KMT_Sandra_A_Gregory
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Sandra_A_Gregory"
+				large = "gfx/leaders/KMT/Sandra_A_Gregory.dds"
+			}
+		}
+		corps_commander = {
+			traits = {  } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = chief_Sandra_A_Gregory
+			ledger = air
+			cost = 150
+			available = {
+			}
+			traits = { air_chief_safety_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}	
+	}
+	KMT_Robert_Neller = {
+		name = KMT_Robert_Neller
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Robert_Neller"
+				large = "gfx/leaders/KMT/Robert_Neller.dds"
+			}
+		}
+		corps_commander = {
+			traits = {  } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = command_Robert_Neller
+			ledger = army
+			cost = 100
+			available = {
+			}
+			traits = { army_commando_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}	
+	}
+	KMT_James_Cartwright = {
+		name = KMT_James_Cartwright
+		portraits = {
+			army = {
+				small = "GFX_idea_military_James_Cartwright"
+				large = "gfx/leaders/KMT/James_Cartwright.dds"
+			}
+		}
+		field_marshal = {
+			traits = { offensive_doctrine brilliant_strategist aggressive_assaulter } 
+			skill = 5
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = command_James_Cartwright
+			ledger = army
+			cost = 150
+			available = {
+			}
+			traits = { army_chief_offensive_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}	
+	}
+	KMT_Daniel_P_Leaf = {
+		name = KMT_Daniel_P_Leaf
+		portraits = {
+			army = {
+				small = "GFX_idea_military_Daniel_P_Leaf"
+				large = "gfx/leaders/KMT/Daniel_P_Leaf.dds"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = command_Daniel_P_Leaf
+			ledger = air
+			cost = 100
+			available = {
+			}
+			traits = { air_air_superiority_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}	
+	}
+
+
+	# Navy #
+	KMT_Peter_Fanta = {
+		name = KMT_Peter_Fanta
+		portraits = {
+			navy = {
+				small = "GFX_idea_military_Peter_Fanta"
+				large = "gfx/leaders/KMT/Peter_Fanta.dds"
+			}
+		}
+		navy_leader = {
+			traits = { ironside }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+			visible = { has_completed_focus = KMT_reacall_the_admirals }
+		}
+		advisor = {
+			slot = high_command
+			idea_token = command_Peter_Fanta
+			ledger = navy
+			cost = 50
+			available = {
+				has_completed_focus = KMT_reacall_the_admirals
+			}
+			traits = { navy_capital_ship_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	KMT_Jay_L_Johnson = {
+		name = KMT_Jay_L_Johnson
+		portraits = {
+			navy = {
+				small = "GFX_idea_military_Jay_L_Johnson"
+				large = "gfx/leaders/KMT/Jay_L_Johnson.dds"
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy superior_tactician spotter }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 4
+			visible = { has_completed_focus = KMT_reacall_the_admirals }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = theorist_Jay_L_Johnson
+			ledger = navy
+			cost = 100
+			available = {
+				has_completed_focus = KMT_reacall_the_admirals
+			}
+			traits = { naval_theorist }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	KMT_Margaret_A_Rykowski = {
+		name = KMT_Margaret_A_Rykowski
+		gender = female
+		portraits = {
+			navy = {
+				small = "GFX_idea_military_Margaret_A_Rykowski"
+				large = "gfx/leaders/KMT/Margaret_A_Rykowski.dds"
+			}
+		}
+		navy_leader = {
+			traits = { air_controller }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 2
+			visible = { has_completed_focus = KMT_reacall_the_admirals }
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = chief_Margaret_A_Rykowski
+			ledger = navy
+			cost = 150
+			available = {
+				has_completed_focus = KMT_reacall_the_admirals
+			}
+			traits = { navy_chief_maneuver_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+
+	KMT_John_T_Dunlap = {
+		name = KMT_John_T_Dunlap
+		portraits = {
+			navy = {
+				small = "GFX_idea_military_John_T_Dunlap"
+				large = "gfx/leaders/KMT/John_T_Dunlap.dds"
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist unyielding_defender expert_delegator commando skilled_staffer }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_country_flag = KMT_smom
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = chief_John_T_Dunlap
+			ledger = army
+			cost = 50
+			available = {
+				has_completed_focus = KMT_american_crusade
+			}
+			traits = { army_chief_defensive_2 }
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+}

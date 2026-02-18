@@ -1,0 +1,30 @@
+state={
+	id=258
+	name="STATE_258"
+	provinces={
+		563 2625 9669 9700 
+	}
+
+	resources={
+		oil = 1
+	}
+
+	history={
+		owner = TEX
+		add_dynamic_modifier = { modifier = TEX_oklahoma_rebels_state_modifier }
+		add_core_of = USA
+		add_core_of = OKL
+		add_core_of = TXL
+		buildings = {
+			infrastructure = 3
+		}
+
+		victory_points = {
+			563 2 #Guymon
+		}
+
+	}
+ state_category=town 
+ manpower=18206
+	buildings_max_level_factor=1.000
+}

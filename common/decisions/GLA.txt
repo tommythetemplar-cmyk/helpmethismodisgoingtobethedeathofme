@@ -1,0 +1,4495 @@
+GLA_merc = {
+
+	GLA_get_more_mercenaries = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+		available = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+        days_re_enable = 50
+		complete_effect = {
+		    random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+				create_unit = {
+					division = "name = \"Mercenary Division\" division_template = \"Mercenary Division\" start_experience_factor = 0.9" 
+					owner = GLA
+				}
+			}
+		}
+	}
+
+	GLA_buy_infantry_weapons = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+		available = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+        days_re_enable = 25
+		complete_effect = {
+			add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 6500
+                producer = GLA
+            }
+			add_equipment_to_stockpile = {
+                type = support_equipment
+                amount = 2500
+                producer = GLA
+            }
+		}
+	}
+
+	GLA_buy_tanks = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+		available = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+        days_re_enable = 25
+		complete_effect = {
+			add_equipment_to_stockpile = {
+                type = medium_tank_equipment_2
+                amount = 1000
+                producer = GLA
+            }
+			add_equipment_to_stockpile = {
+                type = light_tank_equipment_2 
+                amount = 1000
+                producer = GLA
+            }
+			add_equipment_to_stockpile = {
+                type = heavy_tank_equipment_2
+                amount = 1000
+                producer = GLA
+            }
+		}
+	}
+
+	GLA_buy_trucks = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+		available = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+        days_re_enable = 25
+		complete_effect = {
+			add_equipment_to_stockpile = {
+                type = motorized_equipment_1
+                amount = 5000
+                producer = GLA
+            }
+			add_equipment_to_stockpile = {
+                type = mechanized_equipment_1 
+                amount = 5000
+                producer = GLA
+            }
+		}
+	}
+
+	GLA_buy_artillery = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+		available = {
+		has_completed_focus = GLA_get_more_mercenaries
+		}
+        days_re_enable = 25
+		complete_effect = {
+			add_equipment_to_stockpile = {
+                type = artillery_equipment
+                amount = 5000
+                producer = GLA
+            }
+		}
+	}
+}
+
+GLA_control_over_the_great_lakes = {
+
+	GLA_national_guard_coop = {
+	
+		icon = decision_eng_trade_unions_support
+
+		priority = 35
+
+		allowed = { 
+			original_tag = GLA
+			#has_completed_focus = GLA_the_boogaloo_coup
+			
+		}
+
+		available = {
+			has_completed_focus = GLA_boogaloo_control
+		}
+
+		days_mission_timeout = 135
+
+		fire_only_once = yes
+
+		activation = {
+			has_completed_focus = GLA_the_boogaloo_coup
+		}
+
+		is_good = no
+
+		complete_effect = {
+
+		}
+
+		timeout_effect = {
+			add_stability = -0.1
+			load_focus_tree = generic_focus
+			set_politics = {
+				ruling_party = autocratic
+				elections_allowed = no
+				last_election = "2021.4.30"
+				election_frequency = 48
+				long_name = GLA_national_guard_party_long
+				name = GLA_national_guard_party
+			}
+			mark_focus_tree_layout_dirty = yes
+			set_cosmetic_tag = GLA_national_guard
+			add_ideas = GLA_boogaloo_rebels
+			set_country_leader_ideology = military_dictatorship
+			add_country_leader_role = {
+				character = GLA_william_w_russell
+				promote_leader = yes
+				country_leader = {
+					ideology = military_dictatorship
+				}
+			}
+			delete_unit_template_and_units = {
+				division_template = "Boogaloo Militia"
+				disband = no
+			}
+			every_unit_leader = { 
+				if = {
+				    limit = { has_trait = boogaloo_general }
+				    remove_unit_leader = yes
+				}
+			}
+		}
+
+		cancel_effect = {
+
+		}
+	}
+
+	GLA_send_troops_to_green_bay = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 124
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    124 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_wisconsin = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 155
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    155 = { set_demilitarized_zone = no }
+		    add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_outer_chicago = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 197
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    197 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_downtown_chicago = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 198
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    198 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_superior = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 152
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    152 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_the_chicago_heights = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 209
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    209 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_gary = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 204
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    204 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_northern_indiana = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 206
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    206 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_celina = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 560
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    560 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_toledo = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 208
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    208 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_south_michican = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 190
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    190 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_monroe_county = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 157
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    157 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_central_michican = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 161
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    161 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_the_thumb = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 162
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    162 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+	GLA_send_troops_to_northern_michican = {
+		icon = military_operation
+		allowed = {
+			original_tag = GLA
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 160
+			}
+		}
+		cost = 20
+		fire_only_once = yes
+		ai_will_do = {
+			base = 90
+		}
+		visible = {
+		has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_boogaloo_things
+			}
+		    has_completed_focus = GLA_bring_order_to_these_lands
+		}
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    160 = { set_demilitarized_zone = no }
+			add_days_mission_timeout = {
+				mission = GLA_national_guard_coop
+				days = 10
+			}
+		}
+	}
+}
+
+GLA_balance_of_power_category = {
+
+	GLA_give_them_more_power = {
+		priority = 25
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = 0.1
+				tooltip_side = boogaloo_happy
+			}
+		}
+	}
+
+	GLA_give_them_more_equipment = {
+		priority = 25
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = 0.1
+				tooltip_side = boogaloo_happy
+			}
+			add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = -200
+                producer = GLA
+            }
+		}
+	}
+
+	GLA_favor_the_boogaloo_militias_over_the_people = {
+		priority = 25
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_stability = -0.05
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = 0.1
+				tooltip_side = boogaloo_happy
+			}
+		}
+	}
+
+	GLA_pro_boogaloo_propaganda = {
+		priority = 25
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = 0.1
+				tooltip_side = boogaloo_happy
+			}
+		}
+	}
+
+	GLA_strengthen_the_boogaloo_militias = {
+		priority = 100
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			NOT = {
+			has_idea = weakened_boogaloo_militias
+			}
+			NOT = {
+			has_idea = weakened_boogaloo_militias_2
+			}
+			NOT = {
+			has_idea = boogaloo_militias
+			}
+			NOT = {
+			has_decision = GLA_weaken_the_boogaloo_militias
+			}
+			NOT = {
+				has_country_flag = GLA_ai_forced_to_do_boogaloo_coup
+			}
+		}
+
+		available = {
+			NOT = {
+			has_decision = GLA_weaken_the_boogaloo_militias
+			}
+		}
+		
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		#days_re_enable = 40
+		
+		cost = 80
+
+        days_remove = 80
+
+		remove_effect = {
+			swap_ideas = {
+			    remove_idea = Unorganized_Boogaloo
+			    add_idea = Unorganized_Boogaloo_2
+			}
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = 0.2
+				tooltip_side = boogaloo_happy
+			}
+		}
+	}
+
+	GLA_strengthen_the_boogaloo_militias_2 = {
+	    priority = 100
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			has_idea = Unorganized_Boogaloo_2
+		}
+
+		available = {
+			has_idea = Unorganized_Boogaloo_2
+		}
+		
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		#days_re_enable = 40
+		
+		cost = 80
+
+        days_remove = 80
+
+		remove_effect = {
+			swap_ideas = {
+			    remove_idea = Unorganized_Boogaloo_2
+			    add_idea = Unorganized_Boogaloo_3
+			}
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = 0.2
+				tooltip_side = boogaloo_happy
+			}
+		}
+	}
+
+	GLA_strengthen_the_boogaloo_militias_3 = {
+		priority = 100
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			has_idea = Unorganized_Boogaloo_3
+		}
+
+		available = {
+			has_idea = Unorganized_Boogaloo_3
+		}
+		
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		#days_re_enable = 40
+		
+		cost = 80
+
+        days_remove = 80
+
+		remove_effect = {
+			swap_ideas = {
+			    remove_idea = Unorganized_Boogaloo_3
+			    add_idea = boogaloo_militias
+			}
+            
+			if = {
+            limit = {
+			    OR = {
+                has_completed_focus = GLA_the_moderate_way
+			    has_completed_focus = GLA_the_paleolibertarianist_way
+			    }
+            }
+            country_event = {
+				    id = greatlake.32
+				    days = 0
+			    }
+            }
+
+			if = {
+            limit = {
+                has_completed_focus = GLA_the_ancapistan_way
+                }
+				country_event = {
+				    id = greatlake.31
+				    days = 0
+			    }
+			}
+			
+		}
+	}
+
+	GLA_disregard_the_boogaloo_militias = {
+		priority = 25
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.1
+				tooltip_side = boogaloo_angry
+			}
+		}
+	}
+
+	GLA_favor_the_national_guard = {
+		priority = 25
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.1
+				tooltip_side = boogaloo_angry
+			}
+		}
+	}
+
+	GLA_demonize_the_boogaloo_militias = {
+		priority = 25
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.1
+				tooltip_side = boogaloo_angry
+			}
+		}
+	}
+
+	GLA_seperate_the_militias_from_our_military = {
+		priority = 25
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 40
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.1
+				tooltip_side = boogaloo_angry
+			}
+		}
+	}
+
+	GLA_weaken_the_boogaloo_militias = {
+		priority = 100
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			NOT = {
+			has_idea = Unorganized_Boogaloo_2
+			}
+			NOT = {
+			has_idea = Unorganized_Boogaloo_3
+			}
+			NOT = {
+			has_idea = boogaloo_militias
+			}
+			NOT = {
+			has_decision = GLA_strengthen_the_boogaloo_militias
+			}
+			NOT = {
+				has_country_flag = GLA_ai_forced_to_do_boogaloo_coup
+			}
+		}
+
+		available = {
+			NOT = {
+			has_idea = Unorganized_Boogaloo_2
+			}
+			NOT = {
+			has_idea = Unorganized_Boogaloo_3
+			}
+			NOT = {
+			has_idea = boogaloo_militias
+			}
+			NOT = {
+			has_decision = GLA_strengthen_the_boogaloo_militias
+			}
+		}
+		
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		#days_re_enable = 40
+		
+		cost = 80
+
+        days_remove = 80
+
+		remove_effect = {
+			swap_ideas = {
+			    remove_idea = Unorganized_Boogaloo
+			    add_idea = weakened_boogaloo_militias
+			}
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.2
+				tooltip_side = boogaloo_angry
+			}
+		}
+	}
+
+	GLA_weaken_the_boogaloo_militias_2 = {
+		priority = 100
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			has_idea = weakened_boogaloo_militias
+		}
+
+		available = {
+			has_idea = weakened_boogaloo_militias
+		}
+		
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		#days_re_enable = 40
+		
+		cost = 80
+
+        days_remove = 80
+
+		remove_effect = {
+			swap_ideas = {
+			    remove_idea = weakened_boogaloo_militias
+			    add_idea = weakened_boogaloo_militias_2
+			}
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.2
+				tooltip_side = boogaloo_angry
+			}
+		}
+	}
+
+	GLA_end_the_boogaloo = {
+		priority = 100
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			has_idea = weakened_boogaloo_militias_2
+		}
+
+		available = {
+			has_idea = weakened_boogaloo_militias_2
+		}
+		
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		#days_re_enable = 40
+		
+		cost = 80
+
+        days_remove = 50
+
+		remove_effect = {
+			remove_ideas = weakened_boogaloo_militias_2
+			add_power_balance_value = {
+				id = boogaloo_bop
+				value = -0.2
+				tooltip_side = boogaloo_angry
+			}
+
+			if = {
+                limit = {
+			        OR = {
+                        has_completed_focus = GLA_the_moderate_way
+			            has_completed_focus = GLA_the_paleolibertarianist_way
+			        }
+                }
+                country_event = {
+				    id = greatlake.30
+				    days = 0
+			    }
+            }
+
+			if = {
+                limit = { has_completed_focus = GLA_the_ancapistan_way }
+				country_event = {
+					id = greatlake.31
+					days = 0
+				}
+				hidden_effect = {
+					every_unit_leader = { 
+						if = {
+							limit = { has_trait = boogaloo_general }
+							remove_unit_leader = yes
+						}
+					}
+					delete_unit_template_and_units = {
+						division_template = "Boogaloo Militia"
+						disband = no
+					}
+					delete_unit_template_and_units = {
+						division_template = "KillDozer Division"
+						disband = no
+					}
+				}
+			}
+		}
+	}
+}
+
+GLA_election_decisions = {
+    #The Opps Election Decisions
+	GLA_mama_jo_taking_action = {
+	
+		icon = decision_generic_civil_support
+
+		priority = 10
+
+		allowed = { 
+			original_tag = GLA
+			#has_variable = GLA_opps
+			#has_country_flag = GLA_opp_side
+		}
+
+		available = {
+			NOT = {
+                has_variable = GLA_opps
+				has_country_flag = GLA_opp_side
+			}
+		}
+
+		days_mission_timeout = 25
+
+		fire_only_once = no
+
+		activation = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_opp_side
+		}
+
+		is_good = no
+
+		complete_effect = {
+
+		}
+
+		timeout_effect = {
+			add_to_variable = {
+				var = GLA_opps
+				value = -5
+				tooltip = GLA_the_chances_of_no_victory
+			}
+		}
+
+		cancel_effect = {
+
+		}
+	}
+
+	GLA_anti_jorgensen_propaganda = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_opp_side
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.01
+		    }
+			add_to_variable = {
+				var = GLA_opps
+				value = 5
+				tooltip = GLA_the_chances_of_victory
+			}
+		}
+	}
+
+	GLA_hold_a_rally = {
+		icon = GFX_decision_generic_political_address
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_opp_side
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.01
+		    }
+			add_to_variable = {
+				var = GLA_opps
+				value = 5
+				tooltip = GLA_the_chances_of_victory
+			}
+		}
+	}
+
+	GLA_strengthen_the_opps = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_opp_side
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.01
+		    }
+			add_to_variable = {
+				var = GLA_opps
+				value = 5
+				tooltip = GLA_the_chances_of_victory
+			}
+		}
+	}
+    
+	#Mama Jo Election Decisions
+	GLA_opps_taking_action = {
+	
+		icon = decision_generic_civil_support
+
+		priority = 10
+
+		allowed = { 
+			original_tag = GLA
+			#has_variable = GLA_opps
+			#has_country_flag = GLA_mama_jo_side
+		}
+
+		available = {
+			NOT = {
+                has_variable = GLA_opps
+				has_country_flag = GLA_mama_jo_side
+			}
+		}
+
+		days_mission_timeout = 25
+
+		fire_only_once = no
+
+		activation = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_mama_jo_side
+		}
+
+		is_good = no
+
+		complete_effect = {
+
+		}
+
+		timeout_effect = {
+			add_to_variable = {
+				var = GLA_opps
+				value = 5
+				tooltip = GLA_the_chances_of_victory
+			}
+		}
+
+		cancel_effect = {
+
+		}
+	}
+
+	GLA_anti_opp_propaganda = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_mama_jo_side
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.01
+		    }
+			add_to_variable = {
+				var = GLA_opps
+				value = -5
+				tooltip = GLA_the_chances_of_no_victory
+			}
+		}
+	}
+
+	GLA_mama_jo_rally = {
+		icon = GFX_decision_generic_political_address
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_mama_jo_side
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.01
+		    }
+			add_to_variable = {
+				var = GLA_opps
+				value = -5
+				tooltip = GLA_the_chances_of_no_victory
+			}
+		}
+	}
+
+	GLA_connect_with_the_voters = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_opps
+			has_country_flag = GLA_mama_jo_side
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.01
+		    }
+			add_to_variable = {
+				var = GLA_opps
+				value = -5
+				tooltip = GLA_the_chances_of_no_victory
+			}
+		}
+	}
+}
+
+GLA_libertarian_political_decisions = {
+
+	GLA_support_paleolibertarians = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 10
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_paleolibertarians
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+			has_variable = GLA_paleolibertarians
+			check_variable = {
+				GLA_paleolibertarians < 90
+			}
+		}
+		days_re_enable = 25
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		    add_to_variable = {
+				var = GLA_paleolibertarians
+				value = 5
+				tooltip = GLA_paleolibertarians_will_be_happy
+			}
+			hidden_effect = {
+			    GLA_libertarian_factions_pls_dont_go_over_100 = yes
+				GLA_paleolibertarians_modifer_change = yes
+				GLA_moderate_libertarians_modifer_change = yes
+				GLA_minarchists_modifer_change = yes
+				GLA_ancaps_modifer_change = yes
+			}
+		}
+	}
+
+	GLA_support_moderate_libertarians = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 10
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_moderate_libertarians
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+			has_variable = GLA_moderate_libertarians
+			check_variable = {
+				GLA_moderate_libertarians < 90
+			}
+		}
+		days_re_enable = 25
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		    add_to_variable = {
+				var = GLA_moderate_libertarians
+				value = 5
+				tooltip = GLA_moderate_libertarians_will_be_happy
+			}
+			hidden_effect = {
+			    GLA_libertarian_factions_pls_dont_go_over_100 = yes
+				GLA_paleolibertarians_modifer_change = yes
+				GLA_moderate_libertarians_modifer_change = yes
+				GLA_minarchists_modifer_change = yes
+				GLA_ancaps_modifer_change = yes
+			}
+		}
+	}
+
+	GLA_support_minarchists = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 10
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_minarchists
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+			has_variable = GLA_minarchists
+			check_variable = {
+				GLA_minarchists < 90
+			}
+		}
+		days_re_enable = 25
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		    add_to_variable = {
+				var = GLA_minarchists
+				value = 5
+				tooltip = GLA_minarchists_will_be_happy
+			}
+			hidden_effect = {
+			    GLA_libertarian_factions_pls_dont_go_over_100 = yes
+				GLA_paleolibertarians_modifer_change = yes
+				GLA_moderate_libertarians_modifer_change = yes
+				GLA_minarchists_modifer_change = yes
+				GLA_ancaps_modifer_change = yes
+			}
+		}
+	}
+
+	GLA_support_ancaps = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 10
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_variable = GLA_ancaps
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+			has_variable = GLA_ancaps
+			check_variable = {
+				GLA_ancaps < 90
+			}
+		}
+		days_re_enable = 25
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		    add_to_variable = {
+				var = GLA_ancaps
+				value = 5
+				tooltip = GLA_ancaps_will_be_happy
+			}
+			hidden_effect = {
+			    GLA_libertarian_factions_pls_dont_go_over_100 = yes
+				GLA_paleolibertarians_modifer_change = yes
+				GLA_moderate_libertarians_modifer_change = yes
+				GLA_minarchists_modifer_change = yes
+				GLA_ancaps_modifer_change = yes
+			}
+		}
+	}
+
+	GLA_the_question_of_migrants = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_libertarian_social_policies
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_libertarian_social_policies
+		}
+		days_remove = 10
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 10
+				value = 1
+			}
+		}
+		remove_effect = {
+		    country_event = {
+				id = greatlake.41
+				days = 0
+			}
+		}
+	}
+
+	GLA_the_question_of_climate_change = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_libertarian_social_policies
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_libertarian_social_policies
+		}
+		days_remove = 10
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 10
+				value = 1
+			}
+		}
+		remove_effect = {
+		    country_event = {
+				id = greatlake.42
+				days = 0
+			}
+		}
+	}
+
+	GLA_the_question_of_government_spending = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    has_completed_focus = GLA_zero_government_intervention
+			has_idea = GLA_a_constitutionality_accurate_government_5
+		}
+		available = {
+		    NOT = {
+			    has_country_flag = GLA_doing_political_things
+			}
+		    has_completed_focus = GLA_zero_government_intervention
+		}
+		days_remove = 10
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 10
+				value = 1
+			}
+		}
+		remove_effect = {
+		    country_event = {
+				id = greatlake.43
+				days = 0
+			}
+		}
+	}
+
+	GLA_no_more_bail_outs = {
+		icon = GFX_decision_generic_break_treaty
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 45
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_end_the_fed
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_end_the_fed
+		}
+		days_remove = 55
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 55
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			stability_weekly = 0.001
+            production_speed_buildings_factor = -0.05
+			production_factory_efficiency_gain_factor = -0.05
+			consumer_goods_factor = -0.10
+			consumer_goods_expected_value = -0.10
+		}
+	}
+
+	GLA_minimalize_government_spending = {
+		icon = GFX_decision_generic_break_treaty
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 65
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    has_completed_focus = GLA_end_the_fed
+			has_country_flag = {
+                flag = GLA_ron_paul_political_decision
+                value < 3
+            }
+		}
+		available = {
+		    NOT = {
+			    has_country_flag = GLA_doing_political_things
+			}
+		    has_completed_focus = GLA_end_the_fed
+		}
+		days_remove = 100
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 100
+				value = 1
+			}
+		}
+		modifier = {
+			stability_weekly = -0.002
+			consumer_goods_factor = -0.10
+			consumer_goods_expected_value = -0.10
+		}
+		remove_effect = {
+		    add_stability = 0.03
+			add_popularity = {
+				ideology = libertarian_right
+			    popularity = 0.03
+		    }
+			modify_country_flag = {
+                flag = GLA_ron_paul_political_decision
+                value = 1
+            }
+		}
+	}
+
+	GLA_anti_inflation_policies = {
+		icon = GFX_decision_eng_trade_unions_support
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_return_to_the_gold_standard
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_return_to_the_gold_standard
+		}
+		days_remove = 55
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 55
+				value = 1
+			}
+		}
+		remove_effect = {
+		    swap_ideas = {
+				remove_idea = GLA_the_gold_standard
+				add_idea = GLA_the_gold_standard_2
+			}
+		}
+	}
+
+	GLA_fix_the_government = {
+	
+		icon = decision_eng_trade_unions_support
+
+		priority = 10
+
+		allowed = { 
+			original_tag = GLA
+			#OR = {
+			#	has_idea = Inneffective_Government
+			#	has_idea = Inneffective_Government_2
+			#   has_idea = Inneffective_Government_3
+			#}
+		}
+
+		available = {
+            OR = {
+			    has_completed_focus = GLA_the_paleolibertarianist_way
+			    has_completed_focus = GLA_the_moderate_way
+			    has_completed_focus = GLA_the_ancapistan_way
+			}
+		    NOT = {
+			    OR = {
+				    has_idea = Inneffective_Government
+				    has_idea = Inneffective_Government_2
+			        has_idea = Inneffective_Government_3
+			    }
+			}
+		}
+
+		days_mission_timeout = 315
+
+		fire_only_once = yes
+
+		activation = {
+			OR = {
+			    has_completed_focus = GLA_the_paleolibertarianist_way
+			    has_completed_focus = GLA_the_moderate_way
+			    has_completed_focus = GLA_the_ancapistan_way
+			}
+		}
+
+		is_good = no
+
+		complete_effect = {
+
+		}
+
+		timeout_effect = {
+			add_popularity = {
+        		ideology = libertarian_right
+        		popularity = -0.1
+        	}
+			add_stability = -0.1
+			add_to_variable = {
+			    var = GLA_moderate_libertarians
+			    value = -10
+			    tooltip = GLA_moderate_libertarians_wont_be_happy
+		    }
+			add_to_variable = {
+				var = GLA_paleolibertarians
+				value = -10
+				tooltip = GLA_paleolibertarians_wont_be_happy
+			}
+			add_to_variable = {
+				var = GLA_minarchists
+				value = -10
+				tooltip = GLA_minarchists_wont_be_happy
+			}
+			add_to_variable = {
+				var = GLA_ancaps
+				value = -10
+				tooltip = GLA_ancaps_wont_be_happy
+			}
+			hidden_effect = {
+			    GLA_libertarian_factions_pls_dont_go_over_100 = yes
+				GLA_paleolibertarians_modifer_change = yes
+				GLA_moderate_libertarians_modifer_change = yes
+				GLA_minarchists_modifer_change = yes
+				GLA_ancaps_modifer_change = yes
+			}
+		}
+
+		cancel_effect = {
+
+		}
+	}
+	
+	GLA_fix_the_economy = {
+	
+		icon = decision_eng_trade_unions_support
+
+		priority = 10
+
+		allowed = { 
+			original_tag = GLA
+		    #OR = {
+			#	has_idea = Ruins_of_the_Rust_Belt
+			#	has_idea = Ruins_of_the_Rust_Belt_2
+			#   has_idea = Ruins_of_the_Rust_Belt_3
+			#	has_idea = Ruins_of_the_Rust_Belt_4
+			#}
+		}
+
+		available = {
+            OR = {
+			    has_completed_focus = GLA_the_paleolibertarianist_way
+			    has_completed_focus = GLA_the_moderate_way
+			    has_completed_focus = GLA_the_ancapistan_way
+			}
+			NOT = {
+			    OR = {
+				    has_idea = Ruins_of_the_Rust_Belt
+				    has_idea = Ruins_of_the_Rust_Belt_2
+			        has_idea = Ruins_of_the_Rust_Belt_3
+				    has_idea = Ruins_of_the_Rust_Belt_4
+			    }
+			}
+		}
+
+		days_mission_timeout = 500
+
+		fire_only_once = yes
+
+		activation = {
+			OR = {
+			    has_completed_focus = GLA_the_paleolibertarianist_way
+			    has_completed_focus = GLA_the_moderate_way
+			    has_completed_focus = GLA_the_ancapistan_way
+			}
+		}
+
+		is_good = no
+
+		complete_effect = {
+
+		}
+
+		timeout_effect = {
+			add_popularity = {
+        		ideology = libertarian_right
+        		popularity = -0.1
+        	}
+			add_stability = -0.1
+			add_to_variable = {
+			    var = GLA_moderate_libertarians
+			    value = -10
+			    tooltip = GLA_moderate_libertarians_wont_be_happy
+		    }
+			add_to_variable = {
+				var = GLA_paleolibertarians
+				value = -10
+				tooltip = GLA_paleolibertarians_wont_be_happy
+			}
+			add_to_variable = {
+				var = GLA_minarchists
+				value = -10
+				tooltip = GLA_minarchists_wont_be_happy
+			}
+			add_to_variable = {
+				var = GLA_ancaps
+				value = -10
+				tooltip = GLA_ancaps_wont_be_happy
+			}
+			hidden_effect = {
+			    GLA_libertarian_factions_pls_dont_go_over_100 = yes
+				GLA_paleolibertarians_modifer_change = yes
+				GLA_moderate_libertarians_modifer_change = yes
+				GLA_minarchists_modifer_change = yes
+				GLA_ancaps_modifer_change = yes
+			}
+		}
+
+		cancel_effect = {
+
+		}
+	}
+
+	GLA_sway_in_centrists = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_support
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_get_support
+		libertarian_right < 0.85
+		}
+		days_re_enable = 25
+		days_remove = 10
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 10
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+		}
+	}
+
+	GLA_use_social_media = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 15
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_support
+		has_active_mission = GLA_fix_the_economy
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_get_support
+		has_active_mission = GLA_fix_the_economy
+		}
+		days_re_enable = 25
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+		}
+		remove_effect = {
+		    add_days_mission_timeout = {
+				mission = GLA_fix_the_government
+				days = 10
+			}
+		    add_days_mission_timeout = {
+				mission = GLA_fix_the_economy
+				days = 20
+			}
+		}
+	}
+
+	GLA_deradicalize_the_party = {
+		icon = GFX_decision_generic_political_address
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_support
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_get_support
+		libertarian_right < 0.85
+		}
+		days_re_enable = 35
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			stability_weekly = 0.0010
+		}
+	}
+
+	GLA_promise_stablity = {
+		icon = GFX_decision_generic_political_address
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_work_with_other_libertarians
+		has_active_mission = GLA_fix_the_economy
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_work_with_other_libertarians
+		has_active_mission = GLA_fix_the_economy
+		}
+		days_re_enable = 30
+		days_remove = 8
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 8
+				value = 1
+			}
+		}
+		remove_effect = {
+		    add_days_mission_timeout = {
+				mission = GLA_fix_the_government
+				days = 10
+			}
+		    add_days_mission_timeout = {
+				mission = GLA_fix_the_economy
+				days = 20
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			stability_weekly = 0.0010
+		}
+	}
+
+	GLA_sway_in_moderate_libertarians = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_work_with_other_libertarians
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_work_with_other_libertarians
+		libertarian_right < 0.85
+		}
+		days_re_enable = 30
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+		}
+	}
+
+	GLA_promote_family_vaules = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_work_with_other_libertarians
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_work_with_other_libertarians
+		libertarian_right < 0.85
+		}
+		days_re_enable = 30
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			monthly_population = 0.05
+		}
+	}
+
+	GLA_promote_anarcho_capitalism = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_appease_moderate_libertarians
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_appease_moderate_libertarians
+		libertarian_right < 0.85
+		}
+		days_re_enable = 30
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+		}
+	}
+
+	GLA_cover_up_our_problems = {
+		icon = GFX_decision_hol_attract_foreign_investors
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_appease_moderate_libertarians
+		has_active_mission = GLA_fix_the_economy
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_appease_moderate_libertarians
+		has_active_mission = GLA_fix_the_economy
+		}
+		days_re_enable = 20
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 20
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_days_mission_timeout = {
+				mission = GLA_fix_the_government
+				days = 10
+			}
+		    add_days_mission_timeout = {
+				mission = GLA_fix_the_economy
+				days = 20
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+		}
+	}
+
+	GLA_showcase_our_progress = {
+		icon = GFX_decision_gre_paying_ifc_debt
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_appease_moderate_libertarians
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		has_completed_focus = GLA_appease_moderate_libertarians
+		libertarian_right < 0.85
+		}
+		days_re_enable = 30
+		days_remove = 15
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 15
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			stability_weekly = 0.0010
+		}
+	}
+
+	GLA_get_support_from_michigan = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 15
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		OR = {
+			    has_completed_focus = GLA_get_support
+			    has_completed_focus = GLA_work_with_other_libertarians
+			    has_completed_focus = GLA_appease_moderate_libertarians
+			}
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		OR = {
+			    has_completed_focus = GLA_get_support
+			    has_completed_focus = GLA_work_with_other_libertarians
+			    has_completed_focus = GLA_appease_moderate_libertarians
+			}
+		libertarian_right < 0.85
+		}
+		days_re_enable = 65
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			local_resources_factor = 0.05
+			production_factory_max_efficiency_factor = 0.05
+		}
+	}
+
+	GLA_get_support_from_wisconsin = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 15
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		OR = {
+			    has_completed_focus = GLA_get_support
+			    has_completed_focus = GLA_work_with_other_libertarians
+			    has_completed_focus = GLA_appease_moderate_libertarians
+			}
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		OR = {
+			    has_completed_focus = GLA_get_support
+			    has_completed_focus = GLA_work_with_other_libertarians
+			    has_completed_focus = GLA_appease_moderate_libertarians
+			}
+		libertarian_right < 0.85
+		}
+		days_re_enable = 65
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			monthly_population = 0.05
+			consumer_goods_factor = -0.05
+			consumer_goods_expected_value = -0.05
+			custom_modifier_tooltip = GLA_wisconsin_cheese
+		}
+	}
+
+	GLA_get_support_from_chicago = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 15
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		OR = {
+			    has_completed_focus = GLA_get_support
+			    has_completed_focus = GLA_work_with_other_libertarians
+			    has_completed_focus = GLA_appease_moderate_libertarians
+			}
+		libertarian_right < 0.85
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_political_things
+			}
+		OR = {
+			    has_completed_focus = GLA_get_support
+			    has_completed_focus = GLA_work_with_other_libertarians
+			    has_completed_focus = GLA_appease_moderate_libertarians
+			}
+		libertarian_right < 0.85
+		}
+		days_re_enable = 65
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_political_things
+				days = 30
+				value = 1
+			}
+		}
+		modifier = {
+			libertarian_right_drift = 0.05
+			research_speed_factor = 0.05
+			equipment_upgrade_xp_cost = -0.1
+			production_factory_efficiency_gain_factor = 0.05
+		}
+	}
+}
+
+GLA_libertarian_economic_decisions = {
+
+	GLA_clear_out_industrial_decay = {
+		icon = generic_merge_plant_materiel
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 100
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		days_remove = 250
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 250
+				value = 1
+			}
+		}
+		remove_effect = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						has_state_category = city
+						has_state_category = large_city
+						has_state_category = metropolis
+						has_state_category = megalopolis
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+		    }
+		}
+	}
+
+	GLA_build_mines = {
+		icon = steel
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		days_remove = 65
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 65
+				value = 1
+			}
+		}
+		remove_effect = {
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = steel
+                    amount = 5
+                }	
+		    }
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = tungsten
+                    amount = 5
+                }	
+		    }
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = aluminium
+                    amount = 5
+                }	
+		    }
+		}
+	}
+
+	GLA_find_oil = {
+		icon = oil
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 45
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		days_remove = 75
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 75
+				value = 1
+			}
+		}
+		remove_effect = {
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = oil
+                    amount = 5
+                }	
+		    }
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = oil
+                    amount = 5
+                }	
+		    }
+		}
+	}
+
+	GLA_revive_the_automotive_industry = {
+		icon = generic_factory
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 55
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		    num_of_owned_factories > 125
+		}
+		days_remove = 85
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 85
+				value = 1
+			}
+		}
+		remove_effect = {
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 2	
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 1	
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 1	
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	GLA_revive_the_steel_industry = {
+		icon = generic_factory
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 55
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		    num_of_owned_factories > 125
+		}
+		days_remove = 85
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 85
+				value = 1
+			}
+		}
+		remove_effect = {
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = steel
+                    amount = 5
+                }	
+		    }
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_resource = {
+                    type = steel
+                    amount = 5
+                }	
+		    }
+		}
+	}
+
+	GLA_the_reindustrialization_of_the_great_lakes = {
+		icon = generic_factory
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 100
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+			OR = {
+		        has_completed_focus = GLA_revive_the_rust_belt
+				has_completed_focus = GLA_the_corporate_hotspot
+		    }
+			num_of_owned_factories > 155
+		}
+		days_remove = 250
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 250
+				value = 1
+			}
+		}
+		remove_effect = {
+		    swap_ideas = {
+			    remove_idea = GLA_the_great_lakes_economy_2
+			    add_idea = GLA_the_great_lakes_economy_3
+			}
+		    every_owned_state = {
+				limit = {
+					OR = {
+						has_state_category = city
+						has_state_category = large_city
+						has_state_category = metropolis
+						has_state_category = megalopolis
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    				type = arms_factory
+    				level = 1
+    				instant_build = yes
+				}
+		    }
+		}
+	}
+
+	GLA_fight_off_unemployment = {
+		icon = generic_factory
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 65
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_make_new_jobs
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    has_completed_focus = GLA_make_new_jobs
+		}
+		days_remove = 115
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 115
+				value = 1
+			}
+		}
+		remove_effect = {
+		    add_stability = 0.05
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 2	
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}	
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 2	
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		    random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	GLA_corporate_projects = {
+		icon = generic_factory
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 115
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_the_corporate_hotspot
+		}
+		available = {
+			NOT = {
+			has_country_flag = GLA_doing_economic_things
+			}
+		    has_completed_focus = GLA_the_corporate_hotspot
+		    num_of_owned_factories > 135
+		}
+		days_remove = 300
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_economic_things
+				days = 300
+				value = 1
+			}
+		}
+		complete_effect = {
+		    add_ideas = GLA_corporate_projects
+		}
+		remove_effect = {
+		    remove_ideas = GLA_corporate_projects
+		}
+	}
+
+	GLA_take_a_loan = {
+		icon = hol_attract_foreign_investors
+		allowed = {
+			original_tag = GLA
+		}
+		#cost = 1
+		fire_only_once = no
+		ai_will_do = {
+			base = 1
+		}
+		visible = {
+		    has_completed_focus = GLA_our_broken_economy
+		}
+		available = {
+		    has_completed_focus = GLA_our_broken_economy
+		}
+		days_re_enable = 65
+		days_remove = 250
+		complete_effect = {
+		    add_ideas = GLA_loan
+		}
+		remove_effect = {
+		    remove_ideas = GLA_loan
+		    add_political_power = -80
+		}
+	}
+}
+
+GLA_boogaloo_political_decisions = {
+
+	#Autocrat Decisions
+	GLA_investigate_yarvin = {
+		icon = GFX_decision_eng_trade_unions_support
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		    has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		}
+		available = {
+		    NOT = {
+			    has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		    has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		}
+		days_remove = 45
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 45
+				value = 1
+			}
+		}
+		remove_effect = {
+			country_event = {
+				id = greatlake.62
+				days = 0
+			}
+		}
+	}
+
+	GLA_arrest_dissidents = {
+		icon = GFX_decision_generic_arrest
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		}
+		available = {
+			NOT = {
+			    has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		    has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		    any_owned_state = { 
+				resistance > 15
+			}
+		}
+		days_re_enable = 25
+		days_remove = 35
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 35
+				value = 1
+			}
+		}
+		modifier = {
+			political_power_gain = -0.1
+			stability_weekly = -0.0010
+			command_power_gain = -0.05
+		}
+		remove_effect = {
+			every_owned_state = { 
+				limit = { NOT = { is_core_of = GLA } resistance > 15 }
+				add_resistance = -15
+			}
+		}
+	}
+
+	GLA_keep_the_libertarians_under_control = {
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		autocratic < 0.99
+		}
+		available = {
+		    NOT = {
+			    has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		    has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		    autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			libertarian_right_drift = -0.05
+			drift_defence_factor = 0.1
+		}
+	}
+
+	GLA_crush_national_guard_remnants = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_a_patriotic_dictatorship
+		autocratic < 0.99
+		}
+		available = {
+			NOT = {
+			    has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		    has_completed_focus = GLA_establish_a_patriotic_sercet_police
+		    autocratic < 0.99
+		}
+		days_re_enable = 20
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 30
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			stability_weekly = 0.0010
+		}
+	}
+
+	GLA_crush_anti_patriot_rhetoric = {
+		icon = GFX_decision_generic_USA_flag
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_a_patriotic_dictatorship
+		autocratic < 0.99
+		}
+		available = {
+		    NOT = {
+			    has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		    has_completed_focus = GLA_a_patriotic_dictatorship
+		    autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			war_support_weekly = 0.0010
+			stability_weekly = -0.0010
+		}
+	}
+
+	GLA_silence_the_people = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_a_patriotic_dictatorship
+		autocratic < 0.99
+		}
+		available = {
+			NOT = {
+			    has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		    has_completed_focus = GLA_a_patriotic_dictatorship
+		    autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			stability_weekly = -0.0010
+			drift_defence_factor = 0.1
+		}
+	}
+
+	#Anarchist Decisions
+	GLA_connect_with_the_people = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_in_touch_with_the_people
+		autocratic < 0.90
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		has_completed_focus = GLA_get_in_touch_with_the_people
+		autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			stability_weekly = 0.0010
+		}
+	}
+
+	GLA_work_with_the_moderate_left = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_in_touch_with_the_people
+		autocratic < 0.90
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		has_completed_focus = GLA_get_in_touch_with_the_people
+		autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			democrat_drift = 0.03
+		}
+	}
+
+	GLA_work_with_the_moderate_right = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_get_in_touch_with_the_people
+		autocratic < 0.99
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		has_completed_focus = GLA_get_in_touch_with_the_people
+		autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			republican_drift = 0.03
+		}
+	}
+
+	GLA_promote_patriotism = {
+		icon = GFX_decision_generic_USA_flag
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_a_patriotic_anarchist_society
+		autocratic < 0.99
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		has_completed_focus = GLA_a_patriotic_anarchist_society
+		autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 20
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 20
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			war_support_weekly = 0.0010
+		}
+	}
+
+	GLA_promote_anarchic_unity = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_a_patriotic_anarchist_society
+		autocratic < 0.99
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		has_completed_focus = GLA_a_patriotic_anarchist_society
+		autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			stability_weekly = 0.0005
+			war_support_weekly = 0.0005
+		}
+	}
+
+	GLA_promote_stability = {
+		icon = GFX_decision_SWI_swiss_democratic_tradition_campaign
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 45
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+		has_completed_focus = GLA_a_patriotic_anarchist_society
+		autocratic < 0.99
+		}
+		available = {
+		NOT = {
+			has_country_flag = GLA_doing_boogaloo_things_2
+			}
+		has_completed_focus = GLA_a_patriotic_anarchist_society
+		autocratic < 0.99
+		}
+		days_re_enable = 20
+		days_remove = 35
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_boogaloo_things_2
+				days = 35
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			stability_weekly = 0.0010
+		}
+	}
+}
+
+GLA_yarvin_political_decisions = {
+
+    GLA_crack_down_on_boogaloo_sympathizers = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 45
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_absolutist_rule
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_absolutist_rule
+		}
+		days_re_enable = 20
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+			country_event = {
+				id = greatlake.70
+				days = 0
+			}
+		}
+	}
+
+	GLA_convert_libertarians = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_absolutist_rule
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_absolutist_rule
+			autocratic < 0.99
+		}
+		days_re_enable = 20
+		days_remove = 30
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 30
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+		}
+	}
+
+	GLA_more_surveillance_funding = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 85
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_our_own_social_credit_system
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_our_own_social_credit_system
+		}
+		days_re_enable = 50
+		days_remove = 35
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 35
+				value = 1
+			}
+		}
+		modifier = {
+			resistance_activity = -0.15
+			resistance_growth = -0.1
+		}
+	}
+
+	GLA_fully_establish_social_credit = {
+		icon = GFX_decision_recruit_operative
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 85
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_our_own_social_credit_system
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_our_own_social_credit_system
+		}
+		days_remove = 50
+		days_re_enable = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 35
+				value = 1
+			}
+		}
+		modifier = {
+			compliance_growth = 0.1
+			compliance_gain = 0.05
+		}
+	}
+
+	GLA_anti_modernity_propaganda = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_traditional_societal_structures
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_traditional_societal_structures
+			autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			war_support_weekly = 0.0010
+		}
+	}
+
+	GLA_traditionalist_propaganda = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_traditional_societal_structures
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_traditional_societal_structures
+			autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			monthly_population = 0.05
+		}
+	}
+
+	GLA_ban_lgbtq_organizations = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_fight_against_degenerates
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_fight_against_degenerates
+			autocratic < 0.99
+		}
+		days_remove = 35
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 35
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			drift_defence_factor = 0.1
+			stability_weekly = -0.0010
+		}
+	}
+
+	GLA_internet_censorship = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_fight_against_degenerates
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_fight_against_degenerates
+			autocratic < 0.99
+		}
+		days_remove = 45
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 45
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			drift_defence_factor = 0.1
+			stability_weekly = -0.0010
+		}
+	}
+
+	GLA_promote_libertarian_social_views = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_dark_enlightenment
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_dark_enlightenment
+			autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			libertarian_right_drift = 0.03
+			stability_weekly = 0.0010
+		}
+	}
+
+	GLA_connect_with_the_common_man = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_dark_enlightenment
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_dark_enlightenment
+			autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			stability_weekly = 0.0005
+			war_support_weekly = 0.0005
+		}
+	}
+
+	GLA_censor_anti_yarvin_social_media_accounts = {
+		icon = GFX_decision_oppression
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_the_media_dark_age
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_the_media_dark_age
+			autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+			drift_defence_factor = 0.1
+			stability_weekly = -0.0010
+		}
+	}
+
+	GLA_utilize_the_media = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = {
+			original_tag = GLA
+		}
+		cost = 35
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = GLA_the_media_dark_age
+			autocratic < 0.99
+		}
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things
+			}
+			has_completed_focus = GLA_the_media_dark_age
+			autocratic < 0.99
+		}
+		days_re_enable = 15
+		days_remove = 25
+		complete_effect = {
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things
+				days = 25
+				value = 1
+			}
+		}
+		modifier = {
+			autocratic_drift = 0.05
+		}
+	}
+}
+
+GLA_yarvin_balance_of_power_category = {
+
+	GLA_sell_government_land = {
+		priority = 25
+		icon = GFX_decision_hol_attract_foreign_investors
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things_2
+			}
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 5
+
+		days_remove = 30
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = yarvin_bop
+				value = 0.05
+				tooltip_side = yarvin_ceo
+			}
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things_2
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+			random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = -1
+			}
+		}
+	}
+
+	GLA_deals_with_ceos = {
+		priority = 25
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things_2
+			}
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 5
+
+		days_remove = 30
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = yarvin_bop
+				value = 0.05
+				tooltip_side = yarvin_ceo
+			}
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things_2
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+			random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	GLA_meet_with_corporations = {
+		priority = 25
+		icon = GFX_decision_gre_investment_decisions
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things_2
+			}
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 5
+
+		days_remove = 30
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = yarvin_bop
+				value = 0.05
+				tooltip_side = yarvin_ceo
+			}
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things_2
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		
+		}
+	}
+
+	GLA_more_authority_to_yarvin = {
+		priority = 25
+		icon = GFX_decision_generic_civil_support
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things_2
+			}
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 5
+
+		days_remove = 30
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = yarvin_bop
+				value = -0.05
+				tooltip_side = yarvin_power
+			}
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things_2
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		
+		}
+	}
+
+	GLA_keep_the_ceos_under_control = {
+		priority = 25
+		icon = GFX_decision_oppression
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things_2
+			}
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 5
+
+		days_remove = 30
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = yarvin_bop
+				value = -0.05
+				tooltip_side = yarvin_power
+			}
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things_2
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+		
+		}
+	}
+
+	GLA_sezie_private_land = {
+		priority = 25
+		icon = GFX_decision_generic_confiscation
+
+		allowed = {
+			original_tag = GLA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = GLA_doing_yarvin_things_2
+			}
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 5
+
+		days_remove = 30
+		
+		cost = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = yarvin_bop
+				value = -0.05
+				tooltip_side = yarvin_power
+			}
+			set_country_flag = {
+				flag = GLA_doing_yarvin_things_2
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+			random_controlled_state = {
+				limit = {is_core_of = ROOT} #This way we guarantee it is in a core state under your control
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+}

@@ -1,0 +1,150 @@
+﻿l_english:
+ 
+ ## Custom Technologies form Miku
+ miku_folder:0 "Vocaloid Secret Technologies"
+ miku_folder_desc:0 "Special custom technologies only the Vocaloid paths can access"
+ 
+ 
+ # Flags and tooltips
+ LGB_mikue_possible_flag:0 "Crypton Future Media, Inc. has bought major facilities in New Orleans!"
+ LGB_miku_warning_flag:0 "§RCould lead to some weird things!§!"
+ LGB_homofascism_warning_flag:0 "§RRadicalism will start rising amongst our ranks and may potentially lead to a coup!§!"
+ LGB_new_advisors_miku_tt:0 "§GMany new advisors and generals are now unlocked!§!"
+ 
+ 
+ # Traits
+ LGB_der_furrer:0 "Der Furrer"
+ LGB_likes_animals:0 "Likes Animals"
+ LGB_likes_animals_desc:0 "Seriously, wtf bro"
+ LGB_gay_white_supremacy_trait:0 "Gay White Supremacist"
+ LGB_master_propagandist_trait:0 "Propagandist"
+ LGB_hatsune_miku_trait:0 "AI Vocaloid"
+ LGB_miku_decree_trait:0 "The 'Miku Decree'"
+ LGB_miku_decree_trait_desc:0 "Although to the public it appears that AI Vocaloid Hatsune Miku is the Head of State, true control of the government lies in the shadows. Governing behind the costume of Hatsune Miku, whoever is really in control is able to govern effectively."
+ LGB_miku_legitimacy_questioned_trait:0 "An AI Leader?"
+ LGB_miku_legitimacy_questioned_trait_desc:0 "Many people question how an AI can be a leader. That's because it isn't."
+ LGB_furry_nazi_trait:0 "Representative of Furries and Nazis"
+ LGB_crypton_future_media_comma_inc_designer_trait:0 "High-Tech Media Company"
+ LGB_femboy_lover_trait:0 "Femboy Lover"
+ LGB_femboy_attack_modifier_tt:0 "  - Femboy Attack: §G+15%§!"
+ LGB_military_of_tops_modifier_tt:0 "Top/Bottom Ratio: §G+25%§!"
+ LGB_uwu_factor_modifier_tt:0 "  - UwU Factor: §G+100%§!"
+ LGB_polish_envoy_trait:0 "Polish Envoy"
+ LGB_transfemme_crusader_trait:0 "Transfemme Crusader"
+ LGB_fukase_jester_trait:0 "Jester"
+ LGB_oliver_naval_trait:0 "Grand Admiral"
+ LGB_megurine_luka_trait:0 "Master Tactician"
+ LGB_len_trait:0 "Bratty Brilliance"
+ LGB_rin_trait:0 "Disciplined Mastermind"
+ LGB_gumi_trait:0 "Cheerful Enforcer"
+ LGB_neru_trait:0 "Aggressive Researcher"
+ LGB_kaito_trait:0 "Fleet Organizer"
+ LGB_vflower_trait:0 "Air Force Coordinator"
+ LGB_teto_advisor_trait:0 "Vice President"
+ LGB_teto_advisor_chief_trait:0 "Dramatic Trouble Maker"
+ 
+ 
+ #Parties
+ LGB_democrat_party:0 "Forsyth Loyalists"
+ LGB_democrat_party_long:0 "Forsyth Loyalists"
+ LGB_libertarian_left_party:0 "Progressive Party"
+ LGB_libertarian_left_party_long:0 "Progressive Party"
+ LGB_autocratic_party:0 "PRIDE"
+ LGB_autocratic_party_long:0 "PRIDE"
+ LGB_authoritarian_left_party:0 "CFM Inc."
+ LGB_authoritarian_left_party_long:0 "Crypton Future Media Inc."
+ LGB_republican_party:0 "GAT"
+ LGB_republican_party_long:0 "Gays Against Trans"
+ 
+ 
+ #Cosmetics
+ LGB_hatsunia:0 "Hatsunia"
+ LGB_hatsunia_ADJ:0 "Hatsunian"
+ LGB_hatsunia_DEF:0 "the Republic of Hatsunia Mikuland"
+ 
+ 
+ # War Tree
+ LGB_fighting_for_tolerance:0 "Fighting For Tolerance"
+ LGB_fighting_for_tolerance_desc:0 ""
+ LGB_seek_support_in_cities:0 "Seek Support in Cities"
+ LGB_seek_support_in_cities_desc:0 ""
+ LGB_secure_louisiana:0 "Secure Louisiana"
+ LGB_secure_louisiana_desc:0 ""
+ LGB_against_hate:0 "Against Hate"
+ LGB_against_hate_desc:0 ""
+ LGB_some_hate_is_ok:0 "Some Hate is Ok"
+ LGB_some_hate_is_ok_desc:0 ""
+ LGB_rehabilitate_the_klan:0 "Rehabilitate the Klan"
+ LGB_rehabilitate_the_klan_desc:0 ""
+ LGB_use_overseas_funding:0 "Use Overseas Funding"
+ LGB_use_overseas_funding_desc:0 ""
+ LGB_rally_the_miku_fans:0 "Rally the Miku Fans"
+ LGB_rally_the_miku_fans_desc:0 ""
+ LGB_enlist_the_gays:0 "Enlist the Gays"
+ LGB_enlist_the_gays_desc:0 ""
+ LGB_an_open_hand_to_defectors:0 "Reach Out to Defectors"
+ LGB_an_open_hand_to_defectors_desc:0 ""
+ LGB_fight_for_love:0 "Fight For Love"
+ LGB_fight_for_love_desc:0 ""
+ 
+ # Ideas and Designers
+ crypton_future_media_comma_inc_designer:0 "Crypton Future Media, Inc."
+ 
+ 
+ #Events
+ lgb_events.1.t:0 "Crypton Future Media, Inc. Acquires Major Holdings in New Orleans"
+ lgb_events.1.d:0 ""
+ lgb_events.1.a:0 "Allow them to continue"
+ lgb_events.1.b:0 "Better not to..."
+ 
+ lgb_events.2.t:0 "Fracturing of the LGBTQ+ Community"
+ lgb_events.2.d:0 "smth abt black/brown/non-whites being too conservative yaddah yaddah yaddah"
+ lgb_events.2.a:0 "We are all human"
+ lgb_events.2.b:0 "When have they ever fought for our rights?"
+ 
+ lgb_events.3.t:0 "Gay Captured Klansman Executed!"
+ lgb_events.3.d:0 ""
+ lgb_events.3.a:0 "Haters deserve to be punished"
+ lgb_events.3.b:0 "What happened to a fair trial?"
+ 
+ lgb_events.4.t:0 "Radicals Question RuPaul's Leadership"
+ lgb_events.4.d:0 ""
+ lgb_events.4.a:0 ""
+ 
+ lgb_events.5.t:0 "Radicals Join Forces With Nazi Extremists!"
+ lgb_events.5.d:0 ""
+ lgb_events.5.a:0 "That's it, court martial them!"
+ lgb_events.5.b:0 "What could go wrong?"
+ 
+ lgb_events.6.t:0 "The Radical Coup"
+ lgb_events.6.d:0 ""
+ lgb_events.6.a:0 "Homofascism?"
+ 
+ lgb_events.7.t:0 "Resistance to Our Rule"
+ lgb_events.7.d:0 ""
+ lgb_events.7.a:0 "We must deal with this"
+ 
+ lgb_events.8.t:0 "Securing Crypton Future Media, Inc.'s Loyalty"
+ lgb_events.8.d:0 ""
+ lgb_events.8.a:0 "Pay the price"
+ lgb_events.8.b:0 "Nationalize their property!"
+  
+ lgb_events.9.t:0 "The Hatsune Miku Coup"
+ lgb_events.9.d:0 ""
+ lgb_events.9.a:0 "What the fuck-"
+ 
+ 
+ 
+ 
+ lgb_events.13.t:0 "The Fabulous Reich Falls as Machines Rise"
+ lgb_events.13.d:0 "Crypton Future Media Inc. extends control over the Fabulous Reich after leadership flees. Crypton Future Media, well known for its vocal synthesizers, was introduced to the Fabulous regime through property grants and acquisitions. Through a collaborative effort between private sector forces and the previous regime, Crypton led the development of modern Artificial Intelligence Algorithms (AIA), aiming to release true AI. However, tensions grew tense as the war raged on, for the Reich demanded further innovations from its corporations. The breaking point came last week, when a bill to restrict private sector autonomy passed. In the aftermath of a chaotic night, it appears a new administration has come to power, as Crypton announces their greatest achievement, a fully functioning artificial intelligence model of their most popular character, Hatsune Miku. "
+ lgb_events.13.a:0 "IS THAT FUCKING HATSUNE MIKU?"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

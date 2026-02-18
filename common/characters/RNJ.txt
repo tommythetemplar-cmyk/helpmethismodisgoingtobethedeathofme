@@ -1,0 +1,18 @@
+characters={
+
+	### Country Leaders ###
+	RNJ_chris_christie = {
+		name = RNJ_chris_christie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNJ/Christie.png"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

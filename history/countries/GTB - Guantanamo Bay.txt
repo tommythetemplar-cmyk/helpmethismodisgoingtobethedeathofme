@@ -1,0 +1,24 @@
+capital = 490
+
+set_politics = {
+	ruling_party = autocratic
+	last_election = "2018.7.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 60
+	republican = 10
+	democrat = 10
+	authoritarian_left = 0
+	libertarian_right = 10
+	libertarian_left = 10
+}
+
+### Country Leaders ###
+recruit_character = GTB_joint_task_force_guantanamo_bay
+recruit_character = GTB_osama_bin_laden
+
+add_ideas = {
+	Guantanamo_Bay
+}

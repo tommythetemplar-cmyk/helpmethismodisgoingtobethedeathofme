@@ -1,0 +1,182 @@
+characters={
+
+	### Country Leaders
+	
+	NAB_tom_kawczynski = {
+		name = NAB_tom_kawczynski
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAB/Tom_k.dds"
+			}
+			army = {
+				large = "gfx/leaders/NAB/Tom_k.dds"
+				small = "gfx/interface/ideas/NAB/NAB_Tom_Kawczynski_MAA.dds"
+			}
+		}
+		country_leader = {
+			ideology = neonazism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { career_officer inspirational_leader politically_connected } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = NAB_Tom_Kawczynski
+            cost = 150
+            allowed = {
+                tag = NAB
+            }
+            visible = { 
+                tag = NAB
+            }
+            available = { 
+				has_completed_focus = NAB_Open_Up_Our_Political_Sphere
+            }
+            traits = {
+				NAB_Neo_Nationalism
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+	}
+	
+	NAB_Mike_Ma = {
+		name = NAB_Mike_Ma
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAB/Mike_Ma.dds"
+			}
+			army = {
+				large = "gfx/leaders/NAB/Mike_Ma.dds"
+				small = "gfx/interface/ideas/NAB/NAB_Mike_Ma_MAA.dds"
+			}
+		}
+		
+		country_leader = {
+			ideology = eco_fascism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality trait_mountaineer politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = NAB_Mike_Ma
+            cost = 150
+            allowed = {
+                tag = NAB
+            }
+            visible = { 
+                tag = NAB
+            }
+			available = { 
+				has_completed_focus = NAB_Open_Up_Our_Political_Sphere
+            }
+            traits = {
+				NAB_Eco_Fascism
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+	}
+	
+	NAB_Nick_Land = {
+		name = NAB_Nick_Land
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAB/Nick_Land.dds"
+			}
+			army = {
+				large = "gfx/leaders/NAB/Nick_Land.dds"
+				small = "gfx/interface/ideas/NAB/NAB_Nick_Land_MAA.dds"
+			}
+		}
+		
+		country_leader = {
+			ideology = anarcho_capitalism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality hill_fighter trait_cautious politically_connected } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = NAB_Nick_Land
+            cost = 150
+            allowed = {
+                tag = NAB
+            }
+            visible = { 
+                tag = NAB
+            }
+			available = {  
+				has_completed_focus = NAB_Open_Up_Our_Political_Sphere
+            }
+            traits = {
+				NAB_Accelerationism
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+		
+	}
+
+	NAB_alek_yerbury = {
+		name = "Alek Yerbury"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/NAB/alek_yerbury_advisor.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/NAB/alek_yerbury_advisor.tga"
+			}
+		}
+		advisor = {
+	            slot = political_advisor
+	            idea_token = NAB_alek_yerbury_advisor
+	            cost = 150
+	            allowed = {
+	                tag = NAB
+	            }
+	            visible = { 
+	                tag = NAB
+	            }
+		    available = {  
+			has_completed_focus = NAB_Open_Up_Our_Political_Sphere
+	            }
+	            traits = {
+			NAB_slim_hitler
+	            }
+        	    ai_will_do = {
+        	        factor = 50
+        	    }
+        	}
+		
+	}
+	
+}

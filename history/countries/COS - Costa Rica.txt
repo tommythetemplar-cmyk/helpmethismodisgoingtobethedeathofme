@@ -1,0 +1,32 @@
+capital = 457
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2019.2.3"
+	election_frequency = 60
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 2
+	republican = 35
+	democrat = 19
+	authoritarian_left = 0
+	libertarian_right = 3
+	libertarian_left = 41
+}
+
+### Country Leaders ###
+recruit_character = COS_carlos_alvarado
+recruit_character = COS_fabricio_alvarado
+recruit_character = COS_antonio_alvarez
+recruit_character = COS_carlos_avendano_calvo
+recruit_character = COS_humberto_vargas_carbonell
+recruit_character = COS_otto_guevara
+
+add_ideas = {
+	BUL_army_restrictions
+}

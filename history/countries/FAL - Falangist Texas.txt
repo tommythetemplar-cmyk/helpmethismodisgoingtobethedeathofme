@@ -1,0 +1,60 @@
+capital = 301
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+
+add_ideas = {
+	TEX_reclaim_texas
+
+	#laws
+	service_by_requirement
+}
+
+set_politics = {
+	ruling_party = autocratic
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 99
+	republican = 0
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 0
+	libertarian_left = 1
+}
+
+### Country Leaders ###
+recruit_character = FAL_jose_angel_gutierrez
+recruit_character = FAL_mauricio_garcia
+recruit_character = FAL_jose_gomez_iii
+recruit_character = FAL_stonetoss
+recruit_character = FAL_carlos_montes
+recruit_character = FAL_juan_miguel_martinez
+recruit_character = FAL_carnal_juan_aguirre
+recruit_character = FAL_belinda_roman
+recruit_character = FAL_ernesto_fraga
+recruit_character = FAL_eduardo_mendez
+recruit_character = FAL_hector_yanez
+recruit_character = FAL_valentina_gomez
+recruit_character = FAL_leticia_van_de_putte
+#

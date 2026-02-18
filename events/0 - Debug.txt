@@ -1,0 +1,135 @@
+add_namespace = _debug
+
+#annex all coastal states
+
+country_event = {
+	id = _debug.1
+	title = _debug.1.t
+	desc = _debug.1.d
+	
+	picture = GFX_report_event_czech_soldiers_01
+
+	is_triggered_only = yes
+
+	option = {
+		name = _debug.1.a
+		every_state = {
+			limit = {is_coastal = yes}
+			transfer_state_to = ROOT
+		}
+	}
+}
+
+#annex all other tags
+
+country_event = {
+	id = _debug.2
+	title = _debug.2.t
+	desc = _debug.2.d
+	
+	picture = GFX_report_event_czech_soldiers_01
+
+	is_triggered_only = yes
+
+	option = {
+		name = _debug.2.a
+		every_country = {
+			limit = { NOT = { tag = ROOT }}
+			ROOT = {
+				annex_country = {
+					target = PREV
+					transfer_troops = no
+				}
+			}
+		}
+	}
+}
+
+#set tag to blank name and black
+
+country_event = {
+	id = _debug.3
+	title = _debug.3.t
+	desc = _debug.3.d
+	
+	picture = GFX_report_event_czech_soldiers_01
+
+	is_triggered_only = yes
+
+	option = {
+		name = _debug.2.a
+		set_cosmetic_tag = TEX_TEST_NULL
+	}
+}
+
+#USA debug- change the portrait of the Donald
+country_event = {
+	id = _debug.4
+	title = _debug.4.t
+	desc = _debug.4.d
+	#picture =
+	is_triggered_only = yes
+	#default
+	option = {
+		name = _debug.4.a
+		set_portraits = {
+		    character = USA_donald_trump
+		    army = { large ="GFX_portrait_original_donald" }
+		    civilian = { large ="GFX_portrait_original_donald" }
+		}
+	}
+	#unification
+	option = {
+		name = _debug.4.b
+		set_portraits = {
+		    character = USA_donald_trump
+		    army = { large ="GFX_portrait_unification_donald" }
+		    civilian = { large ="GFX_portrait_unification_donald" }
+		}
+	}
+	#dark maga
+	option = {
+		name = _debug.4.c
+		set_portraits = {
+		    character = USA_donald_trump
+		    army = { large ="GFX_portrait_dark_maga_donald" }
+		    civilian = { large ="GFX_portrait_dark_maga_donald" }
+		}
+	}
+	#next page
+	option = {
+		name = _debug.4.e
+		country_event = _debug.5
+	}
+}
+#the donald portrait change page 2
+country_event = {
+	id = _debug.5
+	title = _debug.5.t
+	desc = _debug.5.d
+	#picture =
+	is_triggered_only = yes
+	#communism
+	option = {
+		name = _debug.5.a
+		set_portraits = {
+		    character = USA_donald_trump
+		    army = { large ="GFX_portrait_maga_communism_donald" }
+		    civilian = { large ="GFX_portrait_maga_communism_donald" }
+		}
+	}
+	#June 2025 Portrait
+	option = {
+		name = _debug.5.b
+		set_portraits = {
+		    character = USA_donald_trump
+		    army = { large ="GFX_portrait_tradcon_donald" }
+		    civilian = { large ="GFX_portrait_tradcon_donald" }
+		}
+	}
+	#previous page
+	option = {
+		name = _debug.5.c
+		country_event = _debug.4
+	}
+}

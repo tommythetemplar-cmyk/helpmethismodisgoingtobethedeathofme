@@ -1,0 +1,4001 @@
+focus_tree = {
+	id = indiana
+	continuous_focus_position = { x = 0 y = 2000 } 
+	country = {
+		factor = 0
+		# Screw the former dev, this tree is a mess -Turklander
+		modifier = {
+			add = 10
+			tag = NPA
+		}
+	}
+	
+	
+#######################
+### INDUSTRIAL PATH ###
+#######################
+
+	focus = {
+		id = NPA_legacy_of_the_united_states
+		cost = 5
+		icon = GFX_focus_NPA_Legacy_Of_The_United_States_2
+		x = -5
+		y = 0
+		completion_reward = {
+			add_political_power = 80
+			every_state = {
+				limit = {
+					is_owned_by = USA
+				}
+				add_claim_by = NPA
+			}
+			set_country_flag = {
+				flag = reunification_start
+				value = 2
+			}
+			set_country_flag = reunification_wars
+		}
+	}
+	focus = {
+		id = NPA_focus_on_missouri
+		cost = 4
+		icon = GFX_focus_NPA_Focus_On_Missouri_2
+		x = 3
+		y = 1
+		relative_position_id = NPA_legacy_of_the_united_states
+		available = {
+			controls_state = 230
+			controls_state = 236
+			controls_state = 239
+			controls_state = 231
+			controls_state = 232
+			controls_state = 238
+		}
+		prerequisite = { focus = NPA_legacy_of_the_united_states  }
+		completion_reward = {
+		    231 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			230 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_focus_on_illinois
+		cost = 4
+		icon = GFX_focus_NPA_Focus_On_Illinois_2
+		x = -3
+		y = 1
+		relative_position_id = NPA_legacy_of_the_united_states
+		available = {
+			controls_state = 215
+			controls_state = 196
+			controls_state = 194
+		}
+		prerequisite = { focus = NPA_legacy_of_the_united_states }
+		completion_reward = {
+		    215 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			294 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_focus_on_kansas
+		cost = 4
+		icon = GFX_focus_NPA_Focus_On_Kansas_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_legacy_of_the_united_states
+		available = {
+			controls_state = 426
+			controls_state = 233
+			controls_state = 240
+			controls_state = 235
+			controls_state = 243
+		}
+		prerequisite = { focus = NPA_legacy_of_the_united_states }
+		completion_reward = {
+		    243 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			426 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_agricultural_machinery_monopoly
+		cost = 5
+		icon = GFX_focus_NPA_Agricultural_Machinery_Monopoly_2
+		x = 1
+		y = 1
+		relative_position_id = NPA_focus_on_illinois
+		prerequisite = { 
+			focus = NPA_focus_on_illinois
+			focus = NPA_focus_on_kansas  
+		}
+		completion_reward = {
+			add_ideas = NPA_agricultural_machinery_monopoly
+		}
+		
+	}
+	focus = {
+		id = NPA_university_of_chicago
+		cost = 5
+		icon = GFX_focus_NPA_University_of_Chicago
+		x = -1
+		y = 1
+		relative_position_id = NPA_focus_on_illinois
+		available = {
+			NOT = { has_war_with = USA }
+			controls_state = 198
+			controls_state = 197
+			controls_state = 209
+		}
+		prerequisite = { 
+			focus = NPA_focus_on_illinois 
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = NPA_turn_extremists_into_mules
+		cost = 5
+		icon = GFX_focus_NPA_Turn_Extremists_Into_Mules_2
+		x = 0
+		y = 2
+		relative_position_id = NPA_focus_on_illinois
+		available = {
+			NOT = { has_war_with = USA }
+		}
+		prerequisite = { 
+			focus = NPA_focus_on_illinois 
+			focus = NPA_focus_on_kansas 
+		}
+		completion_reward = {
+			custom_effect_tooltip = NPA_TRIM_tt
+		}
+	}
+	focus = {
+		id = NPA_central_capital
+		cost = 5
+		icon = GFX_focus_NPA_A_More_Central_Capital
+		x = 1
+		y = 1
+		relative_position_id = NPA_focus_on_missouri
+		available = {
+			NOT = { has_war_with = USA }			
+			OR = { 
+				has_completed_focus = NPA_christian_first 
+				has_completed_focus = NPA_retire_in_glory 
+				has_completed_focus = NPA_old_republican_party_reshuffle 
+				has_completed_focus = NPA_forge_new_alliances
+			}			
+			controls_state = 238
+		}
+		prerequisite = { 
+			focus = NPA_focus_on_missouri  
+		}
+		completion_reward = {
+			238 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 4
+    					instant_build = yes
+				}
+				add_building_construction = {
+    					type = infrastructure
+    					level = 4
+    					instant_build = yes
+				}
+			}
+			set_capital = { state = 238 }
+		}
+	}
+	focus = {
+		id = NPA_steel_and_wheels
+		cost = 5
+		icon = GFX_focus_NPA_Steel_And_Wheels_2
+		x = 0
+		y = 2
+		relative_position_id = NPA_focus_on_missouri
+		prerequisite = { 
+			focus = NPA_focus_on_kansas
+			focus = NPA_focus_on_missouri  
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = NPA_tech_SaW_1
+				bonus = 3.0
+				uses = 1
+				category = motorized_equipment
+			}
+			add_tech_bonus = {
+				name = NPA_tech_SaW_2
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+			add_tech_bonus = {
+				name = NPA_tech_SaW_3
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = NPA_tech_SaW_4
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+			}
+		}
+	}
+	focus = {
+		id = NPA_strike_the_right_balance
+		cost = 5
+		icon = GFX_focus_NPA_Strike_The_Right_Balance_2
+		x = 0
+		y = 2
+		relative_position_id = NPA_focus_on_kansas
+		available = {
+			NOT = { has_war_with = USA }
+		}
+		prerequisite = { 
+			focus = NPA_focus_on_kansas 
+		}
+		prerequisite = { 
+			focus = NPA_back_to_paper_books 
+		}
+		prerequisite = { 
+			focus = NPA_agricultural_machinery_monopoly 
+		}
+		completion_reward = {
+			random_owned_state = {
+		        add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+			random_owned_state = {
+		        add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+			random_owned_state = {
+		        add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_chicago_naval_dockyards
+		cost = 5
+		icon = GFX_focus_NPA_Chicago_Dockyards
+		x = -1
+		y = 1
+		relative_position_id = NPA_strike_the_right_balance
+		available = {
+			NOT = { has_war_with = USA }
+			controls_state = 198
+		}
+		prerequisite = { 
+			focus = NPA_strike_the_right_balance 
+		}
+		completion_reward = {
+			198 = {
+		        add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+    				type = dockyard
+    				level = 5
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_new_naval_doctrines
+		cost = 5
+		icon = GFX_focus_NPA_Study_Naval_Doctrines
+		x = 1
+		y = 1
+		relative_position_id = NPA_strike_the_right_balance
+		available = {
+			NOT = { has_war_with = USA }
+			controls_state = 198
+		}
+		prerequisite = { 
+			focus = NPA_strike_the_right_balance 
+		}
+		completion_reward = {
+			navy_experience = 100
+		}
+	}
+	focus = {
+		id = NPA_back_to_paper_books
+		cost = 5
+		icon = GFX_focus_NPA_Back_To_Paper_Books_2
+		x = -1
+		y = 1
+		relative_position_id = NPA_focus_on_missouri
+		available = {
+			NOT = { has_war_with = USA }
+		}
+		prerequisite = { 
+			focus = NPA_focus_on_kansas 
+			focus = NPA_focus_on_missouri  
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = NPA_focus_on_rockies
+		cost = 4
+		icon = GFX_focus_NPA_Focus_on_the_Rockies
+		x = -8
+		y = 1
+		relative_position_id = NPA_legacy_of_the_united_states
+		available = {
+			controls_state = 446
+			controls_state = 422
+			controls_state = 416
+		}
+		prerequisite = { focus = NPA_legacy_of_the_united_states }
+		completion_reward = {
+		    446 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			422 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			416 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_rocky_arms_industry
+		cost = 4
+		icon = GFX_focus_NPA_Rockies_Arms_Factories
+		x = -2
+		y = 1
+		relative_position_id = NPA_focus_on_rockies
+		available = {
+			controls_state = 446
+			controls_state = 422
+			controls_state = 416
+		}
+		prerequisite = { focus = NPA_focus_on_rockies }
+		completion_reward = {
+		    446 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			416 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			422 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_wyoming_mines
+		cost = 4
+		icon = GFX_focus_NPA_New_Mines_in_Wyoming
+		x = 0
+		y = 1
+		relative_position_id = NPA_focus_on_rockies
+		available = {
+			controls_state = 422
+		}
+		prerequisite = { focus = NPA_focus_on_rockies }
+		completion_reward = {
+			add_resource = {
+				type = aluminium
+				amount = 100
+				state = 422
+			}
+			add_resource = {
+				type = tungsten
+				amount = 100
+				state = 422
+			}
+		}
+	}
+	focus = {
+		id = NPA_western_light_industry
+		cost = 4
+		icon = GFX_focus_NPA_Western_Light_Industry
+		x = 2
+		y = 1
+		relative_position_id = NPA_focus_on_rockies
+		available = {
+			controls_state = 446
+			controls_state = 422
+			controls_state = 416
+		}
+		prerequisite = { focus = NPA_focus_on_rockies }
+		completion_reward = {
+		    446 = {
+		        add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			422 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+			416 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = NPA_on_the_crossroad_of_america
+		cost = 2
+		icon = GFX_focus_NPA_On_The_Crossroad_Of_America_2
+		x = 8
+		y = 1
+		relative_position_id = NPA_legacy_of_the_united_states
+		prerequisite = {
+			focus = NPA_legacy_of_the_united_states
+		}
+		completion_reward = {
+		add_political_power = 80
+		}
+	}
+	focus = {
+		id = NPA_medial_counterrevolution
+		cost = 5
+		icon = GFX_focus_NPA_Medial_Counterrevolution_2
+		x = 2
+		y = 1
+		relative_position_id = NPA_on_the_crossroad_of_america
+		prerequisite = { focus = NPA_on_the_crossroad_of_america  }
+		completion_reward = {
+			country_event = { id = npa.8 }
+		}
+	}
+
+
+	focus = {
+		id = NPA_upgrade_of_the_agricultural_sector
+		cost = 5
+		icon = GFX_focus_NPA_Upgrade_Of_The_Agricultural_Sector_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_on_the_crossroad_of_america
+		prerequisite = { focus = NPA_on_the_crossroad_of_america  }
+		completion_reward = {
+			add_tech_bonus = {
+				name = NPA_tech_industry
+				bonus = 1.0
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = NPA_nationalize_university_of_notre_dame
+		cost = 5
+		icon = GFX_focus_NPA_Nationalize_University_Of_Notre_Dame_2
+		x = -2
+		y = 1
+		relative_position_id = NPA_on_the_crossroad_of_america
+		prerequisite = { focus = NPA_on_the_crossroad_of_america  }
+		available = {
+			controls_state = 204
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	# Great Return
+	
+	focus = {
+		id = NPA_great_return_programs
+		cost = 2
+		icon = GFX_focus_NPA_Great_Return_Programs_2
+		x = 7
+		y = 0
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			country_event = { id = npa.4 }
+		}
+	}
+
+
+	focus = {
+		id = NPA_the_first_wave
+		cost = 2
+		icon = GFX_focus_NPA_The_First_Wave_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_great_return_programs
+		bypass = {
+			has_war = no
+		}
+		available = {
+		USA = { surrender_progress > 0.05 }
+		}
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NPA_great_return_programs  }
+		completion_reward = {
+			add_manpower = 6000
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id = NPA_the_second_wave
+		cost = 2
+		icon = GFX_focus_NPA_The_Second_Wave_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_the_first_wave
+		bypass = {
+			has_war = no
+		}
+		available = {
+		USA = { surrender_progress > 0.1 }
+		}
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NPA_the_first_wave  }
+		completion_reward = {
+			add_manpower = 10000
+		}
+	}
+
+
+	focus = {
+		id = NPA_the_final_wave
+		cost = 2
+		icon = GFX_focus_NPA_The_Final_Wave_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_the_second_wave
+		bypass = {
+			has_war = no
+		}
+		available = {
+		USA = { surrender_progress > 0.25 }
+		}
+		
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NPA_the_second_wave  }
+		completion_reward = {
+			add_manpower = 14000
+		}
+	}
+	focus = {
+		id = NPA_patriotic_propaganda
+		cost = 2
+		icon = GFX_focus_NPA_Patriotic_Propaganda_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_medial_counterrevolution
+		bypass = {
+			has_war = no
+		}
+		prerequisite = { 
+			focus = NPA_the_second_wave  
+			focus = NPA_medial_counterrevolution
+		}
+		completion_reward = {
+			country_event = { id = npa.5 }
+		}
+	}
+	
+	
+	###################################################
+	#################### LONE WOLF ####################
+	###################################################
+	
+	
+
+	
+	focus = {
+		id = NPA_path_of_the_lone_wolf
+		cost = 5
+		icon = GFX_focus_NPA_Path_Of_The_Lone_Wolf
+		x = 31
+		y = 0
+		ai_will_do = { factor = 4 }
+		available = {
+			always = no
+		}
+		completion_reward = {
+			add_political_power = 300
+			#custom_effect_tooltip = unfinished_content_warning_tooltip
+		}
+		mutually_exclusive = { focus = NPA_forge_new_alliances  }
+	}
+	focus = {
+		id = NPA_inside_job
+		cost = 2
+		icon = GFX_focus_NPA_Inside_Job
+		x = -12
+		y = 1
+		relative_position_id = NPA_path_of_the_lone_wolf
+		available = {
+		has_war_with = USA
+		}
+		prerequisite = { 
+			focus = NPA_path_of_the_lone_wolf  
+		}
+		completion_reward = {
+			custom_effect_tooltip = NPA_Inside_Job_tt
+		}
+	}
+	focus = {
+		id = NPA_war_patronage
+		cost = 5
+		icon = GFX_focus_NPA_War_Patronage
+		x = -15
+		y = 1
+		relative_position_id = NPA_path_of_the_lone_wolf
+		prerequisite = { 
+			focus = NPA_path_of_the_lone_wolf  
+			focus = NPA_forge_new_alliances  
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 2500
+			}
+			add_political_power = 50
+			add_war_support = 0.5
+		}
+	}
+
+
+
+	
+###################################
+### SEIZE ABSOLUTE POWER BRANCH ###
+###################################
+	focus = {
+		id = NPA_necessary_measures
+		cost = 5
+		icon = GFX_focus_NPA_Seize_Absolute_Power
+		x = 15
+		y = 1
+		relative_position_id = NPA_path_of_the_lone_wolf
+		available = {
+			#NOT = { has_war_with = USA }
+			OR = {
+				has_country_leader = {
+					name = "Ben Shapiro"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Mike Pence"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "John Bolton"
+					ruling_only = yes
+				}
+			}
+			is_puppet = no
+			has_country_flag = NPA_npw_over_flag
+		}
+		ai_will_do = {
+            base = 50 
+            modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+						rule = NPA_the_lone_wolf_path_choices
+						option = NPA_GO_WITH_PENCE_GOP
+					}
+				}
+			}
+        }
+		prerequisite = {  focus = NPA_path_of_the_lone_wolf  }
+		mutually_exclusive = { focus = NPA_old_republican_party_reshuffle  }
+		completion_reward = {
+			custom_effect_tooltip = NPA_NM_tt
+			
+			hidden_effect = {
+				set_cosmetic_tag = NPA_fascist
+				set_popularities = {
+					democrat = 0
+					republican = 5
+					libertarian_left = 0
+					libertarian_right  = 5
+					authoritarian_left = 0
+					autocratic = 90
+				}
+				set_politics = {
+					ruling_party = autocratic
+					elections_allowed = no
+					last_election = "2020.1.1"
+					election_frequency = 48
+				}
+				if = {
+					limit = { has_country_leader = { name = "Ben Shapiro" ruling_only = yes } }
+					set_party_name = { 
+						ideology = autocratic
+						long_name = NPA_Shapiro_Party_Long 
+						name = NPA_Shapiro_Party 
+					}
+				}
+				if = {
+					limit = { has_country_leader = { name = "John Bolton" ruling_only = yes } }
+					set_party_name = { 
+						ideology = autocratic
+						long_name = NPA_Bolton_Party_Long 
+						name = NPA_Bolton_Party 
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = NPA_in_god_we_trust
+		cost = 5
+		icon = GFX_focus_NPA_In_God_We_Trust
+		x = 0
+		y = 1
+		relative_position_id = NPA_necessary_measures
+		prerequisite = { focus = NPA_necessary_measures  }
+		completion_reward = {
+			custom_effect_tooltip = NPA_IGWT_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = NPA_WaveR1
+					}
+					country_event = { id = npa.26 }
+				}
+				if = {
+					limit = {
+						has_country_flag = NPA_WaveR2
+					}
+					country_event = { id = npa.27 }
+				}
+				if = {
+					limit = {
+						has_country_flag = NPA_WaveR3
+					}
+					country_event = { id = npa.28 }
+				}
+				if = {
+					limit = {
+						has_country_flag = NPA_WaveR4
+					}
+					country_event = { id = npa.29 }
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_make_america_greatest_again
+		cost = 5
+		icon = GFX_focus_NPA_Make_America_Greatest_Again
+		x = 0
+		y = 1
+		relative_position_id = NPA_in_god_we_trust
+		prerequisite = { focus = NPA_in_god_we_trust  }
+		completion_reward = {
+			add_ideas = NPA_Bad_Maga
+		}
+	}
+	focus = {
+		id = NPA_its_better_to_be_hammer_than_anvil
+		cost = 5
+		icon = GFX_focus_NPA_It_is_better_to_be_hammer_than_anvil
+		x = 0
+		y = 2
+		relative_position_id = NPA_make_america_greatest_again
+		prerequisite = { 
+			focus = NPA_make_america_greatest_again  
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_Bad_Maga
+				add_idea = NPA_Cursed_Maga
+			}
+		}
+	}
+	
+	
+	# PENCE
+	focus = {
+		id = NPA_pence_holds_on
+		cost = 5
+		icon = GFX_focus_NPA_Pence_Holds_On
+		x = -10
+		y = 1
+		relative_position_id = NPA_make_america_greatest_again
+		available = {
+			NOT = { has_country_flag = NPA_pence_not_dead_yet }
+		}
+		prerequisite = { focus = NPA_make_america_greatest_again  }
+		mutually_exclusive = { 
+			focus = NPA_retire_in_glory 
+		}
+		completion_reward = {
+			country_event = { id = npa.31 }
+		}
+	}
+	focus = {
+		id = NPA_the_new_caesar
+		cost = 5
+		icon = GFX_focus_NPA_The_New_Caesar
+		x = -6
+		y = 1
+		relative_position_id = NPA_pence_holds_on
+		prerequisite = { 
+			focus = NPA_pence_holds_on  
+		}
+		mutually_exclusive = { 
+			focus = NPA_christian_first
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_restore_the_senate
+		cost = 5
+		icon = GFX_focus_NPA_Restore_the_Senate
+		x = 1
+		y = 1
+		relative_position_id = NPA_the_new_caesar
+		prerequisite = { 
+			focus = NPA_the_new_caesar  
+		}
+		completion_reward = {
+			add_ideas = NPA_new_roman_senate
+		}
+	}
+	focus = {
+		id = NPA_indianapolis_rebuilt
+		cost = 5
+		icon = GFX_focus_NPA_A_More_Central_Capital
+		x = 1
+		y = 1
+		relative_position_id = NPA_restore_the_senate
+		prerequisite = { 
+			focus = NPA_restore_the_senate  
+		}
+		prerequisite = { 
+			focus = NPA_new_ranks_and_hierarchy  
+		}
+		available = { controls_state = 224 }
+		completion_reward = {
+			207 = {
+				set_building_level = {
+					type = infrastructure
+					level = 10
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				increase_state_category = yes
+				hidden_effect = { increase_state_category = yes }
+			}
+			add_victory_points = {
+				province = 9087
+				value = 30
+			}
+		}
+	}
+	focus = {
+		id = NPA_study_the_great_generals
+		cost = 5
+		icon = GFX_focus_NPA_Study_Roman_Military_Tactics
+		x = -1
+		y = 1
+		relative_position_id = NPA_restore_the_senate
+		prerequisite = { 
+			focus = NPA_restore_the_senate  
+		}
+		completion_reward = {
+			add_ideas = NPA_roman_military
+		}
+	}
+	focus = {
+		id = NPA_elevate_quality_standards
+		cost = 5
+		icon = GFX_focus_NPA_Increase_Quality_of_Life
+		x = 2
+		y = 1
+		relative_position_id = NPA_study_the_great_generals
+		prerequisite = { 
+			focus = NPA_study_the_great_generals  
+		}
+		prerequisite = { 
+			focus = NPA_encourage_aggressive_competition  
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_roman_military
+				add_idea = NPA_roman_military2
+			}
+		}
+	}
+	focus = {
+		id = NPA_all_roads_lead_to_rome
+		cost = 5
+		icon = GFX_focus_NPA_All_Roads_Lead_to_Rome_which_is_in_Missouri_Somehow
+		x = -1
+		y = 1
+		relative_position_id = NPA_the_new_caesar
+		prerequisite = { 
+			focus = NPA_the_new_caesar  
+		}
+		completion_reward = {
+			every_owned_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_carry_the_torch
+		cost = 5
+		icon = GFX_focus_NPA_Sixth_Rome
+		x = -1
+		y = 1
+		relative_position_id = NPA_all_roads_lead_to_rome
+		prerequisite = { 
+			focus = NPA_all_roads_lead_to_rome  
+		}
+		completion_reward = {
+			add_ideas = NPA_sixth_rome
+		}
+	}
+	focus = {
+		id = NPA_only_think_about_the_roman_empire
+		cost = 5
+		icon = GFX_focus_NPA_Romepilled
+		x = -1
+		y = 1
+		relative_position_id = NPA_study_the_great_generals
+		prerequisite = { 
+			focus = NPA_study_the_great_generals  
+		}
+		prerequisite = { 
+			focus = NPA_carry_the_torch  
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_sixth_rome
+				add_idea = NPA_sixth_rome2
+			}
+		}
+	}
+	
+	focus = {
+		id = NPA_christian_first
+		cost = 5
+		icon = GFX_focus_NPA_Christian_Front
+		x = 6
+		y = 1
+		relative_position_id = NPA_pence_holds_on
+		prerequisite = { 
+			focus = NPA_pence_holds_on  
+		}
+		mutually_exclusive = { 
+			focus = NPA_the_new_caesar
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_unite_the_branches
+		cost = 5
+		icon = GFX_focus_NPA_Mend_the_Split
+		x = 1
+		y = 1
+		relative_position_id = NPA_christian_first
+		prerequisite = { 
+			focus = NPA_christian_first  
+		}
+		completion_reward = {
+			add_ideas = NPA_united_faith
+		}
+	}
+	focus = {
+		id = NPA_one_faith
+		cost = 5
+		icon = GFX_focus_NPA_One_Faith
+		x = 1
+		y = 1
+		relative_position_id = NPA_unite_the_branches
+		prerequisite = { 
+			focus = NPA_unite_the_branches  
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_united_faith
+				add_idea = NPA_united_faith2
+			}
+		}
+	}
+	focus = {
+		id = NPA_state_religion
+		cost = 5
+		icon = GFX_focus_NPA_State_Christianity
+		x = -1
+		y = 1
+		relative_position_id = NPA_christian_first
+		prerequisite = { 
+			focus = NPA_christian_first  
+		}
+		completion_reward = {
+			add_ideas = NPA_christian_state
+		}
+	}
+	focus = {
+		id = NPA_convert_heretics
+		cost = 5
+		icon = GFX_focus_NPA_Convert_Heretics
+		x = 1
+		y = 1
+		relative_position_id = NPA_state_religion
+		prerequisite = { 
+			focus = NPA_state_religion  
+		}
+		prerequisite = { 
+			focus = NPA_unite_the_branches  
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_christian_state
+				add_idea = NPA_christian_state2
+			}
+		}
+	}
+	focus = {
+		id = NPA_god_is_all_powerful
+		cost = 5
+		icon = GFX_focus_NPA_God_is_All_Powerful
+		x = 1
+		y = 1
+		relative_position_id = NPA_convert_heretics
+		prerequisite = { 
+			focus = NPA_one_faith  
+		}
+		prerequisite = { 
+			focus = NPA_convert_heretics  
+		}
+		completion_reward = {
+			add_ideas = NPA_god_is_all_powerful
+		}
+	}
+	focus = {
+		id = NPA_sponsor_televangalism
+		cost = 5
+		icon = GFX_focus_NPA_Sponsor_Televangelists
+		x = -2
+		y = 1
+		relative_position_id = NPA_convert_heretics
+		prerequisite = { 
+			focus = NPA_promote_business  
+		}
+		prerequisite = { 
+			focus = NPA_convert_heretics  
+		}
+		completion_reward = {
+			add_ideas = NPA_televangalism
+		}
+	}
+	
+	focus = {
+		id = NPA_new_ranks_and_hierarchy
+		cost = 5
+		icon = GFX_focus_NPA_New_Ranks_And_Hierarchy
+		x = 3
+		y = 1
+		relative_position_id = NPA_the_new_caesar
+		prerequisite = { 
+			focus = NPA_the_new_caesar  
+			focus = NPA_christian_first  
+		}
+		completion_reward = {
+			custom_effect_tooltip = NPA_New_Ranks_And_Hierarchy_tt
+			hidden_effect = {
+				add_ideas = NPA_NRAH
+			}
+		}
+	}
+	focus = {
+		id = NPA_encourage_aggressive_competition
+		cost = 5
+		icon = GFX_focus_NPA_Allow_Fierce_Competition
+		x = 1
+		y = 1
+		relative_position_id = NPA_new_ranks_and_hierarchy
+		prerequisite = { 
+			focus = NPA_new_ranks_and_hierarchy 
+		}
+		completion_reward = {
+			add_ideas = NPA_aggressivenesss
+		}
+	}
+	
+	focus = {
+		id = NPA_american_crusaders
+		cost = 5
+		icon = GFX_focus_NPA_We_the_American_Crusade
+		x = 6
+		y = 1
+		relative_position_id = NPA_the_new_caesar
+		prerequisite = { 
+			focus = NPA_the_new_caesar 
+			focus = NPA_christian_first 
+		}
+		completion_reward = {
+			add_ideas = NPA_American_Crusade
+		}
+	}
+	focus = {
+		id = NPA_glory_to_nation_of_america
+		cost = 5
+		icon = GFX_focus_NPA_Glory_to_the_NoA
+		x = 0
+		y = 1
+		relative_position_id = NPA_american_crusaders
+		prerequisite = { 
+			focus = NPA_american_crusaders 
+		}
+		prerequisite = { 
+			focus = NPA_new_ranks_and_hierarchy 
+		}
+		prerequisite = { 
+			focus = NPA_ensure_security 
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_American_Crusade
+				add_idea = NPA_American_Crusade2
+			}
+		}
+	}
+	focus = {
+		id = NPA_bring_america_under_our_grip
+		cost = 5
+		icon = GFX_focus_NPA_Restoration_of_America
+		x = 0
+		y = 1
+		relative_position_id = NPA_glory_to_nation_of_america
+		prerequisite = { 
+			focus = NPA_glory_to_nation_of_america 
+		}
+		prerequisite = { 
+			focus = NPA_encourage_aggressive_competition 
+			focus = NPA_promote_business 
+		}
+		completion_reward = {
+			reconquer_america = yes
+		}
+	}
+	focus = {
+		id = NPA_american_empire
+		cost = 5
+		icon = GFX_focus_NPA_Pax_Americana
+		x = 0
+		y = 1
+		relative_position_id = NPA_bring_america_under_our_grip
+		prerequisite = { 
+			focus = NPA_bring_america_under_our_grip  
+		}
+		available = {
+			all_state = {	
+				OR = {
+					NOT = {has_state_flag = part_of_america}
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		completion_reward = {
+			set_cosmetic_tag = IDA_Pax_Americana
+			news_event = npa.133
+			every_state = { add_core_of = NPA }
+			every_country = {
+				LIMIT = { NOT = { original_tag = NPA } }
+				NPA = {
+					create_wargoal = {
+						target = PREV
+						type = annex_everything
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = NPA_ensure_security
+		cost = 5
+		icon = GFX_focus_NPA_Ensure_Security
+		x = 9
+		y = 1
+		relative_position_id = NPA_the_new_caesar
+		prerequisite = { 
+			focus = NPA_the_new_caesar 
+			focus = NPA_christian_first 
+		}
+		completion_reward = {
+			create_intelligence_agency = {
+				name = "Praetorian Guard"
+				icon = GFX_intelligence_agency_logo_agency
+			}
+			upgrade_intelligence_agency = upgrade_form_department
+		}
+	}
+	focus = {
+		id = NPA_promote_business
+		cost = 5
+		icon = GFX_focus_NPA_Promote_Business
+		x = -1
+		y = 1
+		relative_position_id = NPA_ensure_security
+		prerequisite = { 
+			focus = NPA_ensure_security 
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	# NON-PENCE AUTOCRATS #
+	focus = {
+		id = NPA_retire_in_glory
+		cost = 5
+		icon = GFX_goal_NPA_Pence_Resigns_In_Peace
+		x = 10
+		y = 1
+		relative_position_id = NPA_make_america_greatest_again
+		bypass = {
+			has_country_flag = NPA_pence_not_dead_yet
+		}
+		available = {
+			 NOT = { 
+				has_country_leader = {
+					name = "Mike Pence"
+					ruling_only = yes
+				}
+			 }
+		}
+		prerequisite = { 
+			focus = NPA_make_america_greatest_again  
+		}
+		mutually_exclusive = { 
+			focus = NPA_pence_holds_on  
+		}
+		completion_reward = {
+			country_event = { id = npa.30 }
+		}
+	}
+	
+	focus = {
+		id = NPA_NSA_state
+		cost = 5
+		icon = GFX_focus_NPA_John_Bolton
+		x = -8
+		y = 1
+		relative_position_id = NPA_retire_in_glory
+		prerequisite = { 
+			focus = NPA_retire_in_glory 
+		}
+		available = {
+			has_country_leader = {
+				name = "John Bolton"
+				ruling_only = yes
+			}
+		}
+		mutually_exclusive = { focus = NPA_american_mossad }
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = NPA_expand_covert_operations
+		cost = 5
+		icon = GFX_focus_NPA_Expand_Covert_Operations
+		x = 0
+		y = 1
+		relative_position_id = NPA_NSA_state
+		prerequisite = { 
+			focus = NPA_NSA_state 
+		}
+		completion_reward = {
+			add_ideas = NPA_more_cover_operations
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				if = {
+					limit = {
+						has_intelligence_agency = no
+					}
+					create_intelligence_agency = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_state_sponsored_terrorism
+		cost = 5
+		icon = GFX_focus_NPA_State_Sponsored_Terrorism
+		x = 0
+		y = 1
+		relative_position_id = NPA_expand_covert_operations
+		prerequisite = { 
+			focus = NPA_expand_covert_operations 
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_more_cover_operations
+				add_idea = NPA_more_cover_operations2
+			}
+		}
+	}
+	focus = {
+		id = NPA_merge_cia_fbi_nsa
+		cost = 5
+		icon = GFX_focus_NPA_Appease_the_Corporations
+		x = -2
+		y = 1
+		relative_position_id = NPA_NSA_state
+		prerequisite = { 
+			focus = NPA_NSA_state 
+		}
+		completion_reward = {
+			add_ideas = NPA_spy_merger
+		}
+	}
+	focus = {
+		id = NPA_expand_patriot_act
+		cost = 5
+		icon = GFX_focus_NPA_Expand_the_Patriot_Act
+		x = 0
+		y = 1
+		relative_position_id = NPA_merge_cia_fbi_nsa
+		prerequisite = { 
+			focus = NPA_merge_cia_fbi_nsa 
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_spy_merger
+				add_idea = NPA_spy_merger2
+			}
+		}
+	}
+	
+	focus = {
+		id = NPA_american_mossad
+		cost = 5
+		icon = GFX_focus_NPA_Ben_Shapiro
+		x = 8
+		y = 1
+		relative_position_id = NPA_retire_in_glory
+		prerequisite = { 
+			focus = NPA_retire_in_glory 
+		}
+		available = {
+			has_country_leader = {
+				name = "Ben Shapiro"
+				ruling_only = yes
+			}
+		}
+		mutually_exclusive = { focus = NPA_NSA_state }
+		completion_reward = {
+			add_war_support = 0.2
+			add_stability = 0.2
+		}
+	}
+	focus = {
+		id = NPA_facts_not_feelings
+		cost = 5
+		icon = GFX_focus_NPA_Facts_over_Feelings
+		x = 0
+		y = 1
+		relative_position_id = NPA_american_mossad
+		prerequisite = { 
+			focus = NPA_american_mossad 
+		}
+		completion_reward = {
+			country_event = npa.32
+		}
+	}
+	focus = {
+		id = NPA_all_seeing_eye
+		cost = 5
+		icon = GFX_focus_NPA_Illuminati_for_some_reason
+		x = 0
+		y = 1
+		relative_position_id = NPA_facts_not_feelings
+		prerequisite = { 
+			focus = NPA_facts_not_feelings 
+		}
+		completion_reward = {
+			add_ideas = NPA_illuminate
+		}
+	}
+	focus = {
+		id = NPA_zionist_connections
+		cost = 5
+		icon = GFX_focus_NPA_Zionist_Connections
+		x = 2
+		y = 1
+		relative_position_id = NPA_american_mossad
+		prerequisite = { 
+			focus = NPA_american_mossad 
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_purchase_iron_dome_systems
+		cost = 5
+		icon = GFX_focus_NPA_Iron_Dome
+		x = 0
+		y = 1
+		relative_position_id = NPA_zionist_connections
+		prerequisite = { 
+			focus = NPA_zionist_connections 
+		}
+		completion_reward = {
+			add_ideas = NPA_iron_dome
+		}
+	}
+	
+	focus = {
+		id = NPA_militarize_the_police
+		cost = 5
+		icon = GFX_focus_NPA_Militarize_the_Police
+		x = 2
+		y = 1
+		relative_position_id = NPA_NSA_state
+		prerequisite = {
+			focus = NPA_NSA_state
+			focus = NPA_american_mossad
+		}
+		completion_reward = {
+			add_ideas = NPA_militarized_police
+		}
+	}
+	focus = {
+		id = NPA_expand_police_powers
+		cost = 5
+		icon = GFX_focus_NPA_Expand_Police_Powers
+		x = 0
+		y = 1
+		relative_position_id = NPA_militarize_the_police
+		prerequisite = {
+			focus = NPA_militarize_the_police
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_militarized_police
+				add_idea = NPA_militarized_police2
+			}
+		}
+	}
+	focus = {
+		id = NPA_modify_the_first_amendment
+		cost = 5
+		icon = GFX_focus_NPA_Modify_the_First_Amendment
+		x = -2
+		y = 1
+		relative_position_id = NPA_expand_police_powers
+		prerequisite = {
+			focus = NPA_expand_police_powers
+		}
+		completion_reward = {
+			if = {
+				limit = { has_idea = NPA_militarized_police3 }
+				swap_ideas = {
+					remove_idea = NPA_militarized_police3
+					add_idea = NPA_militarized_police4
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = NPA_militarized_police2
+					add_idea = NPA_militarized_police3
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_modify_the_fifth_amendment
+		cost = 5
+		icon = GFX_focus_NPA_Modify_the_Fifth_Amendment
+		x = 0
+		y = 1
+		relative_position_id = NPA_expand_police_powers
+		prerequisite = {
+			focus = NPA_expand_police_powers
+		}
+		completion_reward = {
+			if = {
+				limit = { has_idea = NPA_militarized_police3 }
+				swap_ideas = {
+					remove_idea = NPA_militarized_police3
+					add_idea = NPA_militarized_police4
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = NPA_militarized_police2
+					add_idea = NPA_militarized_police3
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_revive_pnac
+		cost = 5
+		icon = GFX_goal_NPA_Revive_Project_New_American_Century
+		x = 14
+		y = 1
+		relative_position_id = NPA_NSA_state
+		prerequisite = {
+			focus = NPA_NSA_state
+			focus = NPA_american_mossad
+		}
+		completion_reward = {
+			custom_effect_tooltip = NPA_Revive_PNAC_tt
+		}
+	}
+	focus = {
+		id = NPA_secret_police
+		cost = 5
+		icon = GFX_focus_NPA_Secret_Police
+		x = 0
+		y = 1
+		relative_position_id = NPA_revive_pnac
+		prerequisite = {
+			focus = NPA_revive_pnac
+		}
+		completion_reward = {
+			add_ideas = NPA_secret_polices
+		}
+	}
+	focus = {
+		id = NPA_we_are_nice_and_gentle
+		cost = 3
+		icon = GFX_focus_NPA_We_Are_Nice_And_Gentle
+		x = 0
+		y = 1
+		relative_position_id = NPA_secret_police
+		prerequisite = {
+			focus = NPA_secret_police
+		}
+		mutually_exclusive = { focus = NPA_we_are_who_we_are }
+		completion_reward = {
+			add_stability = 0.2
+			add_war_support = -0.1
+		}
+	}
+	focus = {
+		id = NPA_we_are_who_we_are
+		cost = 3
+		icon = GFX_focus_NPA_We_Are_Who_We_Are
+		x = 2
+		y = 1
+		relative_position_id = NPA_secret_police
+		prerequisite = {
+			focus = NPA_secret_police
+		}
+		mutually_exclusive = { focus = NPA_we_are_nice_and_gentle }
+		completion_reward = {
+			add_war_support = 0.2
+			add_stability = -0.1
+		}
+	}
+	focus = {
+		id = NPA_gain_the_polices_trust
+		cost = 5
+		icon = GFX_focus_NPA_Earn_the_Polices_Trust
+		x = 7
+		y = 1
+		relative_position_id = NPA_NSA_state
+		prerequisite = {
+			focus = NPA_NSA_state
+			focus = NPA_american_mossad
+		}
+		completion_reward = {
+			FRA = { 
+				add_timed_idea = { 
+					idea = NPA_rogue_police 
+					days = 200 
+				}
+			}
+			TEX = { 
+				add_timed_idea = { 
+					idea = NPA_rogue_police 
+					days = 200 
+				}
+			}
+			PRA = { 
+				add_timed_idea = { 
+					idea = NPA_rogue_police 
+					days = 200 
+				}
+			}
+			HOP = { 
+				add_timed_idea = { 
+					idea = NPA_rogue_police 
+					days = 200 
+				}
+			}
+			CSA = { 
+				add_timed_idea = { 
+					idea = NPA_rogue_police 
+					days = 200 
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_operation_blue_hour
+		cost = 5
+		icon = GFX_focus_NPA_Operation_Blue_Hour
+		x = 2
+		y = 0
+		relative_position_id = NPA_gain_the_polices_trust
+		prerequisite = {
+			focus = NPA_NSA_state
+			focus = NPA_american_mossad
+		}
+		completion_reward = {
+			army_experience = 100
+		}
+	}
+	focus = {
+		id = NPA_uprising_in_california
+		cost = 5
+		icon = GFX_focus_NPA_Restore_Order_In_California
+		x = -2
+		y = 1
+		relative_position_id = NPA_operation_blue_hour
+		prerequisite = {
+			focus = NPA_operation_blue_hour
+		}
+		prerequisite = {
+			focus = NPA_gain_the_polices_trust
+		}
+		will_lead_to_war_with = PRA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = PRA
+			}
+		}
+	}
+	focus = {
+		id = NPA_intervention_in_AFS
+		cost = 5
+		icon = GFX_focus_NPA_Intervene_in_the_AFS
+		x = 2
+		y = 1
+		relative_position_id = NPA_operation_blue_hour
+		prerequisite = {
+			focus = NPA_operation_blue_hour
+		}
+		prerequisite = {
+			focus = NPA_gain_the_polices_trust
+		}
+		will_lead_to_war_with = AFS
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = AFS
+			}
+		}
+	}
+	focus = {
+		id = NPA_intervention_in_FRA
+		cost = 5
+		icon = GFX_focus_NPA_Save_the_Federalists
+		x = 1
+		y = 1
+		relative_position_id = NPA_intervention_in_AFS
+		prerequisite = {
+			focus = NPA_intervention_in_AFS
+		}
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = FRA
+			}
+		}
+	}
+	focus = {
+		id = NPA_intervention_in_GLA
+		cost = 5
+		icon = GFX_focus_NPA_Law_and_Order_in_the_Great_Lakes
+		x = 0
+		y = 1
+		relative_position_id = NPA_operation_blue_hour
+		prerequisite = {
+			focus = NPA_operation_blue_hour
+		}
+		prerequisite = {
+			focus = NPA_gain_the_polices_trust
+		}
+		will_lead_to_war_with = GLA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = GLA
+			}
+		}
+	}
+	focus = {
+		id = NPA_intervention_in_appalachia
+		cost = 5
+		icon = GFX_focus_NPA_Intervention_in_West_Virginia
+		x = -1
+		y = 1
+		relative_position_id = NPA_intervention_in_AFS
+		prerequisite = {
+			focus = NPA_intervention_in_AFS
+		}
+		will_lead_to_war_with = NRA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = NRA
+			}
+		}
+	}
+	focus = {
+		id = NPA_intervention_in_texas
+		cost = 5
+		icon = GFX_focus_NPA_Intervene_in_Texas
+		x = -4
+		y = 1
+		relative_position_id = NPA_operation_blue_hour
+		prerequisite = {
+			focus = NPA_operation_blue_hour
+		}
+		prerequisite = {
+			focus = NPA_gain_the_polices_trust
+		}
+		will_lead_to_war_with = TEX
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = TEX
+			}
+		}
+	}
+	focus = {
+		id = NPA_intervention_in_CSA
+		cost = 5
+		icon = GFX_focus_NPA_Intervention_in_the_CSA
+		x = 1
+		y = 1
+		relative_position_id = NPA_intervention_in_texas
+		prerequisite = {
+			focus = NPA_intervention_in_texas
+		}
+		will_lead_to_war_with = CSA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = CSA
+			}
+		}
+	}
+	focus = {
+		id = NPA_save_people_from_nazis
+		cost = 5
+		icon = GFX_focus_NPA_Save_People_From_Nazis
+		x = -1
+		y = 1
+		relative_position_id = NPA_intervention_in_texas
+		prerequisite = {
+			focus = NPA_intervention_in_texas
+		}
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = SIN
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = UTA
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = HOP
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = SIN
+			}
+		}
+	}
+	focus = {
+		id = NPA_bring_back_good_old_peace
+		cost = 5
+		icon = GFX_focus_NPA_Bring_Back_Good_Old_Peace
+		x = -1
+		y = 1
+		relative_position_id = NPA_intervention_in_GLA
+		prerequisite = {
+			focus = NPA_uprising_in_california
+		}
+		prerequisite = {
+			focus = NPA_intervention_in_GLA
+		}
+		completion_reward = {
+			reconquer_america = yes
+		}
+	}
+	focus = {
+		id = NPA_and_dont_ask_how
+		cost = 5
+		icon = GFX_focus_NPA_And_Dont_Ask_How
+		x = 0
+		y = 1
+		relative_position_id = NPA_bring_back_good_old_peace
+		prerequisite = {
+			focus = NPA_bring_back_good_old_peace
+		}
+		prerequisite = {
+			focus = NPA_save_people_from_nazis
+		}
+		prerequisite = {
+			focus = NPA_intervention_in_appalachia
+		}
+		prerequisite = {
+			focus = NPA_intervention_in_CSA
+		}
+		prerequisite = {
+			focus = NPA_intervention_in_FRA
+		}
+		available = {
+			all_state = {	
+				OR = {
+					NOT = {has_state_flag = part_of_america}
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		completion_reward = {
+			news_event = npa.33
+			core_america = yes
+		}
+	}
+
+
+
+	# REPUBLICANS #
+	
+	focus = {
+		id = NPA_old_republican_party_reshuffle
+		cost = 5
+		icon = GFX_focus_NPA_Old_Republican_Party_Reshuffle
+		available = { 
+			#NOT = { has_war_with = USA }
+			OR = {
+				has_country_leader = {
+					name = "Mike Pence"
+					ruling_only = yes
+				}
+				has_country_leader = {
+					name = "Liz Cheney"
+					ruling_only = yes
+				}
+			}
+			has_country_flag = NPA_npw_over_flag
+		}
+		x = -10
+		y = 1
+		ai_will_do = {
+            base = 50 
+            modifier = {
+				factor = 0 
+				OR = {
+					has_game_rule = {
+						rule = NPA_the_lone_wolf_path_choices
+						option = NPA_GO_WITH_PENCE_AUTOCRATIC
+					}
+				}
+			}
+        }
+		relative_position_id = NPA_path_of_the_lone_wolf
+		prerequisite = { focus = NPA_path_of_the_lone_wolf  }
+		mutually_exclusive = { focus = NPA_necessary_measures  }
+		completion_reward = {
+			add_political_power = 120
+			custom_effect_tooltip = NPA_Old_Republican_Party_Reshuffle_tt
+		}
+	}
+	focus = {
+		id = NPA_turning_point
+		cost = 3
+		icon = GFX_focus_NPA_Turning_Point
+		x = 10
+		y = 1
+		relative_position_id = NPA_old_republican_party_reshuffle
+		prerequisite = { 
+			focus = NPA_necessary_measures
+			focus = NPA_old_republican_party_reshuffle
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = NPA_turning_point
+				days = 160
+			}
+		}
+	}
+	focus = {
+		id = NPA_a_new_normal
+		cost = 3
+		icon = GFX_focus_NPA_New_Normal
+		x = 14
+		y = 1
+		relative_position_id = NPA_old_republican_party_reshuffle
+		prerequisite = { 
+			focus = NPA_necessary_measures
+			focus = NPA_old_republican_party_reshuffle
+		}
+		completion_reward = {
+			add_stability = 0.5
+		}
+	}
+	focus = {
+		id = NPA_political_consolidation
+		cost = 3
+		icon = GFX_focus_NPA_Political_Consolidation
+		x = 6
+		y = 1
+		relative_position_id = NPA_old_republican_party_reshuffle
+		prerequisite = { 
+			focus = NPA_necessary_measures
+			focus = NPA_old_republican_party_reshuffle
+		}
+		completion_reward = {
+			add_ideas = NPA_pp_gain_buff
+		}
+	}
+	
+	
+	focus = {
+		id = NPA_liberate_and_protect
+		cost = 5
+		icon = GFX_focus_NPA_To_Liberate_and_Protect_2
+		x = 0
+		y = 1
+		relative_position_id = NPA_old_republican_party_reshuffle
+		prerequisite = { focus = NPA_old_republican_party_reshuffle }
+		completion_reward = {
+			add_ideas = NPA_We_The_Liberators
+		}
+	}
+	focus = {
+		id = NPA_help_dixie_republicans
+		cost = 5
+		icon = GFX_focus_NPA_Help_Dixie_Republicans_2
+		x = -3
+		y = 1
+		relative_position_id = NPA_liberate_and_protect
+		available = { 
+			has_global_flag = Dixie_Collapse_Global
+		}
+		bypass = { has_completed_focus = NPA_crush_csa }
+		prerequisite = { focus = NPA_liberate_and_protect  }
+		completion_reward = {
+			transfer_state = 505
+			add_state_core = 505
+			ARK = {
+				transfer_state = 267
+				add_state_core = 267
+				transfer_state = 535
+				add_state_core = 535
+				transfer_state = 536
+				add_state_core = 536
+				set_capital = { state = 536 }
+				declare_war_on = {
+					target = CSA
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = KKK
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = CSB
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = ZIO
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = LGB
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = AFR
+					type = annex_everything
+				}
+				hidden_effect = {
+					load_oob = "ARK_DCW"
+					load_focus_tree = csa_collapse
+					set_cosmetic_tag = ARK_npa
+					create_country_leader = {
+						name = "Asa Hutchinson"
+						picture = "gfx/leaders/ARK/Hutchinson.dds"
+						expire = "2060.1.1"
+						ideology = conservative
+						traits = {
+						}
+					}
+				}
+			}			
+		}
+	}
+	focus = {
+		id = NPA_cult_of_history
+		cost = 5
+		icon = GFX_focus_NPA_Cult_of_the_Confederacy
+		x = -1
+		y = 1
+		relative_position_id = NPA_help_dixie_republicans
+		prerequisite = { 
+			focus = NPA_help_dixie_republicans
+		}
+		available = {
+			NOT = { 
+				country_exists = KKK
+				country_exists = CSA
+				country_exists = CSB
+				country_exists = LGB
+				country_exists = AFR
+				country_exists = ZIO
+				country_exists = SCA
+			}
+			country_exists = ARK
+		}
+		completion_reward = {
+			annex_country = {
+				target = ARK
+				transfer_troops = yes
+			}
+			every_state = {
+				limit = { is_core_of = ARK }
+				add_core_of = NPA
+			}
+		}
+	}
+	focus = {
+		id = NPA_retake_florida
+		cost = 5
+		icon = GFX_focus_NPA_Retake_Florida
+		x = 1
+		y = 1
+		relative_position_id = NPA_help_dixie_republicans
+		prerequisite = { 
+			focus = NPA_help_dixie_republicans
+		}
+		available = {
+			NOT = { 
+				country_exists = KKK
+				country_exists = CSA
+				country_exists = CSB
+				country_exists = LGB
+				country_exists = AFR
+				country_exists = ZIO
+				country_exists = SCA
+			}
+		}
+		will_lead_to_war_with = FLO
+		completion_reward = {
+				create_wargoal = {
+					target = FLO
+					type = annex_everything
+				}
+				if = { 
+					limit = { country_exists = NSA }
+					create_wargoal = {
+						target = NSA
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = GKJ }
+					create_wargoal = {
+						target = GKJ
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FLD }
+					create_wargoal = {
+						target = FLD
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FLA }
+					create_wargoal = {
+						target = FLA
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SEM }
+					create_wargoal = {
+						target = SEM
+						type = annex_everything
+					}
+				}
+		}
+	}
+	focus = {
+		id = NPA_reestablish_western_coms
+		cost = 5
+		icon = GFX_focus_NPA_Reestablish_Western_Communications
+		x = 3
+		y = 1
+		relative_position_id = NPA_liberate_and_protect
+		prerequisite = { 
+			focus = NPA_liberate_and_protect 
+		}
+		completion_reward = {	
+			422 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					instant_build = yes
+					province = 4995
+				}
+			}
+			453 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					instant_build = yes
+					province = 1863
+				}
+			}
+			416 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					instant_build = yes
+					province = 9017
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_crush_the_exiles_and_montana
+		cost = 5
+		icon = GFX_focus_NPA_Finish_the_Job
+		x = -1
+		y = 1
+		relative_position_id = NPA_reestablish_western_coms
+		prerequisite = { 
+			focus = NPA_reestablish_western_coms  
+		}
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = IDA
+		available = {
+			is_ai = no
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = MON
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}		
+		}
+	}
+	focus = {
+		id = NPA_sort_out_southern_rockies
+		cost = 5
+		icon = GFX_focus_NPA_Sort_out_the_Southern_Rockies
+		x = 1
+		y = 1
+		relative_position_id = NPA_reestablish_western_coms
+		prerequisite = { 
+			focus = NPA_reestablish_western_coms  
+		}
+		will_lead_to_war_with = NVD
+		will_lead_to_war_with = UNV
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = FIR
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = HAM
+		completion_reward = {
+			create_wargoal = {
+			    target = HAM
+			    type = annex_everything
+			}
+			create_wargoal = {
+			    target = HOP
+			    type = annex_everything
+			}
+			create_wargoal = {
+				target = NVD
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = UNV
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = UTA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = AFO
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = SIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MOL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = FIR
+				type = annex_everything
+			}		
+		}
+	}
+	focus = {
+		id = NPA_trump_was_wrong
+		cost = 5
+		icon = GFX_focus_NPA_Trumps_Greatest_Error
+		x = 0
+		y = 1
+		relative_position_id = NPA_liberate_and_protect
+		prerequisite = { 
+			focus = NPA_liberate_and_protect  
+		}
+		completion_reward = {
+			country_event = npa.200
+		}
+	}
+	focus = {
+		id = NPA_take_advantage_of_it
+		cost = 5
+		icon = GFX_focus_NPA_Take_Advantage_of_it
+		x = 0
+		y = 1
+		relative_position_id = NPA_trump_was_wrong
+		prerequisite = { 
+			focus = NPA_trump_was_wrong  
+		}
+		completion_reward = {	
+			country_event = npa.201
+		}
+	}
+	focus = {
+		id = NPA_intervene_in_minnesota
+		cost = 5
+		icon = GFX_focus_NPA_Intervene_in_Minnesoda
+		x = 1
+		y = 1
+		relative_position_id = NPA_take_advantage_of_it
+		prerequisite = { 
+			focus = NPA_take_advantage_of_it  
+		}
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = MIL
+		will_lead_to_war_with = MIN
+		completion_reward = {
+			create_wargoal = {
+				target = MIL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MNS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIN
+				type = annex_everything
+			}		
+		}
+	}
+	focus = {
+		id = NPA_annex_gla
+		cost = 5
+		icon = GFX_focus_NPA_Annex_the_GLA
+		x = -1
+		y = 1
+		relative_position_id = NPA_take_advantage_of_it
+		prerequisite = { 
+			focus = NPA_take_advantage_of_it  
+		}
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = ISA
+		will_lead_to_war_with = GLA
+		completion_reward = {
+			create_wargoal = {
+				target = ISA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = DET
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KMT
+				type = annex_everything
+			}			
+		}
+	}
+	focus = {
+		id = NPA_reverse_the_roles
+		cost = 5
+		icon = GFX_focus_NPA_Reverse_the_Roles
+		x = -3
+		y = 1
+		relative_position_id = NPA_take_advantage_of_it
+		prerequisite = { 
+			focus = NPA_take_advantage_of_it  
+		}
+		completion_reward = {
+			add_ideas = NPA_true_gop
+		}
+	}
+	focus = {
+		id = NPA_trial_of_the_trumpists
+		cost = 5
+		icon = GFX_focus_NPA_Trial_of_the_Trumpists
+		x = -1
+		y = 1
+		relative_position_id = NPA_reverse_the_roles
+		prerequisite = { 
+			focus = NPA_reverse_the_roles  
+		}
+		completion_reward = {
+			country_event = npa.202
+		}
+	}
+	focus = {
+		id = NPA_bring_back_true_conservatism
+		cost = 5
+		icon = GFX_focus_NPA_True_Conservatism
+		x = -1
+		y = 1
+		relative_position_id = NPA_trial_of_the_trumpists
+		prerequisite = { 
+			focus = NPA_trial_of_the_trumpists  
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = NPA_true_gop2
+				add_idea = NPA_true_gop3
+			}			
+		}
+	}
+	focus = {
+		id = NPA_trumpists_are_real_rinos
+		cost = 5
+		icon = GFX_focus_NPA_Trumpists_Are_the_True_RINOs
+		x = 1
+		y = 1
+		relative_position_id = NPA_bring_back_true_conservatism
+		prerequisite = { 
+			focus = NPA_bring_back_true_conservatism  
+		}
+		completion_reward = {	
+			swap_ideas = {
+				remove_idea = NPA_true_gop3
+				add_idea = NPA_true_gop4
+			}			
+		}
+	}
+	focus = {
+		id = NPA_care_for_farmers
+		cost = 5
+		icon = GFX_focus_NPA_Care_for_Farmers
+		x = 1
+		y = 1
+		relative_position_id = NPA_reverse_the_roles
+		prerequisite = { 
+			focus = NPA_reverse_the_roles  
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_some_social_progress
+		cost = 5
+		icon = GFX_focus_NPA_Moderate_Social_Progress
+		x = -1
+		y = 1
+		relative_position_id = NPA_care_for_farmers
+		prerequisite = { 
+			focus = NPA_care_for_farmers  
+		}
+		mutually_exclusive = { focus = NPA_family_values }
+		completion_reward = {	
+			add_ideas = NPA_tolerant_right
+		}
+	}
+	focus = {
+		id = NPA_family_values
+		cost = 5
+		icon = GFX_focus_NPA_Family_Values
+		x = 1
+		y = 1
+		relative_position_id = NPA_care_for_farmers
+		prerequisite = { 
+			focus = NPA_care_for_farmers  
+		}
+		mutually_exclusive = { focus = NPA_some_social_progress }
+		completion_reward = {
+			add_ideas = NPA_true_traditionalism
+		}
+	}
+	focus = {
+		id = NPA_expand_mic
+		cost = 5
+		icon = GFX_focus_NPA_Expand_the_MIC
+		x = -1
+		y = 1
+		relative_position_id = NPA_family_values
+		prerequisite = { 
+			focus = NPA_family_values  
+			focus = NPA_some_social_progress  
+		}
+		completion_reward = {	
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}	
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}		
+		}
+	}
+	focus = {
+		id = NPA_expand_eastward
+		cost = 5
+		icon = GFX_focus_NPA_Expand_Eastwards
+		x = 3
+		y = 1
+		relative_position_id = NPA_take_advantage_of_it
+		prerequisite = { 
+			focus = NPA_take_advantage_of_it  
+		}
+		will_lead_to_war_with = AFS
+		completion_reward = {
+			create_wargoal = {
+				target = AFS
+				type = annex_everything
+			}	
+		}
+	}
+	focus = {
+		id = NPA_crush_virginia
+		cost = 5
+		icon = GFX_focus_NPA_Marching_to_the_Sea
+		x = 1
+		y = 1
+		relative_position_id = NPA_expand_eastward
+		prerequisite = { 
+			focus = NPA_expand_eastward  
+		}	
+		will_lead_to_war_with = RVR
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = KFC
+		completion_reward = {	
+			create_wargoal = {
+				target = RVR
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = VIR
+				type = annex_everything
+			}	
+			create_wargoal = {
+				target = KFC
+				type = annex_everything
+			}		
+		}
+	}
+	focus = {
+		id = NPA_crush_wv
+		cost = 5
+		icon = GFX_focus_NPA_Crush_West_Virginia
+		x = -1
+		y = 1
+		relative_position_id = NPA_expand_eastward
+		prerequisite = { 
+			focus = NPA_expand_eastward  
+		}
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = TIM
+		completion_reward = {	
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = TIM
+				type = annex_everything
+			}			
+		}
+	}
+	focus = {
+		id = NPA_crush_bidenites
+		cost = 5
+		icon = GFX_focus_NPA_Crush_Bidenites
+		x = 1
+		y = 1
+		relative_position_id = NPA_crush_wv
+		prerequisite = { 
+			focus = NPA_crush_wv  
+		}
+		prerequisite = { 
+			focus = NPA_crush_virginia  
+		}
+		will_lead_to_war_with = WBK
+		will_lead_to_war_with = NAB
+		will_lead_to_war_with = NEW
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			create_wargoal = {
+				target = FRA	
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = WBK
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = NPA_crush_texas
+		cost = 5
+		icon = GFX_focus_NPA_Suppress_Texans
+		x = -1
+		y = 1
+		relative_position_id = NPA_crush_wv
+		prerequisite = { 
+			focus = NPA_crush_wv  
+		}
+		prerequisite = { 
+			focus = NPA_crush_virginia  
+		}
+		will_lead_to_war_with = TEX
+		will_lead_to_war_with = LOU	
+		will_lead_to_war_with = NMX
+		will_lead_to_war_with = OKL
+		will_lead_to_war_with = CRU
+		will_lead_to_war_with = BET
+		will_lead_to_war_with = BLA
+		will_lead_to_war_with = FTA
+		will_lead_to_war_with = RED
+		will_lead_to_war_with = CRN
+		will_lead_to_war_with = TXL
+		will_lead_to_war_with = FAL
+		completion_reward = {
+			create_wargoal = {
+				target = TEX
+				type = annex_everything
+			}
+			if = {
+				limit = { country_exists = LOU }
+				create_wargoal = {
+					target = LOU
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = NMX }
+				create_wargoal = {
+					target = NMX
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = OKL }
+				create_wargoal = {
+					target = OKL
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = CRU }
+				create_wargoal = {
+					target = CRU
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = BET }
+				create_wargoal = {
+					target = BET
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = BLA }
+				create_wargoal = {
+					target = BLA
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = FTA }
+				create_wargoal = {
+					target = FTA
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = RED }
+				create_wargoal = {
+					target = RED
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = CRN }
+				create_wargoal = {
+					target = CRN
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = TXL }
+				create_wargoal = {
+					target = TXL
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = FAL }
+				create_wargoal = {
+					target = FAL
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_crush_csa
+		cost = 5
+		icon = GFX_focus_NPA_Crush_the_CSA
+		x = 3
+		y = 1
+		relative_position_id = NPA_crush_wv
+		prerequisite = { 
+			focus = NPA_crush_wv  
+		}
+		prerequisite = { 
+			focus = NPA_crush_virginia  
+		}
+		bypass = { has_completed_focus = NPA_help_dixie_republicans }
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = KKK
+		will_lead_to_war_with = APA
+		will_lead_to_war_with = LGB 
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = ARK 
+		will_lead_to_war_with = SCA 
+		will_lead_to_war_with = AFR 
+		will_lead_to_war_with = CSB 
+		completion_reward = {
+				create_wargoal = {
+					target = CSA
+					type = annex_everything
+				}
+				if = { 
+					limit = {
+						country_exists = KKK
+					}
+					declare_war_on = {
+					  target = KKK
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = AFR
+					}
+					declare_war_on = {
+					  target = AFR
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = CSB
+					}
+					declare_war_on = {
+					  target = CSB
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = ZIO
+					}
+					declare_war_on = {
+					  target = ZIO
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = LGB
+					}
+					declare_war_on = {
+					  target = LGB
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = SCA
+					}
+					declare_war_on = {
+					  target = SCA
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = ARK
+					}
+					declare_war_on = {
+					  target = ARK
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = APA
+					}
+					declare_war_on = {
+					  target = APA
+					  type = annex_everything
+					}
+				}
+		}
+	}
+	focus = {
+		id = NPA_remove_commiefornia
+		cost = 5
+		icon = GFX_focus_NPA_Remove_California
+		x = 1
+		y = 1
+		relative_position_id = NPA_crush_bidenites
+		prerequisite = { 
+			focus = NPA_crush_bidenites  
+		}
+		prerequisite = { 
+			focus = NPA_crush_texas  
+		}
+		prerequisite = { 
+			focus = NPA_crush_csa  
+		}
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = JFR 
+		will_lead_to_war_with = PRC 
+		will_lead_to_war_with = HLY 
+		will_lead_to_war_with = CST 
+		will_lead_to_war_with = ACF 
+		will_lead_to_war_with = SAC 
+		will_lead_to_war_with = ABG 
+		will_lead_to_war_with = NVD 
+		will_lead_to_war_with = SIL 
+		will_lead_to_war_with = FIR 
+		will_lead_to_war_with = ORO
+		will_lead_to_war_with = BJC
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = PRA
+				}
+				if = { 
+					limit = { country_exists = JFR }
+					create_wargoal = {
+						target = JFR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = PRC }
+					create_wargoal = {
+						target = PRC
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = HLY }
+					create_wargoal = {
+						target = HLY
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = CST }
+					create_wargoal = {
+						target = CST
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ACF }
+					create_wargoal = {
+						target = ACF
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SAC }
+					create_wargoal = {
+						target = SAC
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ABG }
+					create_wargoal = {
+						target = ABG
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = NVD }
+					create_wargoal = {
+						target = NVD
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SIL }
+					create_wargoal = {
+						target = SIL
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FIR }
+					create_wargoal = {
+						target = FIR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ORO }
+					create_wargoal = {
+						target = ORO
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = BJC }
+					create_wargoal = {
+						target = BJC
+						type = annex_everything
+					}
+				}
+		}
+	}
+	focus = {
+		id = NPA_starbucks_land
+		cost = 5
+		icon = GFX_focus_NPA_Purge_Cascadia
+		x = -1
+		y = 1
+		relative_position_id = NPA_crush_bidenites
+		prerequisite = { 
+			focus = NPA_crush_bidenites  
+		}
+		prerequisite = { 
+			focus = NPA_crush_texas  
+		}
+		prerequisite = { 
+			focus = NPA_crush_csa  
+		}
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = LIB
+		available = {
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = CAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+		}
+	}
+	
+	focus = {
+		id = NPA_america_preserved
+		cost = 5
+		icon = GFX_focus_NPA_America_Preserved
+		x = -2
+		y = 1
+		relative_position_id = NPA_starbucks_land
+		prerequisite = { 
+			focus = NPA_starbucks_land  
+		}
+		prerequisite = { 
+			focus = NPA_remove_commiefornia  
+		}
+		prerequisite = { 
+			focus = NPA_expand_mic
+		}
+		prerequisite = { 
+			focus = NPA_trumpists_are_real_rinos  
+		}
+		available = {
+			all_state = {	
+				OR = {
+					NOT = {has_state_flag = part_of_america}
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		completion_reward = {
+			news_event = npa.203
+			core_america = yes
+		}
+	}
+	
+	
+	# Garfield :3 # 
+	focus = {
+		id = NPA_orange_cat_revolution
+		cost = 5
+		icon = GFX
+		x = -10
+		y = 3
+		relative_position_id = NPA_medial_counterrevolution
+		prerequisite = { 
+			#focus = NPA_medial_counterrevolution  
+		}
+		available = {
+			has_country_flag = orange_cat_revolution_succeed
+		}
+		allow_branch = {
+			always = no
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_create_a_cat_translator
+		cost = 5
+		icon = GFX
+		x = 0
+		y = 1
+		relative_position_id = NPA_orange_cat_revolution
+		prerequisite = { 
+			focus = NPA_orange_cat_revolution  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_a_new_empire
+		cost = 5
+		icon = GFX
+		x = 0
+		y = 1
+		relative_position_id = NPA_create_a_cat_translator
+		prerequisite = { 
+			focus = NPA_create_a_cat_translator  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_a_cat_military
+		cost = 5
+		icon = GFX
+		x = 0
+		y = 1
+		relative_position_id = NPA_a_new_empire
+		prerequisite = { 
+			focus = NPA_a_new_empire  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_honor_the_creator
+		cost = 5
+		icon = GFX
+		x = -6
+		y = 1
+		relative_position_id = NPA_a_new_empire
+		prerequisite = { 
+			focus = NPA_a_new_empire  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_the_grey_cat_problem
+		cost = 5
+		icon = GFX
+		x = 6
+		y = 1
+		relative_position_id = NPA_a_new_empire
+		prerequisite = { 
+			focus = NPA_a_new_empire  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_official_discrimination_acts
+		cost = 5
+		icon = GFX
+		x = 1
+		y = 1
+		relative_position_id = NPA_the_grey_cat_problem
+		prerequisite = { 
+			focus = NPA_the_grey_cat_problem  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_bar_grey_cat_businesses
+		cost = 5
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = NPA_the_grey_cat_problem
+		prerequisite = { 
+			focus = NPA_the_grey_cat_problem  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_grey_cat_labor_camps
+		cost = 5
+		icon = GFX
+		x = -1
+		y = 1
+		relative_position_id = NPA_official_discrimination_acts
+		prerequisite = { 
+			focus = NPA_official_discrimination_acts  
+		}
+		prerequisite = { 
+			focus = NPA_bar_grey_cat_businesses  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_grey_cat_final_solution
+		cost = 5
+		icon = GFX
+		x = 0
+		y = 1
+		relative_position_id = NPA_grey_cat_labor_camps
+		prerequisite = { 
+			focus = NPA_grey_cat_labor_camps  
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = NPA_deport_grey_cats_to_abu_dhabi
+		cost = 5
+		icon = GFX
+		x = 0
+		y = 1
+		relative_position_id = NPA_grey_cat_final_solution
+		prerequisite = { 
+			focus = NPA_grey_cat_final_solution  
+		}
+		completion_reward = {
+		}
+	}
+
+
+	
+	
+	
+	
+	
+#############################################################
+### WE ARE THE TRUE REPUBLICANS AND DEFENDERS OF THE USA! ###
+#############################################################
+	
+
+	focus = {
+		id = NPA_forge_new_alliances
+		cost = 5
+		icon = GFX_focus_NPA_Forge_New_Alliances
+		x = 11
+		y = 0
+		available = {
+			always = no
+		}
+		mutually_exclusive = { focus = NPA_path_of_the_lone_wolf  }
+		completion_reward = {
+			add_stability = 0.15
+			add_political_power = 275
+		}
+	}
+	focus = {
+		id = NPA_invite_moderate_democrats_to_fight
+		cost = 5
+		icon = GFX_focus_NPA_Invite_Moderate_Democrats_to_Fight
+		x = 2
+		y = 1
+		relative_position_id = NPA_forge_new_alliances
+		prerequisite = { 
+			focus = NPA_forge_new_alliances  
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 215 }
+				create_unit = {
+					division = "name = \"Iowa Fighters D.1\" division_template = \"Republican Militia\" start_experience_factor = 0.2" 
+					owner = NPA
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 215 }
+				create_unit = {
+					division = "name = \"Iowa Fighters D.2\" division_template = \"Republican Militia\" start_experience_factor = 0.2" 
+					owner = NPA
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 268 }
+				create_unit = {
+					division = "name = \"Iowa Fighters D.3\" division_template = \"Republican Militia\" start_experience_factor = 0.2" 
+					owner = NPA
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 268 }
+				create_unit = {
+					division = "name = \"Iowa Fighters D.4\" division_template = \"Republican Militia\" start_experience_factor = 0.2" 
+					owner = NPA
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 246 }
+				create_unit = {
+					division = "name = \"Iowa Fighters D.5\" division_template = \"Republican Militia\" start_experience_factor = 0.2" 
+					owner = NPA
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_a_good_cause
+		cost = 5
+		icon = GFX_focus_NPA_A_Good_Cause
+		x = 0
+		y = 1
+		relative_position_id = NPA_forge_new_alliances
+		prerequisite = { focus = NPA_forge_new_alliances  }
+		completion_reward = {
+			add_timed_idea = {
+				idea = NPA_siding_with_democrats
+				days = 100
+			}
+		}
+	}
+	focus = {
+		id = NPA_join_legalists #supposed to be legitimists, but im not silv
+		cost = 2
+		icon = GFX_focus_NPA_Join_The_Legitimists
+		available = { NOT = { has_war_with = USA } }
+		x = 0
+		y = 1
+		relative_position_id = NPA_a_good_cause
+		prerequisite = { 
+			focus = NPA_a_good_cause  
+		}
+		completion_reward = {
+			FRA = { country_event = { id = npa.1 } }
+		}
+	}
+	focus = {
+		id = NPA_gop_debate_in_washington_dc
+		cost = 5
+		icon = GFX_goal_NPA_GOP_Debate_In_DC
+		x = 0
+		y = 1
+		relative_position_id = NPA_join_legalists
+		prerequisite = { 
+			focus = NPA_join_legalists  
+		}
+		completion_reward = {
+		country_event = { id = npa.15 }
+			hidden_effect = {
+				FRA = {
+					add_opinion_modifier = {
+						target = NPA
+						modifier = fra_gop_debate
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = NPA_exchange_party_members
+		cost = 5
+		icon = GFX_focus_NPA_Open_Borders_for_Democrats
+		x = 2
+		y = 1
+		relative_position_id = NPA_join_legalists
+		prerequisite = { 
+			focus = NPA_join_legalists 
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.1
+			}
+			add_opinion_modifier = {
+				target = FRA
+				modifier = npa_democratizing
+			}
+		}
+	}
+	focus = {
+		id = NPA_gain_respect_of_democrats
+		cost = 5
+		icon = GFX_goal_NPA_dem_respect
+		x = -2
+		y = 1
+		relative_position_id = NPA_join_legalists
+		prerequisite = {
+			focus = NPA_join_legalists  
+		}
+		completion_reward = {
+			add_political_power = 150
+			custom_effect_tooltip = NPA_Gain_Respect_Of_Democrats_tt
+		}
+	}
+
+	focus = {
+		id = NPA_split_the_afs
+		cost = 5
+		icon = GFX_focus_NPA_Split_the_AFS
+		x = 0
+		y = 1
+		relative_position_id = NPA_gop_debate_in_washington_dc
+		prerequisite = { 
+			focus = NPA_gop_debate_in_washington_dc   
+		}
+		prerequisite = { 
+			focus = NPA_gain_respect_of_democrats   
+		}
+		prerequisite = { 
+			focus = NPA_exchange_party_members   
+		}
+		completion_reward = {
+			AFS = {
+				country_event = { 
+					id = npa.18
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_one_nation_one_goal
+		cost = 5
+		icon = GFX_focus_NPA_One_Nation_One_Goal
+		x = 0
+		y = 1
+		relative_position_id = NPA_split_the_afs
+		prerequisite = { 
+			focus = NPA_split_the_afs   
+		}
+		available = {
+			NOT = { country_exists = AFS }
+		}
+		completion_reward = {
+			FRA = {
+				country_event = { 
+					id = npa.21
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_crush_bordering_warlords
+		cost = 5
+		icon = GFX_focus_NPA_Crush_Opportunistic_Warlords
+		x = 2
+		y = 1
+		relative_position_id = NPA_split_the_afs
+		prerequisite = { 
+			focus = NPA_split_the_afs   
+		}
+		available = {
+			NOT = { country_exists = AFS }
+		}
+		will_lead_to_war_with = KFC
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = GLA
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = NEW
+		will_lead_to_war_with = WBK
+		will_lead_to_war_with = NAB
+		will_lead_to_war_with = NEW
+		will_lead_to_war_with = TIM
+		completion_reward = {
+			create_wargoal = {
+				target = KFC
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KMT
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = DET
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MNS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = WBK
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = TIM
+				type = annex_everything
+			}
+			FRA = { 
+				create_wargoal = {
+					target = KFC
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NRA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = GLA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KMT
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = DET
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MNS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NEW
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = WBK
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NAB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = TIM
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = NPA_unite_with_ice_legion
+		cost = 5
+		icon = GFX_focus_NPA_Unite_with_ICE
+		x = -2
+		y = 1
+		bypass = { NOT = { country_exists = MIL } }
+		relative_position_id = NPA_split_the_afs
+		prerequisite = { 
+			focus = NPA_split_the_afs   
+		}
+		available = {
+			NOT = { country_exists = AFS }
+			MIL = { has_war = no }
+		}
+		completion_reward = {
+			MIL = { country_event = npa.16 }
+		}
+	}
+	focus = {
+		id = NPA_restore_the_united_states
+		cost = 5
+		icon = GFX_focus_NPA_Restore_The_United_States
+		x = 0
+		y = 1
+		relative_position_id = NPA_one_nation_one_goal
+		prerequisite = {
+			focus = NPA_one_nation_one_goal  
+		}
+		prerequisite = { 
+			focus = NPA_unite_with_ice_legion  
+		}
+		prerequisite = {
+			focus = NPA_crush_bordering_warlords  
+		}
+		available = {
+			owns_state = 195
+			owns_state = 242
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = FRA }
+				add_core_of = NPA
+			}
+			every_state = {
+				limit = { is_core_of = GLA }
+				add_core_of = NPA
+			}
+			every_state = {
+				limit = { is_core_of = NEW }
+				add_core_of = NPA
+			}
+			every_state = {
+				limit = { is_core_of = DET }
+				add_core_of = NPA
+			}
+			every_state = {
+				limit = { is_core_of = KMT }
+				add_core_of = NPA
+			}
+			every_state = {
+				limit = { is_core_of = MIN }
+				add_core_of = NPA
+			}
+			every_state = {
+				limit = { is_core_of = MNS }
+				add_core_of = NPA
+			}
+		}
+	}
+	focus = {
+		id = NPA_emergency_elections
+		cost = 5
+		icon = GFX_focus_NPA_Emergency_Elections
+		x = -2
+		y = 1
+		relative_position_id = NPA_restore_the_united_states
+		prerequisite = { 
+			focus = NPA_restore_the_united_states  
+		}
+		completion_reward = {
+			country_event = {
+				id = npa.100
+				days = 7
+			}
+		}
+	}
+	focus = {
+		id = NPA_end_of_the_populists
+		cost = 5
+		icon = GFX_focus_NPA_End_of_the_Populists
+		x = -1
+		y = 1
+		relative_position_id = NPA_emergency_elections
+		prerequisite = { 
+			focus = NPA_emergency_elections  
+		}
+		completion_reward = {
+			country_event = npa.11
+		}
+	}
+	focus = {
+		id = NPA_a_new_establishment
+		cost = 5
+		icon = GFX_focus_NPA_A_New_Establishment
+		x = 1
+		y = 1
+		relative_position_id = NPA_emergency_elections
+		prerequisite = { 
+			focus = NPA_emergency_elections  
+		}
+		completion_reward = {
+			country_event = npa.12
+		}
+	}
+	focus = {
+		id = NPA_unite_republicans
+		cost = 5
+		icon = GFX_focus_NPA_Unite_Republicans
+		x = 1
+		y = 1
+		relative_position_id = NPA_restore_the_united_states
+		prerequisite = { 
+			focus = NPA_restore_the_united_states 
+		}
+		completion_reward = {
+			hidden_effect = {
+				every_state  = {
+					limit = { has_state_flag = part_of_america }
+					every_country = {
+						limit = { controls_state = PREV }
+						set_country_flag = controls_american_state
+					}
+				}
+				every_country = {
+					limit = {
+						AND = {
+							has_country_flag = controls_american_state
+							has_government = democrat
+							NOT = { TAG = NPA }
+						}
+					}
+					country_event = npa.17
+				}
+				every_country = {
+					limit = { has_country_flag = controls_american_state }
+					clr_country_flag = controls_american_state
+				}
+			}
+			custom_effect_tooltip = good_ending_tt
+		}
+	}
+	focus = {
+		id = NPA_unite_democrats
+		cost = 5
+		icon = GFX_focus_NPA_Unite_Democrats
+		x = 3
+		y = 1
+		relative_position_id = NPA_restore_the_united_states
+		prerequisite = { 
+			focus = NPA_restore_the_united_states  
+		}
+		completion_reward = {
+			hidden_effect = {
+				every_state  = {
+					limit = { has_state_flag = part_of_america }
+					every_country = {
+						limit = { controls_state = PREV }
+						set_country_flag = controls_american_state
+					}
+				}
+				every_country = {
+					limit = {
+						AND = {
+							has_country_flag = controls_american_state
+							has_government = democrat
+							NOT = { TAG = NPA }
+						}
+					}
+					country_event = npa.17
+				}
+				every_country = {
+					limit = { has_country_flag = controls_american_state }
+					clr_country_flag = controls_american_state
+				}
+			}
+			custom_effect_tooltip = good_ending_tt
+		}
+	}
+	focus = {
+		id = NPA_send_ultimatum_to_warlords
+		cost = 5
+		icon = GFX_goal_NPA_Ultimatum_For_Warlords
+		x = -1
+		y = 1
+		relative_position_id = NPA_unite_democrats
+		prerequisite = { 
+			focus = NPA_unite_republicans  
+		}
+		prerequisite = { 
+			focus = NPA_unite_democrats  
+		}
+		completion_reward = {
+			reconquer_america = yes
+		}
+	}
+	focus = {
+		id = NPA_proclaim_good_old_usa
+		cost = 5
+		icon = GFX_goal_NPA_Proclaim_America
+		x = -2
+		y = 1
+		relative_position_id = NPA_send_ultimatum_to_warlords
+		prerequisite = { 
+			focus = NPA_send_ultimatum_to_warlords 
+		}
+		prerequisite = { 
+			focus = NPA_a_new_establishment 
+		}
+		prerequisite = { 
+			focus = NPA_end_of_the_populists 
+		}
+		available = {
+			all_state = {	
+				OR = {
+					NOT = {has_state_flag = part_of_america}
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		completion_reward = {
+			news_event = npa.13 #add super event later
+			core_america = yes
+		}
+	}
+}

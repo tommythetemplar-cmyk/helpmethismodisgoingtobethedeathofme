@@ -1,0 +1,1145 @@
+add_namespace = tribal
+
+#James Mason invades Hopi- Trump is informed
+country_event = {
+	id = tribal.1
+	title = tribal.1.t
+	desc = tribal.1.d
+	picture = event_fascists_01
+	#trigger = {
+	#	tag = USA
+	#}
+	is_triggered_only = yes
+	fire_only_once = yes
+	#mean_time_to_happen = { days = 25 }
+	#there isn't really much we can do
+	option = {
+		name = tribal.1.a
+		add_manpower = -2000
+		HOP = { 
+			add_manpower = 2000 
+			hidden_effect = {
+				country_event = { id = tribal.2 hours = 8 }
+			}
+		}
+	}
+}
+#James Mason invades Hopi- ofuc.jpg
+country_event = {
+	id = tribal.2
+	title = tribal.2.t
+	desc = tribal.2.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			KMT = {
+				NAV_wahsayah_whitebird = {
+					unit_leader_event = {
+						id = hoya_heya.1
+						days = 7
+					}
+				}
+			}
+			NAV = {
+				country_event = hoya_heya.5
+			}
+			TEX = {
+				TEX_patrick_crusius = {
+					unit_leader_event = {
+						id = tribal.27
+						days = 3
+					}
+				}
+			}
+		}
+	}
+	#fug
+	option = {
+		name = tribal.2.a
+		add_ideas = HOP_ss_divisions
+		hidden_effect = { 
+			create_faction = faction_black_swastika 
+			set_country_flag = hop_nazis_are_here
+		}
+		set_politics = {
+			ruling_party = autocratic
+		}
+		hidden_effect = {
+			set_major = yes
+			add_stability = -0.20
+			add_popularity = { ideology = autocratic popularity = 0.56}
+			set_cosmetic_tag = HOP_atomwaffen_black
+			country_event = { id = tribal.4 days = 12 }
+			set_country_flag = is_atomwaffen_warstage
+			division_template = {
+				name = "SS Division"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+				}
+				support = {
+					military_police = { x = 0 y = 0 }
+				}
+			}
+			division_template = {
+				name = "Volkssturm Militia"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+				}
+				template_counter = 3
+				priority = 0
+				override_model = HOP_infantry_alt_0_entity
+			}
+			division_template = {
+				name = "Hubschrauber unit"
+				regiments = {
+					air_assult_infantry = { x = 0 y = 0 }
+					air_assult_infantry = { x = 0 y = 1 }
+					air_assult_infantry = { x = 0 y = 2 }
+				}
+				priority = 2
+			}
+			45 = {
+				create_unit = {
+					division = "name = \"SS Division 'Geronimo'\" division_template = \"SS Division\" start_experience_factor = 0.4" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"SS Division 'Rockwell'\" division_template = \"SS Division\" start_experience_factor = 0.4" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"1st Hopi Auxiliary Conscripts\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.1"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"SA Battalion 'Manson'\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.2"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"SA Battalion 'Charlottesville'\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.2"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"SA Battalion 'Duke'\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.2"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"Nordic Brotherhood Division\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.1"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"National Front Division\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.1"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"Casapound Division\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.1"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"2nd Hopi Auxiliary Conscripts\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.1"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"3rd Hopi Auxiliary Conscripts\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.1"
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"Immigrant Hunter Battalion\" division_template = \"Hubschrauber unit\" start_experience_factor = 0.65"
+					owner = HOP
+				}
+			}
+			add_state_core = 40
+			add_state_core = 61
+			add_state_core = 352
+			add_state_core = 365
+			NAV = {
+				create_faction = TRIBAL_ALLIANCE
+				add_to_faction = TOH
+				set_major = yes
+				activate_mission = HOP_tick_tock_nav
+			}
+			TOH = {
+				set_major = yes
+			}
+		}
+		declare_war_on = {
+    		target = NAV
+    		type = annex_everything
+		}
+		declare_war_on = {
+			target = TOH
+			type = annex_everything
+		}
+		if = {
+			limit = {
+				is_ai = yes
+				NAV = { is_ai = yes }
+			}
+			add_ideas = HOP_speed_the_fuck_up
+		}
+		activate_mission = HOP_tick_tock
+	}
+}
+#James Mason fucking dies
+country_event = {
+	id = tribal.3
+	title = tribal.3.t
+	desc = tribal.3.d
+	#picture = 
+	trigger = {
+		has_country_leader = { name = "James Mason" ruling_only = yes }
+		date > 2024.5.10
+	}
+	mean_time_to_happen = { days = 365 modifier = { factor = 0.2 has_war = yes } }
+	immediate = {
+		#hidden_effect = { #I *think* this is why this event was bugging out. This should solve it? Fingers crossed xx
+			#kill_country_leader = yes
+			#drop_cosmetic_tag = yes
+			#remove_unit_leader = 1488
+		#}
+	} 
+	option = {
+		name = tribal.3.a
+		trigger = {
+			has_country_flag = hop_invictus_chosen_as_successor
+		}
+		kill_country_leader = yes
+		HOP_augustus_sol_invictus = {
+			promote_character = yes
+		}
+		set_cosmetic_tag = HOP_sol_invictus
+	}
+	option = {
+		trigger = {
+			has_country_flag = hop_miller_chosen_as_successor #let me push the flag you fucking cretant
+		}
+		name = tribal.3.b
+		kill_country_leader = yes
+		HOP_paul_miller = {
+			promote_character = yes
+		}
+		set_cosmetic_tag = HOP_American_Reich
+	}
+	option = {
+		trigger = {
+			has_country_flag = hop_russell_chosen_as_successor
+		}
+		name = tribal.3.c
+		kill_country_leader = yes
+		HOP_brandon_russell = {
+			promote_character = yes
+		}
+	}
+	option = { #SECRET OPTION! DO NOT TELL ANYONE IN PUB CHATS ABOUT THIS. SHOULD *NEVER* HAPPEN NATURALLY.
+		trigger = {
+			NOT = {
+				has_completed_focus = HOP_successorship
+			}
+		}
+		name = tribal.3.e
+		kill_country_leader = yes
+		HOP_daniel_larson = {
+			promote_character = yes
+		}
+		set_cosmetic_tag = HOP_daniel_larson_cosmetic
+		set_country_flag = HOP_daniel_larson_is_president
+		mark_focus_tree_layout_dirty = yes
+		unlock_national_focus = HOP_president_daniel_larson
+	}
+}
+#foreign volunteers
+country_event = {
+	id = tribal.4
+	title = tribal.4.t
+	desc = tribal.4.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.4.a
+		add_manpower = 350
+		show_unit_leaders_tooltip = HOP_mark_collett
+		hidden_effect = {
+			set_country_flag = hop_british_nazis
+			45 = {
+				create_unit = {
+					division = "name = \"1st Auxillery Division\" division_template = \"SS Division\" start_experience_factor = 0.0" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"2nd Auxillery Division\" division_template = \"SS Division\" start_experience_factor = 0.0" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"3rd Auxillery Division\" division_template = \"SS Division\" start_experience_factor = 0.0" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"4th Auxillery Division\" division_template = \"SS Division\" start_experience_factor = 0.0" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"5th Auxillery Division\" division_template = \"Volkssturm Militia\" start_experience_factor = 0.0" 
+					owner = HOP
+				}
+			}
+		}
+	}
+}
+#Sol Invictus' collapse. - I WILL REWORK THIS TO BE MORE IN DEPTH AND MORE DEPENDANT ON SPECIFIC CONDITIONS FOR SPECIFIC TAGS LATER, FOR NOW THIS WILL DO
+country_event = {
+	id = tribal.5
+	title = tribal.5.t
+	desc = tribal.5.d
+	#picture =
+	is_triggered_only = yes
+	#fire only once is not active on purpose!
+	option = {
+		name = tribal.5.a
+		OVERLORD = {
+			set_autonomy = {
+			    target = ROOT
+			    autonomy_state = autonomy_free
+			}
+		}
+		start_civil_war = {
+		    ideology = authoritarian_left
+		    size = 0.5
+		}
+		HOP = {
+			set_country_flag = Roman_Collapse
+		}
+	}
+}
+#Sol Invictus nukes Yellowstone
+news_event = {
+	id = tribal.6
+	title = tribal.6.t
+	desc = tribal.6.d
+	picture = event_news_sol_invictus_end
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = tribal.6.a
+		add_stability = -1.0
+		add_war_support = -1.0
+		add_political_power = -1000
+		add_manpower = -9000000
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 7
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"Yellowstone_cw"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+#Victory, through indomitable conquest
+country_event = {
+	id = tribal.7
+	title = tribal.7.t
+	desc = tribal.7.d
+	#picture =
+	trigger = {
+		original_tag = HOP
+		has_country_flag = winner_of_the_2ACW
+		has_country_leader = { name = "Augustus Sol Invictus" ruling_only = yes }
+		has_completed_focus = HOP_Reunite_Amerika
+	}
+	fire_only_once = yes
+	option = {
+		name = tribal.7.a
+		load_focus_tree = atomwaffen_legion
+	}
+}
+#flavour event for finding the nuke
+country_event = {
+	id = tribal.8
+	title = tribal.8.t
+	desc = tribal.8.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.8.a
+		custom_effect_tooltip = invictus_now_has_a_nuke
+	}
+}
+#Crusade Complete
+country_event = {
+	id = tribal.9
+	title = tribal.9.t
+	desc = tribal.9.d
+	#picture =
+	trigger = {
+		original_tag = HOP
+		has_country_flag = winner_of_the_2ACW
+		has_country_leader = { name = "Paul Miller" ruling_only = yes }
+		has_completed_focus = HOP_Reunite_Amerika
+	}
+	fire_only_once = yes
+	option = {
+		name = tribal.9.a
+		load_focus_tree = atomwaffen_miller
+		add_ideas = {
+			HOP_low_legitimacy
+			HOP_inept_political_system
+			HOP_aryanisation_program
+			HOP_mexican_war
+			HOP_stagnant_economy
+		}
+	}
+}
+#Good Morning, President Miller
+country_event = {
+	id = tribal.10
+	title = tribal.10.t
+	desc = tribal.10.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.10.a
+	}
+}
+#Good Afternoon, President Miller
+country_event = {
+	id = tribal.11
+	title = tribal.11.t
+	desc = tribal.11.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.11.a
+		every_state = {
+			limit = {	
+				is_owned_by = KKK
+			}
+			add_core_of = HOP
+		}
+		annex_country = {
+   			target = KKK
+    		transfer_troops = yes
+		}
+	}
+}
+#The Janquees are pulling out!
+country_event = {
+	id = tribal.12
+	title = tribal.12.t
+	desc = tribal.12.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.12.a
+		OVERLORD = {
+			set_autonomy = {
+			    target = ROOT
+			    autonomy_state = autonomy_free
+			}
+		}
+		start_civil_war = {
+		    ideology = authoritarian_left
+		    size = 0.4
+		}
+		start_civil_war = {
+		    ideology = democrat
+		    size = 0.2
+		}
+		start_civil_war = {
+		    ideology = republican
+		    size = 0.1
+		}
+		hidden_effect = { #civil war factions declare war on each other. Mexican Battle Royale!
+			random_other_country = {
+				limit = {
+					original_tag = RKM
+					has_government = democrat
+				}		
+			}
+			random_other_country = {
+				limit = {
+					original_tag = RKM
+					has_government = authoritarian_left
+				}	
+				declare_war_on = { target = PREV type = annex_everything }	
+			}
+			random_other_country = {
+				limit = {
+					original_tag = RKM
+					has_government = republican
+				}	
+				declare_war_on = { target = PREV type = annex_everything }	
+				declare_war_on = { target = PREV.PREV type = annex_everything }	
+			}
+		}
+	}
+}
+#investigation into a missing nuke
+country_event = {
+	id = tribal.13
+	title = tribal.13.t
+	desc = tribal.13.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.13.a
+	}
+}
+#we foudn the nuke
+country_event = {
+	id = tribal.14
+	title = tribal.14.t
+	desc = tribal.14.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.14.a
+	}
+}
+#"The Big Red Button"
+country_event = {
+	id = tribal.15
+	title = tribal.15.t
+	desc = tribal.15.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.15.a
+	}
+}
+#He Did It...
+news_event = {
+	id = tribal.16
+	title = tribal.16.t
+	desc = tribal.16.d
+	picture = event_news_joker_end
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = tribal.16.a
+		add_stability = -1.0
+		add_war_support = -1.0
+		add_political_power = -1000
+		add_manpower = -9000000
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 7
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"Yellowstone_cw"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = tribal.17
+	title = tribal.17.t
+	desc = tribal.17.d
+	#picture = event_news_joker_end
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.17.a
+		ai_chance = {
+			factor = 99
+		}
+		HOP = {
+			add_to_faction = KKK
+			#set_autonomy = {
+   			#	target = KKK
+    			#autonomy_state = autonomy_puppet
+			#}
+			hidden_effect = {
+				create_wargoal = {
+					target = AFR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ZIO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = APA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LGB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSB
+					type = annex_everything
+				}
+			}
+		}
+		KKK = {
+			#load_focus_tree = generic_focus
+			set_cosmetic_tag = KKK_Atomwaffen_Puppet
+			#add_country_leader_role = {
+			#	character = KKK_ray_larsen
+			#	promote_leader = yes
+			#	country_leader = {
+			#		ideology = theocracy
+			#		expire = “2060.1.1.1”
+			#		traits = { Puppet_Emperor_of_the_Klan }
+			#	}
+			#}
+		}
+	}
+	option = {
+		name = tribal.17.b
+		ai_chance = {
+			factor = 1
+		}
+		HOP = {
+			create_wargoal = {
+				target = KKK
+				type = annex_everything
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = AFR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ZIO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = APA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LGB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSB
+					type = annex_everything
+				}
+			}
+		}
+		
+	}
+}
+country_event = {
+	id = tribal.18
+	title = tribal.18.t
+	desc = tribal.18.d
+	#picture = event_news_joker_end
+	fire_only_once = yes
+	trigger = {
+		NOT = {
+			country_exists = KKK
+			country_exists = AFR
+			country_exists = ZIO
+			country_exists = APA
+			country_exists = CSA
+			country_exists = LGB
+			country_exists = CSB
+		}
+		HOP = {
+			owns_state = 317
+			owns_state = 407
+			owns_state = 388
+			owns_state = 307
+			owns_state = 287
+			owns_state = 279
+			owns_state = 269
+			owns_state = 267
+		}
+	}
+	option = {
+		name = tribal.18.a
+		every_state = {
+			LIMIT = {
+				IF = {
+					is_owned_by = HOP
+					OR = {
+						is_core_of = KKK
+						is_core_of = CSB
+						is_core_of = CSA
+						is_core_of = LGB
+						is_core_of = ZIO
+						is_core_of = APA
+					}
+				}
+			}
+			add_core_of = KKK
+		}
+		release = KKK
+		remove_ideas = HOP_Klan_Support
+		every_unit_leader = {
+	        limit = {
+				OR = {
+        			has_id = 651224
+					has_id = 651225
+					has_id = 651226
+					has_id = 651227
+					has_id = 651228
+					has_id = 651229
+					has_id = 651231
+					has_id = 651232
+					has_id = 651233
+					has_id = 651234
+				}
+         	}
+        	set_nationality = KKK
+        }
+       	KKK = {
+       		load_focus_tree = generic_focus
+			set_cosmetic_tag = KKK_Atomwaffen_Puppet
+			add_country_leader_role = {
+				character = KKK_ray_larsen
+				promote_leader = yes
+				country_leader = {
+					ideology = theocracy
+					expire = “2060.1.1.1”
+					traits = { Puppet_Emperor_of_the_Klan }
+				}
+			}
+       	}
+	}
+}
+country_event = {
+	id = tribal.19
+	title = tribal.19.t
+	desc = tribal.19.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.19.a
+		KKK = {
+			declare_war_on = {
+    			target = HOP
+    			type = annex_everything
+			}
+		}
+	}
+}
+#Radio Silence in the South!
+country_event = {
+	id = tribal.20
+	title = tribal.20.t
+	desc = tribal.20.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.20.a
+	}
+}
+news_event = {
+	id = tribal.21
+	title = tribal.21.t
+	desc = tribal.21.d
+	picture = event_news_sol_invictus_end
+	trigger = {
+		HOP = {
+			has_country_flag = Roman_Collapse
+		}
+		NOT = {
+			has_global_flag = tribal_21_flag
+		}
+	}
+	immediate = {
+		hidden_effect = {
+			set_global_flag = tribal_21_flag
+		}
+	}
+	major = yes
+	option = {
+		name = tribal.21.a
+
+	}
+}
+#Americans or Aryans?
+country_event = {
+	id = tribal.22
+	title = tribal.22.t
+	desc = tribal.22.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Americans First!
+	option = {
+		name = tribal.22.a
+		hidden_effect = { set_cosmetic_tag = HOP_american_empire }
+		custom_effect_tooltip = HOP_american_empire_ct_tt
+	}
+	#Aryans First!
+	option = {
+		name = tribal.22.b
+		hidden_effect = { set_cosmetic_tag = HOP_evropa_ct }
+		custom_effect_tooltip = HOP_evropa_ct_tt
+	}
+}
+#Successorship
+country_event = {
+	id = tribal.23
+	title = tribal.23.t
+	desc = tribal.23.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Miller
+	option = {
+		name = tribal.23.a
+		set_country_flag = hop_miller_chosen_as_successor
+		HOP_paul_miller = { promote_leader = yes }
+		ai_chance = {
+			factor = 10
+			modifier = {
+      				factor = 0 
+      				OR = {
+					has_game_rule = {
+              					rule = HOP_path
+             					option = HOP_PATH_ROME
+          				}
+      				}
+   			}
+		}
+	}
+	#Russell
+	option = {
+		name = tribal.23.b
+		set_country_flag = hop_russell_chosen_as_successor
+		HOP_brandon_russell = { promote_leader = yes }
+		ai_chance = {
+			factor = 10
+			modifier = {
+      				factor = 0 
+      				OR = {
+					has_game_rule = {
+              					rule = HOP_path
+             					option = HOP_PATH_JOKER
+          				}
+      				}
+   			}
+		}
+		ai_chance = {
+			factor = 10
+			modifier = {
+      				factor = 0 
+      				OR = {
+					has_game_rule = {
+              					rule = HOP_path
+             					option = HOP_PATH_ROME
+          				}
+      				}
+   			}
+		}
+	}
+	#Invictus
+	option = {
+		name = tribal.23.c
+		set_country_flag = hop_invictus_chosen_as_successor
+		HOP_augustus_sol_invictus = { promote_leader = yes }
+		ai_chance = {
+			factor = 10
+			modifier = {
+      				factor = 0 
+      				OR = {
+					has_game_rule = {
+              					rule = HOP_path
+             					option = HOP_PATH_JOKER
+          				}
+      				}
+   			}
+		}
+	}
+}
+#The Religion Question
+country_event = {
+	id = tribal.24
+	title = tribal.24.t
+	desc = tribal.24.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Christianity
+	option = {
+		name = tribal.24.a
+		add_ideas = HOP_christian_reich
+	}
+	#secularism
+	option = {
+		name = tribal.24.b
+		add_ideas = HOP_secular_reich
+	}
+	#Paganism
+	option = {
+		name = tribal.24.c
+		add_ideas = HOP_pagan_reich
+	}
+	#Satanism
+	option = {
+		name = tribal.24.e
+		add_ideas = HOP_satanic_reich
+		unlock_decision_category_tooltip = HOP_human_sacrifice_cat
+	}
+}
+
+#ATOMWAFFEN DEFEATED- THE NAZIS SCATTER- UNIT LEADER EVENT
+unit_leader_event = {
+	id = tribal.25
+	title = tribal.25.t
+	desc = tribal.25.d
+	is_triggered_only = yes
+	option = {
+		name = tribal.25.a
+		trigger = { has_government = autocratic }
+		add_manpower = 100
+		if = {
+			limit = {
+				original_tag = NAB
+			}
+			custom_effect_tooltip = HOP_nazis_flee_to_new_albion_tt
+		}
+	}
+	option = {
+		name = tribal.25.b
+		trigger = { NOT = { has_government = autocratic } }
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.01
+		}
+		if = {
+			limit = {
+				original_tag = NAB
+			}
+			custom_effect_tooltip = HOP_nazis_flee_to_new_albion_tt
+		}
+	}
+}
+#Atomwaffen defeated- Matthew Hale returns to Illinois
+country_event = {
+	id = tribal.26
+	title = tribal.26.t
+	desc = tribal.26.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.26.a
+		custom_effect_tooltip = HOP_NPA_matt_hale_returns_to_illinois
+	}
+}
+
+#Chudbreak
+unit_leader_event = {
+	id = tribal.27
+	title = tribal.27.t
+	desc = tribal.27.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	#stop him!
+	option = {
+		name = tribal.27.a
+		add_manpower = -4
+		add_political_power = -25
+		ai_chance = {
+			factor = 0
+		}
+	}
+	#let him be...
+	option = {
+		name = tribal.27.b
+		set_portraits = {
+		    character = TEX_patrick_crusius
+		    army = { large ="GFX_portrait_chudjak_real" }
+		    civilian = { large ="GFX_portrait_chudjak_real" }
+		}
+		TEX_patrick_crusius = {
+			set_nationality = HOP
+		}
+		hidden_effect = {
+			HOP = {
+				TEX_patrick_crusius = {
+					unit_leader_event = {
+						id = tribal.28
+						hours = 3
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#hop notified
+unit_leader_event = {
+	id = tribal.28
+	title = tribal.28.t
+	desc = tribal.28.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.28.a
+		add_manpower = 1
+	}
+}
+
+#Maniac Murder Club
+unit_leader_event = {
+	id = tribal.29
+	title = tribal.29.t
+	desc = tribal.29.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	#this guy is fucking nuts!
+	option = {
+		name = tribal.29.a
+		add_manpower = -2000
+		add_political_power = -60
+		ai_chance = {
+			factor = 100
+		}
+	}
+	#these guys gotta be purged ASAP
+	option = {
+		name = tribal.29.b
+		retire_character = HOP_michail_chkhikvishvili
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Josh Sutter reveals his FBI connections...
+country_event = {
+	id = tribal.30
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		original_tag = HOP
+		OR = {
+			has_war_with = USA
+			NOT = {
+				country_exists = USA
+			}
+		}
+	}
+	immediate = {
+		HOP_joshua_caleb_sutter = {
+			unit_leader_event = {
+				id = tribal.31
+				hours = 4
+			}
+		}
+	}
+}
+unit_leader_event = {
+	id = tribal.31
+	title = tribal.31.t
+	desc = tribal.31.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.31.a
+		add_manpower = -1
+		add_stability = -0.10
+		if = {
+			limit = {
+				country_exists = USA
+			}
+			HOP_joshua_caleb_sutter = {
+				set_nationality = USA
+			}
+			if = {
+				limit = {
+					USA = {
+						has_completed_focus = USA_PB_path
+					}
+				}
+				USA = {
+					HOP_joshua_caleb_sutter = {
+						unit_leader_event = {
+							id = tribal.32
+						}
+					}
+				}
+			}
+			add_timed_idea = {
+				idea = HOP_fbi_informants
+				days = 50
+			}
+			else_if = {
+				limit = {
+					country_exists = FRA
+				}
+				effect_tooltip = {
+					HOP_joshua_caleb_sutter = {
+						set_nationality = FRA
+					}
+				}
+				hidden_effect = { retire_character = HOP_joshua_caleb_sutter }
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						country_exists = FRA
+					}
+				}
+				retire_character = HOP_joshua_caleb_sutter
+			}
+		}
+	}
+}
+#USA notified
+unit_leader_event = {
+	id = tribal.32
+	title = tribal.32.t
+	desc = tribal.32.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tribal.32.a
+		add_manpower = 1
+		set_country_flag = USA_atomwaffen_fbi_defectors_
+		effect_tooltip = {
+			create_corps_commander = {
+				name = "Joshua Sutter"
+			}
+		}
+	}
+}

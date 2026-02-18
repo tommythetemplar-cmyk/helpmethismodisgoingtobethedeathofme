@@ -1,0 +1,188 @@
+capital = 46
+
+oob = "LAS_2021"
+
+
+#Super Events
+set_variable = {
+    var = super_event
+    value = token:LAS_orange_super_event_1 #Orange Unification
+}
+set_variable = {
+    var = super_event
+    value = token:LAS_orange_super_event_2 #Adair Unification
+}
+set_variable = {
+    var = super_event
+    value = token:LAS_orange_super_event_3 #Morrow Unification
+}
+
+
+
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+
+#Harry S. Reid assassination
+news_event = {
+	id = viva_las_vegas.2
+	days = 19
+}
+
+#July 12
+country_event = {
+	id = viva_las_vegas.4
+	days = 101
+}
+
+#Ryann Juden accusation
+country_event = {
+	id = viva_las_vegas.10
+	days = 1538
+}
+
+#Water Shortage in Lake Mead
+country_event = {
+	id = viva_las_vegas.11
+	days = 136
+}
+
+#robert telles gets primaried
+country_event = {
+	id = viva_las_vegas.13
+	days = 446
+}
+#Jeff German gets shanked
+country_event = {
+	id = viva_las_vegas.14
+	days = 518
+}
+
+#hottest day on record
+country_event = {
+	id = viva_las_vegas.15
+	days = 1192
+}
+
+add_ideas = {
+	#laws
+	low_economic_mobilisation
+	free_trade
+	disarmed_nation
+
+	#spirits
+	LAS_tributary_status
+}
+
+set_politics = {
+	ruling_party = democrat
+	last_election = "2019.4.2"
+	election_frequency = 60
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 2
+	republican = 5
+	democrat = 83
+	authoritarian_left = 3
+	libertarian_right = 4
+	libertarian_left = 3
+}
+
+### Country Leaders ###
+recruit_character = LAS_carolyn_goodman
+recruit_character = LAS_judith_whitmer
+recruit_character = LAS_joe_lombardo
+recruit_character = LAS_john_lee
+recruit_character = LAS_bo_gritz
+recruit_character = LAS_case_cunningham
+recruit_character = LAS_bill_hornbuckle
+recruit_character = LAS_anthony_carano
+recruit_character = LAS_michael_ramirez #Cartel Puppet Leader
+recruit_character = LAS_allen_ford
+recruit_character = LAS_council_of_families
+recruit_character = LAS_penn_and_teller
+recruit_character = LAS_stavros_anthony
+recruit_character = LAS_ross_goodman
+recruit_character = LAS_noah_malgeri
+recruit_character = LAS_keenan_korth
+recruit_character = LAS_paul_kim
+recruit_character = LAS_david_armstrong_jones_second_earl_of_snowdon
+recruit_character = LAS_tristan_morrow
+
+### Generals ###
+recruit_character = LAS_curtiss_bass
+recruit_character = LAS_richard_a_goodman
+recruit_character = LAS_kevin_mcmahill
+recruit_character = LAS_michael_butler
+recruit_character = LAS_mad_dog_adair
+recruit_character = LAS_mike_gauthier
+recruit_character = LAS_pamela_ojeda
+
+### Admirals ###
+recruit_character = LAS_bobby_kawamura
+
+### Advisors ###
+recruit_character = LAS_piff_the_magic_dragon
+recruit_character = LAS_tick_segerblom 
+recruit_character = LAS_william_mccurdy_ii 
+recruit_character = LAS_michael_naft
+recruit_character = LAS_robert_telles
+recruit_character = LAS_andy_matthews 
+recruit_character = LAS_pamela_goynes_brown 
+recruit_character = LAS_justin_jones 
+recruit_character = LAS_brian_knudsen 
+recruit_character = LAS_james_b_gibson 
+recruit_character = LAS_jack_truman 
+recruit_character = LAS_jeff_german
+recruit_character = LAS_harry_reid_jr
+recruit_character = LAS_ryann_juden 
+#military
+recruit_character = LAS_kevin_mcmahill
+recruit_character = LAS_doug_gillespie
+recruit_character = LAS_andy_johnson
+recruit_character = LAS_anthony_blake
+recruit_character = LAS_andrew_walsh
+recruit_character = LAS_dori_koren
+recruit_character = LAS_jamie_prosser
+recruit_character = LAS_fred_haas
+recruit_character = LAS_mike_gennaro
+
+### Scientists ###
+recruit_character = LAS_jaeyun_moon
+
+activate_advisor = LAS_harry_s_reid_advisor
+
+### Spies ###
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Danny Ocean"
+		GFX = GFX_portrait_danny_ocean
+		traits = { operative_safe_cracker operative_escape_artist }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { LAS }
+	}
+	create_operative_leader = {
+		name = "Rusty Ryan"
+		GFX = GFX_portrait_rusty_ryan
+		traits = { operative_safe_cracker operative_infiltrator }
+		bypass_recruitment = no
+		available_to_spy_master = no
+		nationalities = { LAS }
+	}
+	create_operative_leader = {
+		name = "Linus Caldwell"
+		GFX = GFX_portrait_linus_caldwell
+		traits = { operative_safe_cracker operative_seducer }
+		bypass_recruitment = no
+		available_to_spy_master = no
+		nationalities = { LAS }
+	}
+}

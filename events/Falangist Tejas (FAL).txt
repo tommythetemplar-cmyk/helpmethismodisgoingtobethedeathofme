@@ -1,0 +1,1322 @@
+add_namespace = stonetoss
+
+#Phalanx Ascendant
+country_event = {
+	id = stonetoss.1
+	title = stonetoss.1.t
+	desc = stonetoss.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	#Victory at all costs!
+	option = {
+		name = stonetoss.1.a
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = 100
+	}
+}
+#Unification Decree
+country_event = {
+	id = stonetoss.2
+	title = stonetoss.2.t
+	desc = stonetoss.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	#For Tejas, for Falangism!
+	option = {
+		name = stonetoss.2.a
+		ai_chance = {
+			factor = 100
+		}
+		set_popularities = {
+			republican = 20
+			democrat = 15
+			autocratic = 30
+			authoritarian_left = 20 
+			libertarian_right = 10
+			libertarian_left = 5
+		}
+		add_ideas = {
+			FAL_liberal_resistance
+			FAL_communist_cells
+			FAL_conservative_uneasiness
+			FAL_tattered_industry_0
+		}
+	}
+}
+#Facing the Sun
+country_event = {
+	id = stonetoss.3
+	title = stonetoss.3.t
+	desc = stonetoss.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Keep Gutierrez (Tradicional Path)
+	option = {
+		name = stonetoss.3.a
+		complete_national_focus = FAL_modern_jose_antonio
+		add_trait = {
+			character = FAL_jose_angel_gutierrez
+		    ideology = fascism
+		    trait = FAL_el_jefe
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	#Get Stonetoss (Radical Falangism)
+	option = {
+		name = stonetoss.3.b
+		complete_national_focus = FAL_modern_ramiro_ledesma
+		promote_character = {
+		    character = FAL_stonetoss
+		    ideology = fascism
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#A Fish Out Of Water
+country_event = {
+	id = stonetoss.4
+	title = stonetoss.4.t
+	desc = stonetoss.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.4.a
+
+		add_political_power = -100
+		add_stability = -0.05
+		add_popularity = {
+			ideology = autocratic
+			popularity = -0.05
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#A Battle in Dallas
+country_event = {
+	id = stonetoss.5
+	title = stonetoss.5.t
+	desc = stonetoss.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.5.a
+		306 = {
+			add_manpower = -32
+		}
+		add_political_power = -100
+		add_stability = -0.1
+		add_popularity = {
+			ideology = autocratic
+			popularity = -0.1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Volunteer Size
+country_event = {
+	id = stonetoss.6
+	title = stonetoss.6.t
+	desc = stonetoss.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.6.a
+		add_ideas = {
+			FAL_intervention_small
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = stonetoss.6.b
+		add_ideas = {
+			FAL_intervention_medium
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = stonetoss.6.c
+		add_ideas = {
+			FAL_intervention_large
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Hypocrisy
+country_event = {
+	id = stonetoss.7
+	title = stonetoss.7.t
+	desc = stonetoss.7.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.7.a
+		add_political_power = -100
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#The Great Speech
+country_event = {
+	id = stonetoss.8
+	title = stonetoss.8.t
+	desc = stonetoss.8.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.8.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#The Great Speech (REAL)
+country_event = {
+	id = stonetoss.9
+	title = stonetoss.9.t
+	desc = stonetoss.9.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.9.a
+		add_political_power = -100
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Conservative Rebellion
+country_event = {
+	id = stonetoss.10
+	title = stonetoss.10.t
+	desc = stonetoss.10.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.10.a
+		add_political_power = -100
+		add_timed_idea = {
+			idea = FAL_conservative_rebellion
+			days = 100
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Sell Louisiana (CSA)
+country_event = {
+	id = stonetoss.11
+	title = stonetoss.11.t
+	desc = stonetoss.11.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.11.a
+		FAL = {
+			add_timed_idea = {
+				idea = FAL_lousiana_sold
+				days = 365
+			}
+		}
+		add_timed_idea = {
+			idea = FAL_lousiana_sold_CSA
+			days = 365
+		}
+		transfer_state = 610
+		transfer_state = 312
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = stonetoss.11.b
+		add_political_power = 75
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#A Turbulent Day
+country_event = {
+	id = stonetoss.12
+	title = stonetoss.12.t
+	desc = stonetoss.12.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.12.a
+		
+		ai_chance = {
+			factor = 100
+		}
+	}
+	
+}
+#IMPOSTOR JEWS
+country_event = {
+	id = stonetoss.13
+	title = stonetoss.13.t
+	desc = stonetoss.13.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.13.a
+		add_political_power = 10
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Brain Drain
+country_event = {
+	id = stonetoss.14
+	title = stonetoss.14.t
+	desc = stonetoss.14.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.14.a
+    	add_stability = -0.1
+    	add_timed_idea = {
+    		idea = FAL_brain_drain
+    		days = 1095
+    	}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Underground Resistance
+country_event = {
+	id = stonetoss.15
+	title = stonetoss.15.t
+	desc = stonetoss.15.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.15.a
+    	add_stability = -0.05
+    	add_political_power = -75
+   		add_popularity = {
+			ideology = authoritarian_left
+			popularity = 0.1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Squads Run Rampant
+country_event = {
+	id = stonetoss.16
+	title = stonetoss.16.t
+	desc = stonetoss.16.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.16.a
+    	add_stability = -0.1
+    	swap_ideas = {
+    		remove_idea = FAL_doctrine_of_violence
+    		add_idea = FAL_doctrine_of_violence_rabid
+    	}
+   		add_popularity = {
+			ideology = autocratic
+			popularity = -0.08
+		}
+		306 = {
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.6
+			}
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.7
+			}
+			add_manpower = -21
+		}
+		34 = {
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.8
+			}
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.6
+			}
+			add_manpower = -14
+		}
+		143 = {
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.7
+			}
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.5
+			}
+			add_manpower = -16
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = stonetoss.16.b
+    	add_stability = -0.03
+    	add_political_power = -100
+   		add_popularity = {
+			ideology = autocratic
+			popularity = -0.04
+		}
+		306 = {
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.6
+			}
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.7
+			}
+			add_manpower = -21
+		}
+		34 = {
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.8
+			}
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.6
+			}
+			add_manpower = -14
+		}
+		143 = {
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.7
+			}
+			damage_building = {
+			  type = industrial_complex
+			  damage = 0.5
+			}
+			add_manpower = -16
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Death From Above
+country_event = {
+	id = stonetoss.17
+	title = stonetoss.17.t
+	desc = stonetoss.17.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.17.a
+    	
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Stonetoss Assassination
+country_event = {
+	id = stonetoss.18
+	title = stonetoss.18.t
+	desc = stonetoss.18.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss.18.a
+    	add_political_power = -100
+    	add_stability = -0.1
+    	remove_trait = {
+			character = FAL_stonetoss
+			trait = stonetoss
+		}
+    	add_trait = {
+			character = FAL_stonetoss
+			trait = punished_stonetoss
+		}
+
+    	hidden_effect = {
+    		set_country_leader_portrait = {
+				portrait = "gfx/leaders/FAL/punished_toss.dds"
+			}
+    	}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = stonetoss.18.b
+		kill_country_leader = yes
+		create_country_leader = {
+			name = "Falangist Council"
+			picture = "gfx/leaders/FAL/phalanx.dds"
+			expire = "1965.1.1"
+			ideology = fascism
+			traits = {
+				FAL_powerless
+			}
+		}
+    	add_political_power = -200
+    	add_stability = -0.5
+    	add_war_support = -0.5
+    	start_civil_war = {
+		    ideology = authoritarian_left
+		    size = 0.5
+		    capital = 143
+		    states = {
+		        306 668 80 87 143 44 77 55
+		    }
+		}
+		add_timed_idea = {
+    		idea = FAL_chaos
+    		years = 3
+    	}
+    	HOP = {
+    		create_wargoal = {
+			    type = annex_everything
+			    target = FAL
+			}
+    	}
+    	USA = {
+    		create_wargoal = {
+			    type = annex_everything
+			    target = FAL
+			}
+    	}
+    	CSA = {
+    		create_wargoal = {
+			    type = annex_everything
+			    target = FAL
+			}
+    	}
+    	PRA = {
+    		create_wargoal = {
+			    type = annex_everything
+			    target = FAL
+			}
+    	}
+    	UTA = {
+    		create_wargoal = {
+			    type = annex_everything
+			    target = FAL
+			}
+    	}
+    	custom_effect_tooltip = stonetoss_death_warning_tt
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+####################
+add_namespace = stonetoss_cruz
+#Cruz Meeting
+country_event = {
+	id = stonetoss_cruz.1
+	title = stonetoss_cruz.1.t
+	desc = stonetoss_cruz.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss_cruz.1.a
+		hidden_effect = {
+			country_event = {
+				id = stonetoss_cruz.2
+				days = 7
+			}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = stonetoss_cruz.2
+	title = stonetoss_cruz.2.t
+	desc = stonetoss_cruz.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss_cruz.2.a
+		add_political_power = 25
+		hidden_effect = {
+			country_event = {
+				id = stonetoss_cruz.3
+				days = 7
+			}
+			
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = stonetoss_cruz.3
+	title = stonetoss_cruz.3.t
+	desc = stonetoss_cruz.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = stonetoss_cruz.3.a
+		swap_ideas = {
+			remove_idea = FAL_conservative_uneasiness
+			add_idea = FAL_conservative_coalition
+		}
+		add_country_leader_role = {
+		    character = FAL_jose_angel_gutierrez
+		    promote_leader = yes
+		    country_leader = {
+		        ideology = Authoritative_Democracy
+		    }
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#######
+add_namespace = hispanic_alliance
+country_event = { #Invitation to Alliance
+	id = hispanic_alliance.1
+	title = hispanic_alliance.1.t
+	desc = hispanic_alliance.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hispanic_alliance.1.a
+		FAL = {
+			country_event = {
+				id = hispanic_alliance.2
+				days = 4
+				random_days = 3
+			}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = hispanic_alliance.1.b
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = { #Country agrees
+	id = hispanic_alliance.2
+	title = hispanic_alliance.2.t
+	desc = hispanic_alliance.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = hispanic_alliance.2.a
+		add_to_faction = FROM
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+######
+add_namespace = stonetoss_ech
+country_event = { #Invitation to ECH
+	id = stonetoss_ech.1
+	title = stonetoss_ech.1.t
+	desc = stonetoss_ech.1.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { #Si
+		name = stonetoss_ech.1.a
+		add_dynamic_modifier = { modifier = FAL_ech }
+		every_country = {
+			limit = {
+				OR = {
+					TAG = XMC
+					TAG = GUA
+					TAG = HON
+					TAG = ELS
+					TAG = NIC
+					TAG = COS
+					TAG = CHI
+					TAG = PAN
+					TAG = COL
+					TAG = VEN
+					TAG = CUB
+					TAG = DOM
+					TAG = FAL
+				}	
+			}
+			add_to_variable = {
+				var = ech_strength
+				value = 1
+				tooltip = strength_ech_1_tt
+			}
+			add_to_variable = {
+				var = ech_integrity
+				value = 0.05
+			}
+		}
+		IF = {
+			limit = {
+				FAL = {
+					has_completed_focus = FAL_one_currency
+				}
+			}
+			add_ideas = {
+				FAL_universal_peso
+			}
+		}
+		IF = {
+			limit = {
+				FAL = {
+					has_completed_focus = FAL_open_borders
+				}
+			}
+			add_ideas = {
+				FAL_open_borders_hispanic
+			}
+		}
+		IF = {
+			limit = {
+				FAL = {
+					has_completed_focus = FAL_integrated_high_command
+				}
+			}
+			add_ideas = {
+				FAL_integrated_command
+			}
+		}
+		FAL = {
+			country_event = {
+				id = stonetoss_ech.2
+			}
+		}
+		ai_chance = {
+			base = 50
+
+			modifier = {
+				has_opinion = {
+				    target = FAL
+				    value > 50
+				}
+				add = 10
+			}
+			modifier = {
+				has_opinion = {
+				    target = FAL
+				    value > 70
+				}
+				add = 20
+			}
+			modifier = {
+				has_opinion = {
+				    target = FAL
+				    value > 90
+				}
+				add = 30
+			}
+		}
+	}
+	option = { #NO
+		name = stonetoss_ech.1.b
+
+		FAL = {
+			country_event = {
+				id = stonetoss_ech.3
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+	}
+}
+country_event = { #Nation Says Si
+	id = stonetoss_ech.2
+	title = stonetoss_ech.2.t
+	desc = stonetoss_ech.2.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_ech.2.a
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Nation Says No
+	id = stonetoss_ech.3
+	title = stonetoss_ech.3.t
+	desc = stonetoss_ech.3.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_ech.3.a
+		add_political_power = -10
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+#####################
+add_namespace = stonetoss_trump
+
+country_event = { #Trump Gets Events
+	id = stonetoss_trump.1
+	title = stonetoss_trump.1.t
+	desc = stonetoss_trump.1.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.1.a
+		FAL = {
+			country_event = stonetoss_trump.2
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.1.b
+		FAL = {
+			country_event = stonetoss_trump.3
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+country_event = { #Trump says yes
+	id = stonetoss_trump.2
+	title = stonetoss_trump.2.t
+	desc = stonetoss_trump.2.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.2.a
+		USA = { add_to_faction = FAL }
+		give_resource_rights = { receiver = USA state = 53 }
+		give_resource_rights = { receiver = USA state = 278 }
+		give_resource_rights = { receiver = USA state = 44 }
+		every_state = {
+			limit = {
+				OR = {
+					state = 252
+					state = 257
+					state = 256
+					state = 255
+					state = 254
+					state = 253
+				}
+			}
+			IF = {
+				limit = {
+					OKL = {
+						exists = yes
+						is_puppet_of = FAL
+					}
+				}	
+				transfer_state_to = OKL
+			}
+			ELSE = {
+				transfer_state_to = FAL
+			}
+		}
+
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Trump says no
+	id = stonetoss_trump.3
+	title = stonetoss_trump.3.t
+	desc = stonetoss_trump.3.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.3.a
+		
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Synthesizing Republicanism and Falangism doesn't really work well
+	id = stonetoss_trump.4
+	title = stonetoss_trump.4.t
+	desc = stonetoss_trump.4.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.4.a
+
+		add_war_support = 0.1
+		add_political_power = 150
+
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Make the USA attack the CSA
+	id = stonetoss_trump.5
+	title = stonetoss_trump.5.t
+	desc = stonetoss_trump.5.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.5.a
+		custom_effect_tooltip = FAL_usa_csa_warning_tt
+		FAL = {
+			country_event = {
+				id = stonetoss_trump.6
+				days = 3
+			}
+			set_country_flag = FAL_attack_greenlit
+		}
+		ai_chance = {
+			base = 90
+		}
+	}
+	option = { 
+		name = stonetoss_trump.5.b
+		FAL = {
+			country_event = {
+				id = stonetoss_trump.7
+				days = 3
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+country_event = { #Trump says yes
+	id = stonetoss_trump.6
+	title = stonetoss_trump.6.t
+	desc = stonetoss_trump.6.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.6.a
+		IF = {
+			limit = {
+				has_global_flag = Dixie_Collapse_Global
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = KKK
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = CSA
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = ZIO
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = AFR
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = CSB
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = LGB
+			}
+			declare_war_on = {
+				type = annex_everything
+				target = APA
+			}
+			USA = {
+				declare_war_on = {
+					type = annex_everything
+					target = KKK
+				}
+				declare_war_on = {
+					type = annex_everything
+					target = CSA
+				}
+				declare_war_on = {
+					type = annex_everything
+					target = ZIO
+				}
+				declare_war_on = {
+					type = annex_everything
+					target = AFR
+				}
+				declare_war_on = {
+					type = annex_everything
+					target = CSB
+				}
+				declare_war_on = {
+					type = annex_everything
+					target = LGB
+				}
+				declare_war_on = {
+					type = annex_everything
+					target = APA
+				}
+			}
+		}
+		ELSE = {
+			declare_war_on = {
+				type = annex_everything
+				target = CSA
+			}
+			USA = {
+				declare_war_on = {
+					type = annex_everything
+					target = CSA
+				}
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Trump says NO
+	id = stonetoss_trump.7
+	title = stonetoss_trump.7.t
+	desc = stonetoss_trump.7.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.7.a
+
+		add_political_power = -100
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.7.b
+		declare_war_on = {
+			type = annex_everything
+			target = CSA
+		}
+		add_war_support = 0.1
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #To the victor, goes the spoils
+	id = stonetoss_trump.8
+	title = stonetoss_trump.8.t
+	desc = stonetoss_trump.8.d
+	#picture =
+	#is_triggered_only = yes
+    trigger = {
+    	FAL = {
+    		has_country_flag = FAL_attack_greenlit
+    	}
+    	506 = {
+    		Owner = {
+    			OR = {
+    				tag = FAL
+   					is_in_faction_with = FAL 
+    			}
+    		}
+    	}
+    	CSA = {
+    		Exists = no
+    	}
+    	KKK = {
+    		Exists = no
+    	}
+    	ZIO = {
+    		Exists = no
+    	}
+    	AFR = {
+    		Exists = no
+    	}
+    	CSB = {
+    		Exists = no
+    	}
+    	LGB = {
+    		Exists = no
+    	}
+    	APA = {
+    		Exists = no
+    	}
+    }
+	option = { 
+		name = stonetoss_trump.8.a
+		every_state = {
+			limit = {
+				AND = {
+					is_core_of = CSA
+					owner = {
+		    			OR = {
+		    				tag = FAL
+		   					is_in_faction_with = FAL 
+		    			}
+		    		}
+				}
+			}
+			transfer_state_to = USA
+		}
+		every_state = {
+			limit = {
+				OR = {
+					is_core_of = LOU
+					state = 279
+					state = 269
+					state = 536
+					state = 535
+					state = 267
+				}
+				
+			}
+			add_core_of = FAL
+			transfer_state_to = FAL
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Finding an Heir
+	id = stonetoss_trump.9
+	title = stonetoss_trump.9.t
+	desc = stonetoss_trump.9.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = stonetoss_trump.9.a
+		create_country_leader = {
+			name = "Ted Cruz"
+			picture = "gfx/leaders/TEX/ted.dds"
+			expire = "1965.1.1"
+			ideology = neocon
+			traits = {
+				FAL_cruz
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.9.b
+		create_country_leader = {
+			name = "Monica De La Cruz"
+			picture = "gfx/leaders/FAL/monica_de_la_cruz.dds"
+			expire = "1965.1.1"
+			ideology = trumpist
+			traits = {
+				FAL_trumpite
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.9.c
+		create_country_leader = {
+			name = "Tony Gonzales"
+			picture = "gfx/leaders/FAL/tony_gonzales.dds"
+			expire = "1965.1.1"
+			ideology = conservative
+			traits = {
+				FAL_moderate
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.9.e
+		create_country_leader = {
+			name = "Donald Trump"
+			picture = "gfx/leaders/FAL/trump_caudillo.dds"
+			expire = "1965.1.1"
+			ideology = Authoritative_Democracy
+			traits = {
+				FAL_caudillo
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.9.f
+		create_country_leader = {
+			name = "Valentina Gomez"
+			picture = "gfx/leaders/FAL/valentina_gomez.dds"
+			expire = "1965.1.1"
+			ideology = Authoritative_Democracy
+			traits = {
+				FAL_lgbt_scourge
+			}
+		}
+		trigger = {
+			FAL_valentina_gomez = {
+				is_hired_as_advisor = yes
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = { #Valentina Gomez Arrives
+	id = stonetoss_trump.10
+	title = stonetoss_trump.10.t
+	desc = stonetoss_trump.10.d
+	#picture =
+	trigger = {
+		USA = {
+			has_completed_focus = USA_rino_path
+		}
+		has_idea = FAL_conservative_coalition
+	}
+
+	option = { 
+		name = stonetoss_trump.10.a
+		add_political_power = 15
+
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = stonetoss_trump.10.b
+		add_advisor_role = {
+		    character = FAL_valentina_gomez
+		    activate = yes
+		    advisor = {
+		        slot = political_advisor
+		        cost = 150
+		        idea_token = FAL_gomez
+		        traits = {
+		            FAL_culture_crusader
+		        }
+		    }
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+#######
+add_namespace = falangist_biden
+country_event = { #Finding an Heir
+	id = falangist_biden.1
+	title = falangist_biden.1.t
+	desc = falangist_biden.1.d
+	#picture =
+	is_triggered_only = yes
+
+	option = { 
+		name = falangist_biden.1.a
+
+		create_country_leader = {
+			name = "Señor Biden"
+			picture = "gfx/leaders/FAL/senor_biden.dds"
+			expire = "1965.1.1"
+			ideology = fascism
+			traits = {
+				FAL_biden
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = { 
+		name = falangist_biden.1.b
+		
+		ai_chance = {
+			base = 100
+		}
+	}
+}

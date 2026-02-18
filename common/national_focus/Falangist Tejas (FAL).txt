@@ -1,0 +1,5500 @@
+focus_tree = {
+	id = stonetoss
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FAL
+		}
+	}
+	shared_focus = TEX_economy
+	continuous_focus_position = { x = 300 y = 30 }  
+	default = no
+	
+	# CW Tree 
+	focus = {
+		id = FAL_raise_the_phalanx
+		icon = GFX_goal_FAL_raise_the_phalanx
+		cost = 2.00
+		x = 10
+		y = 0
+		#relative_position_id = 
+		completion_reward = {
+			country_event = stonetoss.1
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = FAL_ejercito_de_el_paso
+		icon = GFX_goal_FAL_army_of_el_paso
+		cost = 2.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_raise_the_phalanx 
+		prerequisite = {
+			focus = FAL_raise_the_phalanx
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_army_of_africa_legacy
+			}
+			division_template = {
+    			name = "Army of El Paso"
+    			is_locked = no
+    			#division_names_group = 
+   				priority = 2
+    			template_counter = 0
+    			regiments = {
+        			motorized = { x = 0 y = 0 }
+			        motorized = { x = 0 y = 1 }
+			        motorized = { x = 0 y = 2 }
+			        motorized = { x = 0 y = 3 }
+			        motorized = { x = 1 y = 0 }
+			        motorized = { x = 1 y = 1 }
+			        motorized = { x = 1 y = 2 }
+			        motorized = { x = 1 y = 3 }
+			    }
+			    support = {
+			        artillery = { x = 0 y = 0 }
+			    }
+			}
+			301 = {
+				create_unit = {
+				    division = "name = \"Ejército de El Paso\" division_template = \"Army of El Paso\" start_experience_factor = 0.5"
+				    owner = FAL
+				}
+				create_unit = {
+				    division = "name = \"Ejército de El Paso\" division_template = \"Army of El Paso\" start_experience_factor = 0.5"
+				    owner = FAL
+				}
+				create_unit = {
+				    division = "name = \"Ejército de El Paso\" division_template = \"Army of El Paso\" start_experience_factor = 0.5"
+				    owner = FAL
+				}
+				create_unit = {
+				    division = "name = \"Ejército de El Paso\" division_template = \"Army of El Paso\" start_experience_factor = 0.5"
+				    owner = FAL
+				}
+			}
+			add_equipment_to_stockpile = {
+    			type = motorized_equipment
+    			amount = 750
+    			producer = FAL
+			}
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 1200
+    			producer = FAL
+			}
+		}
+	}
+	focus = {
+		id = FAL_seccion_femenina
+		icon = GFX_goal_FAL_seccion_femenina
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_ejercito_de_el_paso
+		prerequisite = {
+			focus = FAL_ejercito_de_el_paso
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_seccion_femenina
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 500
+    			producer = FAL
+			}
+		}
+	}
+	focus = { 
+		id = FAL_brown_berets_integration
+		icon = GFX_goal_FAL_integrate_brown_berets
+		cost = 2.00
+		x = -5
+		y = 1
+		relative_position_id = FAL_raise_the_phalanx
+		available = {
+			NOT = {
+				has_completed_focus = FAL_our_unification_decree
+			}
+		}
+		prerequisite = {
+			focus = FAL_raise_the_phalanx
+		}
+		mutually_exclusive = {
+			focus = FAL_rally_the_camisas_azules
+		}
+		completion_reward = {
+			add_corps_commander_role = {
+			    Character = FAL_juan_miguel_martinez
+			    skill = 1
+			    attack_skill = 2
+			    defense_skill = 1
+			    planning_skill = 1
+			    logistics_skill = 1
+			}
+			add_corps_commander_role = {
+			    Character = FAL_carnal_juan_aguirre
+			    skill = 1
+			    attack_skill = 1
+			    defense_skill = 1
+			    planning_skill = 2
+			    logistics_skill = 2
+			}
+			add_manpower = 15000
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 2000
+    			producer = FAL
+			}
+			add_stability = -0.1
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 0.05
+			}
+			custom_effect_tooltip = FAL_brown_beret_warning_tt
+		}
+	}
+	focus = {
+		id = FAL_rally_the_camisas_azules
+		icon = GFX_goal_FAL_rally_the_blue_shirts
+		cost = 2.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_raise_the_phalanx 
+		available = {
+			NOT = {
+				has_completed_focus = FAL_our_unification_decree
+			}
+		}
+		prerequisite = {
+			focus = FAL_raise_the_phalanx
+		}
+		mutually_exclusive = {
+			focus = FAL_brown_berets_integration
+		}
+		completion_reward = {
+			add_manpower = 25000
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 5000
+    			producer = FAL
+			}
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FAL_brown_terror
+		icon = GFX_goal_FAL_brown_terror
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_rally_the_camisas_azules
+		available = {
+			NOT = {
+				has_completed_focus = FAL_our_unification_decree
+			}
+		}
+		prerequisite = {
+			focus = FAL_rally_the_camisas_azules
+			focus = FAL_brown_berets_integration
+		}
+		completion_reward = {
+			add_manpower = -5000
+			add_timed_idea = {
+				idea = FAL_brown_terror
+				days = 365
+			}
+		}
+	}
+	focus = {
+		id = FAL_guernica_lessons
+		icon = GFX_goal_FAL_learn_from_guernica
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_brown_terror
+		available = {
+			NOT = {
+				has_completed_focus = FAL_our_unification_decree
+			}
+		}
+		prerequisite = {
+			focus = FAL_brown_terror
+		}
+		completion_reward = {
+			country_event = stonetoss.17
+			
+			add_timed_idea = {
+				idea = FAL_terror_bombing
+				days = 365
+			}
+			add_equipment_to_stockpile = {
+    			type = fighter_equipment_1
+    			amount = 25
+    			producer = FAL
+			}
+			add_equipment_to_stockpile = {
+    			type = CAS_equipment_1
+    			amount = 20
+    			producer = FAL
+			}
+			314 = {
+				add_building_construction = {
+				    type = air_base
+				    level = 2
+				    instant_build = yes
+				}
+			}
+
+		}
+	}
+	focus = {
+		id = FAL_emergency_production
+		icon = GFX_goal_FAL_emergency_production
+		cost = 4.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_brown_terror
+		available = {
+			NOT = {
+				has_completed_focus = FAL_our_unification_decree
+			}
+		}
+		prerequisite = {
+			focus = FAL_brown_terror
+		}
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 3 }
+			add_timed_idea = {
+				idea = FAL_fervent_production
+				days = 365
+			}
+		}
+	}
+	focus = {
+		id = FAL_crush_the_rojos
+		icon = GFX_goal_FAL_crush_the_rojos
+		cost = 1.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_raise_the_phalanx
+		prerequisite = {
+			focus = FAL_raise_the_phalanx
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = FAL_better_dead_than_red
+				days = 180
+			}
+		}
+	}
+	focus = {
+		id = FAL_smash_the_white_imperialists
+		icon = GFX_goal_FAL_smash_the_white_imperialists
+		cost = 1.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_raise_the_phalanx
+		prerequisite = {
+			focus = FAL_raise_the_phalanx
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = FAL_down_with_gringo_imperialism
+				days = 180
+			}
+		}
+	}
+	focus = {
+		id = FAL_second_battle_of_the_alamo
+		icon = GFX_goal_FAL_second_battle_of_the_alamo
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_crush_the_rojos
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FAL_crush_the_rojos
+		}
+		prerequisite = {
+			focus = FAL_smash_the_white_imperialists
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = SAN
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_reclaim_the_shore
+		icon = GFX_goal_FAL_reclaim_the_shore
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_smash_the_white_imperialists
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FAL_crush_the_rojos
+		}
+		prerequisite = {
+			focus = FAL_smash_the_white_imperialists
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = TEX
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_bandits_and_soldiers
+		icon = GFX_goal_FAL_soldiers_and_bandits
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_reclaim_the_shore
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FAL_second_battle_of_the_alamo
+		}
+		prerequisite = {
+			focus = FAL_reclaim_the_shore
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = CRN
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = BLA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_reverse_santa_anna_mistake
+		icon = GFX_goal_FAL_reverse_the_santa_anna_mistake
+		cost = 2.00
+		x = -1
+		y = 2
+		relative_position_id = FAL_reclaim_the_shore
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FAL_bandits_and_soldiers
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = BET
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = CRU
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_our_galicia
+		icon = GFX_goal_FAL_our_galicia
+		cost = 1.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_reverse_santa_anna_mistake
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FAL_reverse_santa_anna_mistake
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = NMX
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_our_basque
+		icon = GFX_goal_FAL_our_basque
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_reverse_santa_anna_mistake
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FAL_reverse_santa_anna_mistake
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = OKL
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_our_catalonia
+		icon = GFX_goal_FAL_our_catalonia
+		cost = 1.00
+		available = {
+			has_war = no
+		}
+		x = 2
+		y = 1
+		relative_position_id = FAL_reverse_santa_anna_mistake
+		prerequisite = {
+			focus = FAL_reverse_santa_anna_mistake
+		}
+		completion_reward = {
+			declare_war_on = {
+				target = LOU
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FAL_our_unification_decree
+		icon = GFX_goal_FAL_our_unification_decree
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_our_basque
+		available = { has_war = no }
+		prerequisite = {
+			focus = FAL_our_galicia
+		}
+		prerequisite = {
+			focus = FAL_our_basque
+		}
+		prerequisite = {
+			focus = FAL_our_catalonia
+		}
+		completion_reward = {
+			country_event = stonetoss.2
+			remove_ideas = TEX_reclaim_texas
+			hidden_effect = {
+				delete_unit = {
+					division_template = "Militia"
+				}
+			}
+			every_state = {
+				limit = { 
+					is_core_of = BLA
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = TEX
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = CRU
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = CRN
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = RED
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = FAL
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = FTA
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = BET
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = TXL
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = SAN
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+	#POL TREE
+	focus = {
+		id = FAL_cara_al_sol
+		icon = GFX_goal_FAL_cara_al_sol
+		cost = 2.00
+		prerequisite = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = FAL_our_unification_decree
+		prerequisite = {
+			focus = FAL_our_unification_decree
+		}
+		completion_reward = {
+			country_event = stonetoss.3
+		}
+	}
+	#STONETOSS PATH
+	focus = {
+		id = FAL_modern_ramiro_ledesma
+		icon = GFX_goal_FAL_modern_ramiro_ledesma
+		cost = 5.00
+		x = -16
+		y = 1
+		relative_position_id = FAL_cara_al_sol
+		available = {
+			has_country_leader = {
+			    name = "Hans Kristian Graebener"
+			    ruling_only = yes
+			}
+		}
+		allow_branch = {
+			NOT = {
+				has_completed_focus = FAL_modern_jose_antonio
+			}
+		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = FAL_modern_ramiro_ledesma
+			}
+		}
+		prerequisite = {
+			focus = FAL_cara_al_sol
+		}
+		mutually_exclusive = {
+			focus = FAL_modern_jose_antonio
+		}
+		completion_reward = {
+			country_event = {
+				id = stonetoss.12
+			}
+			add_ideas = FAL_illegitimate
+			set_cosmetic_tag = FAL_ledesma
+			custom_effect_tooltip = stonetoss_warning_tt
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	focus = {
+		id = FAL_industrial_modernism
+		icon = GFX_goal_FAL_industrial_modernism
+		cost = 5.00
+		x = -8
+		y = 1
+		relative_position_id = FAL_modern_ramiro_ledesma
+		prerequisite = {
+			focus = FAL_modern_ramiro_ledesma
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 3
+			    category = industry
+			}
+		}
+	}
+	focus = {
+		id = FAL_centrally_planned_economics
+		icon = GFX_goal_FAL_la_conquista_del_estado
+		cost = 7.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_industrial_modernism
+		prerequisite = {
+			focus = FAL_industrial_modernism
+		}
+		completion_reward = {
+			add_ideas = { 
+				FAL_corporatism
+			}
+		}
+	}
+	focus = {
+		id = FAL_nationalize_our_resources
+		icon = GFX_goal_FAL_secure_the_black_gold
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_industrial_modernism
+		prerequisite = {
+			focus = FAL_industrial_modernism
+		}
+		completion_reward = {
+			286 = {
+				add_resource = {
+				    type = oil
+				    amount = 75
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			274 = {
+				add_resource = {
+				    type = oil
+				    amount = 45
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			53 = {
+				add_resource = {
+				    type = oil
+				    amount = 54
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FAL_sindicato_vertical
+		icon = GFX_goal_FAL_sindical_vertical
+		cost = 8.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_centrally_planned_economics
+		prerequisite = {
+			focus = FAL_centrally_planned_economics
+		}
+		prerequisite = {
+			focus = FAL_nationalize_our_resources
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_corporatism
+				add_idea = FAL_corporatism_1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = arms_factory
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = FAL_work_the_foreigner
+		icon = GFX_goal_FAL_enslave_gringos
+		cost = 6.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_sindicato_vertical
+		prerequisite = {
+			focus = FAL_hunt_down_degenerates
+		}
+		prerequisite = {
+			focus = FAL_sindicato_vertical
+		}
+		completion_reward = {
+			add_ideas = FAL_gringo_camps
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FAL_hitlerism
+		icon = GFX_goal_FAL_hitlerism
+		cost = 5.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_modern_ramiro_ledesma
+		prerequisite = {
+			focus = FAL_modern_ramiro_ledesma
+		}
+		completion_reward = {
+			effect_tooltip = {
+				country_event = stonetoss.8
+			}
+			hidden_effect = {
+				country_event = stonetoss.9
+			}
+		}
+	}
+	focus = {
+		id = FAL_jus_sanguinis
+		icon = GFX_goal_FAL_jus_sanguinis
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_hitlerism
+		prerequisite = {
+			focus = FAL_hitlerism
+		}
+		completion_reward = {
+			add_ideas = FAL_right_of_blood
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = FAL_cleanse_the_academia
+		icon = GFX_goal_FAL_cleanse_academia
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_hitlerism
+		prerequisite = {
+			focus = FAL_hitlerism
+		}
+		completion_reward = {
+			add_political_power = -50
+			add_timed_idea = {
+				idea = FAL_academic_reset
+				days = 365
+			}
+		}
+	}
+	focus = {
+		id = FAL_the_judeo_bolshevik_threat
+		icon = GFX_goal_FAL_attention_jews
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_hitlerism
+		prerequisite = {
+			focus = FAL_hitlerism
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_political_power = 50
+			hidden_effect = {
+				country_event = {
+					id = stonetoss.5
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_embrace_visigothic_heritage
+		icon = GFX_goal_FAL_visigothic_heritage
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_cleanse_the_academia
+		prerequisite = {
+			focus = FAL_cleanse_the_academia
+		}
+		prerequisite = {
+			focus = FAL_the_judeo_bolshevik_threat
+		}
+		prerequisite = {
+			focus = FAL_jus_sanguinis
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_right_of_blood
+				add_idea = FAL_visigoths
+			}
+			add_manpower = 150000
+		}
+	}
+	focus = {
+		id = FAL_hunt_down_degenerates
+		icon = GFX_goal_FAL_lgbt_hunted
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_cleanse_the_academia
+		prerequisite = {
+			focus = FAL_cleanse_the_academia
+		}
+		prerequisite = {
+			focus = FAL_the_judeo_bolshevik_threat
+		}
+		prerequisite = {
+			focus = FAL_jus_sanguinis
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_lgbt_hunted
+			}
+		}
+	}
+	focus = {
+		id = FAL_proletarianism
+		icon = GFX_goal_FAL_proletarianism
+		cost = 5.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_modern_ramiro_ledesma
+		prerequisite = {
+			focus = FAL_modern_ramiro_ledesma
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_proletarian_appeal
+			}
+			hidden_effect = {
+				country_event = {
+					id = stonetoss.4
+					days = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_court_the_red_mexicans
+		icon = GFX_goal_FAL_court_the_red_mexicans
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_proletarianism
+		prerequisite = {
+			focus = FAL_proletarianism
+		}
+		completion_reward = {
+			add_stability = 0.03
+			add_popularity = {
+			    ideology = authoritarian_left
+			    popularity = -0.1
+			}
+			hidden_effect = {
+				country_event = {
+					id = stonetoss.15
+					days = 30
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_crush_conservative_elites
+		icon = GFX_goal_FAL_crush_conservative_elites
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_proletarianism
+		prerequisite = {
+			focus = FAL_proletarianism
+		}
+		completion_reward = {
+			country_event = stonetoss.10
+			add_popularity = {
+			    ideology = republican
+			    popularity = -0.1
+			}
+			add_popularity = {
+			    ideology = libertarian_right
+			    popularity = -0.05
+			}
+			remove_ideas = FAL_conservative_uneasiness		
+		}
+	}
+	focus = {
+		id = FAL_mexican_cultural_dominance
+		icon = GFX_goal_FAL_mexican_work_culture
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_proletarianism
+		prerequisite = {
+			focus = FAL_proletarianism
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_proletarian_appeal
+				add_idea = FAL_proletarian_appeal_1
+			}
+			314 = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FAL_violence_as_policy
+		icon = GFX_goal_FAL_violence_as_policy
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_mexican_cultural_dominance
+		prerequisite = {
+			focus = FAL_mexican_cultural_dominance
+		}
+		prerequisite = {
+			focus = FAL_court_the_red_mexicans
+		}
+		prerequisite = {
+			focus = FAL_crush_conservative_elites
+		}
+		completion_reward = {
+			division_template = {
+    			name = "Blueshirt Legion"
+    			is_locked = no
+    			division_cap = 24
+   				priority = 1
+    			template_counter = 68
+    			regiments = {
+        			militia = { x = 0 y = 0 }
+			        militia = { x = 0 y = 1 }
+			        militia = { x = 0 y = 2 }
+			        militia = { x = 0 y = 3 }
+			        militia = { x = 1 y = 0 }
+			        militia = { x = 1 y = 1 }
+			        militia = { x = 1 y = 2 }
+			        militia = { x = 1 y = 3 }
+			    }
+			}
+			add_corps_commander_role = {
+			    Character = FAL_jose_gomez_iii
+			    traits = { harsh_leader }
+			    skill = 1
+			    attack_skill = 1
+			    defense_skill = 1
+			    planning_skill = 1
+			    logistics_skill = 1
+			}
+			add_corps_commander_role = {
+			    Character = FAL_mauricio_garcia
+			    traits = { harsh_leader }
+			    skill = 1
+			    attack_skill = 1
+			    defense_skill = 1
+			    planning_skill = 1
+			    logistics_skill = 1
+			}
+			custom_effect_tooltip = FAL_blueshirts_tt
+
+			add_ideas = {
+				FAL_doctrine_of_violence
+			}
+
+			hidden_effect = {
+				country_event = {
+					id = stonetoss.16
+					days = 30
+				}
+				301 = {
+					create_unit = {
+					    division = "name = \"7th 'El Paso' Divison\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}
+				306 = {
+					create_unit = {
+					    division = "name = \"1st '¡Dios lo quiere!' Division\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}
+				34 = {
+					create_unit = {
+					    division = "name = \"2nd 'La Raza' Division\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}
+				55 = {
+					create_unit = {
+					    division = "name = \"3rd 'Reconquista' Division\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}
+				312 = {
+					create_unit = {
+					    division = "name = \"4th 'Viva Falange' Divison\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}
+				314 ={
+					create_unit = {
+					    division = "name = \"5th 'Visigothic' Divison\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}	
+				143 = {
+					create_unit = {
+					    division = "name = \"6th 'Mussolinian' Divison\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}
+				84 = {
+					create_unit = {
+					    division = "name = \"8th 'Plumas Negras' Divisono\" division_template = \"Blueshirt Legion\" start_experience_factor = 0.1" 
+					    owner = FAL
+					}
+				}	
+			}
+		}
+	}
+	focus = {
+		id = FAL_spanish_as_primary_language
+		icon = GFX_goal_FAL_spanish_is_primary
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_mexican_cultural_dominance
+		prerequisite = {
+			focus = FAL_mexican_cultural_dominance
+		}
+		prerequisite = {
+			focus = FAL_court_the_red_mexicans
+		}
+		prerequisite = {
+			focus = FAL_crush_conservative_elites
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			add_political_power = -50
+		}
+	}
+	focus = {
+		id = FAL_true_fascism
+		icon = GFX_goal_FAL_falangism_is_fascist
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_violence_as_policy
+		prerequisite = {
+			focus = FAL_embrace_visigothic_heritage
+		}
+		prerequisite = {
+			focus = FAL_violence_as_policy
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FAL_revolutionary_falangism
+		icon = GFX_goal_FAL_revolutionary_falangism
+		cost = 5.00
+		x = 8
+		y = 1
+		relative_position_id = FAL_modern_ramiro_ledesma
+		prerequisite = {
+			focus = FAL_modern_ramiro_ledesma
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_national_revolution
+			}
+		}
+	}
+	focus = {
+		id = FAL_centralized_unitarianism
+		icon = GFX_goal_FAL_centralized_unitarianism
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_revolutionary_falangism
+		prerequisite = {
+			focus = FAL_revolutionary_falangism
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_ideas = {
+				FAL_powerful_statism
+			}
+		}
+	}
+	focus = {
+		id = FAL_the_collective_ascendant
+		icon = GFX_goal_FAL_collective_ascedant
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_revolutionary_falangism
+		prerequisite = {
+			focus = FAL_revolutionary_falangism
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			swap_ideas = {
+				remove_idea = FAL_national_revolution
+				add_idea = FAL_collectivist_ethos
+			}
+		}
+	}
+	focus = {
+		id = FAL_syndical_republic
+		icon = GFX_goal_FAL_syndical_republic
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_revolutionary_falangism
+		prerequisite = {
+			focus = FAL_the_collective_ascendant
+		}
+		prerequisite = {
+			focus = FAL_centralized_unitarianism
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_republic_without_representation 
+			}
+		}
+	}
+	focus = {
+		id = FAL_prevalence_of_the_state
+		icon = GFX_goal_FAL_all_under_the_phalanx
+		cost = 5.00
+		prerequisite = {
+		}
+		x = -3
+		y = 1
+		relative_position_id = FAL_syndical_republic
+		prerequisite = {
+			focus = FAL_spanish_as_primary_language
+		}
+		prerequisite = {
+			focus = FAL_syndical_republic
+		}
+
+		completion_reward = {
+			add_war_support = 0.25
+			every_owned_state = {
+				limit = {
+					NOT = {
+						is_core_of = FAL
+					}
+				}
+				add_resistance = -10
+				add_compliance = 10
+			}
+		}
+	}
+	focus = {
+		id = FAL_ramiro_ledesma_redeemed
+		icon = GFX_goal_FAL_ramiro_ledesma_redeemed
+		cost = 5.00
+		prerequisite = {
+		}
+		x = 0
+		y = 1
+		relative_position_id = FAL_true_fascism
+		prerequisite = {
+			focus = FAL_prevalence_of_the_state
+		}
+		prerequisite = {
+			focus = FAL_true_fascism
+		}
+		prerequisite = {
+			focus = FAL_work_the_foreigner
+		}
+		completion_reward = {
+			add_stability = 0.25
+			remove_ideas = FAL_illegitimate
+			hidden_effect = {
+				country_event = {
+					id = stonetoss.18
+					days = 1
+				}
+			}
+		}
+	}
+	#JOSE ANTONIO PATH
+	focus = {
+		id = FAL_modern_jose_antonio
+		icon = GFX_goal_FAL_modern_jose_antonio
+		cost = 5.00
+		x = 16
+		y = 1
+		relative_position_id = FAL_cara_al_sol
+		available = {
+			has_country_leader = {
+			    name = "José Ángel Gutiérrez"
+			    ruling_only = yes
+			}
+		}
+		allow_branch = {
+			NOT = {
+				has_completed_focus = FAL_modern_ramiro_ledesma
+			}
+		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = FAL_modern_jose_antonio
+			}
+		}
+		prerequisite = {
+			focus = FAL_cara_al_sol
+		}
+		mutually_exclusive = {
+			focus = FAL_modern_ramiro_ledesma
+		}
+		completion_reward = {		
+			set_cosmetic_tag = FAL_antonio
+			add_stability = 0.1
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	focus = {
+		id = FAL_agrarian_vision
+		icon = GFX_goal_FAL_agrarian_vision
+		cost = 5.00
+		x = 4
+		y = 1
+		relative_position_id = FAL_modern_jose_antonio
+		prerequisite = {
+			focus = FAL_modern_jose_antonio
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_agrarian_vision_0
+			}
+		}
+	}
+	focus = {
+		id = FAL_tackle_industrial_blight
+		icon = GFX_goal_FAL_tackle_industrial_blight
+		cost = 4.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_agrarian_vision
+		prerequisite = {
+			focus = FAL_agrarian_vision
+		}
+		completion_reward = {
+			add_stability = 0.05
+			306 = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			143 = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			34 = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			55 = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_promote_small_business
+		icon = GFX_goal_FAL_protect_small_business
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_tackle_industrial_blight
+		prerequisite = {
+			focus = FAL_tackle_industrial_blight
+		}
+		prerequisite = {
+			focus = FAL_socialize_production
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_agrarian_vision_1
+				add_idea = FAL_agrarian_vision_2
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FAL_form_the_syndicates
+		icon = GFX_goal_FAL_create_syndicates
+		cost = 4.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_tackle_industrial_blight
+		prerequisite = {
+			focus = FAL_tackle_industrial_blight
+		}
+		prerequisite = {
+			focus = FAL_socialize_production
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_syndical_management
+			}
+		}
+	}
+	focus = {
+		id = FAL_prevent_accumulation_of_capital
+		icon = GFX_goal_FAL_stop_capital_accumulation
+		cost = 7.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_tackle_industrial_blight
+		prerequisite = {
+			focus = FAL_form_the_syndicates
+		}
+		prerequisite = {
+			focus = FAL_promote_small_business
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_agrarian_vision_2
+				add_idea = FAL_agrarian_vision_3
+			}
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = FAL_autonomy_of_workers
+		icon = GFX_goal_FAL_worker_autonomy
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_prevent_accumulation_of_capital
+		prerequisite = {
+			focus = FAL_prevent_accumulation_of_capital
+		}
+		prerequisite = {
+			focus = FAL_support_what_we_have
+			focus = FAL_instituto_nacional_de_colonizacion
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_syndical_management
+				add_idea = FAL_syndical_management_1
+			}
+		}
+	}
+	focus = {
+		id = FAL_socialize_production
+		icon = GFX_goal_FAL_socialize_production
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_agrarian_vision
+		prerequisite = {
+			focus = FAL_agrarian_vision
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_agrarian_vision_0
+				add_idea = FAL_agrarian_vision_1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = arms_factory
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = FAL_seize_corporate_farmland
+		icon = GFX_goal_FAL_seize_corporate_farmland
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_agrarian_vision
+		prerequisite = {
+			focus = FAL_agrarian_vision
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = FAL_corporate_farmers_angry
+				days = 180
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = FAL_tejas_land_reform
+		icon = GFX_goal_FAL_popular_land_reform
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_seize_corporate_farmland
+		prerequisite = {
+			focus = FAL_seize_corporate_farmland
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_land_reform
+			}
+		}
+	}
+	focus = {
+		id = FAL_instituto_nacional_de_colonizacion
+		icon = GFX_goal_FAL_INC
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_tejas_land_reform
+		prerequisite = {
+			focus = FAL_tejas_land_reform
+		}
+		prerequisite = {
+			focus = FAL_create_farming_cooperatives
+		}
+		mutually_exclusive = {
+			focus =  FAL_support_what_we_have
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_land_reform
+				add_idea = FAL_inc
+			}
+		}
+	}
+	focus = {
+		id = FAL_create_farming_cooperatives
+		icon = GFX_goal_FAL_create_farming_collectives
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_seize_corporate_farmland
+		prerequisite = {
+			focus = FAL_seize_corporate_farmland
+		}
+		prerequisite = {
+			focus = FAL_socialize_production
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FAL_support_what_we_have
+		icon = GFX_goal_FAL_support_what_we_have
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_create_farming_cooperatives
+		prerequisite = {
+			focus = FAL_create_farming_cooperatives
+		}
+		prerequisite = {
+			focus = FAL_tejas_land_reform
+		}
+		mutually_exclusive = {
+			focus = FAL_instituto_nacional_de_colonizacion
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_land_reform
+				add_idea = FAL_land_reform_1
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = FAL_coalition_with_the_republicans
+		icon = GFX_goal_FAL_coalition_with_republicans
+		cost = 3.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_modern_jose_antonio
+		prerequisite = {
+			focus = FAL_modern_jose_antonio
+		}
+		mutually_exclusive = {
+			focus = FAL_lip_service_antisemitism
+		}
+		completion_reward = {
+			country_event = stonetoss_cruz.1
+			
+		}
+	}
+	focus = {
+		id = FAL_lip_service_antisemitism
+		icon = GFX_goal_FAL_antisemetic_lip_service
+		cost = 3.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_modern_jose_antonio
+		prerequisite = {
+			focus = FAL_modern_jose_antonio
+		}
+		mutually_exclusive = {
+			focus = FAL_coalition_with_the_republicans
+		}
+		completion_reward = {
+			remove_ideas = {
+				FAL_conservative_uneasiness
+			}
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = FAL_shun_mexican_supremacy
+		icon = GFX_goal_FAL_shun_mexican_supremacy
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_coalition_with_the_republicans
+		available = {
+			has_idea = FAL_conservative_coalition
+		}
+		prerequisite = {
+			focus = FAL_coalition_with_the_republicans
+		}
+		completion_reward = {
+			add_war_support = -0.05
+			add_stability = 0.05
+			add_political_power = -50
+			add_manpower = -20000
+		}
+	}
+	focus = {
+		id = FAL_enshrine_integralism
+		icon = GFX_goal_FAL_integralist_society
+		cost = 6.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_coalition_with_the_republicans
+		prerequisite = {
+			focus = FAL_lip_service_antisemitism
+		}
+		mutually_exclusive = {
+			focus = FAL_secular_but_catholic
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_integralism
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FAL_secular_but_catholic
+		icon = GFX_goal_FAL_secular_but_catholic
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_coalition_with_the_republicans
+		prerequisite = {
+			focus = FAL_coalition_with_the_republicans
+			focus = FAL_lip_service_antisemitism
+		}
+		mutually_exclusive = {
+			focus = FAL_enshrine_integralism
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FAL_crack_down_on_degeneracy
+		icon = GFX_goal_FAL_lgbt_banned
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_enshrine_integralism
+		prerequisite = {
+			focus = FAL_enshrine_integralism
+			focus = FAL_secular_but_catholic
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_lgbt_banned
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.01
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.01
+			}
+		}
+	}
+	focus = {
+		id = FAL_fervent_natalism
+		icon = GFX_goal_FAL_natalism
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_shun_mexican_supremacy
+		prerequisite = {
+			focus = FAL_secular_but_catholic
+			focus = FAL_enshrine_integralism
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_abortion_banned
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FAL_unity_of_destiny
+		icon = GFX_goal_FAL_unity_of_destiny
+		cost = 2.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_crack_down_on_degeneracy
+		mutually_exclusive = {
+			focus = FAL_la_raza
+		}
+		available = {
+			has_idea = FAL_conservative_coalition
+		}
+		prerequisite = {
+			focus = FAL_crack_down_on_degeneracy
+		}
+		prerequisite = {
+			focus = FAL_fervent_natalism
+		}
+		prerequisite = {
+			focus = FAL_shun_mexican_supremacy
+		}
+		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = FAL_la_raza
+		icon = GFX_goal_FAL_viva_la_raza
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_crack_down_on_degeneracy
+		mutually_exclusive = {
+			focus = FAL_unity_of_destiny
+		}
+		prerequisite = {
+			focus = FAL_crack_down_on_degeneracy
+		}
+		prerequisite = {
+			focus = FAL_fervent_natalism
+		}
+		completion_reward = {
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = FAL_strengthen_the_falange
+		icon = GFX_goal_FAL_strengthen_the_falange
+		cost = 5.00
+		x = -8
+		y = 1
+		relative_position_id = FAL_modern_jose_antonio
+		prerequisite = {
+			focus = FAL_modern_jose_antonio
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FAL_a_dose_of_regionalism
+		icon = GFX_goal_FAL_a_dose_of_regionalism
+		cost = 3.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_strengthen_the_falange
+		prerequisite = {
+			focus = FAL_strengthen_the_falange
+		}
+		completion_reward = {
+			release_puppet = OKL
+			IF = {
+				limit = {
+					has_cosmetic_tag = FAL_aztlan
+				}
+				OKL = {
+					set_cosmetic_tag = OKL_aztlan_autonomy
+				}
+			}
+			ELSE = {
+				OKL = {
+					set_cosmetic_tag = OKL_tejan_autonomy
+				}
+			}
+			add_stability = 0.07
+			hidden_effect = {
+				251 = {
+					transfer_state_to = FAL
+				}
+				258 = {
+					transfer_state_to = FAL
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_exalt_the_individual
+		icon = GFX_goal_FAL_exalt_the_individual
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_strengthen_the_falange
+		prerequisite = {
+			focus = FAL_strengthen_the_falange
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_individualism
+			}
+		}
+	}
+	focus = {
+		id = FAL_a_unitary_tejas
+		icon = GFX_goal_FAL_unitary_tejas
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_strengthen_the_falange
+		prerequisite = {
+			focus = FAL_strengthen_the_falange
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_unitarianism
+			}
+		}
+	}
+	focus = {
+		id = FAL_a_mexican_aristocracy
+		icon = GFX_goal_FAL_mexican_aristocracy
+		cost = 7.00
+		x = -1
+		y = 2
+		relative_position_id = FAL_strengthen_the_falange
+		prerequisite = {
+			focus = FAL_a_unitary_tejas
+		}
+		prerequisite = {
+			focus = FAL_a_dose_of_regionalism
+		}
+		prerequisite = {
+			focus = FAL_exalt_the_individual
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_mexican_aristocracy
+			}
+		}
+	}
+	focus = {
+		id = FAL_decentralize_the_administration
+		icon = GFX_goal_FAL_decentralize_the_administration
+		cost = 5.00
+		x = 1
+		y = 2
+		relative_position_id = FAL_strengthen_the_falange
+		prerequisite = {
+			focus = FAL_a_unitary_tejas
+		}
+		prerequisite = {
+			focus = FAL_a_dose_of_regionalism
+		}
+		prerequisite = {
+			focus = FAL_exalt_the_individual
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_unitarianism
+				add_idea = FAL_decentralized_unitarianism
+			}
+		}
+	}
+	focus = {
+		id = FAL_political_nationalism
+		icon = GFX_goal_FAL_enshrine_political_nation
+		cost = 3.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_a_mexican_aristocracy
+		prerequisite = {
+			focus = FAL_a_mexican_aristocracy
+		}
+		prerequisite = {
+			focus = FAL_decentralize_the_administration
+		}
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = FAL_traditionalism_not_fascism
+		icon = GFX_goal_FAL_traditionalism_not_fascism
+		cost = 5.00
+		x = 2
+		y = 2
+		relative_position_id = FAL_decentralize_the_administration
+
+		prerequisite = {
+			focus = FAL_unity_of_destiny
+			focus = FAL_la_raza
+		}
+		prerequisite = {
+			focus = FAL_political_nationalism
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_individualism
+				add_idea = FAL_traditionalism
+			}	
+		}
+	}
+	focus = {
+		id = FAL_jose_antonio_presente
+		icon = GFX_goal_FAL_jose_antonio_present
+		cost = 5.00
+		x = 5
+		y = 1
+		relative_position_id = FAL_traditionalism_not_fascism
+
+		prerequisite = {
+			focus = FAL_traditionalism_not_fascism
+		}
+		prerequisite = {
+			focus = FAL_autonomy_of_workers
+		}
+		completion_reward = {
+			add_stability = 0.25
+		}
+	}
+	#SHARED
+	focus = {
+		id = FAL_tejas_torn_apart
+		icon = GFX_goal_FAL_tejas_torn_apart
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_cara_al_sol
+		prerequisite = {
+			focus = FAL_modern_jose_antonio
+			focus = FAL_modern_ramiro_ledesma
+		}
+		offset = {
+			x = -8
+			y = 0
+			trigger = {
+				has_completed_focus = FAL_modern_jose_antonio
+			}
+		}
+		offset = {
+			x = 8
+			y = 0
+			trigger = {
+				has_completed_focus = FAL_modern_ramiro_ledesma
+			}
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_tattered_industry_0
+				add_idea = FAL_tattered_industry_1
+			}
+			add_stability = -0.1
+		}
+	}
+	focus = {
+		id = FAL_seize_control_of_tv
+		icon = GFX_goal_FAL_seize_control_of_television
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_tejas_torn_apart
+		prerequisite = {
+			focus = FAL_tejas_torn_apart
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_state_television
+			}
+		}
+	}
+	focus = {
+		id = FAL_propaganda_through_twitter
+		icon = GFX_goal_FAL_propaganda_through_twitter
+		cost = 2.00
+		x = 0 
+		y = 1
+		bypass = {
+			NOT = {
+				has_country_leader = {
+				    name = "Hans Kristian Graebener"
+				    ruling_only = yes
+				}
+			}
+		}
+		relative_position_id = FAL_seize_control_of_tv
+		prerequisite = {
+			focus = FAL_seize_control_of_tv
+		}
+		completion_reward = {
+			country_event = stonetoss.13
+			swap_ideas = {
+				remove_idea = FAL_state_television
+				add_idea = FAL_state_television_1
+			}	
+		}
+	}
+	focus = {
+		id = FAL_hispanidad
+		icon = GFX_goal_FAL_hispanidad
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_propaganda_through_twitter
+		prerequisite = {
+			focus = FAL_propaganda_through_twitter
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_glorify_hispanidad
+			}
+		}
+	}
+	focus = {
+		id = FAL_falangist_economic_aid
+		icon = GFX_goal_FAL_falangist_economic_aid
+		cost = 2.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_tejas_torn_apart
+		prerequisite = {
+			focus = FAL_tejas_torn_apart
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_tattered_industry_1
+				add_idea = FAL_tattered_industry_2
+			}
+			add_political_power = -100
+		}
+	}
+	focus = {
+		id = FAL_nationalize_the_banks
+		icon = GFX_goal_FAL_nationalize_the_banks
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_falangist_economic_aid
+		prerequisite = {
+			focus = FAL_falangist_economic_aid
+		}
+		completion_reward = {
+			add_political_power = 200
+			swap_ideas = {
+				remove_idea = FAL_tattered_industry_2
+				add_idea = FAL_tattered_industry_3
+			}
+		}
+	}
+	focus = {
+		id = FAL_seize_public_services
+		icon = GFX_goal_FAL_seize_public_services
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_falangist_economic_aid
+		prerequisite = {
+			focus = FAL_falangist_economic_aid
+		}
+		completion_reward = {
+			random_owned_state = { 
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			} 
+			random_owned_state = { 
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			} 
+			random_owned_state = { 
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			} 
+			random_owned_state = { 
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			} 
+			random_owned_state = { 
+				add_building_construction = {
+				    type = infrastructure
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			} 
+		}
+	}
+	focus = {
+		id = FAL_end_economic_exploitation
+		icon = GFX_goal_FAL_end_economic_exploitation
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_falangist_economic_aid
+		prerequisite = {
+			focus = FAL_nationalize_the_banks
+		}
+		prerequisite = {
+			focus = FAL_seize_public_services
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_tattered_industry_3
+				add_idea = FAL_tattered_industry_4
+			}
+		}
+	}
+	focus = {
+		id = FAL_lapienza
+		icon = GFX_goal_FAL_lapienza
+		cost = 2.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_tejas_torn_apart
+		prerequisite = {
+			focus = FAL_tejas_torn_apart
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_cleanse
+			}
+		}
+	}
+	focus = {
+		id = FAL_target_the_black_communists
+		icon = GFX_goal_FAL_target_black_marxists
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_lapienza
+		prerequisite = {
+			focus = FAL_lapienza
+		}
+		completion_reward = {
+			remove_ideas = FAL_communist_cells
+			add_popularity = {
+			    ideology = authoritarian_left
+			    popularity = -0.15
+			}
+			43 = {
+				add_manpower = -13930
+			}
+		}
+	}
+	focus = {
+		id = FAL_rout_the_liberal_gringos
+		icon = GFX_goal_FAL_rout_liberal_gringos
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_lapienza
+		prerequisite = {
+			focus = FAL_lapienza
+		}
+		completion_reward = {
+			remove_ideas = FAL_liberal_resistance
+			add_popularity = {
+			    ideology = democrat
+			    popularity = -0.15
+			}
+			add_popularity = {
+			    ideology = libertarian_left
+			    popularity = -0.05
+			}
+			306 = {
+				add_manpower = -34520
+			}
+		}
+	}	
+	focus = {
+		id = FAL_separatist_show_trials
+		icon = GFX_goal_FAL_show_trials
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_lapienza
+		prerequisite = {
+			focus = FAL_rout_the_liberal_gringos
+		}
+		prerequisite = {
+			focus = FAL_target_the_black_communists
+		}
+		completion_reward = {
+			add_manpower = -100
+			add_stability = 0.05
+			every_owned_state = {
+				limit = {
+					NOT = {
+						is_core_of = FAL
+					}
+				}
+				add_resistance = -5
+				add_compliance = -2
+			}
+		}
+	}
+	focus = {
+		id = FAL_the_phalanx_triumphant
+		icon = GFX_goal_FAL_phalanx_triumphant
+		cost = 3.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_hispanidad
+		prerequisite = {
+			focus = FAL_end_economic_exploitation
+		}
+		prerequisite = {
+			focus = FAL_separatist_show_trials
+		}
+		prerequisite = {
+			focus = FAL_hispanidad
+		}
+		completion_reward = {
+			remove_ideas = {
+				FAL_cleanse
+			}
+			remove_ideas = {
+				FAL_tattered_industry_4
+			}
+			add_timed_idea = {
+				idea = FAL_tattered_industry_5
+				days = 270
+			}
+		}
+	}
+	#Mexico Civil War
+	focus = {
+		id = FAL_intervention_in_mexico
+		icon = GFX_goal_FAL_intervention_in_mexico
+		cost = 1.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_the_phalanx_triumphant
+		mutually_exclusive = {
+			focus = FAL_stay_out_of_it
+		}
+		prerequisite = {
+			focus = FAL_tejas_first
+			focus = FAL_continue_reconquista
+		}
+		completion_reward = {
+			add_stability = -0.07
+		}
+	}
+	focus = {
+		id = FAL_stay_out_of_it
+		icon = GFX_goal_FAL_stay_out_of_it
+		cost = 1.00
+		x = -7
+		y = 2
+		relative_position_id = FAL_the_phalanx_triumphant
+		mutually_exclusive = {
+			focus = FAL_intervention_in_mexico
+		}
+		prerequisite = {
+			focus = FAL_tejas_first
+			focus = FAL_continue_reconquista
+		}
+		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = FAL_take_in_refugees
+		icon = GFX_goal_FAL_take_in_refugees
+		cost = 3.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_stay_out_of_it
+		prerequisite = {
+			focus = FAL_stay_out_of_it
+		}
+		completion_reward = {
+			314 = {
+				add_extra_state_shared_building_slots = 2
+				add_manpower = 15000
+			}
+			301 = {
+				add_extra_state_shared_building_slots = 2
+				add_manpower = 20000
+			}
+			add_stability = -0.03
+		}
+	}
+	focus = {
+		id = FAL_condemn_silicon
+		icon = GFX_goal_FAL_infiltrate_the_corporates
+		cost = 3.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_stay_out_of_it
+		bypass = {
+			BJC = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_stay_out_of_it
+		}
+		completion_reward = {
+			BJC = {
+				add_stability = -0.2
+				add_political_power = -200
+			}
+			add_tech_bonus = {
+			    bonus = 3
+			    uses = 1
+			    category = industry
+			}
+		}
+	}
+	focus = {
+		id = FAL_organize_volunteers
+		icon = GFX_goal_FAL_organize_volunteers
+		cost = 3.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_stay_out_of_it
+		bypass = {
+			WMX = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_condemn_silicon
+			focus = FAL_take_in_refugees
+		}
+		completion_reward = {
+			country_event = stonetoss.6
+		}
+	}
+	focus = {
+		id = FAL_economic_aid_for_catholics
+		icon = GFX_goal_FAL_economic_aid_to_catholics
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_organize_volunteers
+		bypass = {
+			WMX = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_organize_volunteers
+		}
+		completion_reward = {
+			add_political_power = -100
+			WMX = {
+				add_timed_idea = {
+					idea = FAL_economic_aid
+					days = 720
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_host_mexican_exiles
+		icon = GFX_goal_FAL_welcome_the_exiles
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_economic_aid_for_catholics
+		available = {
+			WMX = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_economic_aid_for_catholics
+		}
+		mutually_exclusive = {
+			focus = FAL_a_grateful_ally
+			focus = FAL_a_loyal_puppet
+		}
+		completion_reward = {
+			release_puppet = WMX
+			WMX = {
+				add_manpower = 80000
+				add_equipment_to_stockpile = {
+	    			type = infantry_equipment
+	    			amount = 10000
+	    			producer = FAL
+				}
+				add_offsite_building = { type = arms_factory level = 5 }
+				add_offsite_building = { type = industrial_complex level = 5 }
+				add_ideas = {
+					FAL_mexican_exiles
+				}
+			}
+			79 = {
+				add_extra_state_shared_building_slots = 3
+			}
+			659 = {
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+	focus = {
+		id = FAL_join_the_catholic_front
+		icon = GFX_goal_FAL_join_the_catholics
+		cost = 5.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_intervention_in_mexico
+		available = {
+			WMX = {
+				exists = yes
+			}
+		}
+		mutually_exclusive = {
+			focus = FAL_mop_up_the_mess
+		}
+		mutually_exclusive = {
+			focus = FAL_mexico_saved_from_itself
+		}
+		prerequisite = {
+			focus =  FAL_intervention_in_mexico
+		}
+		completion_reward = {
+			RMX = {
+				add_to_faction = FAL
+			}
+		}
+	}
+	focus = {
+		id = FAL_consolidate_the_revolucionarios
+		icon = GFX_goal_FAL_consolidate_the_revolucionarios
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_join_the_catholic_front
+		available = {
+			CAR = {
+				has_capitulated = yes
+			}
+		}
+		prerequisite = {
+			focus =  FAL_join_the_catholic_front
+		}
+		completion_reward = {
+			WMX = {
+				annex_country = {
+				    target = RMX
+				    transfer_troops = yes
+				}
+				annex_country = {
+				    target = ADF
+				    transfer_troops = yes
+				}
+				set_faction_leader = yes
+			}
+			add_political_power = -75
+		}
+	}
+	focus = {
+		id = FAL_strengthen_supply_lines
+		icon = GFX_goal_FAL_strengthen_logistics
+		cost = 3.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_join_the_catholic_front
+		prerequisite = {
+			focus =  FAL_join_the_catholic_front
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = FAL_supply_lines
+				days = 720
+			}
+			WMX = {
+				add_timed_idea = {
+					idea = FAL_supply_lines
+					days = 720
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_onwards_to_victory
+		icon = GFX_goal_FAL_hacia_la_victoria
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_join_the_catholic_front
+		prerequisite = {
+			focus =  FAL_consolidate_the_revolucionarios
+		}
+		prerequisite = {
+			focus =  FAL_strengthen_supply_lines
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = FAL_towards_victory
+				days = 720
+			}
+			WMX = {
+				add_timed_idea = {
+					idea = FAL_towards_victory
+					days = 720
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_a_grateful_ally
+		icon = GFX_goal_FAL_a_grateful_ally
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_onwards_to_victory
+		available = {
+			WMX = {
+				exists = yes
+				has_war = no
+			}
+		}
+		mutually_exclusive = {
+			focus = FAL_a_loyal_puppet
+			focus = FAL_host_mexican_exiles
+		}
+		prerequisite = {
+			focus =  FAL_onwards_to_victory
+			focus = FAL_economic_aid_for_catholics
+		}
+		completion_reward = {
+			FAL = {
+				set_faction_leader = yes
+			}
+			WMX = {
+				transfer_state = 79
+				transfer_state = 641
+				transfer_state = 659
+			}
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = FAL_a_loyal_puppet
+		icon = GFX_goal_FAL_a_loyal_puppet
+		cost = 3.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_onwards_to_victory
+		available = {
+			WMX = {
+				exists = yes
+				has_war = no
+			}
+		}
+		mutually_exclusive = {
+			focus = FAL_host_mexican_exiles 
+			focus = FAL_a_grateful_ally
+		}
+		prerequisite = {
+			focus =  FAL_onwards_to_victory
+		}
+		completion_reward = {
+			puppet = WMX
+		}
+	}
+	focus = {
+		id = FAL_destroy_silicon_republic
+		icon = GFX_goal_FAL_destroy_the_corporate_state
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_intervention_in_mexico
+		bypass = {
+			BJC = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_join_the_catholic_front
+			focus = FAL_mop_up_the_mess
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = BJC
+			}
+		}
+	}
+	focus = {
+		id = FAL_mop_up_the_mess
+		icon = GFX_goal_FAL_mop_up_the_mess
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id =  FAL_intervention_in_mexico
+		available = {
+			has_completed_focus = FAL_continue_reconquista
+		}
+		mutually_exclusive = {
+			focus = FAL_join_the_catholic_front
+		}
+		prerequisite = {
+			focus =  FAL_intervention_in_mexico
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = WMX
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = RMX
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = CAR
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = MEX
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = ZAP
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = YUC
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = ADF
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = PVB
+			}
+		}
+	}
+	focus = {
+		id = FAL_mexico_saved_from_itself
+		icon = GFX_goal_FAL_mexico_saved_from_itself
+		cost = 2.00
+		x = 0
+		y = 3f
+		relative_position_id =  FAL_mop_up_the_mess
+		available = {
+			owns_state = 652
+		}
+		mutually_exclusive = {
+			focus = FAL_join_the_catholic_front
+		}
+		prerequisite = {
+			focus =  FAL_mop_up_the_mess
+		}
+		prerequisite = {
+			focus =  FAL_destroy_silicon_republic
+		}
+		completion_reward = {
+			every_state = {
+				limit = { 
+					is_core_of = MEX
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+	#Isolation/Tejas First 
+	focus = {
+		id = FAL_tejas_first
+		icon = GFX_goal_FAL_tejas_first
+		cost = 2.00
+		x = 14
+		y = 1
+		relative_position_id = FAL_the_phalanx_triumphant
+		available = {
+			NOT = {
+				has_idea = FAL_tattered_industry_5
+			}
+		}
+		mutually_exclusive = {
+			focus = FAL_continue_reconquista
+			focus = FAL_an_unthinkable_deal
+		}
+		prerequisite = {
+			focus = FAL_the_phalanx_triumphant
+		}
+		completion_reward = {
+			add_stability = 0.1
+			swap_ideas = {
+				remove_idea = FAL_glorify_hispanidad
+				add_idea = FAL_protect_hispanidad
+			}
+		}
+	}
+	#An Unthinkable Deal
+	focus = {
+		id = FAL_an_unthinkable_deal
+		icon = GFX_goal_FAL_an_unthinkable_deal
+		cost = 2.00
+		x = 18
+		y = 0
+		relative_position_id = FAL_tejas_first
+		available = {
+			USA = {
+				exists = yes
+			}
+			has_idea = FAL_conservative_coalition
+		}
+		mutually_exclusive = {
+			focus = FAL_tejas_first
+			focus = FAL_continue_reconquista
+		}
+		prerequisite = {
+			focus = FAL_the_phalanx_triumphant
+		}
+		completion_reward = {
+			USA = {
+				country_event = {
+					id = stonetoss_trump.1
+					days = 3
+				}
+			}
+			custom_effect_tooltip = FAL_usa_event_tt
+		}
+	}
+	#Republican-Falangist Synthesis
+	focus = {
+		id = FAL_republican_synthesis
+		icon = GFX_goal_FAL_republican_falange_synthesis
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_an_unthinkable_deal
+		available = {
+			is_in_faction_with = USA
+		}
+		prerequisite = {
+			focus = FAL_an_unthinkable_deal
+		}
+		completion_reward = {
+			country_event = stonetoss_trump.4
+		}
+	}
+	#Stake Our Claims
+	focus = {
+		id = FAL_stake_our_claims
+		icon = GFX_goal_FAL_stake_our_claims
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_an_unthinkable_deal
+		available = {
+			is_in_faction_with = USA
+		}
+		prerequisite = {
+			focus = FAL_an_unthinkable_deal
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 352
+						state = 40
+						state = 551
+						state = 661
+						state = 315
+						state = 316
+						state = 612
+						state = 307
+						state = 609
+						state = 279
+						state = 269
+						state = 536
+						state = 535
+						state = 267
+						state = 317
+					}
+				}
+				add_claim_by = FAL
+			}
+			custom_effect_tooltip = FAL_claimed_territory_tt
+		}
+	}
+	#Coax Them to Attack CSA
+	focus = {
+		id = FAL_coax_into_attack
+		icon = GFX_goal_FAL_coax_trump_into_conflict
+		cost = 2.00
+		x = 2 
+		y = 1
+		relative_position_id = FAL_stake_our_claims
+		available = {
+			is_in_faction_with = USA
+		}
+		prerequisite = {
+			focus = FAL_stake_our_claims
+		}
+		completion_reward = {
+			USA = {
+				country_event = stonetoss_trump.5
+			}
+			custom_effect_tooltip = FAL_csa_attack_tt
+		}
+	}
+	#Trump Is Our Caudillo
+	focus = {
+		id = FAL_trump_caudillo
+		icon = GFX_goal_FAL_trump_is_our_caudillo
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_stake_our_claims
+		available = {
+			is_in_faction_with = USA
+		}
+		prerequisite = {
+			focus = FAL_stake_our_claims
+		}
+		prerequisite = {
+			focus = FAL_republican_synthesis
+		}
+		completion_reward = {
+			USA = {
+				puppet = FAL
+			}
+			set_cosmetic_tag = FAL_trump
+			set_popularities = {
+				autocratic = 50
+				republican = 50
+			}
+			set_party_name = {
+			    ideology = republican
+			    long_name = "Republican-Falange Party"
+			    name = "R.F.P."
+			}
+			set_party_name = {
+			    ideology = autocratic
+			    long_name = "Republican-Falange Party"
+			    name = "R.F.P."
+			}
+		}
+	}
+	#A More Suitable Heir?
+	focus = {
+		id = FAL_a_suitable_heir
+		icon = GFX_goal_FAL_finding_a_suitable_heir
+		cost = 2.00
+		x = 0
+		y = 3
+		relative_position_id = FAL_an_unthinkable_deal
+		available = {
+			is_in_faction_with = USA
+		}
+		prerequisite = {
+			focus = FAL_trump_caudillo
+		}
+		prerequisite = {
+			focus = FAL_coax_into_attack
+		}
+		completion_reward = {
+			country_event = stonetoss_trump.9
+		}
+	}
+	focus = {
+		id = FAL_fortify_tejas
+		icon = GFX_goal_FAL_fortress_tejas
+		cost = 2.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_tejas_first
+		prerequisite = {
+			focus = FAL_tejas_first
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_fortress_tejas_0
+			}
+		}
+	}
+	focus = {
+		id = FAL_central_industrial_strategy
+		icon = GFX_goal_FAL_central_industrial_strategy
+		cost = 5.00
+		x = 8
+		y = 1
+		relative_position_id = FAL_fortify_tejas
+		prerequisite = {
+			focus = FAL_fortify_tejas
+		}
+		completion_reward = {
+			143 = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			34 = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			87 = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+
+			unlock_decision_category_tooltip = FAL_factory_relocation_cat
+		}
+	}
+	focus = {
+		id = FAL_prepare_for_the_worst
+		icon = GFX_goal_FAL_prepare_for_the_worst
+		cost = 10.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_central_industrial_strategy
+		prerequisite = {
+			focus = FAL_central_industrial_strategy
+		}
+		completion_reward = {
+			add_political_power = -100
+			unlock_decision_tooltip = FAL_put_preparations_into_effect
+		}
+	}
+	focus = {
+		id = FAL_broach_the_new_powers
+		icon = GFX_goal_FAL_broach_the_new_powers
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_prepare_for_the_worst
+		prerequisite = {
+			focus = FAL_prepare_for_the_worst
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FAL_wagner_contacts
+		icon = GFX_goal_FAL_wagner_contacts
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_broach_the_new_powers
+		prerequisite = {
+			focus = FAL_broach_the_new_powers
+		}
+		completion_reward = {
+			add_war_support = -0.05
+			add_offsite_building = { type = industrial_complex level = -1 }
+			custom_effect_tooltip = FAL_wagner_tt
+			
+			add_equipment_to_stockpile = {
+    			type = motorized_equipment
+    			amount = 1000
+    			producer = FAL
+			}
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 2500
+    			producer = FAL
+			}
+			hidden_effect = {
+				division_template = {
+	    			name = "Wagner Group"
+	    			is_locked = no
+	    			#division_names_group = 
+	   				priority = 2
+	    			template_counter = 0
+	    			regiments = {
+	        			motorized = { x = 0 y = 0 }
+				        motorized = { x = 0 y = 1 }
+				        motorized = { x = 0 y = 2 }
+				        motorized = { x = 0 y = 3 }
+				        motorized = { x = 1 y = 0 }
+				        motorized = { x = 1 y = 1 }
+				        motorized = { x = 1 y = 2 }
+				        motorized = { x = 1 y = 3 }
+				    }
+				    support = {
+				        artillery = { x = 0 y = 0 }
+				    }
+				}
+				301 = {
+					create_unit = {
+					    division = "name = \"Wagner Division\" division_template = \"Wagner Group\" start_experience_factor = 0.5"
+					    owner = FAL
+					}
+					create_unit = {
+					    division = "name = \"Wagner Division\" division_template = \"Wagner Group\" start_experience_factor = 0.5"
+					    owner = FAL
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_chinese_contractors
+		icon = GFX_goal_FAL_chinese_contractors
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_broach_the_new_powers
+		prerequisite = {
+			focus = FAL_broach_the_new_powers
+		}
+		completion_reward = {
+			add_ideas = FAL_chinese_connections
+			random_core_state = {
+				add_building_construction = {
+				    type = arms_factory
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_core_state = {
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FAL_political_social_brigade
+		icon = GFX_goal_FAL_political_social_brigade
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_central_industrial_strategy
+		prerequisite = {
+			focus = FAL_central_industrial_strategy
+		}
+		completion_reward = {
+			add_ideas = FAL_social_brigade
+		}
+	}
+	focus = {
+		id = FAL_international_phalanx
+		icon = GFX_goal_FAL_phalanx_international
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_political_social_brigade
+		prerequisite = {
+			focus = FAL_political_social_brigade
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FAL_spanish_contacts
+		icon = GFX_goal_FAL_spanish_contacts
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_international_phalanx
+		prerequisite = {
+			focus = FAL_international_phalanx
+		}
+		completion_reward = {
+			add_manpower = 1000
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = FAL_polish_contacts
+		icon = GFX_goal_FAL_support_the_polish_falange
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_international_phalanx
+		prerequisite = {
+			focus = FAL_international_phalanx
+		}
+		completion_reward = {
+			add_manpower = 1000
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = FAL_total_war
+		icon = GFX_goal_FAL_total_war
+		cost = 2.00
+		x = 0
+		y = 4
+		relative_position_id = FAL_central_industrial_strategy
+		available = {
+			surrender_progress > 0.3
+		}
+		prerequisite = {
+			focus = FAL_political_social_brigade
+		}
+		prerequisite = {
+			focus = FAL_prepare_for_the_worst
+		}
+		prerequisite = {
+			focus = FAL_viva_tejas
+		}
+		completion_reward = {
+			add_manpower = 100000
+			add_war_support = 0.1
+			add_ideas = tot_economic_mobilisation
+			add_ideas = FAL_guerra_total
+		}
+	}
+	focus = {
+		id = FAL_sell_off_louisiana
+		icon = GFX_goal_FAL_the_louisiana_sale
+		cost = 2.00
+		x = -5
+		y = 1
+		relative_position_id = FAL_fortify_tejas
+		available = {
+			CSA = {
+				exists = yes
+				NOT = {
+					has_war_with = FAL
+				}
+			}
+			NOT = {
+				has_global_flag = Dixie_Collapse_Global
+			}
+		}
+		mutually_exclusive = {
+			focus = FAL_to_the_east
+		}
+		prerequisite = {
+			focus = FAL_fortify_tejas
+		}
+		completion_reward = {
+			CSA = {
+				country_event = stonetoss.11
+			}
+			custom_effect_tooltip = FAL_csa_event_tt
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = FAL_lousiana_sold
+					days = 365
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_detente_with_the_grays
+		icon = GFX_goal_FAL_detente_with_the_grays
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_sell_off_louisiana
+		available = {
+			CSA = {
+				exists = yes
+				NOT = {
+					has_war_with = FAL
+				}
+			}
+			NOT = {
+				has_global_flag = Dixie_Collapse_Global
+			}
+		}
+		prerequisite = {
+			focus = FAL_sell_off_louisiana
+		}
+		completion_reward = {
+			diplomatic_relation = { 
+				country = CSA
+				relation = non_aggression_pact 
+			}
+		}
+	}
+	focus = {
+		id = FAL_to_the_east
+		icon = GFX_goal_FAL_confederates_in_the_east
+		cost = 2.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_fortify_tejas
+		mutually_exclusive = {
+			focus = FAL_sell_off_louisiana
+		}
+		prerequisite = {
+			focus = FAL_fortify_tejas
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FAL_lafayette_frontline
+		icon = GFX_goal_FAL_lafayette_line
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_to_the_east
+
+		prerequisite = {
+			focus = FAL_to_the_east
+		}
+		completion_reward = {
+			312 = {
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 3001
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 5432
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10917
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 1647
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10746
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_0
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_0
+					add_idea = FAL_fortress_tejas_1
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_1
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_1
+					add_idea = FAL_fortress_tejas_2
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_2
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_2
+					add_idea = FAL_fortress_tejas_3
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_3
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_3
+					add_idea = FAL_fortress_tejas_4
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_4
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_4
+					add_idea = FAL_fortress_tejas_5
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_beaumont_fallback
+		icon = GFX_goal_FAL_beaumont_fallback
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_to_the_east
+
+		prerequisite = {
+			focus = FAL_to_the_east
+		}
+		completion_reward = {
+			28 = {
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10929
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10900
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 4491
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 4211
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10843
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 5479
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10767
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 2690
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 5320
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_0
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_0
+					add_idea = FAL_fortress_tejas_1
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_1
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_1
+					add_idea = FAL_fortress_tejas_2
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_2
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_2
+					add_idea = FAL_fortress_tejas_3
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_3
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_3
+					add_idea = FAL_fortress_tejas_4
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_4
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_4
+					add_idea = FAL_fortress_tejas_5
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_never_confederate
+		icon = GFX_goal_FAL_never_confederate
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_to_the_east
+
+		prerequisite = {
+			focus = FAL_lafayette_frontline
+		}
+		prerequisite = {
+			focus = FAL_beaumont_fallback
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_anti_confederate
+			}
+		}
+	}
+	focus = {
+		id = FAL_to_the_north
+		icon = GFX_goal_FAL_yankee_imperialists_in_the_north
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_fortify_tejas
+
+		prerequisite = {
+			focus = FAL_fortify_tejas
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FAL_arbuckle_line
+		icon = GFX_goal_FAL_arbuckle_line
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_to_the_north
+
+		prerequisite = {
+			focus = FAL_to_the_north
+		}
+		completion_reward = {
+			259 = {
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 2730
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 5193
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 5000
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 3409
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_0
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_0
+					add_idea = FAL_fortress_tejas_1
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_1
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_1
+					add_idea = FAL_fortress_tejas_2
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_2
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_2
+					add_idea = FAL_fortress_tejas_3
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_3
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_3
+					add_idea = FAL_fortress_tejas_4
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_4
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_4
+					add_idea = FAL_fortress_tejas_5
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_against_giants
+		icon = GFX_goal_FAL_against_giants
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_arbuckle_line
+
+		prerequisite = {
+			focus = FAL_arbuckle_line
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_giants
+			}
+		}
+	}
+	focus = {
+		id = FAL_to_the_west
+		icon = GFX_goal_FAL_communists_in_the_west
+		cost = 2.00
+		x = 4
+		y = 1
+		relative_position_id = FAL_fortify_tejas
+
+		prerequisite = {
+			focus = FAL_fortify_tejas
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FAL_strengthen_albuquerque
+		icon = GFX_goal_FAL_strengthen_alberqurque
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_to_the_west
+
+		prerequisite = {
+			focus = FAL_to_the_west
+		}
+		completion_reward = {
+			310 = {
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 1276
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 6322
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10127
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_0
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_0
+					add_idea = FAL_fortress_tejas_1
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_1
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_1
+					add_idea = FAL_fortress_tejas_2
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_2
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_2
+					add_idea = FAL_fortress_tejas_3
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_3
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_3
+					add_idea = FAL_fortress_tejas_4
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_4
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_4
+					add_idea = FAL_fortress_tejas_5
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_secure_el_paso
+		icon = GFX_goal_FAL_secure_el_paso
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_to_the_west
+
+		prerequisite = {
+			focus = FAL_to_the_west
+		}
+		completion_reward = {
+			301 = {
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 4519
+				}
+			}
+			310 = {
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 10504
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 521
+				}
+				add_building_construction = {
+				    type = bunker
+				    level = 3
+				    instant_build = yes
+				    province = 3165
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_0
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_0
+					add_idea = FAL_fortress_tejas_1
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_1
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_1
+					add_idea = FAL_fortress_tejas_2
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_2
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_2
+					add_idea = FAL_fortress_tejas_3
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_3
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_3
+					add_idea = FAL_fortress_tejas_4
+				}
+			}
+			IF = {
+				limit = {
+					has_idea = FAL_fortress_tejas_4
+				}
+				swap_ideas = {
+					remove_idea = FAL_fortress_tejas_4
+					add_idea = FAL_fortress_tejas_5
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_stop_the_west
+		icon = GFX_goal_FAL_stop_the_western_hordes
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_to_the_west
+
+		prerequisite = {
+			focus = FAL_strengthen_albuquerque
+		}
+		prerequisite = {
+			focus = FAL_secure_el_paso
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_western_horde
+			}
+		}
+	}
+	focus = {
+		id = FAL_viva_tejas
+		icon = GFX_goal_FAL_viva_tejas
+		cost = 3.00
+		x = 0
+		y = 4
+		relative_position_id = FAL_fortify_tejas
+
+		prerequisite = {
+			focus = FAL_never_confederate
+			focus = FAL_detente_with_the_grays
+		}
+		prerequisite = {
+			focus = FAL_against_giants
+		}
+		prerequisite = {
+			focus = FAL_stop_the_west
+		}
+		completion_reward = {
+			add_war_support = 0.25
+		}
+	}
+	focus = {
+		id = FAL_hispanic_politics
+		icon = GFX_goal_FAL_hispanic_politics
+		cost = 1.00
+		x = -7
+		y = 1
+		relative_position_id = FAL_tejas_first
+		available = {
+			OR = {
+				has_completed_focus = FAL_join_the_catholic_front
+				has_completed_focus = FAL_stay_out_of_it
+			}
+			NOT = {
+				has_country_leader = {
+			    	name = "Hans Kristian Graebener"
+			    	ruling_only = yes
+				}
+			}
+		}
+		prerequisite = {
+			focus = FAL_tejas_first
+			focus = FAL_continue_reconquista
+		}
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = FAL_reach_out_to_the_homeland
+		icon = GFX_goal_FAL_reach_out_to_the_homeland
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_hispanic_politics
+		available = {
+			OR = { 
+				has_completed_focus = FAL_a_grateful_ally
+				has_completed_focus = FAL_a_loyal_puppet
+				has_completed_focus = FAL_bring_exiles_home
+			}
+		}
+		prerequisite = {
+			focus = FAL_hispanic_politics
+		}
+		completion_reward = {
+			WMX = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_envoys_to_central_america
+		icon = GFX_goal_FAL_envoys_to_central_america
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id =FAL_hispanic_politics
+		available = {
+			
+		}
+		prerequisite = {
+			focus = FAL_hispanic_politics
+		}
+		completion_reward = {
+			GUA = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			HON = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			ELS = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			NIC = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			COS = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			PAN = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_shake_hands_in_south_america
+		icon = GFX_goal_FAL_shake_hands_in_south_america
+		cost = 5.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_hispanic_politics
+		available = {
+			
+		}
+		prerequisite = {
+			focus = FAL_hispanic_politics
+		}
+		completion_reward = {
+			VEN = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			COL = {
+				 add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_bring_in_the_caribbean
+		icon = GFX_goal_FAL_bring_in_the_carribean
+		cost = 5.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_hispanic_politics
+
+		prerequisite = {
+			focus = FAL_hispanic_politics
+		}
+		completion_reward = {
+			DOM = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+			CUB = {
+				add_opinion_modifier = {
+				    target = FAL
+				    modifier = fal_diplomacy
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_economic_council_of_hispanidad
+		icon = GFX_goal_FAL_economic_council_of_hispanidad
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_hispanic_politics
+		prerequisite = {
+			focus = FAL_shake_hands_in_south_america
+			focus = FAL_envoys_to_central_america
+			focus = FAL_reach_out_to_the_homeland
+			focus = FAL_bring_in_the_caribbean
+		}
+		completion_reward = {
+			#custom_effect_tooltip = FAL_ECH_tt
+			unlock_decision_category_tooltip = FAL_ECH_cat
+			add_dynamic_modifier = { modifier = FAL_ech }
+			hidden_effect = {
+				every_country = {
+					limit = {
+						OR = {
+							TAG = XMC
+							TAG = GUA
+							TAG = HON
+							TAG = ELS
+							TAG = NIC
+							TAG = COS
+							TAG = CHI
+							TAG = PAN
+							TAG = COL
+							TAG = VEN
+							TAG = CUB
+							TAG = DOM
+							TAG = FAL
+						}	
+					}
+					add_to_variable = {
+						var = ech_strength
+						value = 1
+						tooltip = strength_ech_1_tt
+					}
+					subtract_from_variable = {
+						var = ech_consumer
+						value = 0.02
+					}
+					add_to_variable = {
+						var = ech_factory
+						value = 0.05
+					}
+					add_to_variable = {
+						var = ech_construction
+						value = 0.03
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_open_borders
+		icon = GFX_goal_FAL_open_borders
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_economic_council_of_hispanidad
+		available = {
+			custom_trigger_tooltip = {
+            	tooltip = FAL_ech_50_unity_tt
+				check_variable = {
+			   		ech_integrity > 0.5
+				}
+        	}
+        	custom_trigger_tooltip = {
+            	tooltip = FAL_ech_strength_tt
+            	check_variable = {
+			   		ech_strength > 3
+				}
+        	}
+		}
+		prerequisite = {
+			focus = FAL_economic_council_of_hispanidad
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_open_borders_hispanic
+			}
+			every_country = {
+				limit = {
+					has_dynamic_modifier = {
+					    modifier = FAL_ech
+					}
+					NOT = {
+						has_idea = FAL_open_borders_hispanic
+						tag = FAL
+					}
+				}
+				add_ideas = {
+					FAL_open_borders_hispanic
+				}
+			}
+			custom_effect_tooltip = FAL_ECH_buffs_tt
+			add_to_variable = {
+			    var = ech_integrity
+			    value = -20
+			    tooltip = FAL_ech_reduce_unity_20_tt
+			}
+		}
+	}
+	focus = {
+		id = FAL_one_currency
+		icon = GFX_goal_FAL_one_currency
+		cost = 3.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_economic_council_of_hispanidad
+		available = {
+			custom_trigger_tooltip = {
+            	tooltip = FAL_ech_80_unity_tt
+				check_variable = {
+			   		ech_integrity > 0.8
+				}
+        	}
+        	custom_trigger_tooltip = {
+            	tooltip = FAL_ech_strength_tt
+            	check_variable = {
+			   		ech_strength > 3
+				}
+        	}
+		}
+		prerequisite = {
+			focus = FAL_economic_council_of_hispanidad
+		}
+
+		completion_reward = {
+			add_ideas = FAL_universal_peso
+			every_country = {
+				limit = {
+					has_dynamic_modifier = {
+					    modifier = FAL_ech
+					}
+					NOT = {
+						has_idea = FAL_universal_peso
+						tag = FAL
+					}
+				}
+				add_ideas = {
+					FAL_universal_peso
+				}
+			}
+			custom_effect_tooltip = FAL_ECH_buffs_tt
+			add_to_variable = {
+			    var = ech_integrity
+			    value = -30
+			    tooltip = FAL_ech_reduce_unity_30_tt
+			}
+		}
+	}
+	focus = {
+		id = FAL_integrated_high_command
+		icon = GFX_goal_FAL_centralized_command
+		cost = 3.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_economic_council_of_hispanidad
+		available = {
+			custom_trigger_tooltip = {
+            	tooltip = FAL_ech_30_unity_tt
+				check_variable = {
+			   		ech_integrity > 0.3
+				}
+        	}
+        	custom_trigger_tooltip = {
+            	tooltip = FAL_ech_strength_tt
+            	check_variable = {
+			   		ech_strength > 3
+				}
+        	}
+        	
+		}
+		prerequisite = {
+			focus = FAL_economic_council_of_hispanidad
+		}
+
+		completion_reward = {
+			add_ideas = FAL_integrated_command
+			every_country = {
+				limit = {
+					has_dynamic_modifier = {
+					    modifier = FAL_ech
+					}
+					NOT = {
+						has_idea = FAL_integrated_command
+						tag = FAL
+					}
+				}
+				add_ideas = {
+					FAL_integrated_command
+				}
+			}
+			custom_effect_tooltip = FAL_ECH_buffs_tt
+			add_to_variable = {
+			    var = ech_integrity
+			    value = -0.10
+			    tooltip = FAL_ech_reduce_unity_10_tt
+			}
+		}
+	}
+	focus = {
+		id = FAL_formalize_the_hispanic_alliance
+		icon = GFX_goal_FAL_formalize_the_hispanic_alliance
+		cost = 2.00
+		x = 0
+		y = 3
+		relative_position_id = FAL_economic_council_of_hispanidad
+		available = {
+			custom_trigger_tooltip = {
+            	tooltip = FAL_ech_80_unity_tt
+				check_variable = {
+			   		ech_integrity > 0.8
+				}
+        	}
+		}
+		mutually_exclusive = {
+			focus = FAL_towards_greater_aztlan
+		}
+		prerequisite = {
+			focus = FAL_open_borders
+		}
+		prerequisite = {
+			focus = FAL_integrated_high_command
+		}
+		prerequisite = {
+			focus = FAL_one_currency
+		}
+		completion_reward = {
+			create_faction = "Pact of Hispanidad"
+			every_country = {
+				limit = {
+					has_dynamic_modifier = {
+					    modifier = FAL_ech
+					}
+					NOT = {
+						has_idea = FAL_open_borders_hispanic
+						tag = FAL
+					}
+				}
+				country_event = {
+					id = hispanic_alliance.1
+				}
+			}
+		}
+	}
+	focus = {
+		id = FAL_bulwark_against_imperialism
+		icon = GFX_goal_FAL_bulwark_against_imperialism
+		cost = 5.00
+		x = -4
+		y = 2
+		relative_position_id = FAL_viva_tejas
+
+		prerequisite = {
+			focus = FAL_viva_tejas
+		}
+		prerequisite = {
+			focus = FAL_formalize_the_hispanic_alliance
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_protect_hispanidad
+				add_idea = FAL_bulwark_hispanidad
+			}
+		}
+	}
+	#Reclaim Aztlan
+	focus = {
+		id = FAL_continue_reconquista
+		icon = GFX_goal_FAL_continue_reconquista
+		cost = 1.00
+		x = -14
+		y = 1
+		relative_position_id = FAL_the_phalanx_triumphant
+		available = {
+			NOT = {
+				has_idea = FAL_tattered_industry_5
+			}
+		}
+		mutually_exclusive = {
+			focus = FAL_tejas_first
+			focus = FAL_an_unthinkable_deal
+		}
+		prerequisite = {
+			focus = FAL_the_phalanx_triumphant
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			swap_ideas = {
+				remove_idea = FAL_glorify_hispanidad
+				add_idea = FAL_hispanidad_close_0
+			}
+		}
+	}
+	focus = {
+		id = FAL_clear_out_the_mountains
+		icon = GFX_goal_FAL_clear_out_the_mountains
+		cost = 1.00
+		x = 3
+		y = 1
+		relative_position_id = FAL_continue_reconquista
+		bypass = {
+			SIN = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_continue_reconquista
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = SIN
+			}	
+		}
+	}
+	focus = {
+		id = FAL_weaponize_the_drug_trade
+		icon = GFX_goal_FAL_take_control_of_the_drug_trade
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_clear_out_the_mountains
+		prerequisite = {
+			focus = FAL_clear_out_the_mountains
+		}
+		available = { 
+			owns_state = 486
+		}
+		completion_reward = {
+			USA = {
+				add_ideas = {
+					FAL_drug_trade_bad
+				}
+			}
+			PRA = {
+				add_ideas = {
+					FAL_drug_trade_bad
+				}
+			}
+			add_ideas = {
+				FAL_drug_trade_good
+			}
+		}
+	}
+	focus = {
+		id = FAL_terminate_the_larpers
+		icon = GFX_goal_FAL_destroy_the_false_fascist
+		cost = 1.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_continue_reconquista
+		bypass = {
+			HOP = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_continue_reconquista
+		}
+
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = HOP
+			}	
+		}
+	}
+	focus = {
+		id = FAL_convert_the_latino_nazis
+		icon = GFX_goal_FAL_save_latino_nazis
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_terminate_the_larpers
+		prerequisite = {
+			focus = FAL_terminate_the_larpers
+		}
+		available = { 
+			owns_state = 40
+		}
+		completion_reward = {
+			add_ideas = {
+				FAL_more_recruits
+			}
+			add_manpower = 10000
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = FAL_save_the_false_natives
+		icon = GFX_goal_FAL_save_the_natives
+		cost = 1.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_continue_reconquista
+		bypass = {
+			NAV = {
+				exists = no
+			}
+			TOH = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_continue_reconquista
+		}
+
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = NAV
+			}	
+			create_wargoal = {
+			    type = annex_everything
+			    target = TOH
+			}	
+		}
+	}
+	focus = {
+		id = FAL_break_the_hammer
+		icon = GFX_goal_FAL_break_the_hammer
+		cost = 1.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_continue_reconquista
+		bypass = {
+			HAM = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_continue_reconquista
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = HAM
+			}	
+		}
+	}
+	focus = {
+		id = FAL_cross_the_colorado_river
+		icon = GFX_goal_FAL_cross_the_colorado
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_continue_reconquista
+		bypass = {
+			UTA = {
+				exists = no
+			}
+			AFO = {
+				exists = no
+			}
+			MOL = {
+				exists = no
+			}
+			FIR = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_break_the_hammer
+		}
+		prerequisite = {
+			focus = FAL_save_the_false_natives
+		}
+		prerequisite = {
+			focus = FAL_terminate_the_larpers
+		}
+		prerequisite = {
+			focus = FAL_clear_out_the_mountains
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = UTA
+			}	
+			create_wargoal = {
+			    type = annex_everything
+			    target = AFO
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = MOL
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = FIR
+			}
+		}
+	}
+	focus = {
+		id = FAL_sow_chicano_unrest
+		icon = GFX_goal_FAL_rally_chicanos
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_cross_the_colorado_river
+		prerequisite = {
+			focus = FAL_cross_the_colorado_river
+		}
+		mutually_exclusive = {
+			focus = FAL_rally_mexican_farmers
+			focus = FAL_sabotage_phoenix_supply_lines
+		}
+		completion_reward = {
+			add_political_power = -50
+			PRA = {
+				add_timed_idea = {
+					idea = FAL_rebellious_chicanos
+					days = 180
+				}
+				add_political_power = -100
+			}
+		}
+	}
+	focus = {
+		id = FAL_rally_mexican_farmers
+		icon = GFX_goal_FAL_rally_mexican_farmers
+		cost = 2.00
+		x = -2
+		y = 1
+		relative_position_id = FAL_cross_the_colorado_river
+		prerequisite = {
+			focus = FAL_cross_the_colorado_river
+		}
+		mutually_exclusive = {
+			focus = FAL_sow_chicano_unrest
+			focus = FAL_sabotage_phoenix_supply_lines
+		}
+		completion_reward = {
+			PRA = {
+				add_timed_idea = {
+					idea = FAL_farmer_strike
+					days = 180
+				}
+				add_stability = -0.1
+			}
+		}
+	}
+	focus = {
+		id = FAL_sabotage_phoenix_supply_lines
+		icon = GFX_goal_FAL_sabotage_phoenix_supplies
+		cost = 2.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_cross_the_colorado_river
+		prerequisite = {
+			focus = FAL_cross_the_colorado_river
+		}
+		mutually_exclusive = {
+			focus = FAL_sow_chicano_unrest
+			focus = FAL_rally_mexican_farmers
+		}
+		completion_reward = {
+			add_manpower = -500
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = -250
+    			producer = FAL
+			}
+			PRA = {
+				add_timed_idea = {
+					idea = FAL_supplies_sabotaged
+					days = 180
+				}
+				add_war_support = -0.1
+			}
+		}
+	}
+	focus = {
+		id = FAL_strike_while_the_iron_is_hot
+		icon = GFX_goal_FAL_strike_the_iron
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_sow_chicano_unrest
+		prerequisite = {
+			focus = FAL_sow_chicano_unrest
+			focus = FAL_rally_mexican_farmers
+			focus = FAL_sabotage_phoenix_supply_lines
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = PRA
+			}
+		}
+	}
+	focus = {
+		id = FAL_aztlan_restored
+		icon = GFX_goal_FAL_aztlan_restored
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_strike_while_the_iron_is_hot
+		prerequisite = {
+			focus = FAL_strike_while_the_iron_is_hot
+		}
+		available = { 
+			OR = {
+				owns_state = 427
+				controls_state = 427
+			}
+			OR = {
+				owns_state = 411
+				controls_state = 411
+			}
+			OR = {
+				owns_state = 46
+				controls_state = 46
+			}
+			OR = {
+				owns_state = 40
+				controls_state = 40
+			}
+			OR = {
+				owns_state = 486
+				controls_state = 486
+			}
+			OR = {
+				owns_state = 487
+				controls_state = 487
+			}
+			OR = {
+				owns_state = 491
+				controls_state = 491
+			}
+		}
+		completion_reward = {
+			set_cosmetic_tag = FAL_aztlan
+			IF = {
+				limit = {
+					OKL = {
+						exists = yes
+						is_puppet_of = FAL
+					}
+				}
+				OKL = {
+					set_cosmetic_tag = OKL_aztlan_autonomy
+				}
+			}
+			every_state = {
+				limit = { 
+					OR = {
+						state = 310
+						state = 249
+						state = 335
+						state = 352
+						state = 40
+						state = 511
+						state = 45
+						state = 510
+						state = 348
+						state = 486
+						state = 519
+						state = 512
+						state = 515
+						state = 61
+						state = 365
+						state = 489
+						state = 495
+						state = 393
+						state = 493
+						state = 419
+						state = 3
+						state = 33
+						state = 513
+						state = 406
+						state = 414
+						state = 518
+						state = 414
+						state = 411
+						state = 410
+						state = 514
+						state = 46
+						state = 491
+						state = 349
+						state = 488
+						state = 487
+						state = 394
+						state = 452
+						state = 117
+						state = 522
+						state = 297
+						state = 459
+						state = 494
+						state = 302
+						state = 449
+						state = 451
+						state = 456
+						state = 444
+						state = 342
+						state = 460
+						state = 429
+						state = 427
+						state = 304
+						state = 241
+						state = 298
+						state = 366
+						state = 298
+						state = 635
+						state = 296
+						state = 364
+						state = 51
+						state = 295
+						state = 199
+						state = 305
+					}
+				}
+				add_core_of = FAL
+			}
+
+		}
+	}
+	#GREATER AZTLAN
+	focus = {
+		id = FAL_towards_greater_aztlan
+		icon = GFX_goal_FAL_towards_greater_aztlan
+		cost = 5.00
+		x = 7
+		y = 1
+		relative_position_id = FAL_aztlan_restored
+		mutually_exclusive = {
+			focus = FAL_formalize_the_hispanic_alliance
+		}
+		prerequisite = {
+			focus = FAL_aztlan_restored
+		}
+		prerequisite = {
+			focus = FAL_a_loyal_puppet
+			focus = FAL_mexico_saved_from_itself
+			focus = FAL_a_grateful_ally
+			focus = FAL_host_mexican_exiles
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FAL_hispanidad_close_0
+				add_idea = FAL_hispanidad_close_1
+			}
+		}
+	}
+	focus = {
+		id = FAL_bring_exiles_home
+		icon = GFX_goal_FAL_bring_the_exiles_home
+		cost = 5.00
+		x = -3
+		y = 1
+		relative_position_id = FAL_towards_greater_aztlan
+		available = {
+			has_completed_focus = FAL_host_mexican_exiles
+		}
+		prerequisite = {
+			focus = FAL_towards_greater_aztlan
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = FAL_supply_lines
+				days = 720
+			}
+			WMX = {
+				add_timed_idea = {
+					idea = FAL_supply_lines
+					days = 720
+				}
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = WMX
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = RMX
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = CAR
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = MEX
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = ZAP
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = YUC
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = ADF
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = PVB
+			}
+		}
+	}
+	#Gut the South
+	focus = {
+		id = FAL_gut_the_south
+		icon = GFX_goal_FAL_gut_the_south
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = FAL_towards_greater_aztlan
+		prerequisite = {
+			focus = FAL_towards_greater_aztlan
+		}
+		completion_reward = {
+			IF = {
+				limit = {
+					has_global_flag = Dixie_Collapse_Global
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = KKK
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = CSA
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = ZIO
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = AFR
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = CSB
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = LGB
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = APA
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = FLO
+				}
+			}
+			ELSE = {
+				create_wargoal = {
+				    type = annex_everything
+				    target = CSA
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = FLO
+				}
+			}
+		}
+	}
+	#Tear Up the Adam-Onis Treaty
+	focus = {
+		id = FAL_carve_the_south
+		icon = GFX_goal_FAL_tear_up_the_treaty_of_adam_onis
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FAL_gut_the_south
+		available = {
+			owns_state = 506
+			owns_state = 580
+			CSA = {
+				exists = no
+			}
+			FLO = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = FAL_gut_the_south
+		}
+		completion_reward = {
+			312 = {
+				remove_core_of = CSA
+			}
+			release_puppet = CSA
+			CSA = {
+				set_cosmetic_tag = CSA_aztlan
+				create_country_leader = {
+					name = "Antonio Molina"
+					desc = ""
+					picture = "gfx/leaders/TEX/antonio_molina.dds"
+					expire = "2060.1.1.1"
+					ideology = fascism
+					traits = {
+						local_lawyer
+					}
+				}
+			}
+			every_state = {
+				limit = {
+					OR = {
+						state = 610
+						state = 312
+						state = 611
+						state = 505
+						state = 315
+						state = 316
+						state = 307
+						state = 612
+						state = 609
+						state = 279
+						state = 536
+						state = 535
+						state = 267
+						state = 269
+						state = 269
+						state = 317
+						state = 407
+						state = 320
+						state = 420
+						state = 322
+						state = 323
+						state = 327
+						state = 603
+						state = 324
+						state = 602
+						state = 579
+						state = 346
+						state = 353
+						state = 583
+						state = 339
+						state = 584
+						state = 582
+						state = 580
+						state = 581
+						state = 345
+						state = 578
+						state = 397
+						state = 577
+					}
+					#owns_or_subject_of = yes
+				}
+				add_core_of = FAL
+			}
+			every_state = {
+				limit = {
+					OR = {
+						state = 611
+						state = 505
+						state = 315
+						state = 316
+						state = 307
+						state = 612
+						state = 609
+						state = 279
+						state = 536
+						state = 535
+						state = 267
+						state = 269
+						state = 269
+						state = 317
+						state = 407
+						state = 320
+						state = 420
+						state = 322
+						state = 323
+						state = 327
+						state = 603
+						state = 324
+						state = 602
+						state = 579
+						state = 346
+						state = 353
+						state = 583
+						state = 339
+						state = 584
+						state = 582
+						state = 580
+						state = 581
+						state = 345
+						state = 578
+						state = 397
+						state = 577
+						state = 571
+						state = 576
+						state = 250
+						state = 574
+						state = 572
+						state = 573
+						state = 575
+					}
+					owns_or_subject_of = yes
+				}
+				transfer_state_to = FAL
+			}
+		}
+	}
+	focus = {
+		id = FAL_eliminate_the_racist
+		icon = GFX_goal_FAL_eliminate_the_racist
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_towards_greater_aztlan
+		prerequisite = {
+			focus = FAL_towards_greater_aztlan
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = USA
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = IDA
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = MON
+			}
+		}
+	}
+	focus = {
+		id = FAL_wipe_the_slate_clean
+		icon = GFX_goal_FAL_wipe_the_slate_clean
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FAL_eliminate_the_racist
+		available = {
+			USA = {
+				exists = no
+			}
+			IDA = {
+				exists = no
+			}
+			MON = {
+				exists = no
+			}
+			NPA = {
+				exists = no
+			}
+			owns_state = 416
+			owns_state = 568
+			owns_state = 86
+			owns_state = 207
+		}
+		prerequisite = {
+			focus = FAL_eliminate_the_racist
+		}
+		completion_reward = {
+			
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = USA
+						is_core_of = IDA
+						is_core_of = MON
+						is_core_of = NPA	
+					}	
+					NOT = {
+						OR = { 
+							state = 194
+							state = 196
+							state = 215
+							state = 268
+							state = 246
+							state = 218
+							state = 207
+							state = 269
+							state = 268
+							state = 417
+							state = 354
+							state = 415
+							state = 562
+							state = 563
+							state = 522
+							state = 568
+							state = 569
+							state = 65
+							state = 66
+							state = 99
+							state = 206
+							state = 204
+							state = 209
+							state = 198
+							state = 197
+							state = 224
+							state = 571
+							state = 576
+							state = 250
+							state = 574
+							state = 572
+							state = 573
+							state = 575
+						}
+					}
+				}
+				add_core_of = FAL
+				remove_core_of = IDA
+				remove_core_of = MON
+				remove_core_of = NPA
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = USA
+						is_core_of = IDA
+						is_core_of = MON
+						is_core_of = NPA	
+					}
+					is_owned_by = FAL	
+					NOT = {
+						OR = { 
+							state = 194
+							state = 196
+							state = 215
+							state = 268
+							state = 246
+							state = 218
+							state = 207
+							state = 269
+							state = 268
+							state = 417
+							state = 354
+							state = 415
+							state = 562
+							state = 563
+							state = 522
+							state = 568
+							state = 569
+							state = 65
+							state = 66
+							state = 99
+							state = 206
+							state = 204
+							state = 209
+							state = 198
+							state = 197
+							state = 224
+							state = 571
+							state = 576
+							state = 250
+							state = 574
+							state = 572
+							state = 573
+							state = 575
+						}
+					}
+				}
+				transfer_state_to = FAL
+			}
+			release_puppet = NPA
+			release_puppet = IDA
+			IF = {
+				limit = {
+					OKL = {
+						exists = yes
+					}
+				}
+				every_state = {
+					limit = {
+						OR = {
+							state = 253
+							state = 254
+							state = 259
+							state = 256
+							state = 255
+							state = 257
+						}
+					}
+					transfer_state_to = OKL
+				}
+			}
+			every_state = {
+				limit = {
+					AND = {
+						NOT = {
+							OR = {
+								is_core_of = FAL
+								is_core_of = CAS
+								is_core_of = OKL
+								is_core_of = CAN
+								is_core_of = LOU
+							}
+						}
+						is_owned_by = FAL
+					}
+					
+				}
+				transfer_state_to = NPA
+				add_compliance = 75
+			}
+			NPA = {
+				set_cosmetic_tag = NPA_aztlan_puppet
+			}
+		}
+	}
+	focus = {
+		id = FAL_dissolve_minnesota
+		icon = GFX_goal_FAL_dissolve_minnesota
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_eliminate_the_racist
+		prerequisite = {
+			focus = FAL_eliminate_the_racist
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = MIN
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = MNS
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = MIL
+			}
+			every_state = {
+				limit = {
+					is_core_of = MIN
+				}
+				add_core_of = FAL
+			}
+		}
+	}
+	focus = {
+		id = FAL_dominate_economics
+		icon = GFX_goal_FAL_dominate_their_economics
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = FAL_eliminate_the_racist
+		available = {
+			has_completed_focus = FAL_economic_council_of_hispanidad
+		}
+		prerequisite = {
+			focus = FAL_dissolve_minnesota
+		}
+		prerequisite = {
+			focus = FAL_wipe_the_slate_clean
+		}
+		prerequisite = {
+			focus = FAL_carve_the_south
+		}
+		mutually_exclusive = {
+			focus = FAL_bring_into_fold
+		}
+		completion_reward = {
+			custom_effect_tooltip = FAL_ECH_puppet_tt
+		}
+	}
+	focus = {
+		id = FAL_bring_into_fold
+		icon = GFX_goal_FAL_bring_them_into_the_fold
+		cost = 5.00
+		x = 2
+		y = 2
+		relative_position_id = FAL_eliminate_the_racist
+		prerequisite = {
+			focus = FAL_dissolve_minnesota
+		}
+		prerequisite = {
+			focus = FAL_wipe_the_slate_clean
+		}
+		prerequisite = {
+			focus = FAL_carve_the_south
+		}
+		mutually_exclusive = {
+			focus = FAL_dominate_economics
+		}
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = GUA
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = HON
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = ELS
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = NIC
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = COS
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = CHI
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = PAN
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = COL
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = VEN
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = CUB
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = DOM
+			}
+		}
+	}
+	focus = {
+		id = FAL_hispanidad_realized
+		icon = GFX_goal_FAL_hispanidad_realized
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FAL_bring_into_fold
+		available = {
+			IF = {
+				limit = {
+					has_completed_focus = FAL_bring_into_fold
+				}
+				GUA = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				HON = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				ELS = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				NIC = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				COS = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				CHI = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				PAN = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				COL = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				VEN = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				CUB = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+				DOM = {
+					all_core_state = {
+						is_owned_by = FAL
+					}
+				}
+			}	
+		}
+		prerequisite = {
+			focus = FAL_bring_into_fold
+			focus = FAL_dominate_economics
+		}
+		completion_reward = {
+			IF = {
+				limit = {
+					has_completed_focus = FAL_bring_into_fold
+				}
+				every_state = {
+					limit = {
+					 	OR = {
+					 		is_core_of = GUA
+					 		is_core_of = HON
+					 		is_core_of = ELS
+					 		is_core_of = NIC
+					 		is_core_of = COS
+					 		is_core_of = CHI
+					 		is_core_of = PAN
+					 		is_core_of = COL
+					 		is_core_of = VEN
+					 		is_core_of = CUB
+					 		is_core_of = DOM
+					 	}
+					}
+					add_core_of = FAL
+				}	
+			}
+			swap_ideas = {
+				remove_idea = FAL_hispanidad_close_1
+				add_idea = FAL_hispanidad_here
+			}
+		}
+	}
+
+	#BROWN BERET COUP
+	focus = {
+		id = TEX_brown_berets_in_control
+		icon = GFX_
+		cost = 5
+		x = 49
+		y = 8
+		#relative_position_id = 
+		allow_branch = {
+			always = no
+		}
+		available = {
+			always = no
+		}
+		prerequisite = {
+
+		}
+		completion_reward = {
+			
+		}
+	}
+}

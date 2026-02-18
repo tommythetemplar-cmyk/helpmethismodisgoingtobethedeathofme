@@ -1,0 +1,32 @@
+characters={
+
+	### Country Leaders ###
+	SEM_marcellus_osceola_jr = {
+		name = SEM_marcellus_osceola_jr
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SEM/Marcellus_Osceola_Jr.tga"
+			}
+		}
+		country_leader = {
+			ideology = populist_conservatism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	SEM_chieftan_osceola_II = {
+		name = SEM_chieftan_osceola_II
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SEM/Cheiftan_Osceola.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

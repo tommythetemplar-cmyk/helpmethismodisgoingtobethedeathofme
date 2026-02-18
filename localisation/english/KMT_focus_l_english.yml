@@ -1,0 +1,1206 @@
+﻿l_english:
+ 
+########  #######   #######  ##       ######## #### ########   ######  
+   ##    ##     ## ##     ## ##          ##     ##  ##     ## ##    ## 
+   ##    ##     ## ##     ## ##          ##     ##  ##     ## ##       
+   ##    ##     ## ##     ## ##          ##     ##  ########   ######  
+   ##    ##     ## ##     ## ##          ##     ##  ##              ## 
+   ##    ##     ## ##     ## ##          ##     ##  ##        ##    ## 
+   ##     #######   #######  ########    ##    #### ##         ######  
+ KMT_lead_from_the_front_tt:0 "§Y$KMT_Paul_Ryan$§! becomes available as a Field Marshal" 
+ KMT_could_go_either_way_tt:0 "§YWith this level of commitment, the raid could go either way.§!"
+ KMT_better_chances_tt:0 "§YWith this level of commitment, we have better chances to succed.§!"
+ KMT_tomah_pact_tt:0 "§YThis idea will be removed once the [GLA.GetName] ceases to exist.§!"
+ KMT_forest_division_tt:0 "§Y$mountaineers$§!:\n§YForest§!:\n Movement Effective Change: §G+10%§!\n Attack Effective Change: §G+20%§!\n Defense Effective Change: §G+20%§!"
+ KMT_ten_or_more_factories_tt:0 "§YThis idea will be removed once we have 10 or more Civilian Factories.§!"
+ KMT_milita_disband_tt:0 "§RThe consequences of this focus depend on whether the Weathermen Militia were previously empowered!§!"
+ KMT_milita_entry_tt:0 "§RThe the time spent on the process of entryism will depend on whether the Weathermen Militia were previously empowered!§!"
+ KMT_entryism_end_tt:0 "§ROnce this idea ends naturally, the leadership of Weather Underground is removed and it unlocks the training, recruiting and editing of the militia division!§!"
+ KMT_gained_cores_rust_belt_tt:0 "§GWe have gained cores in the Rust Belt!§!"
+ KMT_rust_belt_mandate_tt:0 "§GWe will ask our overlord for cores in the Rust Belt!§!"
+ KMT_annexation_tt:0 "§RWe will be annexed by our overlord!§!"
+ KMT_garrison_division_tt:0 "§GA new Division Template will be created, which can be assigned as our default Garrison Template.§!"
+ KMT_urban_assault_tt:0 "§GThree different Generals will get the Urban Attack Specialist Trait!§!"
+ KMT_recalled_advisors_tt:0 "§GWe will gain three admirals!§!"
+ KMT_unlock_concern_tt:0 "§YCompleting this focus will unlock an Industrial Concern§!"
+ KMT_play_as_revolution_tt:0 "§YKeep playing as the Weathermen§!"
+ KMT_play_as_counter_revolution_tt:0 "§YPlay as the Counter-Revolution§!"
+ KMT_end_counter_revolution_tt:0 "§GThis will end the Counter-Revolution!§!"
+ KMT_invite_the_pope_tt:0 "§GPope Francis will be invited for an Humanitarian Visit!§!"
+ KMT_smom_tt:0 "§Y$KMT_John_T_Dunlap$§! becomes available as a Field Marshal"
+
+#### ########  ########    ###     ######  
+ ##  ##     ## ##         ## ##   ##    ## 
+ ##  ##     ## ##        ##   ##  ##       
+ ##  ##     ## ######   ##     ##  ######  
+ ##  ##     ## ##       #########       ## 
+ ##  ##     ## ##       ##     ## ##    ## 
+#### ########  ######## ##     ##  ######  
+ KMT_coalition_of_the_willing:0 "Coalition of the Willing"
+ KMT_coalition_of_the_willing_desc:0 "The Coalition of the Willing is the current political landscape of our State. Republicans, democrats and progressives, with the support of other institutions like the Catholic and Juditiary System have put aside their differences in a rally against the GLAR."
+
+ KMT_weather_underground_militia:0 "Weather Underground Militia"
+ KMT_weather_underground_militia_desc:0 "The original Weather Underground was a Marxist militant organization in the 70's. They advocated for the overthrow of American imperialism and capitalism, aligning with global anti-colonial movement. Now, in the aftermath of the 2020 election, the organization was revived as a militia. Though advocating for the same things that moved them in the past, as of right now, they are helping our coalition in the common goal: defeating the GLAR."
+
+ KMT_struggling_industry:0 "Struggling Industry"
+ KMT_struggling_industry_desc:0 "The Wisconsinite industrial capacity has taken a hit since the collapse of the United States, with the GLAR controlling the industrial centers and Milley's forces occupying the northwestern part of our State, we are left with a somewhat poor base of industrial support."
+
+ KMT_poorly_organized_state:0 "Poorly Organized State"
+ KMT_poorly_organized_state_desc:0 "The [KMT.GetAdjective] government is still in its early stages, plagued by administrative inefficiency, lack of coordination, and poor military organization. Recruitment is difficult and slow, and the armed forces are far from ready for rapid expansion."
+
+ KMT_rallying_the_wisconsinites:0 "Rallying the Wisconsinites"
+ KMT_rallying_the_wisconsinites_desc:0 "The message of our coalition is successfully resonating with the people of our state! Both inside and outside our zone of influence, Wisconsinites come to us for security."
+
+ KMT_treaty_with_det:0 "Pact of Tomah"
+ KMT_treaty_with_det_desc:0 "The [KMT.GetName] and [DET.GetName] have agreed on an alliance and the territorial division of the [GLA.GetName]."
+
+ KMT_agency_expanded:0 "Expanded Agency"
+ KMT_agency_expanded_desc:0 "We have decided that having a strong Intelligence Agency is essential for our security."
+
+ KMT_guerrilla:0 "Guerrilla Warfare"
+ KMT_guerrilla_desc:0 "In order to defeat the GLAR we have embraced Guerrilla tactics. Though not the the traditional American way of warfare, it's essential for our survival. In addition, our forests make the perfect enviroment for ambushes and surprise attacks."
+
+ KMT_weather_underground_militia_1:0 "Empowered Weather Underground Militia"
+ KMT_weather_underground_militia_1_desc:0 "The original Weather Underground was a Marxist militant organization in the 70's. They advocated for the overthrow of American imperialism and capitalism, aligning with global anti-colonial movement. Now, in the aftermath of the 2020 election, the organization was revived as a militia. Though advocating for the same things that moved them in the past, as of right now, they are helping our coalition in the common goal: defeating the GLAR.\n\nPaul Ryan has decided to support and expand the militia in a bold effort to ensure our survival."
+
+ KMT_forest_division:0 "The Forest Division"
+ KMT_forest_division_desc:0 "We are surrounded by forests! Our High Command has decided that, for the sake of victory, we must master the art of forest combat. Therefore, we have created specialized units trained to fight in dense woodland terrain. With their experience in rough environments and new tactics adapted for the forest, these troops will be a key asset in both defense and offense."
+
+ KMT_the_fight_of_our_lives:0 "The Fight of Our Lives"
+ KMT_the_fight_of_our_lives_desc:0 "As the Endgame nears, everyone who belongs to our coalition knows what we are fighting for. We fight for freedom, unity and order."
+
+ KMT_the_fight_of_our_lives_1:0 "The Fight of Our Lives"
+ KMT_the_fight_of_our_lives_1_desc:0 "As the Endgame nears, everyone who belongs to our coalition knows what we are fighting for. We fight for freedom, unity and order."
+
+ KMT_forward:0 "Forward!"
+ KMT_forward_desc:0 "The time has come. We decided to fire the first bullet. Now we march Forward!"
+
+ KMT_holding_the_line:0 "Holding the Line"
+ KMT_holding_the_line_desc:0 "It was decided that our army must dig in and fortify themselves. We must be ready for when the enemy comes!"
+
+ KMT_dairy_industry_idea:0 "America's Dairyland"
+ KMT_dairy_industry_idea_desc:0 "Our revitalized dairy sector provides a stable source of food, boosts rural employment, and strengthens our economic resilience. With milk, cheese, and determination, our farms are once again the backbone of the nation."
+
+ KMT_coalition_of_the_willing_1:0 "Coalition in Limbo"
+ KMT_coalition_of_the_willing_1_desc:0 "Now that the threat which once united them has faded, the Coalition of the Willing stands at a crossroads. With no clear enemy, their shared purpose has begun to dissolve. What remains is a fragile alliance caught in limbo. Uncertain whether to disband and return to infighting over policy and allegiance, or to preserve their unity at the cost of decisive action. Some whisper of reform. Others call for a complete overhaul. A few, perhaps, dream of taking control. One thing is clear: something must change."
+
+ KMT_transportation_effort_idea:0 "Transportation Network Revitalized"
+ KMT_transportation_effort_idea_desc:0 "Recent infrastructure investments have enhanced our transport capacity, reducing bottlenecks and ensuring smoother military and industrial operations. Trains run on time, supply flows more efficiently, and mobility is no longer our weakness."
+
+ KMT_entryism:0 "Entryism in the Weathermen"
+ KMT_entryism_desc:0 "The Weather Underground played a key role in our past success, but their radicalism remains a threat to long-term stability. Instead of risking a direct confrontation, we will infiltrate their ranks with loyal agents and reshape the organization from within. Even if this strategy proves costly and time-consuming."
+
+ KMT_weather_underground_militia_2:0 "State Militia"
+ KMT_weather_underground_militia_2_desc:0 "Built upon the infrastructure once used by the Weathermen, this new militia is loyal to our government, though notably less effective in combat."
+
+ KMT_republican_wisconsin:0 "Republican [KMT.GetName]"
+ KMT_republican_wisconsin_desc:0 "Wisconsin was the state where the Republican Party was born. This should honor both the party and state with the certainty that our voice and traditions will not be silenced."
+
+ KMT_republican_wisconsin_1:0 "Republican [KMT.GetName]"
+ KMT_republican_wisconsin_1_desc:0 "Wisconsin was the state where the Republican Party was born. This should honor both the party and state with the certainty that our voice and traditions will not be silenced."
+
+ KMT_republican_wisconsin_2:0 "Republican [KMT.GetName]"
+ KMT_republican_wisconsin_2_desc:0 "Wisconsin was the state where the Republican Party was born. This should honor both the party and state with the certainty that our voice and traditions will not be silenced."
+
+ KMT_abortion_complete_ban:0 "Complete Abortion Ban"
+ KMT_abortion_complete_ban_desc:0 "Abortion is fully prohibited under all circumstances in [KMT.GetNameDef]. This strict policy reflects our commitment to protecting unborn life, though it has sparked intense political debate and unrest."
+
+ KMT_abortion_partial_ban:0 "Partial Abortion Ban"
+ KMT_abortion_partial_ban_desc:0 "Abortion is prohibited in most circumstances in [KMT.GetNameDef], but limited exceptions are allowed. This compromise attempts to balance moral concerns with public opinion."
+
+ KMT_republican_wisconsin_3:0 "Republican [KMT.GetName]"
+ KMT_republican_wisconsin_3_desc:0 "Wisconsin was the state where the Republican Party was born. This should honor both the party and state with the certainty that our voice and traditions will not be silenced."
+
+ KMT_democrat_wisconsin:0 "Democrat [KMT.GetName]"
+ KMT_democrat_wisconsin_desc:0 "Wisconsin now proudly stands as a loyal Democratic stronghold, committed to the principles of the legitimist administration: progressive reform, economic equity, and a vision for a united America."
+
+ KMT_democrat_wisconsin_1:0 "Democrat [KMT.GetName]"
+ KMT_democrat_wisconsin_1_desc:0 "Wisconsin now proudly stands as a loyal Democratic stronghold, committed to the principles of the legitimist administration: progressive reform, economic equity, and a vision for a united America."
+
+ KMT_democrat_wisconsin_2:0 "Democrat [KMT.GetName]"
+ KMT_democrat_wisconsin_2_desc:0 "Wisconsin now proudly stands as a loyal Democratic stronghold, committed to the principles of the legitimist administration: progressive reform, economic equity, and a vision for a united America."
+
+ public_healthcare_system:0 "Public Healthcare System"
+ public_healthcare_system_desc:0 "Our citizens now have access to comprehensive healthcare services regardless of income or social status. A healthier population means a stronger workforce, faster recovery for our soldiers, and a nation where no one has to choose between medical care and financial stability."
+
+ KMT_democrat_wisconsin_3:0 "Democrat [KMT.GetName]"
+ KMT_democrat_wisconsin_3_desc:0 "Wisconsin now proudly stands as a loyal Democratic stronghold, committed to the principles of the legitimist administration: progressive reform, economic equity, and a vision for a united America."
+
+ KMT_guerrilla_1:0 "Guerrilla Warfare"
+ KMT_guerrilla_1_desc:0 "We defeated the [GLA.GetName] with Guerrilla tactics. Though not the the traditional American way of warfare, it was essential for our survival. We are now expanding and learning from this way of war for future conflicts."
+
+ KMT_traditional_army:0 "[KMT.GetAdjective] Army"
+ KMT_traditional_army_desc:0 "We are done with the Guerrilla Warfare. Now it is only the Good Old Fashioned American Way of War. Our army has now space to grow into a professional combat machine."
+
+ KMT_military_infraestructure_buildup:0 "Military Infrastructure Buildup"
+ KMT_military_infraestructure_buildup_desc:0 "An extensive effort to enhance and modernize our military infrastructure, enabling rapid construction of air bases, radar stations, rocket sites, and fortifications. This ensures we are ready to respond quickly to any threat."
+
+ KMT_mass_producing_basic_guns:0 "Mass-Producing Firearms"
+ KMT_mass_producing_basic_guns_desc:0 "Our factories are now fully dedicated to producing large numbers of simple infantry weapons. While they may lack advanced features, these rifles can be built quickly, cheaply, and in the quantities needed to keep our armies supplied."
+
+ KMT_vietnam_learning:0 "Vietnam War Lessons"
+ KMT_vietnam_learning_desc:0 "Through a deep study of the Vietnam War, we have adapted our doctrine to emphasize resilience against major powers, rapid entrenchment, and strong defensive tactics. We will not be caught unprepared for the harsh realities of prolonged conflict."
+
+ KMT_guerrilla_2:0 "Guerrilla Warfare"
+ KMT_guerrilla_2_desc:0 "We defeated the [GLA.GetName] with Guerrilla tactics. Though not the the traditional American way of warfare, it was essential for our survival. We are now expanding and learning from this way of war for future conflicts."
+
+ KMT_guerrilla_3:0 "Guerrilla Warfare"
+ KMT_guerrilla_3_desc:0 "We defeated the [GLA.GetName] with Guerrilla tactics. Though not the the traditional American way of warfare, it was essential for our survival. We are now expanding and learning from this way of war for future conflicts."
+
+ KMT_artillery_idea:0 "Artillery Modernization Program"
+ KMT_artillery_idea_desc:0 "Through sustained investment in research, manufacturing, and training, our artillery units are better, deadlier, and more accurate than ever before. No fortification will stand against our barrages."
+
+ KMT_traditional_army_1:0 "[KMT.GetAdjective] Army"
+ KMT_traditional_army_1_desc:0 "We are done with the Guerrilla Warfare. Now it is only the Good Old Fashioned American Way of War. Our army has now space to grow into a professional combat machine, combining mobility with firepower. We have trained our officers and troops to coordinate rapid advances, encircle enemy positions, and seize the initiative."
+
+ KMT_traditional_army_2:0 "[KMT.GetAdjective] Army"
+ KMT_traditional_army_2_desc:0 "We are done with the Guerrilla Warfare. Now it is only the Good Old Fashioned American Way of War. Our army has now space to grow into a professional combat machine, combining mobility with firepower. We have trained our officers and troops to coordinate rapid advances, encircle enemy positions, and seize the initiative."
+
+ KMT_moving_forward:0 "Moving Forward"
+ KMT_moving_forward_desc:0 "The army has embraced a culture of relentless advance. Speed, aggression, and decisive action are now the cornerstones of our doctrine. In the battlefield and the tech labs."
+
+ KMT_glorious_army:0 "Glorious Army"
+ KMT_glorious_army_desc:0 "The army has become the pride of this nation. Morale is high, the ranks swell with eager recruits, and the will to fight is unshakable."
+
+ KMT_airforce:0 "[KMT.GetAdjective] Airforce"
+ KMT_airforce_desc:0 "Support from the sky has arrived! Our Airforce while not the best, yet, has the room and wish to grow into the ruler of the clouds."
+
+ KMT_airforce_1:0 "[KMT.GetAdjective] Airforce"
+ KMT_airforce_1_desc:0 "Support from the sky has arrived! Our Airforce while not the best, yet, has the room and wish to grow into the ruler of the clouds."
+
+ KMT_airforce_2:0 "[KMT.GetAdjective] Airforce"
+ KMT_airforce_2_desc:0 "Support from the sky has arrived! Our Airforce is the king of the clouds, in supportive roles of the army or navy or alone in air combat against the enemy, the Airforce is certainly amongst the best in the world."
+
+ KMT_navy:0 "[KMT.GetAdjective] Navy"
+ KMT_navy_desc:0 "Our new Navy has been born! A focused effort to develop our navy through new dockyards, skilled shipwrights, and streamlined production processes."
+
+ KMT_navy_1:0 "[KMT.GetAdjective] Navy"
+ KMT_navy_1_desc:0 "Our sailors embody a tradition of discipline, skill, and determination. From the smallest patrol craft to the mightiest battleship, every vessel is crewed by men and women who understand that the sea is both our shield and our battlefield."
+
+ KMT_navy_2:0 "[KMT.GetAdjective] Navy"
+ KMT_navy_2_desc:0 "Our sailors embody a tradition of discipline, skill, and determination. From the smallest patrol craft to the mightiest battleship, every vessel is crewed by men and women who understand that the sea is both our shield and our battlefield."
+
+ KMT_navy_3:0 "[KMT.GetAdjective] Navy"
+ KMT_navy_3_desc:0 "Our sailors embody a tradition of discipline, skill, and determination. From the smallest patrol craft to the mightiest battleship, every vessel is crewed by men and women who understand that the sea is both our shield and our battlefield."
+
+ KMT_navy_4:0 "[KMT.GetAdjective] Navy"
+ KMT_navy_4_desc:0 "Our sailors embody a tradition of discipline, skill, and determination. From the smallest patrol craft to the mightiest battleship, every vessel is crewed by men and women who understand that the sea is both our shield and our battlefield."
+
+ KMT_airforce_3:0 "[KMT.GetAdjective] Airforce"
+ KMT_airforce_3_desc:0 "Support from the sky has arrived! Our Airforce is the king of the clouds, in supportive roles of the army or navy or alone in air combat against the enemy, the Airforce is certainly amongst the best in the world."
+
+ KMT_new_industry:0 "Revitalized Industry"
+ KMT_new_industry_desc:0 "A rejuvenated industrial sector, supported by modern production methods and efficient organization, ensures steady growth and the capacity to sustain our war effort."
+
+ KMT_new_industry_1:0 "Military-Industrial Complex"
+ KMT_new_industry_1_desc:0 "A powerful nexus of military-focused production, research, and logistics. Though it diverts resources from civilian needs, it guarantees a constant supply of arms and equipment for our armed forces."
+
+ KMT_new_industry_2:0 "National Civilian Industry"
+ KMT_new_industry_2_desc:0 "An economic strategy centered on strengthening civilian manufacturing, infrastructure, and consumer goods production. While it comes at the cost of military specialization, it ensures economic growth and public stability."
+
+ KMT_dairy_industry_idea_1:0 "America's Dairyland"
+ KMT_dairy_industry_idea_1_desc:0 "Our revitalized dairy sector provides a stable source of food, boosts rural employment, and strengthens our economic resilience. With milk, cheese, and determination, our farms are once again the backbone of the nation."
+
+ KMT_steel_belt:0 "Steel Belt Revival"
+ KMT_steel_belt_desc:0 "The industry is once again the beating heart of our economy. With plants running and production in full swing, our industrial power will be unmatched."
+
+ KMT_dairy_industry_idea_2:0 "America's Dairyland"
+ KMT_dairy_industry_idea_2_desc:0 "Our revitalized dairy sector provides a stable source of food, boosts rural employment, and strengthens our economic resilience. With milk, cheese, and determination, our farms are once again the backbone of the nation."
+
+ KMT_research:0 "Innovation Hubs"
+ KMT_research_desc:0 "A network of laboratories, universities, and private innovators fuels our technological growth. By fostering collaboration and competition, we accelerate breakthroughs that keep us ahead of our rivals."
+
+ KMT_nuclear_idea:0 "Nuclear Energy Program"
+ KMT_nuclear_idea_desc:0 "Our investment in nuclear technology provides us with an advanced and powerful energy infrastructure. It boosts scientific research and industrial capacity, though public concern over safety remains."
+
+ KMT_renewables_idea:0 "Renewable Energy Initiative"
+ KMT_renewables_idea_desc:0 "Solar and wind projects are reshaping our power grid, reducing reliance on fossil fuels and ensuring cleaner growth. The energy transition is slower, but the public strongly supports this sustainable path."
+
+ KMT_gas_idea:0 "Natural Gas Expansion"
+ KMT_gas_idea_desc:0 "Natural gas is fueling our factories and heating our homes. While still dependent on fossil fuel extraction, it provides immediate economic relief and a steady source of energy at a relatively low cost."
+
+ KMT_steel_belt_1:0 "Steel Belt Revival"
+ KMT_steel_belt_1_desc:0 "The industry is once again the beating heart of our economy. With plants running and production in full swing, our industrial power will be unmatched."
+
+ KMT_real_american_spirit_idea:0 "The Real American Spirit"
+ KMT_real_american_spirit_idea_desc:0 "Through sacrifice and unity, our nation embodies the truest essence of the American dream. Our people stand resolute, our industry thrives, and our armies march with unmatched confidence."
+
+ KMT_great_lakes_unbound_idea:0 "Great Lakes Unbound"
+ KMT_great_lakes_unbound_idea_desc:0 "Freed from the shackles of division, the Great Lakes stand as a beacon of strength and resilience. Regional initiative and economic might fuel our rise to the world stage."
+
+ KMT_socialized_healthcare:0 "Socialized Healthcare"
+ KMT_socialized_healthcare_desc:0 "The revolution guarantees that no citizen shall be left behind in sickness or injury. Our new healthcare system provides free and universal medical care, strengthening the health of our people and the legitimacy of our cause, even if costly."
+
+ KMT_permanent_revolution_idea:0 "Permanent Revolution"
+ KMT_permanent_revolution_idea_desc:0 "The Revolution cannot stop at mere reforms or partial victories. The struggle must be continuous, expanding, and deepened until society is remade in its entirety. By embracing the doctrine of Permanent Revolution, this movement commits itself to unending class struggle, relentless mobilization, and the creation of a new world from the old."
+
+ KMT_weather_underground_militia_3:0 "Weather Underground Militia in the Lead"
+ KMT_weather_underground_militia_3_desc:0 "The Weather Underground has consolidated control over the Revolution. Our leadership, our militias and our uncompromising ideals now form the backbone of the armed forces, bringing relentless zeal and battlefield effectiveness."
+
+ KMT_weather_underground_militia_4:0 "Militias Under Control"
+ KMT_weather_underground_militia_4_desc:0 "The Weather Underground militias have been subordinated to the new political leadership. Though their autonomy has been reduced, they still serve as a reminder of the revolution's violent origins, ready to enforce the State's will when needed."
+
+ KMT_permanent_revolution_idea_1:0 "Progressive Revolution"
+ KMT_permanent_revolution_idea_1_desc:0 "The revolution has transitioned from the streets into the halls of power. No longer a chaotic uprising, it is now embedded in the state itself. Bureaucracy replaces direct action, stability replaces fervor, but the ideals remain safeguarded under political leadership."
+
+ KMT_prepared_for_an_invasion:0 "Prepared for an Invasion"
+ KMT_prepared_for_an_invasion_desc:0 "Expecting retaliation, the movement has organized defensive lines, stockpiled arms, and prepared the army for guerrilla warfare. This vigilance shall make the revolution resilient to any outside assault."
+
+ KMT_state_defense_idea:0 "State Defense Committees"
+ KMT_state_defense_idea_desc:0 "Through vigilance and discipline, the state organizes its defenses against both external invasion and internal subversion. Local defense committees ensure ideological purity, civil unity, and a permanent readiness for battle."
+
+ KMT_state_defense_idea_1:0 "Supreme Defense Authority"
+ KMT_state_defense_idea_1_desc:0 "The State Defense Committees have transcended their original purpose, becoming the supreme organs of authority. Their grip ensures unity, suppresses dissent, and mobilizes the nation with unparalleled efficiency in pursuit of the revolutionary cause."
+
+ KMT_weather_underground_militia_5:0 "Weather Underground Militia in the Lead"
+ KMT_weather_underground_militia_5_desc:0 "The Weather Underground has consolidated control over the Revolution. Our leadership, our militias and our uncompromising ideals now form the backbone of the armed forces, bringing relentless zeal and battlefield effectiveness."
+
+ KMT_feeding_the_poor:0 "Feeding the Poor"
+ KMT_feeding_the_poor_desc:0 "Communal kitchens and redistribution programs ensure that the poorest of society receive food and support. While costly, these efforts build trust and legitimacy for the revolutionary cause."
+
+ KMT_reliefing_the_middle_class:0 "Reliefing the Middle Class"
+ KMT_reliefing_the_middle_class_desc:0 "By addressing the economic struggles of the middle class through subsidies, relief programs, and debt forgiveness, the revolution gains broader support across society."
+
+ KMT_unholy_coalition:0 "Unholy Coalition"
+ KMT_unholy_coalition_desc:0 "The revolution has fractured, but in the chaos  a coalition of unlikely allies was forged: radicals, normies and pragmatists. Though very unstable, this alliance has only one purpose: to win the war and crush the Revolution."
+
+ KMT_sabotage:0 "Sabotage Campaign"
+ KMT_sabotage_desc:0 "Saboteurs strike at infrastructure, factories, and supply depots. Though these operations are difficult to sustain, they steadily weaken the enemy's ability to wage war."
+
+ KMT_push:0 "Final Push"
+ KMT_push_desc:0 "Morale has reached its peak and our forces are ready for the decisive blow. This surge of energy will not last forever—we must seize victory before it fades."
+
+ KMT_yockey_imperium:0 "Yockey's Imperium"
+ KMT_yockey_imperium_desc:0 "Francis Parker Yockey's vision of an imperium: a unified, authoritarian order that transcends petty borders and weak liberal institutions. This doctrine justifies our essence to exist: expansionism, fortifies our resolve in war, and rallies the nation around a destiny of conquest and permanence."
+
+ KMT_its_ok_to_be_white_idea:0 "It's OK to Be White"
+ KMT_its_ok_to_be_white_idea_desc:0 "A rallying cry for the movement, this slogan has been adopted as an affirmation of the new order, it has unified supporters and strengthened their resolve, providing a sense of ethno-nationalism to the regime."
+
+ KMT_rallying_the_snyder_bros:0 "Rallying the Snyder Bros"
+ KMT_rallying_the_snyder_bros_desc:0 "A renewed movement is sweeping the nation. The Snyder Bros work tirelessly to restore artistic integrity and cinematic justice. Their loyalty is more than political, it is faith framed in IMAX."
+
+ KMT_the_spartans:0 "Lessons of the Spartans"
+ KMT_the_spartans_desc:0 "Strength through unity, courage through struggle, glory through sacrifice. Inspired by the Spartans' discipline and Snyder's vision of their defiance, our people stand ready to defend their homeland: beautifully lit, heroically framed, and utterly resolute."
+
+ KMT_the_persians:0 "Lessons of the Persians"
+ KMT_the_persians_desc:0 "To understand one's enemies is to surpass them. The Persians of legend wielded art and architecture with divine purpose. Now their elegance, order, and ambition are reborn in a new empire of light and steel. We conquer not only with swords, but with vision."
+
+ KMT_affsp:0 "American Foundation for Suicide Prevention"
+ KMT_affsp_desc:0 "The government's partnership with the American Foundation for Suicide Prevention marks a new chapter in national healing. The message spreads across every community and airwave: hope is not weakness, empathy is not surrender. The nation's strength lies in the lives it protects."
+
+ KMT_ecospiritualism_idea:0 "Ecospiritualism"
+ KMT_ecospiritualism_idea_desc:0 "The fusion of faith and environmentalism guides our society. The nation sees divinity in the natural world, inspiring new ecological and moral awakenings."
+
+ KMT_ecospiritualism_idea_1:0 "Ecospiritualism"
+ KMT_ecospiritualism_idea_1_desc:0 "The fusion of faith and environmentalism guides our society. The nation sees divinity in the natural world, inspiring new ecological and moral awakenings."
+
+ KMT_ecospiritualism_idea_2:0 "Ecospiritualism"
+ KMT_ecospiritualism_idea_2_desc:0 "The fusion of faith and environmentalism guides our society. The nation sees divinity in the natural world, inspiring new ecological and moral awakenings."
+
+ KMT_interfaith_dialogue_idea:0 "Interfaith Dialogue"
+ KMT_interfaith_dialogue_idea_desc:0 "The government supports broad dialogue between faiths, ensuring that no single creed dominates the national soul. Pluralism is protected by both law and culture."
+
+ KMT_interfaith_dialogue_idea_1:0 "Interfaith Dialogue"
+ KMT_interfaith_dialogue_idea_1_desc:0 "The government supports broad dialogue between faiths, ensuring that no single creed dominates the national soul. Pluralism is protected by both law and culture."
+
+ KMT_caring_state:0 "The Caring State"
+ KMT_caring_state_desc:0 "In service to both the gods and the people, the state now embodies compassion as a political principle. From healthcare to education, every policy seeks to uplift the spirit as well as the body."
+
+ KMT_border_turret_initiative:0 "Border Turret Initiative"
+ KMT_border_turret_initiative_desc:0 "Any immigrant who approaches the American border should "be treated as an enemy combatant. Man, woman or child."\n\n  - Paul Nehlen, 2018"
+
+ KMT_revenge:0 "Sweet Revenge"
+ KMT_revenge_desc:0 "The SnyderBros are pumped up to avenge the Great Director! To Hollywood we march!"
+
+ KMT_coalition_of_the_willing_2:0 "Coalition Consolidated"
+ KMT_coalition_of_the_willing_2_desc:0 "Against all odds, Paul Ryan has managed to keep the Coalition of the Willing intact even after the fall of their common enemy. Whether this fragile unity can endure in peace remains to be seen."
+
+ KMT_catholic_america_idea:0 "Catholic America"
+ KMT_catholic_america_idea_desc:0 "The Vatican's influence seeps deep into American life. The Church offers not just moral guidance, but structure: an orderly faith to mend a fractured nation. Bishops advise the cabinet, priests bless the troops, and the rosary is now as common as the flag. Religious institutions shall flourish, morality will define governance, and the faithful rally around the belief that their nation is chosen to lead the world toward divine order. Guided by divine mandate, America stands as the sword and shield of the faithful. Its people march not for conquest, but for salvation!"
+
+ KMT_catholic_america_idea_1:0 "Catholic America"
+ KMT_catholic_america_idea_1_desc:0 "The Vatican's influence seeps deep into American life. The Church offers not just moral guidance, but structure: an orderly faith to mend a fractured nation. Bishops advise the cabinet, priests bless the troops, and the rosary is now as common as the flag. Religious institutions shall flourish, morality will define governance, and the faithful rally around the belief that their nation is chosen to lead the world toward divine order. Guided by divine mandate, America stands as the sword and shield of the faithful. Its people march not for conquest, but for salvation!"
+
+ KMT_catholic_america_idea_2:0 "Catholic America"
+ KMT_catholic_america_idea_2_desc:0 "The Vatican's influence seeps deep into American life. The Church offers not just moral guidance, but structure: an orderly faith to mend a fractured nation. Bishops advise the cabinet, priests bless the troops, and the rosary is now as common as the flag. Religious institutions shall flourish, morality will define governance, and the faithful rally around the belief that their nation is chosen to lead the world toward divine order. Guided by divine mandate, America stands as the sword and shield of the faithful. Its people march not for conquest, but for salvation!"
+
+ KMT_deus_vult_idea:0 "Deus Vult"
+ KMT_deus_vult_idea_desc:0 "Faith burns hotter than fire, and in its flame the weak are tested, and the strong are sanctified. The new crusaders of America rise in glory. Soldiers and patriots united under the will of God, ready to bring holy order to a chaotic nation."
+
+ KMT_rallying_the_faithful:0 "Rallying the Faithful"
+ KMT_rallying_the_faithful_desc:0 "A new spiritual awakening grips the nation. Churches act as recruitment halls, pulpits as platforms for unity, and every prayer as a vow to defend the reborn holy state. The faithful gather not in fear, but in strength, forging a movement that transcends politics: a crusade of the soul."
+
+ KMT_catholic_america_idea_3:0 "Catholic America"
+ KMT_catholic_america_idea_3_desc:0 "The Vatican's influence seeps deep into American life. The Church offers not just moral guidance, but structure: an orderly faith to mend a fractured nation. Bishops advise the cabinet, priests bless the troops, and the rosary is now as common as the flag. Religious institutions shall flourish, morality will define governance, and the faithful rally around the belief that their nation is chosen to lead the world toward divine order. Guided by divine mandate, America stands as the sword and shield of the faithful. Its people march not for conquest, but for salvation!"
+
+ KMT_catholic_america_idea_4:0 "Catholic America"
+ KMT_catholic_america_idea_4_desc:0 "The Vatican's influence seeps deep into American life. The Church offers not just moral guidance, but structure: an orderly faith to mend a fractured nation. Bishops advise the cabinet, priests bless the troops, and the rosary is now as common as the flag. Religious institutions shall flourish, morality will define governance, and the faithful rally around the belief that their nation is chosen to lead the world toward divine order. Guided by divine mandate, America stands as the sword and shield of the faithful. Its people march not for conquest, but for salvation!"
+
+######## ##     ## ######## ##    ## ########  ######  
+##       ##     ## ##       ###   ##    ##    ##    ## 
+##       ##     ## ##       ####  ##    ##    ##       
+######   ##     ## ######   ## ## ##    ##     ######  
+##        ##   ##  ##       ##  ####    ##          ## 
+##         ## ##   ##       ##   ###    ##    ##    ## 
+########    ###    ######## ##    ##    ##     ######  
+ #event 1: KMT_the_state_of_wiscosnin focus reward
+ wisconsin.1.t:0 "The State of our State"
+ wisconsin.1.d:0 "As a new era rises over America, we must address the situation Wisconsin now finds itself in. Having been created by an almost exclusively anti-GLAR coalition, we must decide how this Coalition of the Willing should lead. The traditional answer would be to focus on political stability, keeping our people secure and well-fed. However, exceptional times call for exceptional measures: even though they may lack military experience, should our political class lead from the front, inspiring morale in the troops and hope in the people?"
+ wisconsin.1.a:0 "Our leadership will be political"
+ wisconsin.1.b:0 "We must lead from the front"
+
+ #event 2: KMT_meeting_with_detroit focus reward (DET prespective)
+ wisconsin.2.t:0 "A Meeting with the [KMT.GetName]?"
+ wisconsin.2.d:0 "Today, a letter from [KMT.GetLeader] arrived on [DET.GetLeader]'s desk. It calls for the dispatch of diplomats to discuss the threat posed to both nations by the [GLA.GetName]. Among other things, the letter mentions the possibility of forming an alliance and defining post-war borders."
+ wisconsin.2.a:0 "Sounds like a fine idea. We need allies"
+ wisconsin.2.b:0 "Why would we deal with someone like [KMT.GetLeader]?"
+
+ #event 3: DET accepts meeting
+ wisconsin.3.t:0 "The [DET.GetName] Delegation Arrives"
+ wisconsin.3.d:0 "When the delegation arrived, there was a sense of optimism in the air, smiles all around and a general feeling of goodwill. After hours of negotiation, most of the plan had been laid out: the [KMT.GetName] would receive all Wisconsinite territory, along with the Illinois lands currently controlled by the [GLA.GetName]. In turn, the [DET.GetName] was awarded the former territory of Michigan, as well as the Indianan and Ohioan regions held by the [GLA.GetName].\n\nThe meeting was nearing its end when a thought crossed [KMT.GetLeader]'s mind: the Upper Peninsula. Without it, we would remain just as exposed as we are now, if this alliance collapses in the future. And that strip of land... Wasn't it artificially handed to Michigan back in 1836?\n\nIs it time to right that wrong?"
+ wisconsin.3.a:0 "Ask for the Yoop"
+ wisconsin.3.b:0 "We are satisfied"
+
+ #event 4: DET rejects meeting
+ wisconsin.4.t:0 "[DET.GetName] Rejects our Request"
+ wisconsin.4.d:0 "Just when we thought the stars had aligned and we might gain an ally in our struggle against the [GLA.GetName], we were struck by the harsh reality of this new America."
+ wisconsin.4.a:0 "Bastards"
+
+ #event 5: KMT asks for Upper Peninsula (DET prespective)
+ wisconsin.5.t:0 "[KMT.GetLeader] Requests the Upper Peninsula"
+ wisconsin.5.d:0 "The meeting was about to end, having agreed on the territorial division of the [GLA.GetName]'s territorial division, among state lines, with us getting Michigan, Indiana and Ohio territory and the [KMT.GetName] getting Wisconsin and Illinois territory. Suddently, a big comotion among the Wisconsinite delegation started. When in it was over, [KMT.GetLeader] asked for the Upper peninsula of the state of Michigan. Should we acquiesce?"
+ wisconsin.5.a:0 "No. Also threat to pull out of the negotiations in the issue is pressed again"
+ wisconsin.5.b:0 "Sounds like a fair request"
+ 
+ #event 6: DET rejects Yoop agreement
+ wisconsin.6.t:0 "[DET.GetName] Refuses to the Upper Peninsula Deal"
+ wisconsin.6.d:0 "The [DET.GetName]'s diplomatic delegation has refused to agree to our request for Wisconsinite control of the Upper Peninsula. They have also threatened to pull out of the negotiations if the issue is pressed again. What should we do?"
+ wisconsin.6.a:0 "We need them. Back down"
+ wisconsin.6.b:0 "Kill the negotiations"
+
+ #event 7: Great Negotiations (DET prespective)
+ wisconsin.7.t:0 "Glorious Negotiations!"
+ wisconsin.7.d:0 "Our Diplomatic Delegation has arrived back with great news! An aliance has been formed between us and the [KMT.GetName]. We have also decided on how to carve the common enemy: the [GLA.GetName]. We will get the terrirories of the states of Michigan, Indiana and Ohio. They will get Wisconsin and Illinois."
+ wisconsin.7.a:0 "Great News!"
+
+ #event 8: DET accepts Yoop Deal
+ wisconsin.8.t:0 "[DET.GetName] Accepts Upper Peninsula Deal!"
+ wisconsin.8.d:0 "Our Diplomatic Delegation has arrived back with great news! An aliance has been formed between us and the [DET.GetName]. They have also accpeted that when we are victorious agianst the [GLA.GetName] the Upper Peninsula shall be ours!"
+ wisconsin.8.a:0 "Great News!"
+
+ #event 9: KMT backs down (DET prespective)
+ wisconsin.9.t:0 "[KMT.GetName] Backs Down on their Yoop Demand"
+ wisconsin.9.d:0 "Our Diplomatic Delegation has arrived back with great news! An aliance has been formed between us and the [KMT.GetName]. They have also pulled out their Upper Peninsula claim. This means that we will get the terrirories of the states of Michigan, Indiana and Ohio and they will get Wisconsin and Illinois."
+ wisconsin.9.a:0 "Great News!"
+
+ #event 10: KMT kills negotiations (DET prespective)
+ wisconsin.10.t:0 "[KMT.GetName] Kills the Negotiaitons over their Yoop Demand"
+ wisconsin.10.d:0 "Our Diplomatic Delegation has arrived back with bad news! All negotiations with the [KMT.GetName] have been halted following both parties unrelenting claims over the Upper Peninsula. We stand alone."
+ wisconsin.10.a:0 "Curses!"
+
+ #event 11: KMT gives DET land
+ wisconsin.11.t:0 "Giving Back What We Agreed"
+ wisconsin.11.d:0 "Following the defeat of the GLAR, in the subsequent peace deal, we took territories that we promised to [DET.GetName]. We must honor our word."
+ wisconsin.11.a:0 "Indeed"
+
+ #event 12: DET gives KMT land (DET prespective)
+ wisconsin.12.t:0 "Giving Back What We Agreed"
+ wisconsin.12.d:0 "Following the defeat of the GLAR, in the subsequent peace deal, we took territories that we promised to [KMT.GetName]. We must honor our word."
+ wisconsin.12.a:0 "Indeed"
+
+ #event 13: Launch a Raid into GLA?
+ wisconsin.13.t:0 "A Raid into the [GLA.GetName]?"
+ wisconsin.13.d:0 "With the start of our Guerrilla warfare initiative, some millitary minded people have suggested that we should put our new capacities to the test. An idea of a small raid into the [GLA.GetName] was floated arround. With the objective of gaining experience and steal some weapons, many are supporting this initiative. On the other hand, the skeptics argue that we should not risk human and material loss on such a small endeavor.\n\nWhat should we do?"
+ wisconsin.13.a:0 "We shouln't gamble on our security"
+ wisconsin.13.b:0 "Maybe a smaller party could do the job"
+ wisconsin.13.c:0 "Launch the raid"
+
+ #event 14: Successful Raid
+ wisconsin.14.t:0 "Successful Raid!"
+ wisconsin.14.d:0 "Our raid party has returned victorious from [GLA.GetName]'s territory. They bring back captured weapons, valuable combat experience, and a renewed spirit to carry on the fight. Their success is a testament to our strength and resolve."
+ wisconsin.14.a:0 "Great News!"
+
+ #event 15: Failed Raid
+ wisconsin.15.t:0 "Failed Raid!"
+ wisconsin.15.d:0 "This afternoon, the remnants of our raid party returned from [GLA.GetName]'s territory in defeat. Though some experience was gained, the operation stands as a somber setback for our cause."
+ wisconsin.15.a:0 "Curses"
+
+ #event 16: Successful Raid (GLA Prespective)
+ wisconsin.16.t:0 "The [KMT.GetName] has Raided Us!"
+ wisconsin.16.d:0 "A small party of Wisconsinite raiders crossed into our zone of control and wreaked havoc. Under the cover of darkness, they launched a swift and brutal assault, stealing weapons from our outposts, killing several members of our security forces, and terrifying the local population."
+ wisconsin.16.a:0 "Damn"
+
+ #event 17: Failed Raid (GLA Prespective)
+ wisconsin.17.t:0 "The [KMT.GetName] Tried to Raid Us!"
+ wisconsin.17.d:0 "A small party of Wisconsinite raiders crossed into our zone of control and attempted to wreak havoc on our land. We believe their objective was to steal weapons, kill members of our security forces, and sow fear among our citizens. Fortunately, their plan was foiled, and they were swiftly dealt with. Let this serve as a warning: no one challenges the [GLA.GetName] without consequences."
+ wisconsin.17.a:0 "Fools"
+
+ #event 18: Militia Dilema
+ wisconsin.18.t:0 "What to do With the Weathermen?"
+ wisconsin.18.d:0 "In opposition to the chaos unleashed by the GLAR, various groups have united to restore order to the state. The Weather Underground Organization, however, stands as something of an exception. While not fully aligned with the Coalition of the Willing, they have cooperated with our leadership in the fight against [GLA.GetName].\nThey are undeniably useful, and we cannot afford to disarm or dismiss them, at least not yet. If we choose to leave them alone, they may continue their efforts, but without state support, their impact will be limited. On the other hand, if we back them officially, we risk empowering a group that may turn on us once [GLA.GetName] is no longer a threat. This is a delicate matter.\n\nShould we support them or simply leave them be?"
+ wisconsin.18.a:0 "We need all help we can get"
+ wisconsin.18.b:0 "We really shouldn't embolden extremists"
+
+ #event 19: Our Future
+ wisconsin.19.t:0 "Our Future"
+ wisconsin.19.d:0 "Only days after our great victory over the [GLA.GetName], the flame that once united us begins to flicker. Republicans and Democrats have resumed their bickering over economic policy. Catholics and Progressives clash over social values. The judiciary appears more interested in expanding its own influence than delivering justice. And the militias... as always, they act without restraint, fueling unrest and radicalization across the land. They will be the first to be dealt with. Now, [KMT.GetLeader] must turn inward, to reflect not only on the path ahead for the [KMT.GetName], but on his own future in this fragile new order."
+ wisconsin.19.a:0 "[KMT.GetLeader] orders the Coalition to stand by"
+
+ #event 20: Disband succesfull
+ wisconsin.20.t:0 "The Weathermen Disband!"
+ wisconsin.20.d:0 "As we ordered the Weather Underground Militia to lay down their arms, some feared retaliation. That did not come to pass. In truth, thanks to the coalition's earlier difficult but wise decision not to embolden them during our time of need, the militia struggled to grow and failed to sink their tentacles deep into our institutions and communities. Though a few minor protests were raised, this outcome marks yet another success for the coalition."
+ wisconsin.20.a:0 "Great!"
+
+ #event 21: Disband unsuccesfull
+ wisconsin.21.t:0 "The Weathermen Refuse to Disarm!"
+ wisconsin.21.d:0 "As we attempted to disarm the Weather Underground Militia, our worst fears came true. Empowered by the coalition's earlier decision to support them during the war, they had grown bold—and deeply rooted. There is no denying their role was crucial in securing our victory against the [GLA.GetName]; their fighters bled and triumphed alongside our own. But that very success fueled their rise. Now, as we seek to restore order and stability, their leaders refuse to stand down. They claim betrayal, rallying supporters with cries of revolution and justice. What once seemed like a necessary alliance has turned into a dangerous insurrection. The price of our past reliance on radical allies has come due."
+ wisconsin.21.a:0 "We will have to do it the hard way"
+
+ #event 22: Civil war breakaway gets cores (couldn't manage to work in wisconsin.21 + not visible to player)
+ wisconsin.22.t:0 "Cores From the Skies"
+ wisconsin.22.d:0 "Thanks Karl Marx who art in heaven."
+ wisconsin.22.a:0 "Yay"
+
+ #event 23: elections
+ wisconsin.23.t:0 "A New Direction for Wisconsin"
+ wisconsin.23.d:0 "With the Coalition of the Willing officially dissolved, Wisconsin holds fresh elections. Two leading members of the Coalition emerged to lead the state into a new era: Senator Ron Johnson, representing the trumpist case, and Senator Tammy Baldwin, a defender of the bidenist ideals. The votes have been counted. Who won?"
+ wisconsin.23.a:0 "§RThe Republican, Ron Johnson§!"
+ wisconsin.23.b:0 "§BThe Democrat, Tammy Baldwin§!"
+
+ #event 24: elections - trump interferes
+ wisconsin.24.t:0 ""Democratic" Elections"
+ wisconsin.24.d:0 "We were supposed to hold free and fair elections. However, with Trump's growing influence already entrenched in our state, the process was anything but democratic. Amid allegations and irregularities, Ron Johnson emerged as the “elected” leader. Whether by popular support or political pressure, the result is clear."
+ wisconsin.24.a:0 "Yay. Democracy..."
+
+ #event 25: join faction - (trump/biden prespective)
+ wisconsin.25.t:0 "The State of Wisconsin Seeks Alignment"
+ wisconsin.25.d:0 "The [KMT.GetName] has officially reached out to our government, declaring that the time has come to reunify under a single banner. With their internal divisions resolved, they now seek to join our faction and support our leadership in restoring American order.\n\n[KMT.GetLeader] has pledged loyalty to our cause!"
+ wisconsin.25.a:0 "hey've chosen the right side. Welcome them"
+
+ #event 26: join faction accepted
+ wisconsin.26.t:0 "Accepted Into the Fold"
+ wisconsin.26.d:0 "Our message has been received and accepted. The [FROM.GetName] has formally welcomed us into their faction. This marks the end of our political isolation and the beginning of a united front against those who threaten our shared vision for the country.\n\nFrom now on, our war is their war, and their enemies are ours. The [KMT.GetAdjective] people march under a broader banner once again."
+ wisconsin.26.a:0 "Together, we will restore the Union"
+
+ #event 27: ask for land (trump/biden prespective)
+ wisconsin.27.t:0 "[KMT.GetNameDef] Asks for Their Rightful Land"
+ wisconsin.27.d:0 "Now that [KMT.GetNameDef] is a part of our faction and we do control rightful [KMT.GetAdjective] land they have asked us to return it."
+ wisconsin.27.a:0 "It is only fair"
+
+ #event 28: rust belt mandate (trump/biden prespective)
+ wisconsin.28.t:0 "Request for Rust Belt Mandate"
+ wisconsin.28.d:0 "The leadership of [KMT.GetNameDef] has requested administrative authority over parts of the Rust Belt region. Their argument is based on a expressed desire to bring order and stability to those areas in our name. Granting them this mandate would bolster their strength and responsibility in the region."
+ wisconsin.28.a:0 "Grant them the mandate"
+
+ #event 28: rust belt mandate granted
+ wisconsin.29.t:0 "Rust Belt Mandate Granted"
+ wisconsin.29.d:0 "Our overlord has agreed to our request and granted us administrative control over the Rust Belt. This is a momentous opportunity for us to prove our competence, expand our influence, and bring order to these chaotic lands."
+ wisconsin.29.a:0 "A responsibility we won't take lightly"
+
+ #event 30: ban abortion
+ wisconsin.30.t:0 "The Abortion Debate"
+ wisconsin.30.d:0 "With our new political influence, the time has come to address one of the most divisive issues in our society: abortion. The party is somewhat split between those who demand a complete ban, allowing no exceptions, and those who argue for a partial ban with limited exceptions, for cases like rape, incest and those who put the life of the mother at risk. This choice we make will shape the moral and political identity of our state."
+ wisconsin.30.a:0 "Completely ban abortion"
+ wisconsin.30.b:0 "A partial ban with exceptions is better"
+
+ #event 31: luber
+ wisconsin.31.t:0 "The Fate of Our Forests"
+ wisconsin.31.d:0 "With the expansion of the lumber industry, we face a choice that will shape both our economy and our environment. Some advocate for strict preservation, ensuring our forests remain untouched for future generations. Others propose a balanced approach, maintaining moderate logging while protecting key areas. And then there are those who push for full-scale exploitation, clearing vast tracts of land to fuel industrial growth."
+ wisconsin.31.a:0 "Try to preserve the forests. Nature must endure"
+ wisconsin.31.b:0 "Take a balanced approach"
+ wisconsin.31.c:0 "Exploit the forests for industry"
+
+ #event 32: Flop Fair
+ wisconsin.32.t:0 "A Disappointing World's Fair"
+ wisconsin.32.d:0 "The Second Chicago World's Fair failed to capture public interest. Poor planning, lackluster exhibits, and weak international participation left many visitors unimpressed. The press has been harsh, and our prestige has taken a hit."
+ wisconsin.32.a:0 "Somewhat of an embarrassment"
+
+ #event 33: Medium Fair
+ wisconsin.33.t:0 "A Decent World's Fair"
+ wisconsin.33.d:0 "The Second Chicago World's Fair went relatively well. While not groundbreaking, the exhibits attracted a fair number of visitors and left a generally positive impression. Some economic benefits were seen, but the event will soon be forgotten."
+ wisconsin.33.a:0 "Not bad, but not great either"
+
+ #event 34: Great Fair
+ wisconsin.34.t:0 "A Glorious World's Fair"
+ wisconsin.34.d:0 "The Second Chicago World's Fair was a massive success! Spectacular exhibits, international participation, and enthusiastic crowds turned the event into a cultural and economic triumph. Our nation's prestige has soared, and we have attracted investment from across the globe."
+ wisconsin.34.a:0 "A shining moment in our history!"
+
+ #event 35: counter revolution
+ wisconsin.35.t:0 "The Counter-Revolution Takes Up Arms!"
+ wisconsin.35.d:0 "With the Weathermen in power after their coup, the Coalition of the Willing collapsed. Much of its leadership has fled, been imprisoned, or simply disappeared. Yet not all opposition was gone. In the chaos, a loose alliance of opportunists, fringe politicians, and disaffected public figures has declared a so-called Counter-Revolution. As the Weathermen failed to deliver on their promises and support, this "Unholy Coalition" has taken up arms, and the struggle begins anew."
+ wisconsin.35.a:0 "Kill them now!"
+ wisconsin.35.b:0 "And history repeats itself again"
+
+ #event 36: new capital
+ wisconsin.36.t:0 "A New Capital for the Revolution?"
+ wisconsin.36.d:0 "With the revolution consolidating its hold, the question of where the heart of our new state should lie has arisen. Madison, the old seat of power, still stands as a symbol of continuity. Yet Milwaukee, the industrial engine of Wisconsin, offers the strength of the working class. Some even argue for Chicago, whose size and influence could redefine our future."
+ wisconsin.36.a:0 "Keep Madison as the capital"
+ wisconsin.36.b:0 "Move the capital to Milwaukee"
+ wisconsin.36.c:0 "Shift power to Chicago"
+
+ #event 37: annex det (det prespective)
+ wisconsin.37.t:0 "The [KMT.GetName] demands Annexation"
+ wisconsin.37.d:0 "The [KMT.Getname] have issued us an ultimatum: submit peacefully to annexation, or face war. Some argue for us to join them while others insist [DET.GetName] must stand strong against their revolutionary aggression. Shall we join the revolution or resist?"
+ wisconsin.37.a:0 "We will never surrender!"
+ wisconsin.37.b:0 "Let us join the Revolution!"
+
+ #event 38: DET rejects annexation
+ wisconsin.38.t:0 "[DET.GetName] Resists!"
+ wisconsin.38.d:0 "[DET.GetName] has refused our demands and chosen the path of war. The revolutionary struggle must continue until the Lakes are firmly under our control."
+ wisconsin.38.a:0 "Then we take them by force!"
+
+ #event 39: DET accepts annexation
+ wisconsin.39.t:0 "[DET.GetName] Submits to the Revolution"
+ wisconsin.39.d:0 "Under pressure, [DET.GetName] has agreed to join our revolutionary state. Their resources and population are now integrated into the Revolution!"
+ wisconsin.39.a:0 "The revolution grows stronger!"
+
+ #event 40: kmt wnats to join pra (pra prespective)
+ wisconsin.40.t:0 "The [KMT.GetAdjective] Request"
+ wisconsin.40.d:0 "[KMT.GetNameDef] has approached us with a request to formally join our movement. Their leaders see in our cause the same struggle for justice and equality."
+ wisconsin.40.a:0 "Welcome them into the fold!"
+ wisconsin.40.b:0 "We must decline"
+
+ #event 41: bern accepts
+ wisconsin.41.t:0 "Bernie Welcomes Us"
+ wisconsin.41.d:0 "Bernie Sanders has accepted our request to join his movement. We are now part of a larger revolutionary struggle across the nation, united under a common banner of solidarity and progress."
+ wisconsin.41.a:0 "Together, we are stronger!"
+
+ #event 42: bern rejects
+ wisconsin.42.t:0 "Bernie Declines"
+ wisconsin.42.d:0 "Bernie Sanders has rejected our request to join his faction. While his movement may continue on without us, this rejection has only strengthened our resolve to pursue our own path toward revolution."
+ wisconsin.42.a:0 "We will forge ahead regardless!"
+
+ #event 43: ice legioin ultimatum (mil prespective)
+ wisconsin.43.t:0 "The [KMT.GetAdjective] Ultimatum"
+ wisconsin.43.d:0 "The [KMT.GetName] has issued an ultimatum to us: surrender the Wisconsinite state territory or face the consequences. Their demands are clear either we give back some territory peacefully, or risk a bloody border conflict. However they clearly are not strong enough to enforce their will on all Wisconsinite territory we control, so we could just retreat to the riverline and avoid conflict."
+ wisconsin.43.a:0 "We will never yield to their threats!"
+ wisconsin.43.b:0 "Give them [676.GetName], retreat to the riverline and avoid bloodshed."
+
+ # event 44: rejects
+ wisconsin.44.t:0 "Ultimatum Rejected"
+ wisconsin.44.d:0 "We have refused the Ice Legion's demands. Their response did not even left room for negotiations. Armies are now gathering along the border. A confrontation seems inevitable, and only one side will emerge victorious."
+ wisconsin.44.a:0 "Prepare for the fight!"
+ wisconsin.44.b:0 "Perhaps we should reconsider…"
+
+ # event 45: mil accepts our demands
+ wisconsin.45.t:0 "The [MIL.GetName] Accepts Our Demands"
+ wisconsin.45.d:0 "Our ultimatum has been accepted. [MIL.GetNameDef] has surrendered some of the contested territory to us without bloodshed, strengthening our position in the region."
+ wisconsin.45.a:0 "A bloodless victory!"
+
+ # event 46: victory
+ wisconsin.46.t:0 "Victory in the Border War"
+ wisconsin.46.d:0 "Our forces have triumphed in the border conflict against the enemy. They has been driven back, and the disputed land is firmly under our control."
+ wisconsin.46.a:0 "The border is secure!"
+
+ # event 47: Defeat
+ wisconsin.47.t:0 "Defeat in the Border War"
+ wisconsin.47.d:0 "Our forces have been overwhelmed in the border war against the enemy. They has seized the contested territory, and our failure has dealt a heavy blow to our prestige."
+ wisconsin.47.a:0 "We will reclaim it one day."
+
+ #event 48: kmt wnats to join usa (usa prespective)
+ wisconsin.48.t:0 "The [KMT.GetAdjective] Request"
+ wisconsin.48.d:0 "[KMT.GetNameDef] has approached us with a request to formally join the fight. Paul Nehlen sees in the Proud Boys the same struggle for a new and better America."
+ wisconsin.48.a:0 "Welcome them into the fold!"
+ wisconsin.48.b:0 "We must decline"
+
+ #event 49: pb accepts
+ wisconsin.49.t:0 "The Proud Boys Welcomes Us"
+ wisconsin.49.d:0 "The Loyalist government has accepted our request to join the fight. We are now part of a larger ethno-religious struggle across this nation, united under a common banner of strength and order."
+ wisconsin.49.a:0 "Together, we are stronger!"
+
+ #event 50: pb rejects
+ wisconsin.50.t:0 "The Proud Boys Declines"
+ wisconsin.50.d:0 "The Loyalist government has rejected our request to join their faction. This rejection has only strengthened our resolve to pursue our own path toward a new America."
+ wisconsin.50.a:0 "They are weak"
+
+ #event 51: kmt wnats to join fra (fra prespective)
+ wisconsin.51.t:0 "The [KMT.GetAdjective] Request"
+ wisconsin.51.d:0 "[KMT.GetNameDef] has approached us with a request to formally join the fight. Zack Snyder sees the Legitimists as the true America and share the same goal for a better, more fair and equal nation."
+ wisconsin.51.a:0 "Welcome them into the fold!"
+ wisconsin.51.b:0 "We must decline"
+
+ #event 52: fra accepts
+ wisconsin.52.t:0 "The [FRA.GetName] Welcomes Us"
+ wisconsin.52.d:0 "The Legitimist government has accepted our request to join the fight. We are now part of the legitimate fight to unite this nation under a common banner of liberty."
+ wisconsin.52.a:0 "Together, we are stronger!"
+
+ #event 53: fra rejects
+ wisconsin.53.t:0 "The [FRA.GetName] Declines"
+ wisconsin.53.d:0 "The Legitimist government has rejected our request to join their faction. This rejection has only strengthened our resolve to pursue our own path toward a new America."
+ wisconsin.53.a:0 "A shame"
+
+ #event 54: pope visit
+ wisconsin.54.t:0 "The Pope Arrives in America"
+ wisconsin.54.d:0 "In a ceremony broadcast nationwide, the Holy Father, Pope Francis, has stepped onto Wisconsinite soil. Crowds gather in celebration as Paul Ryan's coalition proudly welcomes this unprecedented endorsement from the Vatican. For many, this signals a moral renewal, a turning point toward a purified and united United States.\n\nDuring his Humanitarian Visit, the Pope traveled through Madison, Milwaukee, and Green Bay. Before his departure, His Holiness handed Paul Ryan a sealed letter, instructing him to open it only when "the time is right." What could this mean?"
+ wisconsin.54.a:0 "A blessing upon our nation."
+
+ #event 55: papal plan
+ wisconsin.55.t:0 "The Papal Restoration Plan"
+ wisconsin.55.d:0 "The Holy Father has presented a bold proposal to guide America toward a righteous future. The plan calls not only for deeper reliance on religious authority, but for direct subordination to the Vatican and a full Theocratic regime in the United States.\n\nAccepting this Papal Restoration Plan would bring the support of the largest sect of the largest religion in the world: investment, volunteers, and international recognition. But such divine favor would come at the cost of secular power and American sovereignty. The future identity of our reborn nation lies in this decision."
+ wisconsin.55.a:0 "We accept the Church's guidance."
+ wisconsin.55.b:0 "Is he insane?"
+
+ #event 56: papal candidates
+ wisconsin.56.t:0 "The Spiritual Leader"
+ wisconsin.56.d:0 "The first step in rebuilding this Holy American Nation is the question of leadership. It is no secret that Pope Francis would favor Cardinal Robert Prevost: born in Chicago, seasoned by years of service in Peru, and a loyal adherent to the Bergoglian vision of compassion and reform. Yet many within our movement see a different path; one led by the Wisconsinite Cardinal Raymond Leo Burke, the staunch Patron of the Sovereign Military Order of Malta and an unwavering defender of traditional values.\n\nThe future of the Catholics in America depends on this choice."
+ wisconsin.56.a:0 "The voice of Traditionalism - Raymond Leo Burke"
+ wisconsin.56.b:0 "The Bergoglian faithful - Robert Prevost"
+
+ #event 57: prevost dream
+ wisconsin.57.t:0 "The Dream of Leo"
+ wisconsin.57.d:0 "In a restless night, Cardinal Robert Prevost dreamt of standing before a great light. From the radiance came a voice - gentle, sorrowful - calling not 'Robert', but 'Leo'. In that moment, he felt the weight of a crown that was never his, and a destiny that slipped quietly into another world. As dawn broke, he awoke with tears in his eyes, unsure whether he had been blessed... or reminded of what could have been."
+ wisconsin.57.a:0 ""In another life, I was meant for something greater.""
+
+########     ###    ########  ######## #### ########  ######     ##    ##    ###    ##     ## ########  ######  
+##     ##   ## ##   ##     ##    ##     ##  ##       ##    ##    ###   ##   ## ##   ###   ### ##       ##    ## 
+##     ##  ##   ##  ##     ##    ##     ##  ##       ##          ####  ##  ##   ##  #### #### ##       ##       
+########  ##     ## ########     ##     ##  ######    ######     ## ## ## ##     ## ## ### ## ######    ######  
+##        ######### ##   ##      ##     ##  ##             ##    ##  #### ######### ##     ## ##             ## 
+##        ##     ## ##    ##     ##     ##  ##       ##    ##    ##   ### ##     ## ##     ## ##       ##    ## 
+##        ##     ## ##     ##    ##    #### ########  ######     ##    ## ##     ## ##     ## ########  ######  
+ KMT_libertarian_right_party_long:0 "National Liberal Party"
+ KMT_libertarian_right_party:0 "NLP"
+ KMT_libertarian_left_party_long:0 "Progressive Dane"
+ KMT_libertarian_left_party:0 "ProDane"
+ KMT_republican_party_long:0 "Republican Party of Wisconsin"
+ KMT_republican_party:0 "W-GOP"
+ KMT_democrat_party_long:0 "Democratic Party of Wisconin"
+ KMT_democrat_party:0 "W-DEM"
+ KMT_autocratic_party_long:0 "Wisconsin Supreme Court"
+ KMT_autocratic_party:0 "WSC"
+ KMT_authoritarian_left_party_long:0 "Revived Weather Underground Organizarion"
+ KMT_authoritarian_left_party:0 "Weathermen"
+
+ KMT_autocratic_party_couter_revolution_long:0 "American White Party"
+ KMT_autocratic_party_couter_revolution:0 "AWP"
+ KMT_libertarian_left_party_couter_revolution_long:0 "Circle Sanctuary"
+ KMT_libertarian_left_party_couter_revolution:0 "Wiccan"
+ KMT_libertarian_right_party_couter_revolution_long:0 "Snyder Bros"
+ KMT_libertarian_right_party_couter_revolution:0 "Snyder Bros"
+ KMT_libertarian_left_party_revolution_long:0 "Great Lakes Progressive Revolutionary Party"
+ KMT_autocratic_party_revolution:0 "ProRev"
+
+ KMT_autocratic_party_papal_long:0 "Catholic Conference"
+ KMT_autocratic_party_papal:0 "Catholic Conference"
+ KMT_autocratic_cdp_long:0 "Catholic Democratic Party"
+ KMT_autocratic_cdp:0 "CDP"
+
+########  #######   ######  ##     ##  ######  ########  ######  
+##       ##     ## ##    ## ##     ## ##    ## ##       ##    ## 
+##       ##     ## ##       ##     ## ##       ##       ##       
+######   ##     ## ##       ##     ##  ######  ######    ######  
+##       ##     ## ##       ##     ##       ## ##             ## 
+##       ##     ## ##    ## ##     ## ##    ## ##       ##    ## 
+##        #######   ######   #######   ######  ########  ###### 
+ # Pre GLAR War
+ KMT_the_state_of_wisconsin:0 "The State of Wisconin"
+ KMT_the_state_of_wisconsin_desc:0 "We were born in opposition to the chaos that the GLAR brought upon this land. A coalition of Republicans, Democrats, Independents, Progressives, Catholics, and elements of the Judicial System was formed in western Wisconsin to restore order to the region. It is now our duty to consider the political, diplomatic, and military solutions necessary to reforge our state."
+ KMT_ultimatum_to_milley:0 "An Ultimatum to the Ice Legion"
+ KMT_ultimatum_to_milley_desc:0 "The troops led by Mark Milley crossed the Great Lakes in order to create a new front against the Loyalists, trying lo link up with the NPA. Having this failed, they ended stranded in northern Minnesota and in the northwestern part of our State. If we want to defeat the GLAR we must have all possible resources to do so. Now we should take advantage of the war in Minnesota and demand our rightful land!"
+ KMT_focus_on_what_we_have:0 "Focus on What We Have"
+ KMT_focus_on_what_we_have_desc:0 "Even though we could have taken advantage of the situation in Minnesota, it is better for us to focus on the true goal: defeating the GLAR. Perhaps after we defeat them we can look back on what is rightfully ours."
+ KMT_prepare_for_the_inevitable:0 "Prepare for the Inevitable"
+ KMT_prepare_for_the_inevitable_desc:0 "So far, our sole reason to exist is to fight the disorder that the Libetarian Party of the Great Lakes instilled in, not just our State, but the Great Lakes region. Therefore, it is innevitable that we can coexist. War is unavoidable. We must win, or die trying."
+ KMT_rally_the_wisconsinites:0 "Rally the Wisconsinites"
+ KMT_rally_the_wisconsinites_desc:0 "If we are to be victorious, we must win over the popular sentiment. Let us rally the Wisconsinites, both within and outside our zone of influence. Let us be make it understood that freedom and order are not mutually exclusive."
+ KMT_meeting_with_detroit:0 "Invite [DET.GetName] for a Meeting"
+ KMT_meeting_with_detroit_desc:0 "A golden opportunity has presented itself. Canada, the sole guarantor of [DET.GetName], has abandoned their commitment, leaving [DET.GetName] exposed. With the growing threat posed by the [GLA.GetName], it is clear they are now vulnerable. Whatever our differences may be, we must seek common ground. For the sake of survival, we need to unite against the common enemy."
+ KMT_espionage_advancements:0 "Espionage Advancements"
+ KMT_espionage_advancements_desc:0 "It is clear that pure army strength will not be enough to defeat the [GLA.GetName]. So we will invest in covert operations in order to have all possible adventages in the coming war."
+ KMT_guerrilla_warfare:0 "Guerrilla Warfare"
+ KMT_guerrilla_warfare_desc:0 "Even if it is not pretty, in order to ensure our survival, we must learn form history and realize that a smaller army has much better chances against a superior force when it embraces Guerrilla tactics.We will do just that."
+ KMT_what_to_do_with_the_militant_militia:0 "The Militant Militia Dilema"
+ KMT_what_to_do_with_the_militant_militia_desc:0 "We stand in the midst of a dilemma: part of our fight against [GLA.GetName] depends on the Revived Weather Underground Organization. While undeniably useful, they can achieve little without official support. Yet offering that support means potentially empowering a radical Marxist group. The path forward is uncertain, and the risks on both sides are clear."
+ KMT_the_forest_division:0 "The Forest Division"
+ KMT_the_forest_division_desc:0 "Surrounded by dense forests, our military must adapt to the terrain that defines our homeland. By expanding on the training and structure of our Mountain Divisions, we will develop elite formations specialized in forest warfare. These troops will gain the edge needed to outmaneuver and overwhelm the enemy in wooded terrain, turning nature into a weapon on our side."
+ KMT_fortification_efforts:0 "Fortify the Border"
+ KMT_fortification_efforts_desc:0 "Having a secure and fortified border is the first step in ensuring the [GLA.GetName]'s armies don't just walk right in. Should we choose to play the defensive game, this will be essential. If we choose to go early on the offensive, this fallback line might prove just as useful. Better safe than sorry."
+ KMT_the_fight_for_order:0 "The Fight for Order"
+ KMT_the_fight_for_order_desc:0 "What are we fighting for? Not for America, at least, not yet. Right now, our struggle is against those who poison our land with chaos, degeneracy, and anarchism. They will wage their war with disorder; we will answer with strength, unity, and a vision of true freedom. This is a battle for the soul of our homeland, and we will not falter."
+ KMT_preemptive_strike:0 "Preemptive Strike"
+ KMT_preemptive_strike_desc:0 "No more waiting arround! Our time to strike is now. The people are motivated, the army is ready and [KMT.GetLeader] is sure about victory! Let us fire the first bullet and sieze the element of surprise!"
+ KMT_hold_the_line:0 "Hold the Line"
+ KMT_hold_the_line_desc:0 "We should not get ahead of ourselves. We still do not have the capacities to fight the [GLA.GetName], therefore we should dig in and fortify our position. We shall win the defensive game!"
+
+ KMT_the_war:0 "The War"
+ KMT_the_war_desc:0 "The struggle against the [GLA.GetAdjective] is not just another border conflict – it is a fight for the very survival of the Great Lakes as the were and must be. Right now, this war is our first and only priority."
+ KMT_morale:0 "Boost Morale"
+ KMT_morale_desc:0 "War weariness threatens our resolve, but by rallying the people and strengthening their belief in victory, we can ensure stability at home and resilience on the frontlines."
+ KMT_raid_libertarian_weapons:0 "Raid [GLA.GetAdjective] Stockpiles"
+ KMT_raid_libertarian_weapons_desc:0 "With us entering [GLA.GetAdjective] territory, the opportunity to strike at their depots and seizing captured arms has opened, we can resupply our army and turn the enemy's tools against them."
+ KMT_final_push:0 "The Final Push"
+ KMT_final_push_desc:0 "With morale high and our will to win well supplied, the time has come for one last, decisive offensive. We will throw all our strength into breaking the enemy's frontline once and for all."
+
+ # Initial Politics
+ KMT_victory_over_chaos:0 "Victory Over Chaos"
+ KMT_victory_over_chaos_desc:0 "The [GLA.GetName] has been defeated! Let us cherish this rare moment of happiness before duty calls us back to the burdens of leadership and rebuilding. It would be unjust not to recognize one of the heroes of this victory: [KMT.GetLeader], whose resolve, courage, and strategic brilliance were decisive in breaking the enemy's spirit. This is his hour as much as it is ours."
+ KMT_assessing_our_future:0 "Assessing Our Future"
+ KMT_assessing_our_future_desc:0 "With the war behind us, a sobering question arises: what now? The alliance forged in desperation must now find purpose in peace. [KMT.GetLeader]'s leadership brought us victory; but victory brings responsibility. Do we rebuild, reform, or reach for more? The choices made in the coming weeks will shape the legacy of our struggle... and, who knwos, the future of our nation."
+ KMT_disband_the_trouble_makers:0 "Disband the Troublemakers"
+ KMT_disband_the_trouble_makers_desc:0 "The Weather Underground Militia played a key role in the war against the [GLA.GetName], and their contributions cannot be denied. Yet, the question of their future looms above us. Once tolerated for the sake of victory, they now stand as a radical force within our borders. Our final decision is to disarm the militia and bring their members under control."
+ KMT_integrate_the_militia:0 "Deradicalization from Within"
+ KMT_integrate_the_militia_desc:0 "The Weathermen played a key role in our recent victory, but their radicalism remains a serious threat. Instead of direct confrontation, we will pursue a subtler tactic: entryism. By embedding loyal elements within their ranks, we hope to steer them away from extremism and turn them into a force that serves us. It's a risky move, but one that might defuse the danger without provoking open conflict."
+
+ # Hold elections branch
+ KMT_hold_elections:0 "Hold Elections"
+ KMT_hold_elections_desc:0 "[KMT.GetLeader] has decided to hold elections. This, inevitably, means that either a Republican or a Democrat will rise to power—pulling us into the orbit of either Trump or Biden. With this decision, [KMT.GetLeader] has concluded that his role as the leader of the [KMT.GetAdjective] people has come to an end. And with his departure, so too ends the Coalition of the Willing."
+ KMT_we_are_the_state_of_wisconsin:0 "We are the State of Wisconsin"
+ KMT_we_are_the_state_of_wisconsin_desc:0 "It is now official. The Coalition has dissolved, and with it, any illusion of unity. The Two-Party System has returned to dominate our politics. We must now declare our allegiance to the leader we deem the true President of the United States. The State of Wisconsin marches forward against the traitors who would tear this nation apart!"
+ KMT_join_the_loyalists:0 "Join the Loyalists"
+ KMT_join_the_loyalists_desc:0 "With Ron Johnson leading our state, our ideological alignment with Trump's America is clear. While some may call it controversial, it's undeniable that aligning ourselves with Trump's vision brings strength, stability, and national pride. It is time to formally request our entry into his faction and march with him toward victory."
+ KMT_join_the_legitimists:0 "Join the Legitimists"
+ KMT_join_the_legitimists_desc:0 "Tammy Baldwin represents a progressive and democratic future for Wisconsin. It is only natural that we throw our lot in with President [FRA.GetLeader] and the legitimate government. We shall now take the necessary diplomatic steps to join them, reaffirming our hope in democracy."
+ KMT_attack_minnesota:0 "Attack Minnesota"
+ KMT_attack_minnesota_desc:0 "Minnesota holds rightful [KMT.GetAdjective] land. Now that they stand isolated and without allies, the time has come to reclaim what is ours."
+ KMT_reunite_northern_counties:0 "Reunite Northern Counties"
+ KMT_reunite_northern_counties_desc:0 "Our overlord controls the most northern [KMT.GetAdjective] counties that rightfully belongs to us. We must request its return and assert our claim."
+ KMT_joint_drills:0 "Joint Drills"
+ KMT_joint_drills_desc:0 "We have chosen our side, and now we must integrate. By observing how our President's army wages war, we can adapt and improve our own military capabilities."
+ KMT_ask_for_rust_belt_mandate:0 "Ask For a Mandate for the Rust Belt"
+ KMT_ask_for_rust_belt_mandate_desc:0 "We have pledged loyalty to our President, but loyalty must be rewarded. The Rust Belt is in disarray, and we are in the best position to bring it under proper administration. We will formally request a mandate from our overlord to take control and integrate it in their name."
+ KMT_attack_michigan:0 "Strike at [DET.GetName]"
+ KMT_attack_michigan_desc:0 "[DET.GetNameDefCap] stands as an obstacle to our vision for a united and secure Rust Belt. Their grip over key industrial areas and refusal to recognize the one true President makes coexistence impossible. We shall prepare our forces and launch an attack to break their unruliness and secure that region once and for all."
+ KMT_autonomy_in_new_usa:0 "Autonomy in the New USA"
+ KMT_autonomy_in_new_usa_desc:0 "While the [KMT.GetFactionName] has reformed the USA into a new order, our place within it must be negotiated carefully. By securing a special autonomous status, we can protect our local governance, maintain our identity, and ensure our voice is heard in the halls of power, all while remaining part of a greater whole."
+ KMT_annexation:0 "Full Annexation"
+ KMT_annexation_desc:0 "The time for half measures is over. To safeguard our people and resources, we must be fully integrated into the banner of the one true President. Though our independence will end, the country will gain stability, and strength worthy of a united nation."
+
+ # trumpism sub-branch
+ KMT_birthplace_gop:0 "The Birthplace of the GOP"
+ KMT_birthplace_gop_desc:0 "Wisconsin holds a special place in American political history as the birthplace of the Republican Party. By embracing this legacy, we reaffirm our roots, strengthen our political identity, and remind the nation of the values that first inspired the GOP."
+ KMT_stomp_on_debt:0 "Stomp on the Debt"
+ KMT_stomp_on_debt_desc:0 "Both the national and [KMT.GetName]'s economy have been strangled by debt. It is time to take decisive action. By cutting unnecessary spending, balance the books, and restoring financial independence, we implement good fiscal conservative policy while saving the economy that will make us stronger."
+ KMT_tax_cuts:0 "Implement Tax Cuts"
+ KMT_tax_cuts_desc:0 "A thriving economy depends on the freedom of its people to spend and invest. By cutting taxes, we will put more money in the hands of our citizens and businesses, stimulating growth and securing the prosperity of our state."
+ KMT_buy_guns:0 "Buy Guns"
+ KMT_buy_guns_desc:0 "If we are to aid President [USA.GetLeader] in uniting America, we must ensure our population is well-armed. We will spend our political capital to achieve this goal!"
+ KMT_oil_in_the_lakes:0 "Oil in the Lakes"
+ KMT_oil_in_the_lakes_desc:0 "[KMT.GetLeader] has proposed that we search for oil deposits beneath the Great Lakes. While controversial due to environmental concerns, the potential economic benefits and energy independence it could bring are tempting. This project could give our state a fuel source and give us an advantage to this type of research."
+ KMT_deport_illegals:0 "Deport Illegal Immigrants"
+ KMT_deport_illegals_desc:0 "We will follow in Trump's footsteps to secure our borders and uphold the rule of law. By identifying and deporting illegal immigrants, we will protect jobs for our citizens, reduce crime, and send a clear message that our sovereignty is not up for debate."
+ KMT_ban_abortion:0 "Ban Abortion"
+ KMT_ban_abortion_desc:0 "The Republican Party of Wisconsin has long advocated for the protection of the unborn. Now, with political momentum on our side, and President Trump's vow to return this issue to the states, we can pass legislation to restrict or even completely ban abortion in our state. This will be a defining moment for our values and for the future of our society."
+ KMT_trumpism_to_the_fullest:0 "Trumpism to the Fullest"
+ KMT_trumpism_to_the_fullest_desc:0 "Ron Johnson has always been a strong supporter of Donald Trump, but now we will go all in. By embracing Trumpism in its purest form, we will cement our loyalty to his vision and reshape our state to reflect his ideals. [KMT.GetNameDefCap] shall be unapologetically nationalist, fiercely conservative, and relentless against our political enemies."
+
+ # bidenism sub-branch
+ KMT_embrace_bidenomics:0 "Embrace Bidenomics"
+ KMT_embrace_bidenomics_desc:0 "With our allegiance to President [FRA.GetLeader] firmly established, it is time to fully commit to [FRA.GetLeader.GetHersHis] economic vision. By adopting Bidenomics, we will focus on infrastructure investment, clean energy development, and progressive social programs, ensuring that [KMT.GetName] prospers under the Democratic banner."
+ KMT_minimum_wage:0 "Increase the State Minimum Wage"
+ KMT_minimum_wage_desc:0 "It is time to ensure that every worker in our nation earns a fair wage for their labor. By increasing the minimum wage, we uplift working families, reduce poverty, and strengthen our local economies. This policy will put more money in the pockets of those who need it most."
+ KMT_tax_corporations:0 "Tax Big Corporations"
+ KMT_tax_corporations_desc:0 "For too long, large corporations have enjoyed loopholes and tax breaks while ordinary citizens shoulder the burden. By increasing corporate tax rates and closing loopholes, we can fund infrastructure, education, and social programs that benefit everyone, not just the wealthy few."
+ KMT_buy_back_guns:0 "Gun Buyback Program"
+ KMT_buy_back_guns_desc:0 "To address the rising concerns over gun violence and to equip our troops, we will introduce a nationwide firearms buyback program. Citizens will be compensated for turning in firearms, with the goal of reducing the number of weapons in circulation and promoting a safer, more secure society even if some contest the policy."
+ KMT_housing_for_all:0 "Housing for All"
+ KMT_housing_for_all_desc:0 "Safe, affordable housing should be a basic right for every citizen. Our administration will invest in large-scale public housing construction, renovate existing buildings, and provide subsidies to ensure that no family is left without a roof over their heads. This policy will strengthen communities, reduce homelessness, and stimulate our economy through new construction jobs."
+ KMT_protect_minorities:0 "Protect Minority Rights"
+ KMT_protect_minorities_desc:0 "We must ensure that all citizens, regardless of race, religion, or heritage, are guaranteed equal protection under the law. By enforcing anti-discrimination policies and strengthening civil rights laws, we will create a fairer and more inclusive society."
+ KMT_public_health_care:0 "Expand Public Healthcare"
+ KMT_public_health_care_desc:0 "Access to affordable healthcare is a fundamental right, not a privilege. Our administration will expand public healthcare coverage, increase funding for hospitals, and ensure that every citizen can get the treatment they need without financial ruin."
+ KMT_la_follette_legacy:0 "The La Follette Legacy"
+ KMT_la_follette_legacy_desc:0 "Robert M. La Follette's vision of a fairer, more democratic America still resonates in the heart of Wisconsin. By embracing his progressive ideals, such as fighting corruption, defending civil liberties and empowering the common citizen, we carry his torch into a new era. This is more than a policy shift, it is the reaffirmation of a century-old promise to place the people above special interests."
+
+ # Weathermen Branch
+ KMT_weathermen_coup:0 "The Weathermen Coup"
+ KMT_weathermen_coup_desc:0 "We are being undermined, snubbed and infiltrated! The Weathermen has grown bold, and our radical ideas resonate with parts of the population. By seizing the reins of government, we get rid of those who infiltrate our ranks, while promising a new order. This will come at the cost of instability, as our grip on power will be fragile and contested for sure. Yet, the Revolution must prevail!"
+ KMT_new_identity_on_the_lakes:0 "A New Identity on the Lakes"
+ KMT_new_identity_on_the_lakes_desc:0 "The Weathermen have seized control, but to truly consolidate their rule, a new identity must be forged for the Great Lakes, independent of the United States and all the evil they represent. By rebranding this movement into a Marxist State and tying it to the struggle of the people, the regime can strengthen its legitimacy and start to rally supporters under a united banner."
+ KMT_revolutionary_student_movement:0 "Revolutionary Student Movement"
+ KMT_revolutionary_student_movement_desc:0 "The universities of the Great Lakes are filled with radical students eager to fight for a better world. By harnessing their idealism and anger, we can turn campuses into hotbeds of revolutionary activism, expanding our base and ensuring the youth become the vanguard of change."
+ KMT_raid_weapon_storages:0 "Raid Weapon Storages"
+ KMT_raid_weapon_storages_desc:0 "After the fall of the previous regime, Wisconsin is littered with unused and unguarded armories. By raiding these stockpiles, we can secure the weapons necessary for our cause, arming the movement without relying on foreign aid."
+ KMT_socialize_healthcare:0 "Socialize Healthcare"
+ KMT_socialize_healthcare_desc:0 "Healthcare is not a privilege but a right. By introducing socialized healthcare, we will prove to the people that the revolution brings not only struggle, but also dignity, equality, and security for all. This should also strengthen support for our government and extend our survival against reactionary enemies."
+ KMT_black_power:0 "Black Power"
+ KMT_black_power_desc:0 "The African-American communities of the Great Lakes are no strangers to struggle. By supporting the Black Power movement, we can both empower marginalized groups and expand our revolutionary coalition. With their militias armed and organized, the fight against oppression grows stronger every day."
+ KMT_fund_left_wing_universities:0 "Fund Left-Wing Universities"
+ KMT_fund_left_wing_universities_desc:0 "The revolutionary movement depends on a new generation of educated activists. By funding universities that embrace marxist ideals, we will not only expand our research capacity but also secure the loyalty of students who will form the intellectual backbone of our state."
+ KMT_great_lakes_culture:0 "Great Lakes Culture"
+ KMT_great_lakes_culture_desc:0 "Our revolution must be more than politics, to truly distance ourselves from Americanism, it must become a culture. By embracing the unique spirit of the Great Lakes, from its music to its art, we will spread our ideology in a form that resonates deeply with the people. We shall convince public figures to endorse us in order to cultivate the new cultural identity we wish."
+ KMT_annex_michigan:0 "Annex [DET.GetName]"
+ KMT_annex_michigan_desc:0 "The revolution cannot remain confined to Wisconsin. [DET.GetName], with its factories, workers, and resources, must join our cause. Whether through political maneuvering or force of arms, the time has come to bring them into our fold and unite the Great Lakes under one banner."
+ KMT_permanent_revolution:0 "The Permanent Revolution"
+ KMT_permanent_revolution_desc:0 "The time for hesitation is over. The revolution cannot be confined to half-measures. It must expand, radicalize, and sweep away every vestige of the old order. By committing to the doctrine of Permanent Revolution, this movement guarantees that the Reactionaries will never again find safe ground. Factories, universities, and militias alike will fuel the fire of unending struggle until victory is absolute."
+ KMT_keep_the_militias_in_charge:0 "Unapologetically Keep the Militias in Charge"
+ KMT_keep_the_militias_in_charge_desc:0 "The Weather Underground militias are the heart of the revolution. Rather than hand power to bureaucrats or politicians, we will entrust the future of the movement to those who carried it forward with rifles in their hands. Stability may suffer, but the revolution remains alive in the streets."
+ KMT_political_puppet:0 "Install a Political Puppet"
+ KMT_political_puppet_desc:0 "The revolution cannot survive through endless militancy alone. A political face must lead the state, someone who can placate the masses while ensuring the party remains firmly in control. By elevating a loyal figurehead like Brandon Johnson, the militias will be restrained, and the revolution can transition into governance."
+ KMT_into_minnesota:0 "Push Into Minnesota"
+ KMT_into_minnesota_desc:0 "Minnesota stands at the frontier of our revolutionary expansion. By striking decisively, we can bring the Twin Cities and surrounding lands under our control, consolidating our power in the Upper Midwest."
+ KMT_lake_superior:0 "Secure Lake Superior"
+ KMT_lake_superior_desc:0 "The northern shorelines of Lake Superior hold strategic ports and industries vital to our war effort. Controlling them ensures dominance over shipping and prevents enemies from cutting us off."
+ KMT_lake_eirie:0 "Advance on Lake Erie"
+ KMT_lake_eirie_desc:0 "By pushing eastward into the industrial heartland around Lake Erie, we can capture factories, shipping hubs, and key infrastructure that will fuel the revolution's growth."
+ KMT_lake_ontario:0 "Control Lake Ontario"
+ KMT_lake_ontario_desc:0 "Lake Ontario represents the final gateway into the Northeast. With it under our control, the revolution secures its spot in the world."
+ KMT_prepare_for_the_onslaught:0 "Prepare for the Onslaught"
+ KMT_prepare_for_the_onslaught_desc:0 "Our enemies will not sit idly by while we consolidate power across the Great Lakes. We must prepare defenses, rally militias, and fortify our positions for the inevitable counterattack."
+ KMT_dark_stain_of_mccarthysm:0 "Erase the Dark Stain of McCarthyism"
+ KMT_dark_stain_of_mccarthysm_desc:0 "The Red Scare left deep scars on the workers' movement, branding solidarity as treason and silencing voices of dissent. By openly healing the McCarthyist ideals as a betrayal of liberty and justice, we can restore trust among the people and discredit reactionary forces."
+ KMT_equity_solidarity_socialism:0 "Equity, Solidarity, Socialism"
+ KMT_equity_solidarity_socialism_desc:0 "Our cause is not only about seizing power, but about building a just society rooted in equality and collective strength. By emphasizing solidarity and socialist values, we will rally the masses and ensure the revolution's legitimate place in the world!"
+ KMT_state_defense:0 "Form the State Defense Committees"
+ KMT_state_defense_desc:0 "To protect the revolution from reactionaries and foreign threats, we must establish State Defense Committees. These bodies will coordinate security, mobilization, and ideological discipline, ensuring unity in the face of danger."
+ KMT_militia_training:0 "Militia Training"
+ KMT_militia_training_desc:0 "The Weathermen Militias must be more than political volunteers, they must become a disciplined fighting force. By formalizing their training and expanding their numbers, we will strengthen the backbone of our armed struggle."
+ KMT_abolish_private_proprety:0 "Abolish Private Property"
+ KMT_abolish_private_proprety_desc:0 "The foundations of capitalism still linger in the form of private ownership. By abolishing private property, we take a decisive step toward collective ownership of all resources, further consolidating our socialist state."
+ KMT_supremacy_over_the_state:0 "Supremacy Over the State"
+ KMT_supremacy_over_the_state_desc:0 "The defense committees must evolve from auxiliary organs into the supreme authority of the nation. By placing the revolution above the state itself, we ensure that every institution serves the cause without compromise."
+ KMT_feed_the_poor:0 "Feed the Poor"
+ KMT_feed_the_poor_desc:0 "The people are starving while the old order hoards its wealth. By organizing communal kitchens and directing resources to the most vulnerable, we prove that the revolution cares for its people first and foremost."
+ KMT_join_bernie:0 "Join Bernie"
+ KMT_join_bernie_desc:0 "Bernie Sanders leads a national movement for social democracy. Aligning ourselves with his struggle could provide legitimacy, allies, and protection on the national stage."
+ KMT_loyalty_to_the_cause:0 "Loyalty to the Cause"
+ KMT_loyalty_to_the_cause_desc:0 "Our revolution is our own and we shall not compromise with moderates. By rallying all leftists behind our cause, we ensure our movement's independence and ideological purity."
+ KMT_relief_middle_class:0 "Relief for the Middle Class"
+ KMT_relief_middle_class_desc:0 "To truly consolidate popular support, we must extend our programs beyond the poor and provide relief to the working middle class. Affordable housing, debt relief, and subsidies will prove that no one is left behind."
+ KMT_inspire_the_people:0 "Inspire the People"
+ KMT_inspire_the_people_desc:0 "Through powerful speeches, bold reforms, and mass mobilization, we will ignite a flame of hope in the hearts of the people. A united and inspired populace is the strongest weapon of any revolution."
+
+ # Counter revolution
+ KMT_start_the_counter_revolution:0 "Start the Counter-Revolution"
+ KMT_start_the_counter_revolution_desc:0 "Poor in theory, practice and execution, this revolutionary nightmare has failed us, and chaos threatens to consume the state. A new coalition, an unholy one, has risen to restore order and stability. Even if it means aligning with unlikely allies."
+ KMT_infiltrate_the_backline:0 "Infiltrate the Backlines"
+ KMT_infiltrate_the_backline_desc:0 "Guerrilla operations behind enemy lines will disrupt supply chains, harass their soldiers, and sow confusion in their ranks. Our 'Infiltrators' will strike where they least expect."
+ KMT_domestic_terrorism_never_hurt_anyone:0 "Domestic Terrorism Never Hurt Anyone"
+ KMT_domestic_terrorism_never_hurt_anyone_desc:0 "Terror campaigns and sabotage may be risky, but they weaken the enemy's will to fight. Sometimes, fear itself is our greatest weapon."
+ KMT_mobilize_the_sport_fans:0 "Mobilize the Sports Fans"
+ KMT_mobilize_the_sport_fans_desc:0 "On the crackdown of everything American, the sports fans have been poorly treated by the marxists. From the stadiums to the streets, their passion an revolt can now be turned toward the battlefield."
+ KMT_mobilize_dairy_industry:0 "Mobilize the Dairy Industry"
+ KMT_mobilize_dairy_industry_desc:0 "Milk, butter, and cheese will fuel the counter-revolution! By turning the dairy industry into a war industry, we gain resources and popular support."
+ KMT_end_the_counter_revolution:0 "Complete the Counter-Revolution"
+ KMT_end_the_counter_revolution_desc:0 "The time has come to finish what we started. Our enemies are weakened and our people are ready. This final push will bring victory and consolidate our power."
+ KMT_the_second_victory_over_chaos:0 "The Second Victory over Chaos"
+ KMT_the_second_victory_over_chaos_desc:0 "Once again, we have triumphed over chaos, first the Libertarian one and now the Marxist one. A new power shall rise from the ashes, but first we must decide on the political direction of our State."
+ KMT_in_nehlen_we_trust:0 "In Nehlen We Trust"
+ KMT_in_nehlen_we_trust_desc:0 "The Counter-Revolution has given rise to a great awakening, and Paul Nehlen's message resonates with many. With him as our guiding figure, the state will stabilize society under an iron firm order."
+ KMT_the_snyder_coup:0 "The Snyder Coup"
+ KMT_the_snyder_coup_desc:0 "Zack Snyder steps forward to seize the reins of power. Framed as a grand, cinematic struggle between order and chaos, his takeover is justified as the only way to bring clarity to a movement with a dangerous leader.\n\n#ReleaseTheSnyderCut"
+ KMT_wicca:0 "The Wicca Ascendancy"
+ KMT_wicca_desc:0 "A spiritual revolution follows the political one. Guided by esoteric belief, the movement reshapes politics into a chaotic but vibrant new order."
+ KMT_our_platform:0 "Our Platform"
+ KMT_our_platform_desc:0 "With the Counter-Revolution victorious, it is time to formalize Nehlen's vision into a platform to revive this fallen land. The principles of ethno-nationalism, authoritarian order, and militant loyalty to the state are no longer just slogans: they are the foundation of the new regime."
+ KMT_its_ok_to_be_white:0 "It's OK to Be White"
+ KMT_its_ok_to_be_white_desc:0 "What began as a slogan is now transformed into a guiding principle of state policy. The new America shall openly embrace the notion of white identity as the cornerstone of political legitimacy, silencing critics while rallying true believers."
+ KMT_destroy_the_jewish_conspiracy:0 "Destroy the Jewish Conspiracy"
+ KMT_destroy_the_jewish_conspiracy_desc:0 "The new regime is in a spititual war on the shadowy jewish elites in order to end every ill that plagues the nation. Intellectuals are empowered to root out perceived subversives, and propaganda paints the struggle as an existential crusade."
+ KMT_control_the_media:0 "Control the Media"
+ KMT_control_the_media_desc:0 "To secure power, Nehlen's regime must dominate the flow of information. By empowering media like the Daily Stormer, dissident voices shall be silenced, hostile outlets will be purged and state propaganda must flood the airwaves. With full control of the narrative, Nehlen transforms from a controversial figure into the unchallenged voice of truth."
+ KMT_loyalty_to_the_base:0 "Loyalty to the Base"
+ KMT_loyalty_to_the_base_desc:0 "Nehlen's regime owes much to its core supporters in other parts of America. The Proud Boys in Denver empowered by Trump, can be closely aligned with our movement. To strengthen our hold at home and ensure that our ideas take place in America as a whole we must bend the knee to the Base."
+ KMT_better_alone:0 "Better Alone Than in Bad Company"
+ KMT_better_alone_desc:0 "Allies bring compromise. Nehlen refuses to dilute his platform for the sake of international approval. By turning inward, the regime presents itself as the sole defender of national purity and sovereignty, gaining strength through defiance rather than partnership."
+ KMT_support_some_allies:0 "Support Some Allies"
+ KMT_support_some_allies_desc:0 "Our struggle is not fought in isolation. Across the country, kindred movements rally under different banners but share our disdain for the same scum. By discreetly assisting these like-minded organizations, we strengthen our position at home while sowing chaos among our foes. Every ounce of support we give will return to us in loyalty and power."
+ KMT_america_as_it_should_be:0 "America As It Should Be"
+ KMT_america_as_it_should_be_desc:0 "The counter-revolution has triumphed, and at last we can mold this nation into the America it was always meant to be. Unified, pure, and resolute, our state now marches in lockstep toward its destiny. This is more than victory, it is the rebirth of a nation."
+ KMT_rally_the_snyder_bros:0 "Rally the Snyder Bros"
+ KMT_rally_the_snyder_bros_desc:0 "The hopeful remain loyal! The Snyder Bros, bound together by their unshakable faith in the director's vision. With their passion reignited, the movement gains new energy and purpose. The revolution tried to erase the Free Speech and toi curtail media by its censorship, but we now stand strong!"
+ KMT_lessons_of_the_spartans:0 "Lessons of the Spartans"
+ KMT_lessons_of_the_spartans_desc:0 "From Thermopylae to the silver screen, the Spartan ethos of discipline, courage, and defiance burns within us. We will forge a nation of lean, unyielding warriors, forever framed in slow motion."
+ KMT_slow_motion_innovations:0 "Slow Motion Innovations"
+ KMT_slow_motion_innovations_desc:0 "True art demands precision. By embracing Snyder's unique visual tempo, our institutions will learn patience, detail, and spectacle. Progress may move slowly, but every frame will matter."
+ KMT_lessons_of_the_persians:0 "Lessons of the Persians"
+ KMT_lessons_of_the_persians_desc:0 "Though history cast them as villains, the Persians were disciplined, cultured, and visionary. There is wisdom even in the antagonists. By studying their grandeur, we can master both might and mystique."
+ KMT_individual_freedoms:0 "Individual Freedoms"
+ KMT_individual_freedoms_desc:0 "The artist and the individual must be free! Free to create, to imagine, to dissent. A new America must safeguard the rights of visionaries and dreamers, even when their visions challenge the norm."
+ KMT_work_on_a_watchmen_sequel:0 "Work on a Watchmen Sequel"
+ KMT_work_on_a_watchmen_sequel_desc:0 "The story is not over. The Watchmen universe remains fertile ground for reflection on power, morality, and the blurred line between heroism and tyranny. Under Snyder's direction, the sequel will be nothing less than revelation."
+ KMT_join_fra:0 "Join the [FRA.GetName]"
+ KMT_join_fra_desc:0 "The Fedreal Government shares our view for amreica. After all Zack Snyder is a democrat. We should extend our hand to rebuild in our image this beautiful, fallen nation. It is time to make common cause with those who understand the language of freedom."
+ KMT_cinematic_states_of_america:0 "The Cinematic States of America"
+ KMT_cinematic_states_of_america_desc:0 "No longer merely a lonely state. Now we rise as a production. Every act, every citizen, every sacrifice will serve the grand narrative. Snyder's America is an epic of light and shadow, purpose and myth."
+ KMT_release_the_snyder_cut:0 "Release the Snyder Cut"
+ KMT_release_the_snyder_cut_desc:0 "#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut\n#ReleaseTheSnyderCut"
+ KMT_american_foundation_for_suicide_prevention:0 "American Foundation for Suicide Prevention"
+ KMT_american_foundation_for_suicide_prevention_desc:0 "Through tragedy came resolve. The American Foundation for Suicide Prevention stands as a testament to compassion and resilience. A promise that no light will fade unseen. Our nation, once divided by politics and ego, now unites under the simple belief that life matters."
+ KMT_institutionalise_earth_day:0 "Institutionalize Earth Day"
+ KMT_institutionalise_earth_day_desc:0 "What was once a day of protests becomes a national celebration. Earth Day shall no longer be a fleeting gesture, but a civic duty - an annual reminder that our home is sacred, and the health of the planet is inseparable from the health of the soul."
+ KMT_ecospiritualism:0 "Ecospiritualism"
+ KMT_ecospiritualism_desc:0 "Faith and ecology intertwine from the soil to the rivers and the winds; all carry spiritual significance. Ecospiritualism teaches that divinity is not found in temples or cathedrals, but in the quiet hum of nature, calling for balance and for protection."
+ KMT_open_religious_debate:0 "Open Religious Debate"
+ KMT_open_religious_debate_desc:0 "No doctrine, creed, or belief shall stand unexamined. The people are invited into an era of open dialogue, a marketplace of faiths where no voice is silenced and every conviction must justify itself in the light of reason."
+ KMT_pagan_spirit_gathering:0 "Pagan Spirit Gathering"
+ KMT_pagan_spirit_gathering_desc:0 "In forests and fields, old gods awaken. The Pagan Spirit Gathering revives ancient rituals as symbols of unity, not division where freedom, reverence, and celebration merge under the summer sun."
+ KMT_separate_church_and_state:0 "Separate Church and State"
+ KMT_separate_church_and_state_desc:0 "The spiritual and the political must walk their own paths. In declaring a clean division between religion and state, we safeguard liberty from religious tyranny."
+ KMT_wiccan_rede:0 "The Wiccan Rede"
+ KMT_wiccan_rede_desc:0 "‘An it harm none, do what ye will.' The Rede becomes the moral compass of the new republic: an ethical call to empathy and responsibility that bridges the spiritual and the civic realms."
+ KMT_appease_the_gods_and_the_folk:0 "Appease the Gods and the Folk"
+ KMT_appease_the_gods_and_the_folk_desc:0 "Festivals, welfare, and ritual merge into one national tradition. By caring for both the divine and the downtrodden, the state embodies harmony: a new America reborn as a living covenant between heaven and earth."
+ KMT_magic:0 "The Magic Within"
+ KMT_magic_desc:0 "What once was dismissed as superstition now reveals itself as metaphor and philosophy. Magic is not about power over nature, but understanding one's place within it like the unseen threads that bind existence, relationships and the Social Contract."
+ KMT_interfaith_dialogue:0 "Interfaith Dialogue"
+ KMT_interfaith_dialogue_desc:0 "From pagans to atheists, from mystics to humanists, all are invited to speak and to listen. This dialogue seeks not conversion, but coexistence. A tapestry of belief that reflects the Melting Pot of America and the freedom of the human spirit."
+ KMT_punish_bigotry:0 "Punish Bigotry"
+ KMT_punish_bigotry_desc:0 "Tolerance must have boundaries. Those who preach hate, division, or persecution shall find no shelter here. Liberty without compassion is tyranny by another name."
+ KMT_into_michigan:0 "Into Michigan"
+ KMT_into_michigan_desc:0 "The heartland to our north must be brought under order. Michigan's resources and factories will fuel our next wars."
+ KMT_invade_minnesota:0 "Invade Minnesota"
+ KMT_invade_minnesota_desc:0 "From the lakes to the plains, the upper Midwest must be united under one righteous banner. Minnesota will kneel or burn."
+ KMT_invade_afs:0 "Crush the American Free State"
+ KMT_invade_afs_desc:0 "The so-called 'Free State' stands as a mockery of national unity. We will end their delusions and restore true order."
+ KMT_invade_kentucky:0 "Secure Kentucky"
+ KMT_invade_kentucky_desc:0 "Kentucky's fields and industry are vital for our southern campaigns. Bring the Commonwealth back into the fold. Maybe get some KFC too."
+ KMT_invade_west_virginia:0 "Invade West Virginia"
+ KMT_invade_west_virginia_desc:0 "The mountains harbor resistance and reactionaries. We will root them out and ensure our control over the Appalachians."
+ KMT_the_west:0 "The West"
+ KMT_the_west_desc:0 "The western lands remain fractured and rebellious. Through the Rockies, our campaign of reunification continues."
+ KMT_texas:0 "Reclaim Texas"
+ KMT_texas_desc:0 "Texas fancies itself independent. We will remind them how that delusion ended last time."
+ KMT_the_east:0 "The East"
+ KMT_the_east_desc:0 "The old coastal states are the cradle of America (and of its corruption). It's time to cleanse the birthplace of the Republic."
+ KMT_remeber_the_witch_trials:0 "Remember the Witch Trials"
+ KMT_remeber_the_witch_trials_desc:0 "History repeats itself, and the wicca walk among us once more. From the ashes of Salem, we will purify the nation again."
+ KMT_the_south:0 "The South"
+ KMT_the_south_desc:0 "The South must be brought under our control. For too long, it's been a patchwork of radicals, degenerates, and pretenders."
+ KMT_the_pacific:0 "The Pacific"
+ KMT_the_pacific_desc:0 "The West Coast is a hive of corruption and dissent. We will march to the ocean and clean the coast."
+ KMT_revenge_on_holywood:0 "Revenge on Hollywood"
+ KMT_revenge_on_holywood_desc:0 "For years, Hollywood undermined Zack Snyder, from unfair criticism to cancelling his Magnum Opus; the time for retribution has come."
+ KMT_border_turrets:0 "Border Turrets"
+ KMT_border_turrets_desc:0 "Nehlen once said that the Trump Border Wall should include automatic turrets. Any Mexican immigrant who approaches the border will be treated as an enemy combatant. Man, woman or child."
+
+ # tight grip
+ KMT_keep_a_tight_grip:0 "Keep a Tight Grip"
+ KMT_keep_a_tight_grip_desc:0 "The militia is disbanded and Ryan is in power. Now we can begin shaping the nation into his vision. The government must reinforce its authority, suppress radicalism, and ensure unity under firm and disciplined leadership. Let us begin."
+ KMT_claim_america:0 "Claim America"
+ KMT_claim_america_desc:0 "The nation has fallen into chaos, misrule, and the hands of opportunists. Paul Ryan, once Speaker of the House and nearly Vice President, must bear the burden of restoring authority across America. One decree at a time, if necessary."
+ KMT_consolidate_coalition:0 "Consolidate the Coalition"
+ KMT_consolidate_coalition_desc:0 "Those who stood with us through the fire must now be rewarded. A strengthened coalition will be the foundation for a new American future."
+ KMT_recovery_effort:0 "Recovery Effort"
+ KMT_recovery_effort_desc:0 "As we emerge from the turmoil of the conflict against the [GLA.GetName], urgent measures must be taken to restore our state and rebuild what was lost."
+ KMT_invite_the_pope:0 "Invite the Pope for a Humanitarian Visit"
+ KMT_invite_the_pope_desc:0 "Our position remains fragile, but opportunities arise even in weakness. The Pope has taken interest in our struggle. Through Paul Ryan's Catholic faith, we can convince His Holiness to visit our State. Such a blessing would greatly enhance our legitimacy and moral authority."
+ KMT_papal_plan:0 "The Papal Plan"
+ KMT_papal_plan_desc:0 "Before leaving America, Pope Francis handed Paul Ryan a sealed document: a supposed plan to restore the nation. He warned it should be opened only when divine guidance is truly needed."
+ KMT_biden_weakness:0 "Expose Biden's Weakness"
+ KMT_biden_weakness_desc:0 "A frail and ineffective President stands before us. Every misstep and every failure must be laid bare so the public learns what real leadership looks like."
+ KMT_trump_mistakes:0 "Acknowledge Trump's Mistakes"
+ KMT_trump_mistakes_desc:0 "The Trump era must finally be confronted. His leadership brought many costly errors ones we must learn from if we're to rebuild smarter and stronger."
+ KMT_hinder_the_courts:0 "Hinder the Courts"
+ KMT_hinder_the_courts_desc:0 "Judicial obstruction threatens our progress. Unelected judges cannot be permitted to hinder the restoration of order. Their power must be restrained."
+ KMT_empower_the_courts:0 "Empower the Courts"
+ KMT_empower_the_courts_desc:0 "A strong judiciary can serve as a righteous bulwark against tyranny and corruption. We will bolster the courts so they may safeguard the republic."
+
+ #papal
+ KMT_let_him_cook:0 "Let Him Cook"
+ KMT_let_him_cook_desc:0 "The Holy Father's visit has culminated in a bold plan: a divine blueprint for America's moral rebirth. Paul Ryan, a catholic in his own right, has accepted to withdraw from leadership to give the Vatican's vision room to develop and along with it, access to the Church's resources. Let the Pope cook and perhaps divine providence will reveal a new destiny for this nation."
+ KMT_hotline_to_the_vatican:0 "Hotline to the Vatican"
+ KMT_hotline_to_the_vatican_desc:0 "With the Papal Plan in motion, communication between our Capital and Rome has never been stronger. A direct channel has been established for matters both spiritual and temporal. Guidance from the Vatican now shapes our policies, and offshore factories have been established with the Vatican's resources. America begins to look ever more like the shining bastion of faith it was destined to be."
+ KMT_american_crusade:0 "The American Crusade"
+ KMT_american_crusade_desc:0 "Faith and steel shall march as one. The enemies of the Church and of America whether they dwell in heresy or corruption will face the fire of divine justice. With God's will, and [KMT.GetLeader] command, the Knights of Malta shall once again ride forth into battle."
+ KMT_you_shall_know_the_truth:0 "You Shall Know the Truth..."
+ KMT_you_shall_know_the_truth_desc:0 "Through devotion, education, and guidance from the Holy See, the American people are being reshaped into a nation of faith and moral clarity. The truth of divine law illuminates every facet of society, revealing what was once hidden by decadence and deceit."
+ KMT_deus_vult:0 "Deus Vult"
+ KMT_deus_vult_desc:0 "God wills it!\n\nThe cry that once echoed through the Holy Lands now returns, reborn in the heart of America. The faithful rise to answer the call, factories produce weapons of righteousness, and the banners of Christendom are raised high once more. This time, the crusade begins not in Jerusalem, but in the New World and not to reconquer, but to unify a God-fearing Nation once again."
+ KMT_and_the_truth_shall_set_you_free:0 "...and the Truth Shall Set You Free"
+ KMT_and_the_truth_shall_set_you_free_desc:0 "A purified America stands tall, united under faith and strength. The lies of the old world are gone and replaced by divine truth and moral certainty. With God's truth as our weapon, and our people as His soldiers, the nation is reborn into holy freedom."
+ KMT_rally_the_faithful:0 "Rally the Faithful"
+ KMT_rally_the_faithful_desc:0 "The time for doubt has ended. Across the nation, catholics fill churches once again with those seeking purpose in divine truth, abroad, thousands of volunteers prepare to come and fight in America. Priests, monks, and lay believers alike pledge themselves to the holy cause of rebuilding America under the One True Church's law. The faithful no longer whisper. They march."
+ KMT_army_of_god:0 "Army of God"
+ KMT_army_of_god_desc:0 "Faith without steel is faith that withers. As the Lord's chosen nation, we must wield both prayer and power. The lease of the Popemobile by the Vatican gives us a Mobile HQ to use in the frontline. This also symbolizes the merging of the spiritual and the temporal: the sword guided by the cross. Let our armies march not for conquest, but for divine justice."
+ KMT_catholicism_with_american_characteristics:0 "Catholicism with American Characteristics"
+ KMT_catholicism_with_american_characteristics_desc:0 "In order to win wars, the American way beats none other. Blending faith with innovation, devotion with weapons, we will craft a distinctly American Catholicism: with strong war equipment."
+ KMT_forgive_sinners_heretics_traitors:0 "Forgive the Sinners, Heretics, and Traitors"
+ KMT_forgive_sinners_heretics_traitors_desc:0 "We were commanded to forgive seventy times seven. Even those who turned from the light, who doubted or rebelled, may yet find redemption in this holy cause. Let mercy be our weapon, and unity, our victory."
+ KMT_one_nation_under_god_undivisible:0 "One Nation Under God, Indivisible"
+ KMT_one_nation_under_god_undivisible_desc:0 "The sacred and the civic are now one. America stands reborn—not merely as a nation, but as a covenant. The faithful are united under one banner, one creed, one divine destiny. Truly, we are indivisible beneath the gaze of Heaven."
+ KMT_submition_to_the_pope:0 "Submission to the Pope"
+ KMT_submition_to_the_pope_desc:0 "The time has come to yield fully to the authority of the Holy Father. America's salvation depends on it. The Vatican shall guide our hand, and in doing so, our nation will become the beating heart of Christendom renewed."
+ KMT_new_catholic_state:0 "The New Catholic State"
+ KMT_new_catholic_state_desc:0 "Under the leadership of Cardinal Robert Prevost, America takes its place not as a vassal of Rome, but as a sovereign Holy State: devout, proud, and distinctly American. The age of secular empires is over; the era of the faithful republic has begun."
+
+ # Army
+ KMT_upgrade_fort_mccoy:0 "Upgrade Fort McCoy"
+ KMT_upgrade_fort_mccoy_desc:0 "Originally established in 1909, Fort McCoy has been a 60,000 acre U.S. Army Reserve installation. Now we shall make it our base of operations, giving it a much needed upgrade and readying it for the coming wars."
+ KMT_drone_investments:0 "Drone Investments"
+ KMT_drone_investments_desc:0 "Unmanned systems are the future of warfare. And the future has arrived. By investing in drone development, we can enhance our reconnaissance, deliver precise strikes, and reduce the risks to our soldiers. In the skies above the battlefield, our machines will watch, follow, and destroy."
+ KMT_rocket_investments:0 "Rocket Investments"
+ KMT_rocket_investments_desc:0 "Long-range firepower could mean the difference between holding the line and utter collapse. With strategic funding directed toward rocket research and deployment, we aim to unleash devastation from afar, punishing our enemies before they reach us."
+ KMT_keep_guerrilla_warfare:0 "Maintain the Guerrilla Doctrine"
+ KMT_keep_guerrilla_warfare_desc:0 "While others push for a transition to conventional, large-scale military tactics, our experience has proven the value of guerrilla warfare. It is a doctrine forged in hardship, favoring mobility, ambushes and unconventional strikes. By refining and preserving these methods, we ensure that our forces remain unpredictable and resilient in the face of any threat."
+ KMT_army_reform:0 "Reform the Army"
+ KMT_army_reform_desc:0 "The era of irregular warfare has passed as the [GLA.GetName] no longer exists and we are no longer on a extremely disadvantageous position. To secure our future, we must adopt a professional, disciplined, and modern military structure. By standardizing training, equipping our soldiers with advanced weaponry, and organizing our forces for large-scale operations, we will transform our army into a formidable, conventional fighting force capable of meeting any challenge head-on."
+ KMT_urban_assault_tactics:0 "Urban Assault Tactics"
+ KMT_urban_assault_tactics_desc:0 "The future of warfare will be decided in the streets and alleyways of our cities. By studying and perfecting urban combat techniques, our commanders will be prepared to clear enemy positions block by block, turning the urban landscape into a weapon in our hands."
+ KMT_state_patrol:0 "Reinvent the State Patrol"
+ KMT_state_patrol_desc:0 "To maintain law and order in both urban centers and rural communities, we will reorganize the State Patrol. A police force trained for rapid response and equipped with military police units, the State Patrol will ensure our control over occupied territories and suppress unrest efficiently."
+ KMT_mountain_training:0 "Mountain Training"
+ KMT_mountain_training_desc:0 "We will prepare our troops for the harshest terrain by introducing rigorous mountain warfare courses. Soldiers will be trained to fight, survive, and maneuver effectively in high-altitude and rugged environments, giving us the edge in any mountainous engagement."
+ KMT_military_infraestructure:0 "Military Infrastructure Expansion"
+ KMT_military_infraestructure_desc:0 "Our military might is only as strong as the infrastructure that supports it. By investing in advanced construction techniques and prioritizing strategic projects, we can ensure our armed forces have the bases, defenses, and facilities they need to operate at peak efficiency."
+ KMT_mass_produce_basic_guns:0 "Mass-Produce Basic Firearms"
+ KMT_mass_produce_basic_guns_desc:0 "Quantity has a quality all its own. By simplifying our weapon designs and standardizing production lines, we can rapidly arm our troops with easy-to-produce rifles, ensuring no soldier goes into battle empty-handed."
+ KMT_vietnam_lesson:0 "Study the Vietnam Lesson"
+ KMT_vietnam_lesson_desc:0 "The Vietnam War taught the world the brutal realities of guerrilla warfare and the importance of both strategy and political will. By studying its battles, logistics, and political consequences, we can prepare ourselves for conflicts where conventional tactics alone are not enough."
+ KMT_logistical_training:0 "Logistical Training"
+ KMT_logistical_training_desc:0 "Guerrilla tactics alone cannot win a war without supplies. By training our forces in advanced logistics, supply management and rationing, we ensure that our fighters can operate for longer periods, deep behind enemy lines, without losing effectiveness."
+ KMT_patience_is_key:0 "Patience Is Key"
+ KMT_patience_is_key_desc:0 "A war of attrition favors those who can wait, plan, and strike at the perfect moment. By teaching our commanders and soldiers the value of patience, discipline, and precise timing, we ensure that our operations are conducted only when conditions are optimal."
+ KMT_national_guard:0 "Reestablish the National Guard"
+ KMT_national_guard_desc:0 "The National Guard once stood as the backbone of our homeland defense. By restoring this proud institution, we create a force ready to respond to emergencies, protect key infrastructure, and bolster our regular army during times of war."
+ KMT_artillery_investment:0 "Artillery Investment"
+ KMT_artillery_investment_desc:0 "Artillery has always been the king of the battlefield. By dedicating significant resources to improving our guns, shells, and crews, we can ensure our firepower overwhelms the enemy before they even get close."
+ KMT_manoverability_exercices:0 "Manoeuvrability Exercises"
+ KMT_manoverability_exercices_desc:0 "The modern battlefield is fluid and unpredictable. By conducting large-scale manoeuvre exercises, our troops and commanders will learn to react faster, strike where the enemy is weakest, and exploit breakthroughs with speed and precision."
+ KMT_shoot_to_kill:0 "Shoot to Kill"
+ KMT_shoot_to_kill_desc:0 "War is not won by those who hesitate. Our forces embrace a mindset of decisive action, striking swiftly and without mercy to end battles before they begin."
+ KMT_our_motto_is_forward:0 "Our Motto is Forward"
+ KMT_our_motto_is_forward_desc:0 "Wisconsin's motto is "Forward!". We must adopt it in several ways. Our creed is momentum: pressing forward before the enemy can recover, striking without pause, and keeping the initiative in the battlefield and in the labs until victory is ours."
+ KMT_glory_to_the_army:0 "Glory to the Army"
+ KMT_glory_to_the_army_desc:0 "The people stand in awe of our military's valor. Resources, recruits, and the will to fight surge as the nation rallies behind its soldiers, ready to sacrifice for victory."
+
+ # Airforce
+ KMT_brand_new_airforce:0 "Brand New Airforce"
+ KMT_brand_new_airforce_desc:0 "Reestablishing the Airforce is a matter of National Security. How do we expect to suport our army if bombs are dropping from the skies and no plane on our side to protect them?"
+ KMT_airplane_production:0 "Airplane Production"
+ KMT_airplane_production_desc:0 "A modern air force is only as strong as the factories that sustain it. By expanding our production capabilities, we ensure a steady flow of fighters and bombers to dominate the skies."
+ KMT_airport_construction:0 "Airport Construction"
+ KMT_airport_construction_desc:0 "Aircraft are useless without proper infrastructure. We will build new air bases to project our power farther, respond faster, and keep our pilots supplied no matter where the battle takes us."
+ KMT_cloud_training:0 "Training in the Clouds"
+ KMT_cloud_training_desc:0 "Our pilots must master not just the controls of their machines, but the very skies themselves. Intensive aerial training programs will produce an elite corps capable of outmaneuvering any foe."
+ KMT_paratrooper_forces:0 "Paratrooper Forces"
+ KMT_paratrooper_forces_desc:0 "With rigorous training and fearless determination, we can deploy elite paratrooper divisions deep behind enemy lines, striking where they least expect and disrupting their plans before they can react."
+ KMT_proud_airforce:0 "Proud Airforce"
+ KMT_proud_airforce_desc:0 "Our Airforce is not merely a military branch. It is a symbol of national pride. With the best pilots, finest machines, and unwavering dedication, we will rule the skies."
+
+ # Navy
+ KMT_great_lakes_shipbuilding:0 "Great Lakes Shipbuilding"
+ KMT_great_lakes_shipbuilding_desc:0 "Our access to the Great Lakes provides a strategic advantage for naval construction. By investing in dockyards and infrastructure along the shores, we can rapidly expand our fleet and ensure our naval forces are ready to defend our interests."
+ KMT_reacall_the_admirals:0 "Recall the Admirals"
+ KMT_reacall_the_admirals_desc:0 "Many of our most skilled naval officers have been sidelined or retired in recent years. By recalling these seasoned admirals to active duty, we restore valuable expertise and leadership to our fleet, ensuring that our navy sails under the guidance of the best minds available."
+ KMT_naval_skill:0 "Naval Modernization Program"
+ KMT_naval_skill_desc:0 "Superior fleets are built not just in shipyards, but in laboratories and design bureaus. By investing in cutting-edge naval technology, improved ship designs, and modern equipment, we will ensure our navy stays ahead of the competition."
+ KMT_naval_speed:0 "Engines of Victory"
+ KMT_naval_speed_desc:0 "Speed is life at sea. Upgrading our vessels with improved engines and streamlining fleet maneuvers will allow us to dictate the terms of engagement, striking fast and withdrawing before the enemy can respond."
+ KMT_train_marines:0 "Forge the Marines"
+ KMT_train_marines_desc:0 "Victory at sea is meaningless if we cannot project power ashore. By forming and training specialized marine units, we will master the art of amphibious warfare, ensuring swift and decisive landings in even the most hostile environments."
+ KMT_rulling_the_lakes:0 "Masters of the Lakes"
+ KMT_rulling_the_lakes_desc:0 "Our control of the Great Lakes is absolute. With unmatched naval strength, seasoned crews, and command of every vital waterway, no enemy fleet can challenge us. These waters are ours to rule."
+ KMT_carrier_focus:0 "Carrier Supremacy"
+ KMT_carrier_focus_desc:0 "The future of naval warfare lies in the sky above the sea. By investing in advanced carrier designs and specialized training for carrier-based pilots, we will dominate the waves from beyond the horizon."
+ KMT_sea_and_air:0 "Sea and Sky Command"
+ KMT_sea_and_air_desc:0 "True supremacy is achieved when sea and air forces fight as one. By uniting our naval and aerial power into a single, coordinated doctrine, we ensure unmatched flexibility, reach, and striking power."
+
+ # Industry
+ KMT_dairy_industry:0 "Dairy Industry"
+ KMT_dairy_industry_desc:0 "Wisconsin has long been renowned for its dairy industry, earning the title of "America's Dairyland". Now, in these uncertain times, that proud legacy will serve as the foundation for our industrial revival. From milk to machines, we will turn tradition into strength and build a new future from the farms that fed a nation."
+ KMT_badger_army_ammo:0 "Badger Amry Ammunition Plant"
+ KMT_badger_army_ammo_desc:0 "Once a symbol of America's wartime might, the Badger Army Ammunition Plant was decommissioned in 1997. But in our time of need, its dormant factories and vast infrastructure offer an opportunity. We will reclaim and restore the facility, reigniting its forges to produce the arms and ammunition our forces require. The Badger will roar again!"
+ KMT_logistical_reconfiguration:0 "Logistical Reconfiguration"
+ KMT_logistical_reconfiguration_desc:0 "Improving the logistical network around Fort McCoy will strengthen our ability to supply and maneuver forces, giving us a vital edge in the struggles to come. A well-fed, well-equipped army is one that wins wars."
+ KMT_transportation_effort:0 "Transportation Efforts"
+ KMT_transportation_effort_desc:0 "Our supply lines are the veins of our war effort. By investing in roads, rails, and transport hubs, we can ensure that men, machines, and materials reach the front swiftly and reliably. Logistics may not win glory, but they do win wars."
+ KMT_resource_effort:0 "Scraping the Earth"
+ KMT_resource_effort_desc:0 "We were not blessed with vast oil fields or rich veins of iron. War, however, does not wait for fortune. If we are to stand a chance, we must scour every inch of our territory for usable materials: sand pits, gravel quarries, forgotten mines, ... anything that can be turned into bullets, steel or war material. No resource, however minor, shall go to waste."
+ KMT_industry_kick:0 "Kickstart the Industry"
+ KMT_industry_kick_desc:0 "Our economy has been struggling, but with decisive government action and targeted investments, we can breathe new life into our factories and workshops. This surge in industrial activity will lay the foundation for a stronger, self-sufficient nation."
+ KMT_military_industry_expansion:0 "Military Industry Expansion"
+ KMT_military_industry_expansion_desc:0 "With the growing demands of modern warfare, our armament production must increase. By expanding our military factories and production capacity, we can ensure our troops have the weapons and equipment they need."
+ KMT_rust_belt_military_industry:0 "Rust Belt Arsenal"
+ KMT_rust_belt_military_industry_desc:0 "The industrial heartland of our nation, once in decline, will be repurposed into a powerhouse of military production. Idle factories will roar back to life, dedicated to supplying the front lines."
+ KMT_great_lakes_military_industrial_complex:0 "Great Lakes Military Industrial Complex"
+ KMT_great_lakes_military_industrial_complex_desc:0 "Around the Great Lakes, a web of factories, suppliers, and logistics networks will form an enduring military-industrial complex. This infrastructure will secure our defense industry for decades, ensuring our armed forces are always equipped for victory."
+ KMT_cheese_production:0 "Expand Cheese Production"
+ KMT_cheese_production_desc:0 "By investing in modern dairy facilities and expanding our food processing capabilities, we can increase both our agricultural output and our industrial capacity. This industry not only feeds the nation but fuels its economy."
+ KMT_lumber_production:0 "Expand Lumber Industry"
+ KMT_lumber_production_desc:0 "Our vast forests can serve as the backbone of a growing civilian industry. By improving logging operations and processing plants, we ensure a steady supply of materials for construction and manufacturing."
+ KMT_national_civilian_industry:0 "National Civilian Industry"
+ KMT_national_civilian_industry_desc:0 "Prioritizing the civilian sector will create a robust, diversified economy, ready to support long-term growth and prosperity. A strong civilian base ensures stability, even if it means diverting focus from the military."
+ KMT_rust_belt_back_on_work:0 "Rust Belt Back to Work"
+ KMT_rust_belt_back_on_work_desc:0 "With our military and civilian industries stabilized, it is time to restore the Rust Belt to its former glory. Reopening factories and bringing workers back will provide both economic growth and political strength."
+ KMT_manufactoring_industry:0 "Manufacturing Industry"
+ KMT_manufactoring_industry_desc:0 "By balancing both military and civilian production, we can ensure a diversified industrial base. Factories for both weapons and goods will secure our self-sufficiency and resilience."
+ KMT_tech_revolution:0 "Technological Revolution"
+ KMT_tech_revolution_desc:0 "We must encourage a wave of innovation across our nation. By investing in research facilities and intellectual talent, we are paving the way for breakthroughs in industry, science, and warfare."
+ KMT_alice_in_dairyland:0 "Alice in Dairyland"
+ KMT_alice_in_dairyland_desc:0 "With our dairy industry thriving, it's time to turn it into a true economic powerhouse. High-quality products and improved efficiency will make our goods sought after at home and abroad."
+ KMT_software_investments:0 "Software Investments"
+ KMT_software_investments_desc:0 "By channeling resources into the rapidly growing software sector, we ensure our industries, military, and administration benefit from cutting-edge digital solutions. These investments will yield both economic efficiency and strategic advantages."
+ KMT_second_chicago_world_fair:0 "Second Chicago World's Fair"
+ KMT_second_chicago_world_fair_desc:0 "The first Chicago World's Fair showcased the marvels of the industrial age. Now, decades later, we will host a second exposition to highlight our technological advancements, cultural achievements, and industrial might to the world."
+ KMT_restore_focus_on_energy_plan:0 "Restore Focus on Energy Plan"
+ KMT_restore_focus_on_energy_plan_desc:0 "The original Focus on Energy Plan was meant to modernize our power infrastructure, invest in alternative fuels, and ensure our industries run at full capacity. After the 2020 debacle it died. Now is the time to refocus our efforts, securing the resources and technology needed for a stronger, more independent energy sector."
+ KMT_nuclear_energy:0 "Embrace Nuclear Energy"
+ KMT_nuclear_energy_desc:0 "Nuclear power promises unparalleled efficiency and energy output. Though costly and controversial, it could provide our industry with nearly limitless energy while advancing our scientific capabilities."
+ KMT_solar_and_wind:0 "Solar and Wind Investments"
+ KMT_solar_and_wind_desc:0 "Renewable energy offers a cleaner, more sustainable path forward. Solar fields and wind turbines can gradually replace fossil fuels, reducing our dependence on imports and securing long-term growth."
+ KMT_natural_gas:0 "Expand Natural Gas Development"
+ KMT_natural_gas_desc:0 "Natural gas provides a reliable and abundant transitional energy source. By modernizing extraction and distribution, we can secure immediate benefits to our economy and fuel our industries at a lower cost."
+ KMT_greatest_industry_in_the_world:0 "The Greatest Industry in the World"
+ KMT_greatest_industry_in_the_world_desc:0 "From the Rust Belt to our modernized energy grid, our industry has reached unprecedented heights. With factories humming, infrastructure rising, and resources secured, our territory stands as the industrial powerhouse of the world."
+
+ # Last 2
+ KMT_real_american_spirit:0 "The Real American Spirit"
+ KMT_real_american_spirit_desc:0 "Forged in struggle and triumph, our nation embodies the true American spirit. Unity, strength, and determination define us, and now the world shall see the rebirth of an indomitable America."
+ KMT_great_lakes_unbound:0 "Great Lakes Unbound"
+ KMT_great_lakes_unbound_desc:0 "No longer bound by weakness or division, the Great Lakes rise as a true power of their own. Confident and unshackled, our region shall chart its destiny on its own terms."
+
+########  ########  ######  ####  ######  ####  #######  ##    ##  ######  
+##     ## ##       ##    ##  ##  ##    ##  ##  ##     ## ###   ## ##    ## 
+##     ## ##       ##        ##  ##        ##  ##     ## ####  ## ##       
+##     ## ######   ##        ##   ######   ##  ##     ## ## ## ##  ######  
+##     ## ##       ##        ##        ##  ##  ##     ## ##  ####       ## 
+##     ## ##       ##    ##  ##  ##    ##  ##  ##     ## ##   ### ##    ## 
+########  ########  ######  ####  ######  ####  #######  ##    ##  ######  
+
+ KMT_counter_revolution_mission:0 "The Counter-Revolutionaries"
+ KMT_counter_revolution_mission_desc:0 "After the Weathermen's coup shattered the Coalition of the Willing, the state was left without its old leadership. Some fled, others vanished into the shadows, and many were jailed or purged. Into this void steps a bizarre collection of rascalions, unserious politicians, and flamboyant public figures. Though lacking discipline and unity, they have begun to rally under the banner of the so-called "Unholy Coalition" hoping to restore order in their own chaotic image."
+
+ KMT_counter_revolution:0 "The Counter-Revolution"
+ KMT_counter_revolution_desc:0 "The Counter-Revolutionaries will take up arms if we fail to deal with them!"
+ KMT_propaganda:0 "Marxist Propaganda"
+ KMT_raid_weapons:0 "Raid Weapon Depots"
+ KMT_arm_black_militias:0 "Arm Black Militias"
+
+ KMT_nehlen_missions:0 "Nehlen's Political Platform"
+ KMT_nehlen_missions_desc:0 "We did it! Nehlen is firmly in power. Now we move on to reshape America, this fallen nation!"
+
+ KMT_natalism:0 "Natlism"
+ KMT_white_supremacy:0 "White Supremacy"
+ KMT_protectionism:0 "Protectionism"
+ KMT_anti_semitism:0 "Antisemitism"
+ KMT_help_the_klan:0 "Help the Klan"
+ KMT_help_the_nazis:0 "Help the Nazis"
+ KMT_remember_yockey:0 "Remember Yockey"
+
+ KMT_appoint_loyal_judge:0 "Appoint Loyal Judge"
+ KMT_give_power_to_executive:0 "Give Power to the Executive Branch"
+ KMT_give_power_to_judicial:0 "Give Power to the Judiciary Branch"
+ KMT_send_constitucional_questions:0 "Send Constitucional Questions to the Courts"
+
+ #######  ######## ##     ## ######## ########      ######  ######## ##     ## ######## ######## 
+##     ##    ##    ##     ## ##       ##     ##    ##    ##    ##    ##     ## ##       ##       
+##     ##    ##    ##     ## ##       ##     ##    ##          ##    ##     ## ##       ##       
+##     ##    ##    ######### ######   ########      ######     ##    ##     ## ######   ######   
+##     ##    ##    ##     ## ##       ##   ##            ##    ##    ##     ## ##       ##       
+##     ##    ##    ##     ## ##       ##    ##     ##    ##    ##    ##     ## ##       ##       
+ #######     ##    ##     ## ######## ##     ##     ######     ##     #######  ##       ##      
+ kmt_rejected_meeting:0 "Rejected Meeting"
+ kmt_claimed_state:0 "[KMT.GetName] and [DET.GetName] have agreed between them that this is a [KMT.GetAdjective] claim."
+ det_claimed_state:0 "[KMT.GetName] and [DET.GetName] have agreed between them that this is a [DET.GetAdjective] claim."
+ KMT_doing_cr:0 "Dealing with the Counter-Revolution"
+ KMT_john_deere:0 "John Deere"
+ KMT_kohler:0 "Kohler Co."
+ KMT_milwaukee_tool:0 "Milwaukee Tool"
+ KMT_wec_energy:0 "WEC Energy Group"
+ decision_cost_CP_50: "£command_power  §Y50§!"
+ decision_cost_CP_50_blocked: "£command_power  §R50§!"
+ decision_cost_CP_50_tooltip: "It costs £command_power  §Y50§! to take the decision"
+ decision_cost_IE_2000: "£infantry_equipment_text_icon  §Y2000§!"
+ decision_cost_IE_2000_blocked: "£infantry_equipment_text_icon  §R2000§!"
+ decision_cost_IE_2000_tooltip: "It costs £infantry_equipment_text_icon  §Y2000§! to take the decision"
+ KMT_judicial_bop:0 "Executive-Judicial Influence Conflict"
+ imperial_presidency:0 "Imperial Presidency"
+ great_executive_power:0 "Great Executive Power"
+ influential_president:0 "Influential President"
+ meddling_judicial:0 "Meddling Judicial"
+ influential_judicial:0 "Powerful Judicial"
+ supreme_judicial:0 "Supreme Judicial Power"
+ judicial_authority:0 "Judicial Authority"
+ executive_authority:0 "Executive Authority"
+ KMT_papal_plan_accepted:0 "The Papal Restoration Plan has been accepted"
+ KMT_doing_jud:0 "Dealing with the Judicial Branch"

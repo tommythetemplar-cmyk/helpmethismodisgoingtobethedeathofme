@@ -1,0 +1,28 @@
+capital = 423 #Lincoln
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_politics = {
+	ruling_party = autocratic
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+add_ideas = {
+	International_Vaccines
+}
+set_popularities = {
+	autocratic = 50
+	republican = 16
+	democrat = 34
+	authoritarian_left = 0
+	libertarian_right = 0
+	libertarian_left = 0
+}
+
+### Country Leaders ###
+recruit_character = NBR_bob_krist
+recruit_character = NBR_pete_ricketts

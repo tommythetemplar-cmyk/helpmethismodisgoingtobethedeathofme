@@ -1,0 +1,146 @@
+add_namespace = rhodesia
+
+country_event = {
+	id = rhodesia.1 #southern american nations debate wheather they support rhodesia
+	title = rhodesia.1.t
+	desc = rhodesia.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = rhodesia.1.a
+		add_political_power = 100
+		add_manpower = 2500
+		add_equipment_to_stockpile = {
+	 	    type = infantry_equipment
+		    amount = 1000
+		   producer = VEN
+		}
+		add_equipment_to_stockpile = {
+	 	    type = infantry_equipment
+		    amount = 1500
+		   producer = VEN
+		}
+		add_equipment_to_stockpile = {
+	 	    type = infantry_equipment
+		    amount = 1000
+		   producer = VEN
+		}
+		division_template = {
+		    name = "Brazilian Brigade"
+		#    division_names_group =
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 0 y = 3 }
+				infantry = { x = 0 y = 4 }
+				infantry = { x = 0 y = 5 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 1 y = 3 }
+				infantry = { x = 1 y = 4 }
+				infantry = { x = 1 y = 5 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+				infantry = { x = 2 y = 3 }
+				infantry = { x = 2 y = 4 }
+				infantry = { x = 2 y = 5 }
+			}
+		}
+		505 = {
+			create_unit = {
+				division = "name = \"Brazilian Volunteers\" division_template = \"Brazilian Brigade\" start_experience_factor = 0.9 start_equipment_factor = 1.0" 
+				owner = RHO
+			}
+		}
+	}
+}
+news_event = {
+	id = rhodesia.2
+	title = rhodesia.2.t
+	desc = rhodesia.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = rhodesia.2.a
+		add_stability = 0.1
+	}
+}
+country_event = {
+	id = rhodesia.3
+	title = rhodesia.3.t
+	desc = rhodesia.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = rhodesia.3.a
+		add_political_power = 50
+		add_popularity = {
+           ideology = libertarian_left
+           popularity = 0.05
+        }
+		add_popularity = {
+           ideology = democrat
+           popularity = 0.1
+        }
+		add_popularity = {
+           ideology = republican
+           popularity = 0.25
+        }
+		add_popularity = {
+           ideology = autocratic
+           popularity = 0.1
+        }
+		add_popularity = {
+           ideology = libertarian_right
+           popularity = 0.15
+        }
+		add_popularity = {
+           ideology = authoritarian_left
+           popularity = 0.05
+        }
+	}
+}
+country_event = {
+	id = rhodesia.4
+	title = rhodesia.4.t
+	desc = rhodesia.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = rhodesia.4.a
+		add_political_power = -100
+	}
+}
+country_event = {
+	id = rhodesia.5
+	title = rhodesia.5.t
+	desc = rhodesia.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = rhodesia.5.a
+		add_stability = -0.15
+		add_war_support = -0.05
+		add_political_power = -25
+        }
+	}
+}
+country_event = {
+	id = rhodesia.6
+	title = rhodesia.6.t
+	desc = rhodesia.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = rhodesia.6.a
+	}
+}

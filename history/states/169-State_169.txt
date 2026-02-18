@@ -1,0 +1,28 @@
+
+state={
+	id=169
+	name="STATE_169"
+	provinces={
+		667 1498 3505 3736 4649 4931 5208 5722 9223 9278 9331 9364 9392 9408 9431 9471 9499 
+	}
+
+	resources={
+		aluminium = 2
+	}
+
+		history={
+		owner = VIR
+		add_core_of = VIR
+
+		victory_points = {
+			9408 3 #Harrisonburg
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	manpower=334300
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

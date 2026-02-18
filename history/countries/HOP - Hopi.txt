@@ -1,0 +1,96 @@
+capital = 511
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	Theli_1 = 1
+}
+
+set_politics = {
+	ruling_party = libertarian_right
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+add_ideas = {
+	International_Vaccines
+}
+
+### Country Leaders ###
+recruit_character = HOP_timothy_nuvangyaoma
+recruit_character = HOP_james_mason
+recruit_character = HOP_augustus_sol_invictus
+recruit_character = HOP_paul_miller
+recruit_character = HOP_brandon_russell
+recruit_character = HOP_daniel_larson
+recruit_character = HOP_cailen_cambeul
+
+### Generals ###
+recruit_character = HOP_kevin_strom
+recruit_character = HOP_mark_collett
+recruit_character = HOP_davis_jefferson
+recruit_character = HOP_christopher_sherman
+recruit_character = HOP_daniel_burnside
+recruit_character = HOP_denys_prokopenko
+recruit_character = HOP_mykyta_nadtochiy
+recruit_character = HOP_denis_valliullovich_gariyev
+recruit_character = HOP_joshua_caleb_sutter
+recruit_character = HOP_kenneth_leland_morgan
+
+#advisors
+recruit_character = HOP_erich_gliebe
+recruit_character = HOP_herman_honaie
+recruit_character = HOP_burt_colucci
+recruit_character = HOP_jeff_schoep
+recruit_character = HOP_harry_hughes
+recruit_character = HOP_joel_patterson
+recruit_character = HOP_chris_polhaus
+recruit_character = HOP_jon_minadeo
+recruit_character = HOP_matt_hale
+recruit_character = HOP_william_white_williams
+recruit_character = HOP_sidney_horton
+recruit_character = HOP_michael_birdsong 
+recruit_character = HOP_tyler_wentzel 
+recruit_character = HOP_parker_anthony_wilson 
+recruit_character = HOP_benjamin_drake_daley  
+recruit_character = HOP_eric_the_butcher_fairburn 
+recruit_character = HOP_william_johnson 
+recruit_character = HOP_jamie_kelson 
+recruit_character = HOP_billy_roper 
+recruit_character = HOP_michail_chkhikvishvili
+recruit_character = HOP_don_black
+recruit_character = HOP_rocky_joe_suhayda
+#note- have people who are unlocked later at bottom, it looks nicer.
+
+
+set_popularities = {
+	autocratic = 0
+	republican = 0
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 100
+	libertarian_left = 0
+}
+#super event
+set_variable = {
+    var = super_event
+    value = token:HOP_super_event
+}

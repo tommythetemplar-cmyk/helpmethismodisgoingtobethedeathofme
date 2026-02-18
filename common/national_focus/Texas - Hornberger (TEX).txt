@@ -1,0 +1,1347 @@
+focus_tree = {
+	id = texas_hornberger_lolberts
+	country = {
+		factor = 0
+		#modifier = {
+		#	add = 90
+		#	tag = TEX
+		#}
+	}
+	shared_focus = TEX_economy
+	continuous_focus_position = { x = 50 y = 3000 }
+	default = no
+	focus = {
+		id = TEX_2_bright_future
+		icon = GFX_focus_tex_bigot
+		cost = 1.00
+		x = 10
+		y = 0
+		#relative_position_id = 
+		completion_reward = {
+			add_stability = 0.10
+			if = {
+				limit = {
+					has_idea = TEX_true_neutrality
+				}
+				remove_ideas = TEX_true_neutrality
+			}
+			if = {
+				limit = {
+					has_idea = TEX_great_frost_1
+				}
+				remove_ideas = TEX_great_frost_1
+			}
+			if = {
+				limit = {
+					has_idea = TEX_great_frost_2
+				}
+				remove_ideas = TEX_great_frost_2
+			}
+			if = {
+				limit = {
+					has_idea = TEX_great_frost_3
+				}
+				remove_ideas = TEX_great_frost_3
+			}
+			if = {
+				limit = {
+					has_idea = TEX_great_frost_4
+				}
+				remove_ideas = TEX_great_frost_4
+			}
+			if = {
+				limit = {
+					has_idea = TEX_New_Mexican_Terrorism
+				}
+				remove_ideas = TEX_New_Mexican_Terrorism
+			}
+			if = {
+				limit = {
+					has_idea = TEX_Oklahoma_Rebels
+				}
+				remove_ideas = TEX_Oklahoma_Rebels
+			}
+			if = {
+				limit = {
+					has_idea = TEX_powerful_oil_barons
+				}
+				remove_ideas = TEX_powerful_oil_barons
+			}
+			if = {
+				limit = {
+					has_idea = TEX_friendly_oil_barons
+				}
+				remove_ideas = TEX_friendly_oil_barons
+			}
+			if = {
+				limit = {
+					has_idea = TEX_oil_baron_influence
+				}
+				remove_ideas = TEX_oil_baron_influence
+			}
+			if = {
+				limit = {
+					has_idea = TEX_oil_barons_crushed
+				}
+				remove_ideas = TEX_oil_barons_crushed
+			}
+			if = {
+				limit = {
+					has_idea = TEX_oil_barons_controlled
+				}
+				remove_ideas = TEX_oil_barons_controlled
+			}
+			if = {
+				limit = {
+					has_idea = TEX_oil_barons_in_gov
+				}
+				remove_ideas = TEX_oil_barons_in_gov
+			}
+			if = {
+				limit = {
+					has_idea = TEX_NRA_empowered
+				}
+				remove_ideas = TEX_NRA_empowered
+			}
+			if = {
+				limit = {
+					has_idea = TEX_NRA_moderate
+				}
+				remove_ideas = TEX_NRA_moderate
+			}
+			if = {
+				limit = {
+					has_idea = TEX_NRA_finished
+				}
+				remove_ideas = TEX_NRA_finished
+			}
+		}
+
+	}
+	focus = {
+		id = TEX_2_shit
+		icon = GFX_goal_Texan_Coup
+		cost = 1.00
+		relative_position_id = TEX_2_bright_future
+		prerequisite = {
+			focus = TEX_2_bright_future
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_political_power = 1
+		}
+
+	}
+	focus = {
+		id = TEX_2_fuck_fuck_fuck
+		icon = GFX_goal_WHYLINEGODOWN
+		cost = 1.00
+		prerequisite = {
+			focus = TEX_2_shit
+		}
+		x = 0
+		y = 1
+		relative_position_id = TEX_2_shit
+		completion_reward = {
+			add_political_power = 1
+		}
+
+	}
+	focus = {
+		id = TEX_stop_it
+		icon = GFX_goal_Texas
+		cost = 1.00
+		prerequisite = {
+			focus = TEX_2_fuck_fuck_fuck
+		}
+		x = 0
+		y = 1
+		relative_position_id = TEX_2_fuck_fuck_fuck
+		completion_reward = {
+			add_political_power = 1
+		}
+
+	}
+	focus = {
+		id = TEX_god_fucking_dammit
+		icon = GFX_goal_MOL_image_stability
+		cost = 1
+		prerequisite = {
+			focus = TEX_stop_it
+		}
+		x = 0
+		y = 1
+		relative_position_id = TEX_stop_it
+		completion_reward = {
+			add_war_support = 0.10
+			country_event = alamo.15
+		}
+
+	}
+	focus = {
+		id = TEX_central_texas_secured
+		icon = GFX_goal_Force_Texas_into_the_fold_war
+		cost = 5.00
+		prerequisite = {
+			focus = TEX_god_fucking_dammit
+		}
+		x = 0
+		y = 1
+		relative_position_id = TEX_god_fucking_dammit
+		#available = { has_war = no }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = TEX_fill_logistical_problems_cw
+		icon = GFX_goal_CSA_trucks
+		cost = 1.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = -4
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_global_flag = texan_collapse }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    				type = motorized_equipment
+    				amount = 750
+			}
+		}
+	}
+	focus = {
+		id = TEX_emergency_factory_construction_cw
+		icon = GFX_focus_generic_reorient_production
+		cost = 1.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = 4
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_global_flag = texan_collapse }
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    				type = arms_factory
+    				level = 1
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = TEX_emergency_recruitment_cw
+		icon = GFX_goal_Mandatory_Military_Service
+		cost = 1.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = 6
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_global_flag = texan_collapse }
+		completion_reward = {
+			add_manpower = 50000
+		}
+	}
+	focus = {
+		id = TEX_scavenge_guns_cw
+		icon = GFX_goal_More_Weapons
+		cost = 1.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = -6
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_global_flag = texan_collapse }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = 2500
+			}
+		}
+	}
+	focus = {
+		id = TEX_focus_east_texas
+		icon = GFX_goal_Beto_ORourke_Victory
+		cost = 5.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = -2
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_war = no }
+		will_lead_to_war_with = CRU	
+		will_lead_to_war_with = BET
+		completion_reward = {
+			declare_war_on = {
+				target = CRU
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = BET
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = TEX_focus_west_texas
+		icon = GFX_goal_Free_Texan_Army_Coup
+		cost = 5.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = 2
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_war = no }
+		will_lead_to_war_with = RED
+		will_lead_to_war_with = FTA
+		will_lead_to_war_with = FAL
+		completion_reward = {
+			declare_war_on = {
+				target = RED
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = FTA
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = FAL
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = TEX_focus_north_texas
+		icon = GFX_focus_generic_limited_social_mobilization
+		cost = 5.00
+		prerequisite = {
+			focus = TEX_central_texas_secured
+		}
+		x = 0
+		y = 1
+		relative_position_id = TEX_central_texas_secured
+		available = { has_war = no }
+		will_lead_to_war_with = BLA
+		will_lead_to_war_with = CRN
+		completion_reward = {
+			declare_war_on = {
+				target = CRN
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = BLA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = TEX_texas_restored
+		icon = GFX_goal_Offer_Texas_a_peaceful_Solutions
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_focus_north_texas
+		available = { has_war = no }
+		prerequisite = {
+			focus = TEX_focus_east_texas
+		}
+		prerequisite = {
+			focus = TEX_focus_north_texas
+		}
+		prerequisite = {
+			focus = TEX_focus_west_texas
+		}
+		completion_reward = {
+			set_cosmetic_tag = TEX
+			remove_ideas = TEX_reclaim_texas
+			hidden_effect = {
+				delete_unit = {
+					division_template = "Militia"
+				}
+			}
+			every_state = {
+				limit = { 
+					is_core_of = BLA
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = TEX
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = CRU
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = CRN
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = RED
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = FAL
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = FTA
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = BET
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = TXL
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = { 
+					is_core_of = SAN
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+	
+	
+	# Lolbert political #
+	
+	focus = {
+		id = TEX_texas_restored_libertarian
+		icon = GFX_goal_Freedom_of_Business
+		cost = 5.00
+		x = 24
+		y = 0
+		available = { has_completed_focus = TEX_texas_restored }
+		completion_reward = {
+			add_ideas = TEX_lolbert_texas_idea
+		}
+	}
+	focus = {
+		id = TEX_texas_is_libertarian
+		icon = GFX_goal_Limit_Spending
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_texas_restored_libertarian
+		prerequisite = {
+			focus = TEX_texas_restored_libertarian
+		}
+		completion_reward = {
+			country_event = alamo.16
+		}
+	}
+	focus = {
+		id = TEX_a_bright_future_for_texas
+		icon = GFX_goal_Enshrine_Liberty
+		cost = 1.00
+		x = -3
+		y = 1
+		relative_position_id = TEX_texas_is_libertarian
+		mutually_exclusive = { focus = TEX_share_the_great_future }
+		prerequisite = {
+			focus = TEX_texas_is_libertarian
+		}
+		completion_reward = {
+			add_stability = 0.4
+		}
+	}
+	focus = {
+		id = TEX_share_the_great_future
+		icon = GFX_goal_Cruz_Goes_On
+		cost = 1.00
+		x = 3
+		y = 1
+		relative_position_id = TEX_texas_is_libertarian
+		mutually_exclusive = { focus = TEX_a_bright_future_for_texas }
+		prerequisite = {
+			focus = TEX_texas_is_libertarian
+		}
+		ai_will_do = {
+			base = 0
+		}
+		completion_reward = {
+			add_war_support = 0.15
+			add_political_power = 50
+		}
+	}
+	
+	
+	focus = {
+		id = TEX_enshrine_the_bill_of_rights2
+		icon = GFX_goal_Bill_of_Rights
+		x = 0
+		y = 1
+		relative_position_id = TEX_a_bright_future_for_texas
+		cost = 5
+		prerequisite = {
+			focus = TEX_a_bright_future_for_texas
+			focus = TEX_share_the_great_future
+		}
+		available = {
+		}
+		completion_reward = {
+			country_event = alamo.18
+		}
+	}
+	focus = {
+		id = TEX_embrace_minarchism2
+		icon = GFX_goal_Embrace_Minarchism
+		x = 0
+		y = 1
+		relative_position_id = TEX_enshrine_the_bill_of_rights2
+		cost = 5
+		prerequisite = {
+			focus = TEX_enshrine_the_bill_of_rights2
+		}
+		available = {
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = TEX_lolbert_texas_idea2
+				add_idea = TEX_lolbert_texas_idea3
+			}
+			
+		}
+	}
+	focus = {
+		id = TEX_partner_with_big_business2
+		icon = GFX_goal_Partner_Big_Business
+		x = 2
+		y = 1
+		relative_position_id = TEX_a_bright_future_for_texas
+		cost = 5
+		prerequisite = {
+			focus = TEX_a_bright_future_for_texas
+			focus = TEX_share_the_great_future
+		}
+		available = {
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = TEX_dereg_energy
+		icon = GFX_goal_TEX_Deregulate_Energy
+		x = 0
+		y = 1
+		relative_position_id = TEX_partner_with_big_business2
+		cost = 5
+		prerequisite = {
+			focus = TEX_partner_with_big_business2
+		}
+		available = {
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = synthetic_refinery
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = synthetic_refinery
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = synthetic_refinery
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = TEX_deregulate_industries2
+		icon = GFX_goal_Deregulate_Industry_Abbott
+		x = 1
+		y = 1
+		relative_position_id = TEX_embrace_minarchism2
+		cost = 5
+		prerequisite = {
+			focus = TEX_dereg_energy
+		}
+		prerequisite = {
+			focus = TEX_embrace_minarchism2
+		}
+		available = {
+		}
+		completion_reward = {
+			add_ideas = TEX_lolber_remove_crypto_stock_restrictions
+		}
+	}
+	focus = {
+		id = TEX_a_free_texas2
+		icon = GFX_goal_A_Free_Texas
+		x = 0
+		y = 1
+		relative_position_id = TEX_deregulate_industries2
+		cost = 3
+		prerequisite = {
+			focus = TEX_deregulate_industries2
+		}
+		available = {
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = TEX_lolbert_texas_idea3
+				add_idea = TEX_lolbert_texas_idea4
+			}
+		}
+	}
+	focus = {
+		id = TEX_lower_drinking_age
+		icon = GFX_goal_Children_Social_Media
+		x = -2
+		y = 1
+		relative_position_id = TEX_enshrine_the_bill_of_rights2
+		cost = 5
+		prerequisite = {
+			focus = TEX_enshrine_the_bill_of_rights2
+		}
+		available = {
+		}
+		completion_reward = {
+			add_stability = -0.2
+			add_ideas = TEX_larger_alcohol_market
+		}
+	}
+	focus = {
+		id = TEX_legalize_gambling
+		icon = GFX_goal_Show_Them_True_Libertarianism
+		x = -1
+		y = 1
+		relative_position_id = TEX_lower_drinking_age
+		cost = 5
+		prerequisite = {
+			focus = TEX_lower_drinking_age
+		}
+		available = {
+		}
+		completion_reward = {
+			add_stability = -0.15
+			add_ideas = TEX_gambling_legalized
+		}
+	}
+	focus = {
+		id = TEX_lower_taxes
+		icon = GFX_goal_Limit_Spending
+		x = 1
+		y = 1
+		relative_position_id = TEX_lower_drinking_age
+		cost = 5
+		prerequisite = {
+			focus = TEX_lower_drinking_age
+		}
+		available = {
+		}
+		completion_reward = {
+			add_ideas = TEX_lolbert_tax_system
+		}
+	}
+	
+	focus = {
+		id = TEX_annex_border_states
+		icon = GFX_goal_Increase_Military_Budget
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_share_the_great_future
+		prerequisite = {
+			focus = TEX_share_the_great_future
+		}
+		will_lead_to_war_with = NMX
+		will_lead_to_war_with = LOU
+		will_lead_to_war_with = OKL
+		completion_reward = {
+			create_wargoal = {
+			    target = OKL
+			    type = annex_everything
+			}
+				create_wargoal = {
+					target = LOU
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NMX
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = TEX_invade_nazis2
+		icon = GFX_goal_End_Nazi_Scum
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = TEX_annex_border_states
+		prerequisite = {
+			focus = TEX_annex_border_states
+		}
+		will_lead_to_war_with = NVD
+		will_lead_to_war_with = UNV
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = FIR
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = LIB
+		will_lead_to_war_with = HOP
+		available = {
+		}
+		completion_reward = {
+			create_wargoal = {
+			    target = HOP
+			    type = annex_everything
+			}
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = UNV
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = UTA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = SIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LAS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MOL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CAS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LIB
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = TEX_invade_rockies2
+		icon = GFX_goal_March_on_Northern_Rockies
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_invade_nazis2
+		prerequisite = {
+			focus = TEX_invade_nazis2
+		}
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = IDA
+		completion_reward = {
+				create_wargoal = {
+					target = MON
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = IDA
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = TEX_invade_west_coast2
+		icon = GFX_goal_Destroy_Western_Marxism
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = TEX_invade_nazis2
+		prerequisite = {
+			focus = TEX_invade_nazis2
+		}
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = JFR 
+		will_lead_to_war_with = PRC 
+		will_lead_to_war_with = HLY 
+		will_lead_to_war_with = CST 
+		will_lead_to_war_with = ACF 
+		will_lead_to_war_with = SAC 
+		will_lead_to_war_with = ABG 
+		will_lead_to_war_with = NVD 
+		will_lead_to_war_with = SIL 
+		will_lead_to_war_with = FIR 
+		will_lead_to_war_with = ORO
+		will_lead_to_war_with = BJC
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = PRA
+				}
+				if = { 
+					limit = { country_exists = JFR }
+					create_wargoal = {
+						target = JFR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = PRC }
+					create_wargoal = {
+						target = PRC
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = HLY }
+					create_wargoal = {
+						target = HLY
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = CST }
+					create_wargoal = {
+						target = CST
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ACF }
+					create_wargoal = {
+						target = ACF
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SAC }
+					create_wargoal = {
+						target = SAC
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ABG }
+					create_wargoal = {
+						target = ABG
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = NVD }
+					create_wargoal = {
+						target = NVD
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SIL }
+					create_wargoal = {
+						target = SIL
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FIR }
+					create_wargoal = {
+						target = FIR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ORO }
+					create_wargoal = {
+						target = ORO
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = BJC }
+					create_wargoal = {
+						target = BJC
+						type = annex_everything
+					}
+				}
+				every_state = {
+					limit = {
+						is_core_of = PRA
+					}
+					add_core_of = TEX
+				}
+		}
+	}
+	focus = {
+		id = TEX_invade_csa2
+		icon = GFX_goal_TEX_War_of_Reclamation
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = TEX_annex_border_states
+		prerequisite = {
+			focus = TEX_annex_border_states
+		}
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = CSB
+		will_lead_to_war_with = KKK
+		will_lead_to_war_with = AFR
+		will_lead_to_war_with = LGB
+		will_lead_to_war_with = APA
+		will_lead_to_war_with = ARK
+		will_lead_to_war_with = ZIO
+		available = {
+		}
+		completion_reward = {
+			create_wargoal = {
+			    target = CSA
+			    type = annex_everything
+			}
+			if = { 
+				limit = {
+					country_exists = KKK
+				}
+				declare_war_on = {
+			   	  target = KKK
+				  type = annex_everything
+				}
+			}
+			if = { 
+				limit = {
+					country_exists = AFR
+				}
+				declare_war_on = {
+			   	  target = AFR
+				  type = annex_everything
+				}
+			}
+			if = { 
+				limit = {
+					country_exists = CSB
+				}
+				declare_war_on = {
+			   	  target = CSB
+				  type = annex_everything
+				}
+			}
+			if = { 
+				limit = {
+					country_exists = ZIO
+				}
+				declare_war_on = {
+			   	  target = ZIO
+				  type = annex_everything
+				}
+			}
+			if = { 
+				limit = {
+					country_exists = LGB
+				}
+				declare_war_on = {
+			   	  target = LGB
+				  type = annex_everything
+				}
+			}
+			if = { 
+				limit = {
+					country_exists = ARK
+				}
+				declare_war_on = {
+			   	  target = ARK
+				  type = annex_everything
+				}
+			}
+			if = { 
+				limit = {
+					country_exists = APA
+				}
+				declare_war_on = {
+			   	  target = APA
+				  type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = TEX_annex_virginia_and_kentuchy2
+		icon = GFX_goal_TEX_Retake_Virginia
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = TEX_invade_csa2
+		prerequisite = {
+			focus = TEX_invade_csa2
+		}
+		will_lead_to_war_with = KFC
+		will_lead_to_war_with = RVR
+		will_lead_to_war_with = VIR
+		completion_reward = {
+				if = { 
+					limit = { country_exists = VIR }
+					create_wargoal = {
+						target = VIR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = RVR }
+					create_wargoal = {
+						target = RVR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = OBX }
+					create_wargoal = {
+						target = OBX
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = KFC }
+					create_wargoal = {
+						target = KFC
+						type = annex_everything
+					}
+				}
+		}
+	}
+	focus = {
+		id = TEX_annex_flo
+		icon = GFX_goal_TEX_Conquer_the_Peninsula
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_invade_csa2
+		prerequisite = {
+			focus = TEX_invade_csa2
+		}
+		will_lead_to_war_with = FLO
+		available = {
+		}
+		completion_reward = {
+				create_wargoal = {
+					target = FLO
+					type = annex_everything
+				}
+				if = { 
+					limit = { country_exists = NSA }
+					create_wargoal = {
+						target = NSA
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = GKJ }
+					create_wargoal = {
+						target = GKJ
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FLD }
+					create_wargoal = {
+						target = FLD
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FLA }
+					create_wargoal = {
+						target = FLA
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SEM }
+					create_wargoal = {
+						target = SEM
+						type = annex_everything
+					}
+				}
+		}
+	}
+	focus = {
+		id = TEX_attack_biden2
+		icon = GFX_goal_Going_Back_DC
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = TEX_annex_flo
+		prerequisite = {
+			focus = TEX_annex_flo
+		}
+		prerequisite = {
+			focus = TEX_annex_virginia_and_kentuchy2
+		}
+		prerequisite = {
+			focus = TEX_invade_west_coast2
+		}
+		prerequisite = {
+			focus = TEX_invade_rockies2
+		}
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			create_wargoal = {
+				target = FRA	
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = TEX_false_lolbertarians
+		icon = GFX_goal_Visiting_Great_Lakes
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = TEX_annex_flo
+		prerequisite = {
+			focus = TEX_annex_flo
+		}
+		prerequisite = {
+			focus = TEX_annex_virginia_and_kentuchy2
+		}
+		prerequisite = {
+			focus = TEX_invade_west_coast2
+		}
+		prerequisite = {
+			focus = TEX_annex_flo
+		}
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = MIL
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = ISA
+		will_lead_to_war_with = GLA
+		available = {
+			NOT = { country_exists = USA }
+		}
+		completion_reward = {
+				create_wargoal = {
+					target = GLA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KMT
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MNS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ISA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = DET
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = TEX_attack_trump2
+		icon = GFX_goal_Backstab_Trump
+		cost = 5.00
+		x = 3
+		y = 1
+		relative_position_id = TEX_annex_flo
+		prerequisite = {
+			focus = TEX_annex_flo
+		}
+		prerequisite = {
+			focus = TEX_annex_virginia_and_kentuchy2
+		}
+		prerequisite = {
+			focus = TEX_invade_west_coast2
+		}
+		prerequisite = {
+			focus = TEX_invade_rockies2
+		}
+		will_lead_to_war_with = NPA
+		will_lead_to_war_with = USA
+		completion_reward = {
+			create_wargoal = {
+				target = USA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NPA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = TEX_the_remanders2
+		icon = GFX_goal_TEX_A_Problem
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_false_lolbertarians
+		prerequisite = {
+			focus = TEX_false_lolbertarians
+		}
+		prerequisite = {
+			focus = TEX_attack_trump2
+		}
+		prerequisite = {
+			focus = TEX_attack_biden2
+		}
+		will_lead_to_war_with = AFS
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = TIM
+		will_lead_to_war_with = WBK
+		will_lead_to_war_with = NAB
+		will_lead_to_war_with = NEW
+		completion_reward = {
+			create_wargoal = {
+				target = AFS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = WBK
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = TIM
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = TEX_lolbertarian_america
+		icon = GFX_goal_Libertarian_Allies
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = TEX_the_remanders2
+		prerequisite = {
+			focus = TEX_the_remanders2
+		}
+		available = { 
+			all_state = {	
+				OR = {
+					NOT = {has_state_flag = part_of_america}
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		completion_reward = {
+			hidden_effect = {
+				add_stability = 0.10
+				every_state = {
+					limit = { 
+						is_owned_by = ROOT
+						has_state_flag = part_of_america
+					}
+					add_core_of = ROOT
+				}
+			}
+			news_event = texas.112
+			set_cosmetic_tag = lolbertarian
+		}
+		
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+}

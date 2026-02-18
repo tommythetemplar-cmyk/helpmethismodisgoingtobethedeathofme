@@ -1,0 +1,394 @@
+characters={
+
+	### Country Leaders ###
+	KFC_the_mad_colonel = {
+		name = KFC_the_mad_colonel
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KFC/colonel.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/KFC/Tony_Lowings_General.dds"
+				large = "gfx/leaders/KFC/colonel.dds"
+			}
+		}
+		country_leader = {
+			traits = { KFC_insane trait_terrifying_presence }
+			ideology = fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits={ substance_addict brilliant_strategist aggressive_assaulter guerilla_fighter } 
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 6
+			legacy_id = 131
+		}
+	}
+	KFC_matt_parrott = {
+		name = "Matthew Parrott"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KFC/matt_parott.dds"
+			}
+		}
+		country_leader = {
+			traits = { trait_terrifying_presence }
+			ideology = nazbol
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	KFC_matthew_heimbach = {
+		name = KFC_matthew_heimbach
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KFC/heimbach.dds"
+			}
+		}
+		country_leader = {
+			traits = { trait_terrifying_presence }
+			ideology = nazbol
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	KFC_greg_fischer = {
+		name = KFC_greg_fischer
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KFC/fischer.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	KFC_andy_beshear = {
+		name = "Andy Beshear"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KFC/andy_beshear.dds"
+			}
+		}
+		country_leader = {
+			traits = { KFC_popular_governor }
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	KFC_matt_bevin = {
+		name = KFC_matt_bevin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KFC/bevin.dds"
+			}
+		}
+		country_leader = {
+			traits = { KFC_unpopular_governor }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	KFC_nicholas_perry = {
+		name = KFC_nicholas_perry
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Nicholas_Perry_General.dds"
+				large = "gfx/leaders/KFC/Nikocado.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected glutton media_personality } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 132
+		}
+	}
+	KFC_monica_rothgery = {
+		name = KFC_monica_rothgery
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Monica_Rothgery_General.dds"
+				large = "gfx/leaders/KFC/COO.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected loyalty_to_the_colonel kfc_logistics_manager } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 133
+		}
+	}
+	KFC_sabir_sami = {
+		name = KFC_sabir_sami
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Sabir_Sami.dds"
+				large = "gfx/leaders/KFC/Sami.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected loyalty_to_the_colonel kfc_logistics_manager } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 134
+			visible = { 
+				has_country_flag = KFC_Logistics_Division 
+		    }
+		}
+	}
+	KFC_dyke_shipp = {
+		name = KFC_dyke_shipp
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Dyke_Shipp.dds"
+				large = "gfx/leaders/KFC/Shipp.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected loyalty_to_the_colonel kfc_logistics_manager } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 135
+		}
+	}
+	KFC_cristi_lockett = {
+		name = KFC_cristi_lockett
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Cristi_Lockett.dds"
+				large = "gfx/leaders/KFC/Lockett.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected loyalty_to_the_colonel kfc_logistics_manager } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 136
+			visible = { 
+				has_country_flag = KFC_Logistics_Division2
+		    }
+		}
+	}
+	KFC_Rob_Swain = {
+		name = KFC_Rob_Swain
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Rob_Swain.dds"
+				large = "gfx/leaders/KFC/Swain.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected loyalty_to_the_colonel kfc_logistics_manager } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 137
+			visible = { 
+				has_country_flag = KFC_Logistics_Division3
+		    }
+		}
+	}
+	KFC_Shannon_Hennessy = {
+		name = KFC_Shannon_Hennessy
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Shannon_Hennessy.dds"
+				large = "gfx/leaders/KFC/Hennessy.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected loyalty_to_the_colonel kfc_logistics_manager } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 138
+			visible = { 
+				has_country_flag = KFC_Logistics_Division4
+		    }
+		}
+	}
+	KFC_Merc = {
+		name = KFC_Merc
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Merc.dds"
+				large = "gfx/leaders/KFC/Merc.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 139
+			visible = { 
+				has_country_flag = Merc_Commander
+		    }
+		}
+	}
+	KFC_Merc2 = {
+		name = KFC_Merc2
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Merc.dds"
+				large = "gfx/leaders/KFC/Merc.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 140
+			visible = { 
+				has_country_flag = Merc_Commander2
+		    }
+		}
+	}
+	KFC_Robert_Larkin = {
+		name = KFC_Robert_Larkin
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Larkin.dds"
+				large = "gfx/leaders/KFC/Larkin.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected brilliant_strategist } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 141
+		}
+	}
+	KFC_Brian_Wertzler = {
+		name = KFC_Brian_Wertzler
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Wertzler.dds"
+				large = "gfx/leaders/KFC/Wertzler.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected career_officer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 142
+		}
+	}
+	KFC_Dwight_Harlan = {
+		name = KFC_Dwight_Harlan
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Harlan.dds"
+				large = "gfx/leaders/KFC/Harlan.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected inflexible_strategist } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 143
+		}
+	}
+	KFC_Jesse_Withers = {
+		name = KFC_Jesse_Withers
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Withers.dds"
+				large = "gfx/leaders/KFC/Withers.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected engineer_officer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 144
+		}
+	}
+	KFC_Charles_Walker = {
+		name = KFC_Charles_Walker
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Walker.dds"
+				large = "gfx/leaders/KFC/Walker.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected air_force_ties } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 145
+		}
+	}
+	KFC_William_Ewing = {
+		name = KFC_William_Ewing
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KFC/Ewing.dds"
+				large = "gfx/leaders/KFC/Ewing.dds"
+			}
+		}
+		corps_commander  = {
+			traits={ politically_connected infantry_officer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 146
+		}
+	}
+}
+
+#trollege you thought I'd actually do it

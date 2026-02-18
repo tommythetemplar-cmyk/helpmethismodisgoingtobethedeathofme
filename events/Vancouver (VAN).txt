@@ -1,0 +1,282 @@
+###########################
+# Vancouver Events
+###########################
+
+add_namespace = vancouver
+
+# Loading in army
+country_event = {
+	id = vancouver.0
+	title = vancouver.0.t
+	desc = vancouver.0.d
+	picture = event_Canadian_Army
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	#trigger = { 
+	#	is_triggered_only = VAN_a_canadian_contender
+	#}
+	
+	option = {
+		name = vancouver.0.a
+		ai_chance = { factor = 100 }
+		load_oob = "VAN_2021"
+	}
+}
+
+# Western Canadian Convention
+country_event = {
+	id = vancouver.1
+	title = vancouver.1.t
+	desc = vancouver.1.d
+	picture = event_singh
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	#trigger = { 
+	#	is_triggered_only = VAN_western_canadian_convention
+	#}		
+	
+	option = { # Stand united with western canada
+		name = vancouver.1.a
+		ai_chance = { factor = 75 }
+		VAN = {
+			white_peace = {
+				tag = BRC
+				message = vancouver.1.t
+			}
+		}
+		ALT = {
+			white_peace = {
+				tag = ANT
+				message = vancouver.1.t
+			}
+		}
+		set_country_flag = vancouver_1_a
+	}
+	option = { # No concessions communist path
+		name = vancouver.1.b
+		ai_chance = { factor = 25 }
+		set_country_flag = vancouver_1_b
+		VAN = {
+			declare_war_on = {
+			 	target = TEM
+ 			    type = annex_everything
+			}
+			declare_war_on = {
+			  	target = BRC
+ 			    type = annex_everything
+			}
+			declare_war_on = {
+			  	target = ANT
+ 			    type = annex_everything
+			}
+			declare_war_on = {
+			  	target = ALT
+ 			    type = annex_everything
+			}
+		}
+		set_country_flag = vancouver_1_b
+	}
+}
+
+# Command the MARPAC
+country_event = {
+	id = vancouver.2
+	title = vancouver.2.t
+	desc = vancouver.2.d
+	picture = event_MARPAC_ship
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	#trigger = { 
+	#	is_triggered_only = VAN_command_the_MARPAC
+	#}		
+	
+	option = { 
+		name = vancouver.2.a
+		load_oob = "VAN_navy"
+	}
+}
+
+# The Vancouver Terror
+country_event = {
+	id = vancouver.3
+	title = vancouver.3.t
+	desc = vancouver.3.d
+	picture = event_canadian_police
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	#trigger = { #this trigger makes literally no sense
+	#	is_triggered_only = VAN_the_vancouver_terror
+	#}		
+	
+	option = { 
+		name = vancouver.3.a
+		ai_chance = { factor = 100 }
+        add_manpower = -10000
+		add_ideas = vancouver_terror
+		set_politics = {
+			ruling_party = authoritarian_left
+			elections_allowed = no
+		}
+		set_cosmetic_tag = VAN_stalinism
+		set_global_flag = VAN_terror
+		news_event = { id = vancouver.10 days = 1 }
+	}
+}
+
+# Wexit
+country_event = {
+	id = vancouver.4
+	title = vancouver.4.t
+	desc = vancouver.4.d
+	picture = GFX_event_last_election
+	is_triggered_only = yes
+	fire_only_once = yes
+		
+	
+	option = { 
+		name = vancouver.4.a
+		ai_chance = { factor = 100 }
+		annex_country = {
+			target = BRC
+			transfer_troops = yes
+		}
+		annex_country = {
+			target = ANT
+			transfer_troops = yes
+		}
+		annex_country = {
+			target = ALT
+			transfer_troops = yes
+		}
+		set_capital = 6852
+		country_event = vancouver.5
+	}
+}
+
+# New name
+country_event = {
+	id = vancouver.5
+	title = vancouver.5.t
+	desc = vancouver.5.d
+	picture = GFX_event_last_election
+	is_triggered_only = yes
+	fire_only_once = yes
+		
+	
+	option = { 
+		name = vancouver.5.a
+		ai_chance = { factor = 100 }
+		set_cosmetic_tag = VAN_Western_Canada
+	}
+	option = { 
+		name = vancouver.5.b
+		ai_chance = { factor = 100 }
+		set_cosmetic_tag = VAN_Victoria
+	}
+	option = { 
+		name = vancouver.5.c
+		ai_chance = { factor = 100 }
+		set_cosmetic_tag = VAN_Ursalia
+	}
+}
+#Vancouver Ultimatum
+country_event = {
+	id = vancouver.6
+	title = vancouver.6.t
+	desc = vancouver.6.d
+	picture = event_artillery
+	is_triggered_only = yes
+	fire_only_once = no
+		
+	
+	option = { 
+		name = vancouver.6.a
+		ai_chance = {
+			
+			}
+		}
+		VAN = { country_event = vancouver.7 }
+	}
+	option = {
+		name = vancouver.6.b
+		ai_chance = {
+			}
+		}
+		VAN = { country_event = vancouver.8 }
+	}
+	option = {
+		name = vancouver.6.c
+		ai_chance = {
+			}
+		}
+		VAN = { country_event = vancouver.9 }
+	}
+}
+
+country_event = {
+	id = vancouver.7
+	title = vancouver.7.t
+	desc = vancouver.7.d
+	picture = GFX_event_last_election
+	is_triggered_only = yes
+	
+	option = { 
+		name = vancouver.7.a
+		ai_chance = { factor = 100 }
+		annex_country = {
+			target = FROM
+			transfer_troops = yes
+		}
+	}
+}
+
+country_event = {
+	id = vancouver.8
+	title = vancouver.8.t
+	desc = vancouver.8.d
+	picture = GFX_event_last_election
+	is_triggered_only = yes
+	fire_only_once = no
+	
+	option = {
+		name = vancouver.8.a
+		ai_chance = { factor = 100 }
+		puppet = FROM
+	}
+}
+
+country_event = {
+	id = vancouver.9
+	title = vancouver.9.t
+	desc = vancouver.9.d
+	picture = GFX_event_last_election
+	is_triggered_only = yes
+	fire_only_once = no
+	
+	option = { 
+		name = vancouver.9.a
+		ai_chance = { factor = 100 }
+		declare_war_on = {
+			target = FROM
+			type = annex_everything
+		}
+	}
+}
+
+#vancouver terror news event
+news_event = {
+	id = vancouver.10
+    title = vancouver.10.t
+    desc = vancouver.10.d
+	picture = event_canadian_police
+	is_triggered_only = yes
+	#fire_only_once = yes ###?
+	
+	option = { 
+		name = vancouver.10.a 
+	}
+}

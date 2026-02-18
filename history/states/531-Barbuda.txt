@@ -1,0 +1,25 @@
+state={
+	id=531
+	name="STATE_531"
+	provinces={
+		12213
+	}
+	history={
+		owner = ENG
+		#add_core_of = BEF
+		add_core_of = ENG
+		add_core_of = AGB
+		buildings={
+			infrastructure = 1
+			12213 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			12213 1
+		}
+	}
+	manpower=1325
+	buildings_max_level_factor=1.000
+	state_category=small_island
+}

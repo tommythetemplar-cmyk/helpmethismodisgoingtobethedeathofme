@@ -1,0 +1,33 @@
+characters={
+
+	### Country Leaders ###
+	NHC_joelle_fishman = {
+		name = NHC_joelle_fishman
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NHC/Fishman.png"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_communism 
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CNN_richard_blumenthal = {
+		name = CNN_richard_blumenthal
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/blumenthal.png"
+			}
+		}
+		country_leader = {
+			ideology = neoliberal
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,133 @@
+characters={
+
+	### Country Leaders ###
+	HAI_jovenel_moise = {
+		name = HAI_jovenel_moise
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAI/Jovenel.tga"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JOVENEL_MOISE"
+			ideology = neocon
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HAI_christian_sanon = {
+		name = HAI_christian_sanon
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAI/sanon.dds"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HAI_jean_charles_moise = {
+		name = "Jean-Charles Moïse"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAI/jean_charles.dds"
+			}
+		}
+		country_leader = {
+			ideology = communism #Fidel Castro enjoyer
+			traits = {
+				revolutionary_general
+			}
+		}
+	}
+	HAI_rene_monplaisir = {
+		name = "René Monplaisir"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAI/rene.dds"
+			}
+		}
+		country_leader = {
+			ideology = progressive
+			traits = {}
+		}
+	}
+	HAI_jacques_eduoard_alexis = {
+		name = "Jacques-Édouard Alexis"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAI/jacques.dds"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {}
+		}
+	}
+	HAI_evans_paul = {
+		name = "Evans Paul" #AKA "Compère Plume"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAI/evans.dds"
+			}
+		}
+		country_leader = {
+			ideology = populist_conservatism
+			traits = {}
+		}
+	}
+
+	#GENERALS
+	HAI_jodel_lessage = {
+		name = "Jodel Lessage"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HAI/general_lessage.tga"
+				small = "gfx/interface/ideas/HAI/Jodel_Lessage_General.tga"
+			}
+		}
+		field_marshal = {
+			traits = { war_hero brilliant_strategist organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = HAI_jodel_lessage_adviser
+			cost = 200
+			allowed = {
+				original_tag = HAI
+			}
+			visible = {
+				original_tag = HAI
+			}
+			traits = {
+				 army_chief_defensive_3
+			}
+		}
+	}
+	HAI_derby_guerrier = {
+		name = "Derby Guerrier"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HAI/general_guerrier.tga"
+				small = "gfx/interface/ideas/HAI/Derby_Guerrier_General.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard trickster guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

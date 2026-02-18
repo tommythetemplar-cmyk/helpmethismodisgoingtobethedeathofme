@@ -1,0 +1,2082 @@
+characters={
+
+	### Country Leaders ###
+	FRA_joe_biden = {
+		name = FRA_joe_biden
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/biden.dds"
+			}
+		}
+		country_leader = {
+			traits = { fourty_six }
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_mitch_mcconnell = {
+		name = FRA_mitch_mcconnell
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/herro.dds"
+			}
+			army = {
+				small = "GFX_idea_FRA_Mitch_McConnell"
+			}
+		}
+		country_leader = {
+			traits = { FRA_legitimist_trait }
+			ideology = rino
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_mitch_mcconnell_vp
+			cost = 150
+			can_be_fired = no
+			allowed = {
+				tag = FRA	
+			}
+			visible = {
+				
+			}
+			available = {
+				has_country_flag = vice_president_mitch
+			}
+			traits = {
+				FRA_mitch_vice_president 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_hillary_rodham_clinton = {
+		name = FRA_hillary_rodham_clinton
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/hilldog.png"
+			}
+		}
+		country_leader = {
+			traits = { dictator }
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_michelle_obama = {
+		name = FRA_michelle_obama
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/michelle_obama.dds"
+			}
+		}
+		country_leader = {
+			traits = { 
+			}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_alexandria_ocasio_cortez = {
+		name = FRA_alexandria_ocasio_cortez
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/aoc.dds"
+			}
+			army={
+				small = "GFX_idea_FRA_AOC"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = eco_fascism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = progressive
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_aoc_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = FRA
+			}
+			visible = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_country_flag = progressive_president
+				}
+			}
+			traits = {
+				TEX_collin_allred_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_elizabeth_warren = {
+		name = FRA_elizabeth_warren
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/elizabeth_warren.dds"
+			}
+			army={
+				small = "GFX_idea_FRA_elizabeth_warren"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_elizabeth_warren_vp
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = FRA
+			}
+			visible = {
+				tag = FRA
+			}
+			available = {
+				has_country_flag = progressive_president
+			}
+			traits = {
+				
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_kamala_harris = {
+		name = FRA_kamala_harris
+		gender = female
+		portraits = {
+			civilian = {
+                large = "gfx/leaders/FRA/kamala.dds"
+			}
+			army = {
+				small = "GFX_idea_FRA_Kamala_Harris"
+			}
+		}
+		country_leader = {
+            traits = {}
+            ideology = neoliberal
+            expire = "2060.1.1.1"
+            id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_kamala_harris_vp
+			cost = 150
+			can_be_fired = no
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				has_country_flag = vice_president_kamala
+			}
+			traits = {
+				FRA_kamala_vice_president 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_theodore_roosevelt_IV = { #THIS IS RFK, SWITCHED BC CODE WAS WRITTEN AND TOO LAZY FOR NEW ID SINCE IN LIKE 8 DIFFERENT FILES
+		name = FRA_theodore_roosevelt_IV
+		portraits = {
+			civilian = {
+				large = "GFX/leaders/FRA/Theodore_Roosevelt_IV.tga"
+			}
+			army = {
+				small = "GFX_idea_FRA_Theodore_Roosevelt_IV"
+			}
+		}
+		country_leader = {
+			traits = {
+				old 
+				FRA_progressive_conservative_1
+				#FRA_legitimist_trait #this is the democrat country leader?
+			}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {
+				old 
+				FRA_progressive_conservative_1
+				FRA_legitimist_trait
+			}
+			ideology = Progressive_Republicans
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_theodore_roosevelt_vp
+			cost = 150
+			can_be_fired = no
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				has_country_flag = vice_president_teddy
+			}
+			traits = {
+				FRA_teddy_vice_president 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_j_d_vance = { 
+		name = FRA_j_d_vance
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/Vance.png"
+			}
+			army = {
+				small = "GFX_idea_FRA_J_D_Vance"
+			}
+		}
+		country_leader = {
+			traits = {
+				FRA_progressive_conservative_2
+			}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_jd_vance_vp
+			cost = 150
+			can_be_fired = no
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				has_country_flag = vice_president_vance
+			}
+			traits = {
+				FRA_vance_vice_president 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_cia = { 
+		name = FRA_cia
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/CIA.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_hogan = { 
+		name = "Larry Hogan"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/hogan.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = rino
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_lindsey_graham = { 
+		name = "Lindsey Graham"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/lindsey_graham.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = neocon
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_josh_shapiro = { 
+		name = "Josh Shapiro"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/shapiro.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	FRA_amaryllis_fox_kennedy = { 
+		name = "Amaryllis Fox Kennedy"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/amaryllis_fox_kennedy.tga"
+			}
+		}
+	}
+	FRA_jon_ossoff = { 
+		name = "Jon Ossoff"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/jon_ossoff.tga"
+			}
+		}
+	}
+	FRA_dean_withers = { 
+		name = "Dean Withers"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/dean_withers.tga"
+			}
+		}
+	}
+	FRA_logan_paul = { 
+		name = "Logan Paul"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/logan_paul.tga"
+			}
+		}
+	}
+	FRA_MRBEAST = { 
+		name = "Jimmy Donaldson"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/james_donaldson.tga"
+			}
+		}
+	}
+	### Military Staff and Political Advisors ###
+	## Political Advisors ##
+	# Vice Presidents #
+	FRA_nancy_pelosi = {
+		name = FRA_nancy_pelosi
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Nancy_Pelosi"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_nancy_pelosi_vp
+			cost = 150
+			can_be_fired = no
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				has_country_flag = vice_president_nancy
+			}
+			traits = {
+				FRA_nancy_vice_president 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_daniel_mckee = { 
+		name = FRA_daniel_mckee
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Daniel_McKee"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_daniel_mckee_vp
+			cost = 150
+			can_be_fired = no
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				has_country_flag = vice_president_daniel
+			}
+			traits = {
+				FRA_mckee_vice_president 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	# Presidential Cabinet #
+	FRA_antony_blinken = { 
+		name = FRA_antony_blinken
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Antony_Blinken"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_antony_blinken_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_state 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	FRA_janet_yellen = { 
+		name = FRA_janet_yellen
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Janet_Yellen"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_janet_yellen_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_the_treasury 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	FRA_lloyd_austin = { 
+		name = FRA_lloyd_austin
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Lloyd_Austin"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_lloyd_austin_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_defense 
+			}
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+	FRA_merrick_garland = { 
+		name = FRA_merrick_garland
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Merrick_Garland"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_merrick_garland_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				attornery_general 
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	FRA_deb_haaland = { 
+		name = FRA_deb_haaland
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Deb_Haaland"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_deb_haaland_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_the_interior 
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	FRA_tom_vilsack = { 
+		name = FRA_tom_vilsack
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Tom_Vilsack"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_tom_vilsack_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_agriculture 
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	FRA_gina_raimondo = { 
+		name = FRA_gina_raimondo
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Gina_Raimondo"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_gina_raimondo_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_commerce 
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	FRA_marty_walsh = { 
+		name = FRA_marty_walsh
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Marty_Walsh"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_marty_walsh_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_labor 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	FRA_xavier_becerra = { 
+		name = FRA_xavier_becerra
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Xavier_Becerra"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_xavier_becerra_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_health_and_human_services 
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	FRA_marcia_fudge = { 
+		name = FRA_marcia_fudge
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Marcia_Fudge"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_marcia_fudge_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_housing_and_urban_development 
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	FRA_pete_buttigieg = { 
+		name = FRA_pete_buttigieg
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Pete_Buttigieg"
+			}
+			civilian = {
+				large = "gfx/leaders/FRA/pete_buttigieg.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_pete_buttigieg_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_transportation 
+			}
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+	FRA_jennifer_granholm = { 
+		name = FRA_jennifer_granholm
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Jennifer_Granholm"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_jennifer_granholm_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_energy 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_miguel_cardona = { 
+		name = FRA_miguel_cardona
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Miguel_Cardona"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_miguel_cardona_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_education 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_denis_mcdonough = { 
+		name = FRA_denis_mcdonough
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Denis_McDonough"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_denis_mcdonough_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_veterans_affairs 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_alejandro_mayorkas = { 
+		name = FRA_alejandro_mayorkas
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Alejandro_Mayorkas"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_alejandro_mayorkas_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				secretary_of_homeland_security 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_avril_haines = { 
+		name = FRA_avril_haines
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Avril_Haines"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_avril_haines_advisor
+			cost = 150
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				has_intelligence_agency = yes
+			}
+			traits = {
+				head_of_intelligence 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	# Miscellaneous Advisors #
+	FRA_devin_stone = { 
+		name = FRA_devin_stone
+		portraits = {
+			army = {
+				small = "GFX_idea_devin_stone"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_devin_stone_advisor
+			cost = 150
+			allowed = {
+				original_tag = FRA
+			}
+			available = {
+				
+			}
+			traits = {
+				legal_eagle 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FRA_zohran_mamdani = { #note- Mamdani also exists as a leader in NYC
+		name = "Zohran Mamdani"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/NYC/Zohran_Mamdani_ADvisor.dds"
+				large = "gfx/leaders/NYC/mamdani.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/NYC/Zohran_Mamdani_ADvisor.dds"
+				large = "gfx/leaders/NYC/mamdani.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_zohran_mamdani_advisor
+			cost = 150
+			allowed = {
+				original_tag = FRA
+			}
+			available = {
+				NOT = {
+					country_exists = NYC
+				}
+				OR = {
+					has_government = libertarian_left
+					has_government = authoritarian_left
+				}
+			}
+			traits = {
+				economy_reformer
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	# Theorists #
+	FRA_stephen_townsend = {
+		name = FRA_stephen_townsend
+		portraits = {
+			army = {
+				small = "GFX_idea_Stephen_Townsend_Chief"
+				large = "gfx/leaders/FRA/townsend.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = FRA_stephen_townsend_theorist
+			cost = 100
+			ledger = army
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_stephen_townsend_chief
+				}
+			}
+			traits = {
+				military_theorist 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = FRA_stephen_townsend_chief
+			cost = 100
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_stephen_townsend_theorist
+				}
+			}
+			traits = {
+				army_chief_defensive_2 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			traits = { war_hero infantry_officer desert_fox commando adaptable } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 20103
+		}
+	}
+	FRA_robert_abrams = {
+		name = FRA_robert_abrams
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Robert_Abrams_Command"
+				large = "gfx/leaders/FRA/abrams.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = FRA_robert_abrams_theorist
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_robert_abrams_command
+				}
+			}
+			traits = {
+				mobile_warfare_expert 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_robert_abrams_command
+			ledger = army
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_robert_abrams_theorist
+				}
+			}
+			traits = {
+				army_armored_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer panzer_leader desert_fox } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 50304
+		}
+	}
+	FRA_stuart_munsch = {
+		name = FRA_stuart_munsch
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_Stuart_Munsch_Admiral"
+				large = "gfx/leaders/FRA/Stuart_Munsch.png"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = FRA_stuart_munsch_theorist
+			cost = 100
+			ledger = navy
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_stuart_munsch_chief
+				}
+			}
+			traits = {
+				naval_theorist 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = FRA_stuart_munsch_chief
+			cost = 50
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_stuart_munsch_theorist
+				}
+			}
+			traits = {
+				navy_chief_old_guard
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { seawolf silent_hunter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	FRA_daryl_caudle = {
+		name = FRA_daryl_caudle
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_Daryl_Caudle_Admiral"
+				large = "gfx/leaders/FRA/Daryl_Caudle.png"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = FRA_daryl_caudle_theorist
+			cost = 150
+			ledger = navy
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_daryl_caudle_chief
+				}
+			}
+			traits = {
+				submarine_specialist 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = FRA_daryl_caudle_chief
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_daryl_caudle_theorist
+				}
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { seawolf chief_engineer silent_hunter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	FRA_tod_wolters = {
+		name = FRA_tod_wolters
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Tod_Wolters_Chief"
+				large = "gfx/leaders/FRA/wolters.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = FRA_tod_wolters_theorist
+			cost = 100
+			ledger = air
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_tod_wolters_chief
+				}
+			}
+			traits = {
+				air_warfare_theorist 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = FRA_tod_wolters_chief
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_tod_wolters_theorist
+				}
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			traits = { air_force_ties } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = 50301
+		}
+	}
+	FRA_mark_d_kelly = {
+		name = FRA_mark_d_kelly
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Mark_D_Kelly_Command"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = FRA_mark_d_kelly_theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_mark_d_kelly_chief
+				}
+			}
+			traits = {
+				victory_through_airpower 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = FRA_mark_d_kelly_chief
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_mark_d_kelly_theorist
+				}
+			}
+			traits = {
+				air_chief_all_weather_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	## Military Staff (Some double as military leaders) ##
+	# Army #
+	FRA_mark_milley = { 
+		name = FRA_mark_milley
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Mark_Milley_Chief"
+				large = "gfx/leaders/MIN/milley.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = FRA_mark_milley_chief
+			cost = 200
+			allowed = {
+				tag = FRA	
+			}
+			visible = {
+				OR = {
+					has_completed_focus = FRA_saving_marshal_milley
+					has_completed_focus = FRA_what_to_do_with_milley
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_morale_3 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer war_hero fast_planner } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			visible = { has_completed_focus = FRA_saving_marshal_milley }
+		}
+	}
+	FRA_kenneth_f_mckenzie_jr = {
+		name = FRA_kenneth_f_mckenzie_jr
+		portraits = {
+			army = {
+				small = "GFX_idea_Kenneth_F_McKenzie_Jr_General"
+				large = "gfx/leaders/FRA/Kenneth_F_McKenzie_Jr.tga"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = FRA_kenneth_f_mckenzie_jr_chief
+			cost = 50
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_old_guard 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer naval_invader } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	FRA_paul_m_nakasone = {
+		name = FRA_paul_m_nakasone
+		portraits = {
+			army = {
+				small = "GFX_idea_Paul_M_Nakasone_General"
+				large = "gfx/leaders/FRA/Paul_M_Nakasone.png"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = FRA_paul_m_nakasone_chief
+			cost = 100
+			allowed = {
+				tag = FRA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_planning_2 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected military_intelligence_officer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	FRA_james_mcconville = {
+		name = FRA_james_mcconville
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_James_Mcconville_Command"
+				large = "gfx/leaders/FRA/McConville.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_james_mcconville_command
+			ledger = army
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				army_CombinedArms_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		field_marshal = {
+			traits = { cavalry_officer brilliant_strategist army_aviaton_background paratrooper }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 50309
+		}
+	}
+	FRA_bryan_fenton = {
+		name = FRA_bryan_fenton
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Bryan_Fenton_General"
+				large = "gfx/leaders/FRA/Bryan_Fenton.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_bryan_fenton_command
+			ledger = army
+			cost = 200
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				army_commando_3
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer ranger commando paratrooper adaptable } 
+			skill = 5
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 50303
+		}
+	}
+	# Navy #
+	FRA_christopher_grady = {
+		name = FRA_christopher_grady
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_Christopher_Grady_Admiral"
+				large = "gfx/leaders/FRA/Christopher_Grady.png"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = FRA_christopher_grady_chief
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_christopher_grady_command
+				}
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_christopher_grady_command
+			ledger = navy
+			cost = 200
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				NOT = {
+					has_idea = FRA_christopher_grady_chief
+				}
+			}
+			traits = {
+				navy_anti_submarine_3
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { spotter blue_water_expert mine_layer }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+	}
+	FRA_james_kilby = {
+		name = FRA_james_kilby
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_James_Kilby_Admiral"
+				large = "gfx/leaders/FRA/James_Kilby.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_james_kilby_command
+			ledger = navy
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				navy_fleet_logistics_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { destroyer_leader mine_layer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	FRA_robert_p_burke = {
+		name = FRA_robert_p_burke
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_Robert_P_Burke_Admiral"
+				large = "gfx/leaders/FRA/Robert_P_Burke.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_robert_p_burke_command
+			ledger = navy
+			cost = 200
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				navy_submarine_3
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { seawolf chief_engineer silent_hunter }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+	}
+	FRA_thomas_ishee = {
+		name = FRA_thomas_ishee
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_Thomas_Ishee_Admiral"
+				large = "gfx/leaders/FRA/Thomas_Ishee.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_thomas_ishee_command
+			ledger = navy
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				navy_naval_air_defense_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { seawolf silent_hunter }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+	}
+	FRA_linda_fagan = {
+		name = FRA_linda_fagan
+		gender = female
+		portraits = {
+			navy = {
+				small = "GFX_idea_FRA_Linda_Fagan_Admiral"
+				large = "gfx/leaders/FRA/Linda_Fagan.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FRA_linda_fagan_command
+			ledger = navy
+			cost = 50
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				navy_screen_1
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		navy_leader = {
+			traits = { green_water_expert }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+	}
+	# Air Force #
+	FRA_james_hecker = {
+		name = FRA_james_hecker
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_James_Hecker_Command"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = FRA_james_hecker_chief
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_russell_mack = {
+		name = FRA_russell_mack
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Russell_Mack_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			ledger = air
+			idea_token = FRA_russell_mack_command
+			cost = 100
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_john_lamontagne = {
+		name = FRA_john_lamontagne
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_John_Lamontagne_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			ledger = air
+			idea_token = FRA_john_lamontagne_command
+			cost = 50
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				air_close_air_support_1
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	FRA_joel_d_jackson = {
+		name = FRA_joel_d_jackson
+		portraits = {
+			army = {
+				small = "GFX_idea_FRA_Joel_D_Jackson_Command"
+			}
+		}
+		advisor = {
+			slot = high_command
+			ledger = air
+			idea_token = FRA_joel_d_jackson_command
+			cost = 200
+			allowed = {
+				tag = FRA	
+			}
+			available = {
+				
+			}
+			traits = {
+				air_bomber_interception_3
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	
+	### Military Leaders ###
+	## Army ##
+	FRA_joseph_martin = {
+		name = FRA_joseph_martin
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Joseph_Martin_General.dds"
+				large = "gfx/leaders/FRA/martin.dds"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer panzer_leader } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 50305
+		}
+	}
+	FRA_christopher_cavoli = {
+		name = FRA_christopher_cavoli
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Christopher_Cavoli_General.dds"
+				large = "gfx/leaders/FRA/cavoli.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer paratrooper ranger trait_mountaineer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 50306
+		}
+	}
+	FRA_michael_langley = {
+		name = FRA_michael_langley
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Michael_Langley_General.dds"
+				large = "gfx/leaders/FRA/Michael_Langley.png"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer naval_invader invader_ii } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 4
+		}
+	}
+	FRA_michael_kurilla = {
+		name = FRA_michael_kurilla
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Michael_Kurilla_General.dds"
+				large = "gfx/leaders/FRA/Michael_Kurilla.png"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer ranger paratrooper } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	## National Guard Commanders ##
+	# Maryland and Delware #
+	FRA_timothy_gowen = {
+		name = FRA_timothy_gowen
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Timothy_Gowen_General.dds"
+				large = "gfx/leaders/FRA/Timothy_Gowen.png"
+			}
+		}
+		corps_commander = {
+			traits = { national_guard_member army_aviaton_background organizer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FRA_michael_r_berry = {
+		name = FRA_michael_r_berry
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Michael_R_Berry_General.dds"
+				large = "gfx/leaders/FRA/Michael_R_Berry.png"
+			}
+		}
+		corps_commander = {
+			traits = { national_guard_member scavenger } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	# Pennsylvania #
+	FRA_mark_j_schindler = {
+		name = FRA_mark_j_schindler
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Mark_J_Schindler_General.dds"
+				large = "gfx/leaders/FRA/Mark_J_Schindler.png"
+			}
+		}
+		corps_commander = {
+			traits = { national_guard_member } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	# New Jersey #
+	FRA_lisa_hou = {
+		name = FRA_lisa_hou
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Lisa_Hou_General.dds"
+				large = "gfx/leaders/FRA/Lisa_Hou.png"
+			}
+		}
+		corps_commander = {
+			traits = { national_guard_member } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	# New York #
+	FRA_ray_shields_jr = {
+		name = FRA_ray_shields_jr
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Ray_Shields_Jr_General.dds"
+				large = "gfx/leaders/FRA/Ray_Shields_Jr.png"
+			}
+		}
+		corps_commander = {
+			traits = { national_guard_member desert_fox } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	# Connecticut #
+	FRA_francis_evon_jr = {
+		name = FRA_francis_evon_jr
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Francis_Evon_Jr_General.dds"
+				large = "gfx/leaders/FRA/Francis_Evon_Jr.png"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer national_guard_member desert_fox } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	# Rhode Island #
+	FRA_christopher_p_callahan = {
+		name = FRA_christopher_p_callahan
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Christopher_P_Callahan_General.dds"
+				large = "gfx/leaders/FRA/Christopher_P_Callahan.png"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard army_aviaton_background national_guard_member desert_fox } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	# Massachusetts #
+	FRA_gary_keefe = {
+		name = FRA_gary_keefe
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Gary_Keefe_General.dds"
+				large = "gfx/leaders/FRA/Gary_Keefe.png"
+			}
+		}
+		corps_commander = {
+			traits = { air_force_ties national_guard_member } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	# Vermont #
+	FRA_gregory_c_knight = {
+		name = FRA_gregory_c_knight
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Gregory_C_Knight_General.dds"
+				large = "gfx/leaders/FRA/Gregory_C_Knight.png"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer national_guard_member desert_fox } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	# New Hampshire #
+	FRA_david_mikolaities = {
+		name = FRA_david_mikolaities
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/David_Mikolaities_General.dds"
+				large = "gfx/leaders/FRA/David_Mikolaities.png"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero brilliant_strategist national_guard_member ranger desert_fox } 
+			skill = 5
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	# Maine #
+	FRA_douglas_farnham = {
+		name = FRA_douglas_farnham
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/Douglas_Farnham_General.dds"
+				large = "gfx/leaders/FRA/Douglas_Farnham.png"
+			}
+		}
+		corps_commander = {
+			traits = { air_force_ties national_guard_member } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	#EXILED NATO GENERALS#
+	#FRA_abdul_rashid_dostum = {
+	#	name = FRA_abdul_rashid_dostum
+	#	portraits = {
+	#		army = {
+	#			small = "gfx/interface/ideas/FRA/Abdul_Rashid_Dostum_General.dds"
+	#			large = "gfx/leaders/FRA/dostum.dds"
+	#		}
+	#	}
+	#	corps_commander = {
+	#		traits = { old_guard war_hero media_personality career_officer trait_mountaineer } 
+	#		skill = 3
+	#		attack_skill = 1
+	#		defense_skill = 3
+	#		planning_skill = 2
+	#		logistics_skill = 4
+	#		visible = {
+	#			has_country_flag = fra_dostum_is_general
+	#		}
+	#	}
+	#}
+	FRA_volodymyr_zelensky = {
+		name = "Volodymyr Zelensky"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FRA/zelenskyy_advisor.png"
+				large = "gfx/leaders/FRA/zelenskyy_general.png"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero media_personality inflexible_strategist guerilla_fighter } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+				has_country_flag = fra_ukraine_in_exile
+			}
+		}
+	}
+	#Scientists
+		FRA_f_todd_davidson = {
+		name = "F. Todd Davidson"
+		portraits = {
+			army = {
+				large = "gfx/leaders/FRA/f_todd_davidson.png"
+				#small = GFX_idea_heisenberg #do scientists even use small portraits? idk
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_fast_learner }
+			skills = {
+				specialization_land = 1
+			}
+		}
+	}
+}

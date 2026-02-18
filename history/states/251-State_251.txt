@@ -1,0 +1,26 @@
+state={
+	id=251
+	name="STATE_251"
+	provinces={
+		4238 3836
+	}
+					history={
+		owner = TEX
+		add_dynamic_modifier = { modifier = TEX_oklahoma_rebels_state_modifier }
+		#add_core_of = TEX
+		add_core_of = USA
+		add_core_of = OKL
+		add_core_of = TXL
+		buildings = {
+			infrastructure = 3
+		}
+
+		victory_points = {
+			4238 1 #Boise City #Could be Hooker instead
+		}
+
+	}
+ state_category=town 
+ manpower=10480
+	buildings_max_level_factor=1.000
+}

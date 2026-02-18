@@ -1,0 +1,2004 @@
+focus_tree = {
+	id = atomwaffen_true
+	country = {
+		factor = 0
+	}
+	default = no
+	focus = {
+		id = HOP_internal_debates
+		icon = GFX_goal_HOP_internal_debates
+		cost = 1.00
+		x = 5
+		y = 0
+		completion_reward = {
+			country_event = { id = tribal.22 }
+		}
+
+	}
+	focus = {
+		id = HOP_crisis_in_kiev
+		icon = GFX_goal_HOP_Crisis_in_Kiev
+		cost = 5.00
+		x = 10
+		y = 0
+		available = {
+			has_global_flag = ukraine_annexed_by_putin
+		}
+		bypass = {
+			has_global_flag = ukraine_annexed_by_putin
+		}
+		bypass_effect = {
+			HOP_michail_chkhikvishvili = {
+				add_corps_commander_role = {
+				    skill = 4
+				    attack_skill = 3
+				    defense_skill = 2
+				    planning_skill = 3
+				    logistics_skill = 5
+				    traits = {
+					harsh_leader trait_reckless substance_abuser
+				    }
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_raise_the_militias
+		icon = GFX_goal_HOP_raise_the_militias
+		cost = 1.00
+		x = 14
+		y = 0
+		available = {
+			has_completed_focus = HOP_successorship
+		}
+		completion_reward = {
+			effect_tooltip = {
+				create_corps_commander = {
+					name = "Davis Jefferson"
+				}
+				create_corps_commander = {
+					name = "Christopher Sherman"
+				}
+			}
+			division_template = {
+				name = "Penal Battalion"
+				is_locked = no
+				priority = 3
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 3 y = 0 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st ''Paulus'' Division\" division_template = \"Penal Battalion\" start_experience_factor = 0.6" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"3rd ''Goebbels'' Division\" division_template = \"Penal Battalion\" start_experience_factor = 0.7" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"2nd ''Göring'' Division\" division_template = \"Penal Battalion\" start_experience_factor = 0.4" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"4th ''Evola'' Division\" division_template = \"Penal Battalion\" start_experience_factor = 0.3" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"5th ''Rosenberg'' Division\" division_template = \"Penal Battalion\" start_experience_factor = 0.1" 
+					owner = HOP
+				}
+			}
+			army_experience = 5
+		}
+
+	}
+	focus = {
+		id = HOP_building_hitlerstadt
+		icon = GFX_goal_HOP_Build_Hitlerstadt
+		cost = 10.00
+		x = 17
+		y = 0
+		available = {
+			has_completed_focus =  HOP_successorship
+		}
+		completion_reward = {
+			45 = {
+				add_manpower = -100000
+			}
+			40 = {
+				add_manpower = 125000
+				set_state_category = city
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+				add_building_construction = {
+				    type = infrastructure
+				    level = 2
+				    instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_war_in_the_desert
+		icon = GFX_goal_HOP_War_In_The_Desert
+		cost = 5.00
+		x = 5
+		y = 4
+		available = {
+			has_completed_focus = HOP_successorship
+			NOT = { country_exists = UTA }
+		}
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = HAM
+		completion_reward = {
+			declare_war_on = {
+    			target = SIN
+    			type = annex_everything
+			}
+			declare_war_on = {
+    			target = LAS
+    			type = annex_everything
+			}
+			declare_war_on = {
+    			target = MOL
+    			type = annex_everything
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = AFO
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = HAM
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_totalenkrieg
+		icon = GFX_goal_HOP_Totalen_Krieg
+		cost = 4.40
+		x = 7
+		y = 4
+		completion_reward = {
+			add_ideas = Totalen_Kreig
+		}
+
+	}
+	focus = {
+		id = HOP_atomwaffen_primacy
+		icon = GFX_goal_HOP_atomwaffen_primacy
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_internal_debates
+		}
+		mutually_exclusive = {
+			focus = HOP_league_of_aryans
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_ideas = HOP_atomwaffen_primacy
+		}
+
+	}
+	focus = {
+		id = HOP_league_of_aryans
+		icon = GFX_goal_HOP_league_of_aryans
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_internal_debates
+		}
+		mutually_exclusive = {
+			focus = HOP_atomwaffen_primacy
+		}
+		x = 3
+		y = 1
+		completion_reward = {
+			if = {
+				limit = {
+					has_cosmetic_tag = HOP_american_empire
+				}
+				set_cosmetic_tag = HOP_aryan_empire
+				else = {
+					set_cosmetic_tag = HOP_cosmetic_league_of_aryans
+				}
+			}
+			add_ideas = HOP_league_of_aryans
+		}
+
+	}
+	focus = {
+		id = HOP_successorship
+		icon = GFX_goal_HOP_successorship
+		cost = 4.50
+		prerequisite = {
+			focus = HOP_internal_debates
+		}
+		x = 5
+		y = 1
+		bypass = {
+			NOT = {
+				HOP_james_mason = { is_country_leader = yes }
+			}
+		}
+		completion_reward = {
+			country_event = { id = tribal.23 }
+			custom_effect_tooltip = HOP_james_mason_will_die_tt
+		}
+
+	}
+	focus = {
+		id = HOP_cult_of_personality
+		icon = GFX_goal_HOP_cult_of_personality
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_atomwaffen_primacy
+			focus = HOP_league_of_aryans
+		}
+		prerequisite = {
+			focus = HOP_successorship
+		}
+		x = 1
+		y = 2
+		completion_reward = {
+			add_war_support = 0.10
+			division_template = {
+				name = "Arischers"
+				is_locked = no
+				priority = 3
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					military_police = { x = 0 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st ''Russell'' Arischers\" division_template = \"Arischers\" start_experience_factor = 0.8" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"3rd ''Invictus'' Arischers\" division_template = \"Arischers\" start_experience_factor = 0.7" 
+					owner = HOP
+				}
+				create_unit = {
+					division = "name = \"2nd ''Miller'' Arischers\" division_template = \"Arischers\" start_experience_factor = 0.4" 
+					owner = HOP
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_jester
+		icon = GFX_goal_HOP_jester
+		cost = 1.00
+		prerequisite = {
+			focus = HOP_successorship
+		}
+		mutually_exclusive = {
+			focus = HOP_the_guardsman
+			focus = HOP_attourney
+		}
+		x = 3
+		y = 2
+		available = {
+			has_country_flag = hop_miller_chosen_as_successor
+		}
+		bypass = {
+			has_country_flag = hop_miller_chosen_as_successor
+		}
+
+	}
+	focus = {
+		id = HOP_fuhrer_and_radio
+		icon = GFX_goal_HOP_fuhrer_and_radio
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_jester
+		}
+		x = 3
+		y = 3
+		available = {
+			HOP_paul_miller = { is_country_leader = yes }
+		}
+		completion_reward = {
+			add_ideas = HOP_fuhrer_and_radio
+			add_tech_bonus = {
+    			bonus = 1.0
+			    uses = 2
+			    category = radar_tech
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_glorious_march_south
+		icon = GFX_goal_HOP_Glorious_March_South
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_war_in_the_desert
+		}
+		prerequisite = {
+			focus = HOP_totalenkrieg
+		}
+		x = 6
+		y = 5
+		available = {
+			has_war = no
+		}
+		will_lead_to_war_with = MEX
+		will_lead_to_war_with = ZAP
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = BJC
+		bypass = {
+			owns_state = 148
+		}
+		completion_reward = {
+			random_country = {
+				limit = {
+					owns_state = 148
+				}
+				HOP = {
+					create_wargoal = {
+						type = take_state_focus
+						target = PREV
+							generator = { 148 337 }
+					}
+				}
+			}
+			random_country = {
+				limit = {
+					owns_state = 15
+				}
+				HOP = {
+					create_wargoal = {
+						type = take_state_focus
+						target = PREV
+							generator = { 311 15 }
+					}
+				}
+			}
+			random_country = {
+				limit = {
+					owns_state = 337
+				}
+				HOP = {
+					create_wargoal = {
+						type = take_state_focus
+						target = PREV
+							generator = { 148 337 }
+					}
+				}
+			}
+			random_country = {
+				limit = {
+					owns_state = 651
+				}
+				HOP = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+					}
+				}
+			}
+			random_country = {
+				limit = {
+					owns_state = 481
+				}
+				HOP = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+					}
+				}
+			}
+			random_country = {
+				limit = {
+					owns_state = 151
+				}
+				HOP = {
+					create_wargoal = {
+						type = annex_everything
+						target = PREV
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_polk_plan
+		icon = GFX_goal_HOP_Polk_Plan
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_glorious_march_south
+		}
+		mutually_exclusive = {
+			focus = HOP_uplift_the_conquistadors
+		}
+		x = 3
+		y = 6
+		available = {
+			NOT = {
+				country_exists = MEX
+			}
+			OR = {
+				owns_state = 651
+				owns_state = 481
+				owns_state = 151
+			}
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_core_of = MEX
+					NOT = {
+						state = 392
+						state = 645
+						state = 657
+						state = 640
+						state = 658
+						state = 341
+						state = 338
+						state = 137
+						state = 38
+						state = 22
+						state = 15
+						state = 311
+						state = 653
+						state = 389
+						state = 644
+						state = 147
+						state = 385
+						state = 660
+						state = 79
+						state = 659
+						state = 642
+						state = 641
+						state = 643
+						state = 639
+						state = 384
+						state = 637
+						state = 636
+						state = 148
+						state = 387
+						state = 638
+						state = 337
+						state = 630
+						state = 355
+					}
+				}
+				transfer_state_to = MEX
+			}
+			puppet = MEX
+			MEX = {
+				add_country_leader_role = {
+				    character = MEX_salvador_cienfuegos
+				    promote_leader = yes
+				    country_leader = {
+    				    ideology = neonazism
+        				traits = {
+        					###
+        				}
+    				}
+				}
+				add_ideas = HOP_Nazi_Exploitation_2
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_integrate_southwest
+		icon = GFX_goal_HOP_Integrate_The_Southwest
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_war_in_the_desert
+		}
+		x = 4
+		y = 5
+		available = {
+			OR = {
+				NOT = {
+					country_exists = UTA
+				}
+				has_war_with = SIN
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = UTA
+				}
+				add_core_of = ROOT
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_uplift_the_conquistadors
+		icon = GFX_goal_HOP_Uplift_Conquistadors
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_glorious_march_south
+		}
+		mutually_exclusive = {
+			focus = HOP_polk_plan
+		}
+		x = 5
+		y = 6
+		available = {
+			NOT = {
+				country_exists = MEX
+			}
+			OR = {
+				owns_state = 651
+				owns_state = 481
+				owns_state = 151
+			}
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_core_of = MEX
+				}
+				transfer_state_to = MEX
+			}
+			puppet = MEX
+			MEX = {
+				add_country_leader_role = {
+				    character = MEX_salvador_cienfuegos
+				    promote_leader = yes
+				    country_leader = {
+    				    ideology = neonazism
+        				traits = {
+        					###
+        				}
+    				}
+				}
+				add_ideas = HOP_Nazi_Exploitation
+			}
+		}
+
+	}
+	#focus = {	#DUPLICATE WARGOAL!
+	#	id = HOP_destroy_heathens
+	#	icon = GFX_goal_HOP_End_The_Hedonists
+	#	cost = 5.00
+	#	prerequisite = {
+	#		focus = HOP_uplift_the_conquistadors
+	#		focus = HOP_polk_plan
+	#	}
+	#	x = 4
+	#	y = 7
+	#	available = {
+	#		country_exists = BJC
+	#		has_war = no
+	#	}
+	#	bypass = {
+	#		NOT = {
+	#			country_exists = BJC
+	#		}
+	#	}
+	#	will_lead_to_war_with = BJC
+	#	completion_reward = {
+	#		create_wargoal = {
+    #        	target = BJC
+   #         	type = take_state_focus
+  #          	generator = { 653 }
+ #       	}
+#		}
+#
+	#}
+	focus = {
+		id = HOP_the_guardsman
+		icon = GFX_goal_HOP_the_guardsman
+		cost = 1.00
+		prerequisite = {
+			focus = HOP_successorship
+		}
+		mutually_exclusive = {
+			focus = HOP_jester
+			focus = HOP_attourney
+		}
+		x = 5
+		y = 2
+		available = {
+			OR = {
+				has_country_flag = hop_russell_chosen_as_successor
+				hidden_trigger = {
+					NOT = {
+						HOP_james_mason = { is_country_leader = yes }
+					}
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				has_country_flag = hop_russell_chosen_as_successor
+				hidden_trigger = {
+					NOT = {
+						HOP_james_mason = { is_country_leader = yes }
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_state_spartanism
+		icon = GFX_goal_HOP_state_spartanism
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_the_guardsman
+		}
+		x = 5
+		y = 3
+		available = {
+			HOP_brandon_russell = { is_country_leader = yes }
+		}
+		completion_reward = {
+			add_ideas = HOP_state_spartanism
+		}
+
+	}
+	focus = {
+		id = HOP_religion_question
+		icon = GFX_goal_HOP_religion_question
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_internal_debates
+		}
+		x = 7
+		y = 1
+		completion_reward = {
+			country_event = tribal.24
+		}
+
+	}
+	focus = {
+		id = HOP_attourney
+		icon = GFX_goal_HOP_attourney
+		cost = 1.00
+		prerequisite = {
+			focus = HOP_successorship
+		}
+		mutually_exclusive = {
+			focus = HOP_the_guardsman
+			focus = HOP_jester
+		}
+		x = 7
+		y = 2
+		available = {
+			has_country_flag = hop_invictus_chosen_as_successor
+		}
+		bypass = {
+			has_country_flag = hop_invictus_chosen_as_successor
+		}
+
+	}
+	focus = {
+		id = HOP_building_rome_in_a_day
+		icon = GFX_goal_HOP_building_rome_in_a_day
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_attourney
+		}
+		x = 7
+		y = 3
+		available = {
+			HOP_augustus_sol_invictus = { is_country_leader = yes }
+		}
+		completion_reward = {
+			add_tech_bonus = {
+			    bonus = 1.5
+			    uses = 1
+			    category = construction_tech
+			}
+			add_ideas = HOP_building_rome_in_a_day
+		}
+
+	}
+	focus = {
+		id = HOP_president_daniel_larson
+		icon = GFX_goal_HOP_president_larson
+		cost = 1.00
+		prerequisite = {
+			focus = HOP_successorship
+		}
+		x = 9
+		y = 3
+		available = {
+			always = no
+		}
+		bypass = {
+			always = no
+		}
+		allow_branch = {
+			has_country_flag = HOP_daniel_larson_is_president
+		}
+
+	}
+	focus = {
+		id = HOP_tyranny_of_king_daniel
+		icon = GFX_goal_HOP_larsons_tyranny
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_president_daniel_larson
+		}
+		x = 9
+		y = 4
+		available = {
+			HOP_daniel_larson = { is_country_leader = yes }
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = HOP_white_terror 
+				days = 365
+			}
+			add_ideas = HOP_reign_of_mad_mohawk
+		}
+
+	}
+	focus = {
+		id = HOP_eye_the_east
+		icon = GFX_goal_HOP_Eyes_On_The_East
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_glorious_march_south
+		}
+		x = 7
+		y = 6
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = TEX
+					NOT = {
+						state = 301
+						state = 314
+						state = 57
+						state = 43
+						state = 50
+						state = 44
+						state = 34
+						state = 143
+						state = 55
+						state = 306
+						state = 668
+						state = 310
+						state = 286
+					}
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = {
+					state = 301
+					state = 314
+					state = 57
+					state = 43
+					state = 50
+					state = 44
+					state = 34
+					state = 143
+					state = 55
+					state = 306
+					state = 668
+					state = 310
+					state = 286
+				}
+				add_claim_by = ROOT
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_subjugate_lone_star
+		icon = GFX_goal_HOP_Lone_Star_Swallowed_Black_Sun
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_eye_the_east
+		}
+		x = 7
+		y = 7
+		will_lead_to_war_with = TEX
+		available = {
+			has_war = no
+			country_exists = TEX
+		}
+		bypass = {
+			NOT = {
+				country_exists = TEX
+			}
+		}
+		completion_reward = {
+			#declare_war_on = {
+			#   target = TEX
+			#   type = annex_everything
+			#}
+			War_on_texas_collapse_tags = yes #hope this works
+		}
+
+	}
+	focus = {
+		id = HOP_azov_in_exile
+		icon = GFX_goal_HOP_Azov_in_Exile
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_crisis_in_kiev
+		}
+		mutually_exclusive = {
+			focus = HOP_the_imperial_legion
+		}
+		x = 9
+		y = 1
+		completion_reward = {
+			add_manpower = 2000
+			effect_tooltip = {
+				create_corps_commander = {
+					name = "Denys Prokopenko"
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_the_imperial_legion
+		icon = GFX_goal_HOP_Imperial_Legion_March
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_crisis_in_kiev
+		}
+		mutually_exclusive = {
+			focus = HOP_azov_in_exile
+		}
+		x = 11
+		y = 1
+		completion_reward = {
+			add_timed_idea = {
+				idea = HOP_imperial_legion_donations
+				days = 250
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_ukrainian_war_veterans
+		icon = GFX_goal_HOP_Ukraine_War_Veterans
+		cost = 8.00
+		prerequisite = {
+			focus = HOP_the_imperial_legion
+			focus = HOP_azov_in_exile
+		}
+		x = 10
+		y = 2
+		completion_reward = {
+			add_manpower = 5000
+			army_experience = 25
+			if = {
+				limit = {
+					has_completed_focus = HOP_azov_in_exile
+				}
+				effect_tooltip = {
+					create_corps_commander = {
+						name = "Mykyta Nadtochiy"
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = HOP_the_imperial_legion
+				}
+				effect_tooltip = {
+					create_corps_commander = {
+						name = "Denis Valliullovich Gariyev"
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_lebensraum_rising
+		icon = GFX_goal_HOP_blood_and_soil
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_raise_the_militias!
+		}
+		x = 13
+		y = 1
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 1000
+    			producer = HOP
+			}
+			add_offsite_building = { type = arms_factory level = 2 }
+			every_state = {
+				limit = {
+					is_core_of = UTA
+				}
+				add_claim_by = ROOT
+			}
+			effect_tooltip = {
+				create_corps_commander = {
+					name = "Daniel Burnside"
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_get_them_young
+		icon = GFX_goal_HOP_get_them_young
+		cost = 6.00
+		prerequisite = {
+			focus = HOP_raise_the_militias!
+		}
+		x = 15
+		y = 1
+		completion_reward = {
+			add_ideas = Mason_youth
+		}
+
+	}
+	focus = {
+		id = HOP_host_stormfront
+		icon = GFX_goal_HOP_host_stormfront
+		cost = 4.40
+		prerequisite = {
+			focus = HOP_the_imperial_legion
+			focus = HOP_azov_in_exile
+		}
+		prerequisite = {
+			focus = HOP_lebensraum_rising
+		}
+		prerequisite = {
+			focus = HOP_get_them_young
+		}
+		x = 12
+		y = 2
+		completion_reward = {
+			add_ideas = HOP_stormfront_idea
+			effect_tooltip = {
+				create_corps_commander = {
+					name = "Don Black"
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_rebuilding_american_army
+		icon = GFX_goal_HOP_rebuild_american_army
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_get_them_young
+		}
+		prerequisite = {
+			focus = HOP_lebensraum_rising
+		}
+		x = 14
+		y = 2
+		completion_reward = {
+			army_experience = 50
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 1
+    			category = infantry_weapons
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 1.0
+				uses = 1
+				category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_cutting_edge_weapons
+		icon = GFX_goal_HOP_cutting_edge_technology
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_rebuilding_american_army
+		}
+		x = 12
+		y = 3
+		completion_reward = {
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 2
+    			category = infantry_weapons
+			}
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 1
+    			category = armor
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_foundation_of_doctrine
+		icon = GFX_goal_HOP_foundation_of_doctrine
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_rebuilding_american_army
+		}
+		x = 14
+		y = 3
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.75
+				uses = 2
+				category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_blood_and_steel
+		icon = GFX_goal_HOP_blood_and_steel
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_foundation_of_doctrine
+		}
+		prerequisite = {
+			focus = HOP_cutting_edge_weapons
+		}
+		x = 13
+		y = 4
+		completion_reward = {
+			add_ideas = HOP_blood_and_steel
+		}
+
+	}
+	focus = {
+		id = HOP_american_luftwaffe
+		icon = GFX_goal_HOP_american_luftwaffe
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_rebuilding_american_army
+		}
+		x = 16
+		y = 3
+		completion_reward = {
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 1
+    			category = air_equipment
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_mandatory_dna_testing
+		icon = GFX_goal_HOP_mandatory_dna_testing
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_american_luftwaffe
+		}
+		prerequisite = {
+			focus = HOP_foundation_of_doctrine
+		}
+		prerequisite = {
+			focus = HOP_cutting_edge_weapons
+		}
+		x = 15
+		y = 4
+		completion_reward = {
+			add_ideas = Aryanism
+		}
+
+	}
+	focus = {
+		id = HOP_rejuvinate_highways
+		icon = GFX_goal_HOP_Rejuvinate_Our_Highways
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_building_hitlerstadt
+		}
+		x = 17
+		y = 1
+		completion_reward = {
+			add_stability = 0.075
+			every_owned_state = {
+				add_building_construction = {
+    				type = infrastructure
+    				level = 1
+    				instant_build = yes
+    			}
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_highway_blitz
+		icon = GFX_goal_HOP_Highway_Blitz
+		cost = 5.00
+		prerequisite = {
+			focus = HOP_rejuvinate_highways
+		}
+		x = 17
+		y = 2
+		completion_reward = {
+			add_ideas = Neue_Blitzkreig
+		}
+
+	}
+	focus = {
+		id = HOP_produce_our_own_guns
+		icon = GFX_goal_HOP_Produce_our_own_Guns
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_building_hitlerstadt
+		}
+		x = 19
+		y = 1
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_death_to_atf
+		icon = GFX_goal_HOP_Down_with_the_ATF
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_produce_our_own_guns
+		}
+		x = 19
+		y = 2
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_the_war_economy
+		icon = GFX_goal_HOP_War_Economy
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_highway_blitz
+		}
+		prerequisite = {
+			focus = HOP_death_to_atf
+		}
+		x = 18
+		y = 3
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				} 
+			}
+			add_war_support = 0.10
+		}
+
+	}
+	focus = {
+		id = HOP_industrial_expertise
+		icon = GFX_goal_HOP_Industrial_Expertise
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_building_hitlerstadt
+		}
+		x = 21
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 1
+    			category = cat_production
+			}
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 1
+    			category = construction_tech
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_aryan_engineering
+		icon = GFX_goal_HOP_Aryan_Engineering
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_industrial_expertise
+		}
+		x = 21
+		y = 2
+		completion_reward = {
+			add_tech_bonus = {
+    			bonus = 1.0
+    			uses = 1
+    			category = construction_tech
+			}
+			add_ideas = HOP_aryan_engineering
+		}
+
+	}
+	focus = {
+		id = HOP_civilian_economy
+		icon = GFX_goal_HOP_Civilian_Economy
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_aryan_engineering
+		}
+		prerequisite = {
+			focus = HOP_death_to_atf
+		}
+		x = 20
+		y = 3
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				} 
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				} 
+			}
+		}
+
+	}
+	focus = {
+		id = HOP_solidify_reich
+		icon = GFX_goal_HOP_Solidify_the_Reich
+		cost = 4.40
+		prerequisite = {
+			focus = HOP_subjugate_lone_star
+		}
+		x = 6
+		y = 8
+		available = {
+			has_war = no
+		}
+		completion_reward = {
+			add_political_power = 125
+			add_stability = 0.10
+		}
+
+	}
+	#focus = {
+	#	id = HOP_relocate_natives	#I forgot what this was meant to do lolwhoops
+	#	icon = GFX_goal_unknown
+	#	cost = 10.00
+	#	prerequisite = {
+	#		focus = HOP_destroy_heathens
+	#	}
+	#	x = 4
+	#	y = 8
+	#
+	#}
+	focus = {
+		id = HOP_research_slot
+		icon = GFX_goal_HOP_Industry_Expansion
+		cost = 10.00
+		prerequisite = {
+			focus = HOP_civilian_economy
+		}
+		prerequisite = {
+			focus = HOP_the_war_economy
+		}
+		x = 19
+		y = 4
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = HOP_Retake_the_Western_Lands
+		icon = GFX_goal_Generic_Fascist_Guy
+		cost = 10.00
+		x = 8
+		y = 8
+		prerequisite = {
+			focus = HOP_subjugate_lone_star
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			create_wargoal = {
+				target = CAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = PRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MON
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = PAC
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ORO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ALA
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = HOP_Memories_of_The_Denver_Rally
+		icon = GFX_goal_Anti_Trump_Flag
+		cost = 10.00
+		x = 7
+		y = 9
+		prerequisite = {
+			focus = HOP_Retake_the_Western_Lands
+		}
+		available = {
+			NOT = {
+				country_exists = PRA
+				if = {
+					limit = {
+						NOT = {
+							PAC = { has_country_flag = HAW_Pacific_Collapse }
+						}
+					}
+					country_exists = PAC
+				}
+			}
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_state_core = 416
+			create_wargoal = {
+				target = USA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+			every_state = {
+				limit = {
+					is_owned_by = HOP
+					OR = {
+						is_core_of = PRA
+						is_core_of = PAC
+						is_core_of = CAS
+						is_core_of = MON
+					}
+				}
+				add_core_of = HOP
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = NPA
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = HOP_Seize_the_Great_Lakes
+		icon = GFX_goal_focus_battlefleet
+		cost = 10.00
+		x = 7
+		y = 10
+		prerequisite = {
+			focus = HOP_Memories_of_The_Denver_Rally
+		}
+		available = {
+			NOT = {
+				country_exists = USA
+				country_exists = IDA
+				country_exists = NPA
+			}
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = MIL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MNS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = DET
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ISA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KMT
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = HOP_Make_our_way_to_Biden
+		icon = GFX_goal_Generic_German_Specialist
+		cost = 10.00
+		x = 5
+		y = 10
+		prerequisite = {
+			focus = HOP_Memories_of_The_Denver_Rally
+		}
+		available = {
+			NOT = {
+				country_exists = IDA
+				country_exists = USA
+				country_exists = NPA
+			}
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = AFS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KFC
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = HOP_No_More_Biden
+		icon = GFX_goal_Demon_Biden
+		cost = 10.00
+		x = 6
+		y = 11
+		prerequisite = {
+			focus = HOP_Make_our_way_to_Biden
+		}
+		prerequisite = {
+			focus = HOP_Seize_the_Great_Lakes
+		}
+		available = {
+			NOT = {
+				country_exists = AFS
+				country_exists = NRA
+				country_exists = KFC
+				country_exists = KMT
+				country_exists = ISA
+				country_exists = GLA
+				country_exists = DET
+				country_exists = MIL
+				country_exists = MNS
+				country_exists = MIN
+			}
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = FRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = VIR
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+			every_state = {
+				limit = {
+					is_owned_by = HOP
+					OR = {
+						is_core_of = USA
+						is_core_of = GLA
+						is_core_of = DET
+						is_core_of = KMT
+						is_core_of = AFS
+						is_core_of = MIL
+						is_core_of = MIN
+						is_core_of = MNS
+					}
+				}
+				add_core_of = HOP
+			}
+		}
+	}
+	focus = {
+		id = HOP_Reunite_Amerika
+		icon = GFX_goal_Reunite_Amerika
+		cost = 10.00
+		x = 8
+		y = 12
+		available = {
+			NOT = {
+				country_exists = FRA
+			}
+			owns_state = 242
+		}
+		prerequisite = {
+			focus = HOP_No_More_Biden
+		}
+		prerequisite = {
+			focus = HOP_A_Solid_South
+		}
+		completion_reward = {
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_manpower = -30000
+			AFR = {
+				add_manpower = 25000
+				hidden_effect = {
+					add_ideas = HOP_Long_African_March
+				}
+			}
+			set_capital = {
+				state = 242 
+				remember_old_capital = no
+			}
+			set_province_name = {
+			   	id = 3690
+				name = "Hitler D.C."
+			}
+			hidden_effect = {
+				set_province_name = {
+			   		id = 2939
+					name = "Hitler-Mason"
+				}			
+			}
+			242 = {
+				set_state_name = "Reichstag District"
+			}
+		}
+	}
+	focus = {
+		id = HOP_Use_the_Klan
+		icon = GFX_goal_Generic_Klansman
+		cost = 10.00
+		x = 11
+		y = 9
+		available = {
+			has_global_flag = no_crisis
+		}
+		prerequisite = {
+			focus = HOP_Retake_the_Western_Lands
+		}
+		mutually_exclusive = {
+			focus = HOP_Ally_the_Klan
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = CSA
+				type = annex_everything
+			}
+			KKK = {
+				every_state = {
+					LIMIT = {
+						is_owned_by = CSA
+					}
+					add_core_of = KKK
+				}
+				every_state = {
+					LIMIT = {
+						is_core_of = LOU
+					}
+					add_core_of = KKK
+				}
+				add_manpower = 8000
+				add_equipment_to_stockpile = {
+			    	type = infantry_equipment
+				    amount = 10569
+				    producer = KKK
+				}
+				load_focus_tree = generic_focus
+				set_cosmetic_tag = KKK_Atomwaffen_Puppet
+				add_country_leader_role = {
+					character = KKK_ray_larsen
+					promote_leader = yes
+					country_leader = {
+						ideology = theocracy
+						expire = "2060.1.1.1"
+						traits = { Puppet_Emperor_of_the_Klan }
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "Together for Victory"
+				}
+				release_autonomy = {
+					target = KKK
+					autonomy_state = autonomy_puppet
+					freedom_level = 0
+				}
+			}
+			else = {
+				release_puppet = KKK
+			}
+		}
+	}
+
+	focus = {
+		id = HOP_Ally_the_Klan
+		icon = GFX_goal_Klan_and_Atomwaffen
+		cost = 10.00
+		x = 9
+		y = 9
+		prerequisite = {
+			focus = HOP_Retake_the_Western_Lands
+		}
+		mutually_exclusive = {
+			focus = HOP_Use_the_Klan
+		}
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = KKK
+				}
+				KKK = {
+					country_event = { id = tribal.17 days = 3 }
+				}
+			}
+			else = {
+				KKK = {
+					every_state = {
+						limit = {
+							is_owned_by = CSA
+						}
+						add_core_of = KKK
+					}
+					every_state = {
+						limit = {
+							is_core_of = LOU
+						}
+						add_core_of = KKK
+					}
+					add_manpower = 8000
+					add_equipment_to_stockpile = {
+			    		type = infantry_equipment
+				    	amount = 10569
+					    producer = KKK
+					}
+					load_focus_tree = generic_focus
+					set_cosmetic_tag = KKK_Atomwaffen_Puppet
+					add_country_leader_role = {
+						character = KKK_ray_larsen
+						promote_leader = yes
+						country_leader = {
+							ideology = theocracy
+							expire = "2060.1.1.1"
+							traits = { Puppet_Emperor_of_the_Klan }
+						}
+					}
+				}
+				puppet = KKK
+            	create_wargoal = {
+					target = AFR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ZIO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = APA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LGB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSB
+					type = annex_everything
+				}
+            	add_manpower = 8000
+				add_equipment_to_stockpile = {
+				    type = infantry_equipment
+				    amount = 10569
+				    producer = KKK
+				}
+			}
+		}
+	}
+	focus = {
+		id = HOP_Establish_a_Black_Reservation
+		icon = GFX_goal_Florida_interracial_friendship_treaty
+		cost = 10.00
+		x = 11
+		y = 10
+		prerequisite = {
+			focus = HOP_Ally_the_Klan
+			focus = HOP_Use_the_Klan
+		}
+		available = {
+			AFR = {
+				exists = no
+			}
+			CSA = {
+				exists = no
+			}
+			LGB = {
+				exists = no
+			}
+			CSB = {
+				exists = no
+			}
+			APA = {
+				exists = no
+			}
+			ZIO = {
+				exists = no
+			}
+			KKK = {
+				exists = yes
+			}
+			OR = {
+				KKK = {
+					owns_state = 316
+					owns_state = 315
+					owns_state = 611
+				}
+				HOP = {
+					owns_state = 316
+					owns_state = 315
+					owns_state = 611
+				}
+			}
+		}
+		completion_reward = {
+			AFR = {
+				transfer_state = 316
+				transfer_state = 315
+				transfer_state = 611
+				add_state_core = 316
+				add_state_core = 315
+				add_state_core = 611
+				set_cosmetic_tag = KKK_HOP_African_Reservation
+				load_focus_tree = generic_focus
+				set_politics = {
+					ruling_party = autocratic
+				}
+				AFR_daryl_davis = {
+					promote_character = yes
+				}
+			}
+			if = {
+				limit = {
+					KKK = {
+						is_puppet_of = HOP
+					}
+				}
+				KKK = {
+					set_autonomy = {
+   						target = AFR
+    					autonomy_state = autonomy_reservation
+					}
+				}
+			}
+			else = {
+				set_autonomy = {
+   					target = AFR
+    				autonomy_state = autonomy_reservation
+				}
+			}
+			set_capital = {
+				state = 316 
+				remember_old_capital = no
+			}
+			set_province_name = {
+			   	id = 6372
+				name = "Rockwell"
+			}
+			316 = {
+				set_state_name = "Rockwell"
+
+			}
+			315 = {
+				set_state_name = "Mason"
+			}
+			if = {
+				limit = {
+					has_completed_focus = HOP_The_Jester
+				}
+				611 = {
+					set_state_name = "Miller"
+				}
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = HOP_The_Loyalist
+				}
+				611 = {
+					set_state_name = "Sol Invictus"
+				}
+			}
+		}
+	}
+	focus = {
+		id = HOP_Push_through_Florida
+		icon = GFX_goal_florida_men
+		cost = 10.00
+		x = 9
+		y = 10
+		prerequisite = {
+			focus = HOP_Ally_the_Klan
+			focus = HOP_Use_the_Klan
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = FLO
+				type = annex_everything
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = JEB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = RMV
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = HOP_A_Solid_South
+		icon = GFX_goal_confederate_industry
+		cost = 10.00
+		x = 10
+		y = 11
+		prerequisite = {
+			focus = HOP_Push_through_Florida
+		}
+		prerequisite = {
+			focus = HOP_Establish_a_Black_Reservation
+		}
+		completion_reward = {
+			KKK = {
+				add_stability = 0.08
+				add_war_support = 0.08
+				add_political_power = 75
+				every_state = {
+					limit = {
+						is_owned_by = KKK
+					}
+					add_core_of = KKK
+				}
+			}
+			AFR = {
+				Every_owned_state = {
+					Clr_state_flag = part_of_america
+				}
+			}
+		}
+	}
+}

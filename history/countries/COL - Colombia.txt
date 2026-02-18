@@ -1,0 +1,33 @@
+capital = 445
+#based country
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	Theli_1 = 1
+	Theli_2 = 1
+	Arpia = 1
+	motorised_infantry = 1
+}
+
+set_politics = {
+	ruling_party = libertarian_right
+	last_election = "2018.5.27"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	autocratic = 2
+	republican = 9
+	democrat = 18
+	authoritarian_left = 8
+	libertarian_right = 43
+	libertarian_left = 20
+}
+
+### Country Leaders ###
+recruit_character = COL_ivan_duque_marquez
+recruit_character = COL_gustavo_petro
+recruit_character = COL_sergio_fajorda
+recruit_character = COL_medellin_frederico
+recruit_character = COL_alvaro_uribe

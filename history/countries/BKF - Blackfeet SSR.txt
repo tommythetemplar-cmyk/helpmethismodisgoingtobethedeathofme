@@ -1,0 +1,28 @@
+capital = 63
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 10
+	republican = 3
+	democrat = 2
+	authoritarian_left = 0
+	libertarian_right = 0
+	libertarian_left = 85
+}
+
+add_ideas = {
+	
+}
+
+### Country Leaders ###
+recruit_character = BKF_the_serene_council
+recruit_character = BKF_creig_falcon

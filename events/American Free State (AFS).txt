@@ -1,0 +1,4078 @@
+add_namespace = AFS
+
+#The Triumvirate Meeting Starts
+country_event = {
+	id = AFS.1
+	title = AFS.1.t
+	desc = AFS.1.d
+	picture = event_AFS_the_triumvirate
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.1.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = AFS.2
+				days = 5
+			}
+			country_event = {
+				id = AFS.10
+				days = 20
+			}
+		}
+	}
+}
+
+#Triumvirate: Economic Plans?
+country_event = {
+	id = AFS.2
+	title = AFS.2.t
+	desc = AFS.2.d
+	picture = event_AFS_the_triumvirate
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.2.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_hawkins_mad
+        custom_effect_tooltip = AFS_and
+		custom_effect_tooltip = AFS_mattis_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.3
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = AFS.2.b
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_vermin_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.3
+				days = 5
+			}
+		}
+	}
+}
+
+#Triumvirate: Plans for The Government?
+country_event = {
+	id = AFS.3
+	title = AFS.3.t
+	desc = AFS.3.d
+	picture = event_AFS_the_triumvirate
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.3.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_hawkins_mad
+        custom_effect_tooltip = AFS_and
+		custom_effect_tooltip = AFS_mattis_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.4
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = AFS.3.b
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_vermin_mad
+        custom_effect_tooltip = AFS_and
+		custom_effect_tooltip = AFS_mattis_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.4
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = AFS.3.c
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_vermin_mad
+        custom_effect_tooltip = AFS_and
+		custom_effect_tooltip = AFS_hawkins_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.4
+				days = 5
+			}
+		}
+	}
+}
+
+#Triumvirate: Law and Order?
+country_event = {
+	id = AFS.4
+	title = AFS.4.t
+	desc = AFS.4.d
+	picture = event_AFS_the_triumvirate
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.4.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_mattis_mad
+        custom_effect_tooltip = AFS_and
+		custom_effect_tooltip = AFS_hawkins_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.5
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = AFS.4.b
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_vermin_mad
+		hidden_effect = {
+			country_event = {
+				id = AFS.5
+				days = 5
+			}
+		}
+	}
+}
+
+#Triumvirate: The Future?
+country_event = {
+	id = AFS.5
+	title = AFS.5.t
+	desc = AFS.5.d
+	picture = event_AFS_the_triumvirate
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.5.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_you_will_side_with_vermin
+		hidden_effect = {
+			country_event = {
+				id = AFS.6
+				days = 5
+			}
+			set_country_flag = AFS_vermin_side
+		}
+	}
+	option = {
+		name = AFS.5.b
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_you_will_side_with_hawkins
+		hidden_effect = {
+			country_event = {
+				id = AFS.6
+				days = 5
+			}
+			set_country_flag = AFS_hawkins_side
+		}
+	}
+	option = {
+		name = AFS.5.c
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_you_will_side_with_mattis
+		hidden_effect = {
+			country_event = {
+				id = AFS.6
+				days = 5
+			}
+			set_country_flag = AFS_mattis_side
+		}
+	}
+}
+
+#Mattis And Hawkins Leave The Meeting
+country_event = {
+	id = AFS.6
+	title = AFS.6.t
+	desc = AFS.6.d
+	picture = event_AFS_the_triumvirate
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.6.a
+		ai_chance = {
+			factor = 100
+		}
+		trigger = {
+		    has_country_flag = AFS_vermin_side
+	    }
+		custom_effect_tooltip = AFS_triumvirate_fallen_tooltip
+		hidden_effect = {
+			country_event = {
+				id = vermin.1
+				days = 20
+			}
+			complete_national_focus = AFS_triumvirate_rule
+		    complete_national_focus = AFS_againist_tyranny
+		    set_power_balance = {
+                id = vermin_bop
+                left_side = vermin_powerless
+                right_side = vermin_powerful
+            }
+		    deactivate_advisor = AFS_howie_advisor
+		    deactivate_advisor = AFS_mattis_advisor
+		    deactivate_advisor = AFS_vermin_advisor
+		    remove_advisor_role = {
+                character = "AFS_howie_hawkins"
+                slot = political_advisor
+            }
+		    remove_advisor_role = {
+                character = "AFS_james_mattis"
+                slot = political_advisor
+            }
+		    remove_advisor_role = {
+                character = "AFS_vermin_supreme"
+                slot = political_advisor
+            }
+			set_country_flag = AFS_civil_war_flag
+		    swap_ideas = {
+			    remove_idea = triumvirate_idea
+			    add_idea = AFS_triumvirate_broken
+		    }
+		}
+	}
+	option = {
+		name = AFS.6.b
+		ai_chance = {
+			factor = 100
+		}
+		trigger = {
+		    has_country_flag = AFS_hawkins_side
+	    }
+		custom_effect_tooltip = AFS_triumvirate_fallen_tooltip
+		hidden_effect = {
+			country_event = {
+				id = hawkins.1
+				days = 35
+			}
+			complete_national_focus = AFS_triumvirate_rule
+		    complete_national_focus = AFS_againist_lawlessness
+		    set_power_balance = {
+                id = hawkins_bop
+                left_side = hawkins_powerless
+                right_side = hawkins_powerful
+            }
+		    deactivate_advisor = AFS_howie_advisor
+		    deactivate_advisor = AFS_mattis_advisor
+		    deactivate_advisor = AFS_vermin_advisor
+		    remove_advisor_role = {
+                character = "AFS_howie_hawkins"
+                slot = political_advisor
+            }
+		    remove_advisor_role = {
+                character = "AFS_james_mattis"
+                slot = political_advisor
+            }
+		    remove_advisor_role = {
+                character = "AFS_vermin_supreme"
+                slot = political_advisor
+            }
+			set_country_flag = AFS_civil_war_flag_hawkins
+		    swap_ideas = {
+			    remove_idea = triumvirate_idea
+			    add_idea = AFS_triumvirate_broken
+		    }
+		}
+	}
+	option = {
+		name = AFS.6.c
+		ai_chance = {
+			factor = 100
+		}
+		trigger = {
+		    has_country_flag = AFS_mattis_side
+	    }
+		custom_effect_tooltip = AFS_triumvirate_fallen_tooltip
+		set_country_flag = AFS_civil_war_flag_mattis
+		swap_ideas = {
+			remove_idea = triumvirate_idea
+			add_idea = AFS_triumvirate_broken
+		}
+		hidden_effect = {
+			country_event = {
+				id = mattis.1
+				days = 25
+			}
+			complete_national_focus = AFS_triumvirate_rule
+		    complete_national_focus = AFS_againist_lawlessness
+		    set_power_balance = {
+                id = mattis_bop
+                left_side = mattis_powerless
+                right_side = mattis_powerful
+            }
+		    deactivate_advisor = AFS_howie_advisor
+		    deactivate_advisor = AFS_mattis_advisor
+		    deactivate_advisor = AFS_vermin_advisor
+		    remove_advisor_role = {
+                character = "AFS_howie_hawkins"
+                slot = political_advisor
+            }
+		    remove_advisor_role = {
+                character = "AFS_james_mattis"
+                slot = political_advisor
+            }
+		    remove_advisor_role = {
+                character = "AFS_vermin_supreme"
+                slot = political_advisor
+            }
+			set_country_flag = AFS_civil_war_flag_mattis
+		    swap_ideas = {
+			    remove_idea = triumvirate_idea
+			    add_idea = AFS_triumvirate_broken
+		    }
+		}
+	}
+}
+
+#Secret Assassination Plans Uncovered
+country_event = {
+	id = AFS.7
+	title = AFS.7.t
+	desc = AFS.7.d
+	picture = event_AFS_assassination
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.7.a
+		ai_chance = {
+			factor = 100
+		}
+		add_days_mission_timeout = {
+			mission = AFS_civil_war_soon
+			days = 15
+		}
+	}
+}
+
+#Secret Assassinations Successful
+country_event = {
+	id = AFS.8
+	title = AFS.8.t
+	desc = AFS.8.d
+	picture = event_AFS_assassination
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.8.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { has_country_flag = AFS_hawkins_side }
+		    add_days_mission_timeout = {
+			    mission = AFS_civil_war_soon_hawkins
+			    days = 15
+		    }
+			add_power_balance_value = {
+				id = hawkins_bop
+				value = 0.1
+				tooltip_side = hawkins_powerful
+			}
+		}
+		if = {
+			limit = { has_country_flag = AFS_mattis_side }
+		    add_days_mission_timeout = {
+			    mission = AFS_civil_war_soon_mattis
+			    days = 15
+		    }
+			add_power_balance_value = {
+				id = mattis_bop
+				value = 0.1
+				tooltip_side = mattis_powerful
+			}
+		}
+	}
+}
+
+#End of The Civil War
+country_event = {
+	id = AFS.9
+	title = AFS.9.t
+	desc = AFS.9.d
+	picture = event_AFS_civil_war_over
+	is_triggered_only = no
+	trigger = {
+		OR = {
+		    has_country_leader = {
+                name = "Vermin Supreme"
+                ruling_only = yes
+            }
+		    has_country_leader = {
+                name = "Howie Hawkins"
+                ruling_only = yes
+            }
+		    has_country_leader = {
+                name = "James Mattis"
+                ruling_only = yes
+            }
+	    }
+		has_global_flag = ohio_civil_war_global
+		has_war = no
+	}
+	mean_time_to_happen = { days = 0 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.9.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { has_country_flag = AFS_vermin_side }
+			add_power_balance_value = {
+				id = vermin_bop
+				value = 0.15
+				tooltip_side = vermin_powerful
+			}
+		}
+		if = {
+			limit = { has_country_flag = AFS_hawkins_side }
+			add_power_balance_value = {
+				id = hawkins_bop
+				value = 0.15
+				tooltip_side = hawkins_powerful
+			}
+		}
+		if = {
+			limit = { has_country_flag = AFS_mattis_side }
+			add_power_balance_value = {
+				id = mattis_bop
+				value = 0.15
+				tooltip_side = mattis_powerful
+			}
+		}
+		if = {
+			limit = {
+		        has_country_leader = {
+                    name = "Vermin Supreme"
+                    ruling_only = yes
+                }
+		    }
+			swap_ideas = {
+				remove_idea = AFS_vermins_black_army_idea
+				add_idea = AFS_vermins_black_army_weakened
+			}
+			set_party_name = {
+                ideology = libertarian_left
+                long_name = AFS_post_civil_war_vermin_long
+                name = AFS_post_civil_war_vermin
+            }
+	    }
+		if = {
+			limit = {
+		        has_country_leader = {
+                    name = "Howie Hawkins"
+                    ruling_only = yes
+                }
+		    }
+			swap_ideas = {
+				remove_idea = AFS_the_green_army
+				add_idea = AFS_the_green_army_weakened
+			}
+			set_party_name = {
+                ideology = authoritarian_left
+                long_name = AFS_post_civil_war_hawkins_long
+                name = AFS_post_civil_war_hawkins
+            }
+	    }
+		if = {
+			limit = {
+		        has_country_leader = {
+                    name = "James Mattis"
+                    ruling_only = yes
+                }
+		    }
+			swap_ideas = {
+				remove_idea = AFS_strength_and_might
+				add_idea = AFS_strength_and_might_weakened
+			}
+			set_party_name = {
+                ideology = autocratic
+                long_name = AFS_post_civil_war_mattis_long
+                name = AFS_post_civil_war_mattis
+            }
+	    }
+		add_ideas = AFS_ruins_of_the_triumvirate
+		add_ideas = AFS_a_scarred_population
+		hidden_effect = {
+			remove_ideas = AFS_peoples_support
+			remove_ideas = AFS_peoples_support_2
+			remove_ideas = AFS_vermin_sabotage
+			remove_ideas = AFS_vermin_sabotage_2
+			remove_ideas = AFS_peoples_support_3
+			remove_ideas = AFS_legitimate_government
+			remove_ideas = AFS_legitimate_government_2
+			remove_ideas = AFS_the_unpopular_vermin
+			remove_ideas = AFS_the_unpopular_vermin_2
+			remove_ideas = AFS_the_unpopular_vermin_3
+			remove_mission = AFS_enemy_sabatoge_vermin
+			remove_mission = AFS_enemy_sabatoge_hawkins
+			remove_mission = AFS_enemy_sabatoge_mattis
+			clr_country_flag = AFS_civil_war_flag
+			clr_country_flag = AFS_civil_war_flag_hawkins
+			clr_country_flag = AFS_civil_war_flag_mattis
+		    clr_global_flag = ohio_civil_war_global
+		    set_country_flag = AFS_civil_war_over
+			remove_mission = AFS_enemy_sabatoge_vermin
+		    remove_mission = AFS_enemy_sabatoge_hawkins
+		    remove_mission = AFS_enemy_sabatoge_mattis
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+}
+
+#Jon Husted Killed By Anarchists
+country_event = {
+	id = AFS.10
+	title = AFS.10.t
+	desc = AFS.10.d
+	picture = event_AFS_assassination
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.10.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Faction Joining Event
+country_event = {
+	id = AFS.11
+	title = AFS.11.t
+	desc = AFS.11.d
+	picture = event_GLA_handshake
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = no
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.11.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+		    limit = { NOT = { is_in_faction = no } }
+            AFS = { add_to_faction = ROOT }
+		}
+		if = {
+		    limit = { is_in_faction = yes }
+            add_to_faction = AFS
+		}
+		if = {
+		    limit = { is_in_faction = yes AFS = { is_in_faction = yes } }
+            AFS = {
+                add_opinion_modifier = {
+                    target = ROOT
+                    modifier = AFS_diplomacy
+                }
+			}
+			add_opinion_modifier = {
+                target = AFS
+                modifier = AFS_diplomacy
+            }
+			AFS = { give_guarantee = ROOT }
+			AFS = { give_military_access = ROOT }
+			give_guarantee = AFS
+			give_military_access = AFS
+		}
+		AFS = {
+		    country_event = {
+			    id = AFS.12
+		        days = 1
+		    }
+		}
+	}
+	option = {
+		name = AFS.11.b
+		ai_chance = {
+			factor = 0
+		}
+		AFS = {
+		    country_event = {
+			    id = AFS.13
+		        days = 1
+		    }
+		}
+	}
+}
+
+#They Accepted Our Faction Joining :D
+country_event = {
+	id = AFS.12
+	title = AFS.12.t
+	desc = AFS.12.d
+	picture = event_GLA_handshake
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = no
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.12.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#They DIDN'T Accepted Our Faction Joining >:3
+country_event = {
+	id = AFS.13
+	title = AFS.13.t
+	desc = AFS.13.d
+	#picture = event_
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = no
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.13.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+		    limit = { has_completed_focus = AFS_who_to_follow }
+            country_event = {
+			    id = vance.11
+		        days = 0
+		    }
+		}
+	}
+}
+
+#The Ohio Republican Party Grows
+country_event = {
+	id = AFS.14
+	title = AFS.14.t
+	desc = AFS.14.d
+	picture = event_AFS_mike_dewine_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = AFS.14.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { has_country_flag = AFS_vermin_side }
+			add_power_balance_value = {
+				id = vermin_bop
+				value = -0.05
+				tooltip_side = vermin_powerless
+			}
+		}
+		if = {
+			limit = { has_country_flag = AFS_hawkins_side }
+			add_power_balance_value = {
+				id = hawkins_bop
+				value = -0.05
+				tooltip_side = hawkins_powerless
+			}
+		}
+		if = {
+			limit = { has_country_flag = AFS_mattis_side }
+			add_power_balance_value = {
+				id = mattis_bop
+				value = -0.05
+				tooltip_side = mattis_powerless
+			}
+		}
+		set_country_flag = AFS_mike_dewine_coup_available
+	}
+	option = {
+		name = AFS.14.b
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = -50
+		add_command_power = -10
+		add_stability = -0.05
+	}
+}
+
+add_namespace = vermin
+
+#Vermin Meets With His Allies
+country_event = {
+	id = vermin.1
+	title = vermin.1.t
+	desc = vermin.1.d
+	picture = event_AFS_vermin_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.1.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vermin.2
+				days = 20
+			}
+		}
+	}
+}
+
+#Vermin Rally At Columbus
+country_event = {
+	id = vermin.2
+	title = vermin.2.t
+	desc = vermin.2.d
+    picture = event_AFS_vermin_2
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.2.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vermin.3
+				days = 30
+			}
+		}
+	}
+}
+
+#Where To Rally at Next?
+country_event = {
+	id = vermin.3
+	title = vermin.3.t
+	desc = vermin.3.d
+	picture = event_AFS_vermin_2
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.3.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vermin.4
+				days = 10
+			}
+		}
+	}
+	option = {
+		name = vermin.3.b
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vermin.5
+				days = 10
+			}
+		}
+	}
+}
+
+#Vermin Rallies Near Hawkins Territory
+country_event = {
+	id = vermin.4
+	title = vermin.4.t
+	desc = vermin.4.d
+	picture = event_AFS_vermin_2
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.4.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vermin.6
+				days = 65
+			}
+		}
+	}
+}
+
+#Vermin Rallies Near Mattis Territory
+country_event = {
+	id = vermin.5
+	title = vermin.5.t
+	desc = vermin.5.d
+	picture = event_AFS_vermin_2
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.5.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vermin.6
+				days = 65
+			}
+		}
+	}
+}
+
+#Vermin Meets With His Army
+country_event = {
+	id = vermin.6
+	title = vermin.6.t
+	desc = vermin.6.d
+	picture = event_AFS_anarchist_militia
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.6.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Hawkins And Mattis Declares War On Us!
+country_event = {
+	id = vermin.7
+	title = vermin.7.t
+	desc = vermin.7.d
+	picture = event_AFS_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.7.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Dreams of Paradise
+country_event = {
+	id = vermin.8
+	title = vermin.8.t
+	desc = vermin.8.d
+	picture = event_AFS_anarchism_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.8.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = 0.01
+		add_popularity = {
+            ideology = libertarian_left
+            popularity = 0.03
+        }
+	}
+}
+
+#Our Fellow Freedom Fighters
+country_event = {
+	id = vermin.9
+	title = vermin.9.t
+	desc = vermin.9.d
+	picture = event_AFS_meeting_with_other_anarchists
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.9.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Fight For Your Rights, And Your Ponies!
+country_event = {
+	id = vermin.10
+	title = vermin.10.t
+	desc = vermin.10.d
+	picture = event_AFS_vermin_3
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.10.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Migrants and Refugees Move in to Our Nation
+country_event = {
+	id = vermin.11
+	title = vermin.11.t
+	desc = vermin.11.d
+	picture = event_GLA_the_border
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.11.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#The Effects of the Triumvirate
+country_event = {
+	id = vermin.12
+	title = vermin.12.t
+	desc = vermin.12.d
+	picture = event_AFS_civil_war_over
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.12.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#It Has Become Reality
+country_event = {
+	id = vermin.13
+	title = vermin.13.t
+	desc = vermin.13.d
+	picture = event_AFS_vermin_4
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.13.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Love & Ponystep
+country_event = {
+	id = vermin.14
+	title = vermin.14.t
+	desc = vermin.14.d
+	picture = event_AFS_pinkie_rave
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.14.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Spike Cohen Escapes From The Great Lakes
+country_event = {
+	id = vermin.15
+	title = vermin.15.t
+	desc = vermin.15.d
+	picture = event_AFS_spike
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+        hidden_effect = {
+			GLA = {
+				GLA_spike_cohen = {
+				    set_nationality = ROOT
+				    add_corps_commander_role = {
+				        skill = 1
+				        attack_skill = 1
+				        defense_skill = 1
+				        planning_skill = 1
+				        logistics_skill = 1
+				        traits = {
+							supreme_loyalist_trait
+				        }
+				    }
+			    }
+			}
+		}
+	}
+	option = {
+		name = vermin.15.a
+		ai_chance = {
+			factor = 100
+		}
+		effect_tooltip = {
+			create_corps_commander = { name = "Jeremy "Spike" Cohen" }
+		}
+		GLA_spike_cohen = {
+		    add_advisor_role = {
+		        advisor = {
+		            slot = political_advisor
+		            cost = 150
+		            idea_token = AFS_spike_cohen_adviser
+		            traits = {
+		                AFS_former_gla_libertarian AFS_anarchist_activist
+		            }
+		        }
+		    }
+		}
+	}
+}
+
+#Vermin Supreme Reunites America
+news_event = {
+	id = vermin.16
+	title = vermin.16.t
+	desc = vermin.16.d
+	picture = event_AFS_vermin_unification
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.16.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    			flag = super_event
+    			value = 521
+			}
+			hidden_effect = {
+				if = { 
+					limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+			    	if = { limit = { NOT = { any_other_country = { has_country_flag = super_event } } }
+				    	sound_effect = "AFS_vermin_unification"
+				    	play_song = "one_minute_of_silence"
+			    	}
+				}
+			}
+		}
+	}
+}
+
+#An International Meeting
+country_event = {
+	id = vermin.17
+	title = vermin.17.t
+	desc = vermin.17.d
+	picture = event_AFS_meeting_with_other_anarchists
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.17.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Welcome to Our Commune!
+country_event = {
+	id = vermin.18
+	title = vermin.18.t
+	desc = vermin.18.d
+	picture = event_AFS_anarchism_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.18.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Protecting Our Homes
+country_event = {
+	id = vermin.19
+	title = vermin.19.t
+	desc = vermin.19.d
+	picture = event_AFS_anarchist_militia
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.19.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Tearing Down
+country_event = {
+	id = vermin.20
+	title = vermin.20.t
+	desc = vermin.20.d
+	picture = event_AFS_anarchism_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.20.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Anarchism And The Rust Belt
+country_event = {
+	id = vermin.21
+	title = vermin.21.t
+	desc = vermin.21.d
+	picture = event_AFS_rust_belt
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vermin.21.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+add_namespace = hawkins
+
+#Annihilationism Spreads in The Green Army
+country_event = {
+	id = hawkins.1
+	title = hawkins.1.t
+	desc = hawkins.1.d
+	picture = event_AFS_annihilationist_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+        set_country_flag = AFS_annihilationist_power
+	}
+	option = {
+		name = hawkins.1.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = 0.03
+		hidden_effect = {
+			country_event = {
+				id = hawkins.2
+				days = 75
+			}
+		}
+	}
+	option = {
+		name = hawkins.1.b
+		ai_chance = {
+			factor = 0
+		}
+		army_experience = 15
+		add_manpower = 5000
+		hidden_effect = {
+			country_event = {
+				id = hawkins.2
+				days = 75
+			}
+			modify_country_flag = {
+                flag = AFS_annihilationist_power
+                value = 1
+            }
+		}
+	}
+}
+
+#Annihilationists Gain Power in The Army
+country_event = {
+	id = hawkins.2
+	title = hawkins.2.t
+	desc = hawkins.2.d
+	picture = event_AFS_annihilationist_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.2.a
+		ai_chance = {
+			factor = 0
+		}
+		add_stability = 0.02
+		hidden_effect = {
+			country_event = {
+				id = hawkins.3
+				days = 100
+			}
+		}
+	}
+	option = {
+		name = hawkins.2.b
+		ai_chance = {
+			factor = 100
+		}
+		army_experience = 15
+		add_manpower = 5000
+		hidden_effect = {
+			country_event = {
+				id = hawkins.4
+				days = 100
+			}
+			modify_country_flag = {
+                flag = AFS_annihilationist_power
+                value = 1
+            }
+		}
+	}
+}
+
+#Annihilationists Angry Over Their Suppression
+country_event = {
+	id = hawkins.3
+	title = hawkins.3.t
+	desc = hawkins.3.d
+	picture = event_AFS_annihilationist_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.3.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = hawkins.5
+				days = 100
+			}
+		}
+	}
+}
+
+#Green Army Commanders Upset Over Annihilationist Empowerment
+country_event = {
+	id = hawkins.4
+	title = hawkins.4.t
+	desc = hawkins.4.d
+	picture = event_AFS_annihilationist_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.4.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = hawkins.6
+				days = 100
+			}
+		}
+	}
+	option = {
+		name = hawkins.4.b
+		ai_chance = {
+			factor = 0
+		}
+		add_stability = -0.05
+		hidden_effect = {
+			country_event = {
+				id = hawkins.6
+				days = 100
+			}
+			modify_country_flag = {
+                flag = AFS_annihilationist_power
+                value = 1
+            }
+		}
+	}
+}
+
+#Annihilationists Purged
+country_event = {
+	id = hawkins.5
+	title = hawkins.5.t
+	desc = hawkins.5.d
+	picture = event_AFS_annihilationist_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.5.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.05
+		add_war_support = -0.05
+		add_manpower = -20000
+		add_command_power = -35
+		AFS_venn = {
+            remove_unit_leader = yes
+		}
+	}
+}
+
+#The Future of The Green Army
+country_event = {
+	id = hawkins.6
+	title = hawkins.6.t
+	desc = hawkins.6.d
+	picture = event_AFS_annihilationist_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.6.a
+		ai_chance = {
+			factor = 100
+		}
+		army_experience = 30
+	}
+	option = {
+		name = hawkins.6.b
+		ai_chance = {
+			factor = 0
+		}
+		army_experience = 30
+		hidden_effect = {
+			modify_country_flag = {
+                flag = AFS_annihilationist_power
+                value = 1
+            }
+		}
+	}
+}
+
+#Vermin Attacks Our Territory
+country_event = {
+	id = hawkins.7
+	title = hawkins.7.t
+	desc = hawkins.7.d
+	picture = event_AFS_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.7.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Hawkins Gives Power to Annihilationist Generals
+country_event = {
+	id = hawkins.8
+	title = hawkins.8.t
+	desc = hawkins.8.d
+	picture = event_AFS_hawkins_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+            add_ideas = AFS_howie_hawkins_figurehead
+		}
+	}
+	option = {
+		name = hawkins.8.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = hawkins.27
+				days = 70
+			}
+		}
+	}
+}
+
+#Purging The Dissidents
+country_event = {
+	id = hawkins.9
+	title = hawkins.9.t
+	desc = hawkins.9.d
+	picture = event_AFS_dissidents_purged
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.9.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Terror Attack Succeds!
+country_event = {
+	id = hawkins.10
+	title = hawkins.10.t
+	desc = hawkins.10.d
+	picture = event_AFS_terror_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = no
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.10.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_anything_and_everything_modify_tt
+		add_to_variable = {
+			var = AFS.var_war_support_level
+			value = 0.01
+			tooltip = war_support_factor_tt
+		}
+		add_to_variable = {
+			var = AFS.var_morale_level
+			value = 0.01
+			tooltip = army_morale_factor_tt
+		}
+	}
+}
+
+#Terror Attack Fails...
+country_event = {
+	id = hawkins.11
+	title = hawkins.11.t
+	desc = hawkins.11.d
+	picture = event_AFS_terror_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = no
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.11.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Larry Fink Assassinated
+news_event = {
+	id = hawkins.12
+	title = hawkins.12.t
+	desc = hawkins.12.d
+	picture = event_AFS_larry_fink_dies
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.12.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Terror Attack in Paris
+news_event = {
+	id = hawkins.13
+	title = hawkins.13.t
+	desc = hawkins.13.d
+	picture = event_AFS_paris_terror_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.13.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Three Gorges Dam Destroyed
+news_event = {
+	id = hawkins.14
+	title = hawkins.14.t
+	desc = hawkins.14.d
+	picture = event_AFS_three_gorges_dam_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.14.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Big Ben Destroyed By Eco-Terrorists
+news_event = {
+	id = hawkins.15
+	title = hawkins.15.t
+	desc = hawkins.15.d
+	picture = event_AFS_big_ben_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.15.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Explosion at Taj Mahal
+news_event = {
+	id = hawkins.16
+	title = hawkins.16.t
+	desc = hawkins.16.d
+	picture = event_AFS_taj_mahal_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.16.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Terror in Sydney
+news_event = {
+	id = hawkins.17
+	title = hawkins.17.t
+	desc = hawkins.17.d
+	picture = event_AFS_sydney_terror_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.17.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Building The Foundations
+country_event = {
+	id = hawkins.18
+	title = hawkins.18.t
+	desc = hawkins.18.d
+	picture = event_AFS_ai
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = hawkins.18.a
+		ai_chance = {
+			factor = 100
+		}
+		unlock_decision_tooltip = AFS_build_the_ai
+		set_country_flag = AFS_building_ai
+		set_country_flag = AFS_ai_building_decision
+	}
+}
+
+#Sweat Release
+country_event = {
+	id = hawkins.19
+	title = hawkins.19.t
+	desc = hawkins.19.d
+	picture = event_AFS_release
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.19.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_it_will_take_50_days
+		hidden_effect = {
+			news_event = {
+				id = hawkins.20
+				days = 3
+			}
+			country_event = {
+				id = hawkins.21
+				days = 50
+			}
+		}
+	}
+}
+
+#Extremly Contagious Disease Spreads Across The World
+news_event = {
+	id = hawkins.20
+	title = hawkins.20.t
+	desc = hawkins.20.d
+	picture = event_AFS_twilight
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+            every_country = { add_ideas = AFS_twilight_idea }
+		}
+	}
+	option = {
+		name = hawkins.20.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Mankinds Death
+country_event = {
+	id = hawkins.21
+	title = hawkins.21.t
+	desc = hawkins.21.d
+	picture = event_AFS_death
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.21.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			create_dynamic_country = {
+    			original_tag = AFS
+			    set_politics = {
+    				ruling_party = libertarian_left
+    				elections_allowed = no
+			    }
+			    set_temp_variable ={
+				    wild = THIS
+			    }
+			    create_country_leader = {
+				    name = " "
+				    desc = " "
+				    picture = gfx/leaders/USA/noone.dds
+				    expire = "2080.1.1"
+				    ideology = anarchism 
+				    traits = {}
+			    }
+			    set_cosmetic_tag = empty
+				add_ideas = AFS_twilight_idea
+				add_stability = -1
+				add_war_support = -1	
+                set_political_power = 0
+				add_manpower = -100000000000000000000000
+		    }
+		    every_state = { 
+				transfer_state_to = wild
+				add_manpower = -100000000000000000
+				set_demilitarized_zone = yes
+			}
+		}
+	}
+}
+
+#Changes in Leadership
+country_event = {
+	id = hawkins.22
+	title = hawkins.22.t
+	desc = hawkins.22.d
+	picture = event_AFS_hawkins_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.22.a
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = -85
+		add_stability = -0.05
+	}
+}
+
+#Advisors Suggests Other Forms of Government
+country_event = {
+	id = hawkins.23
+	title = hawkins.23.t
+	desc = hawkins.23.d
+	picture = event_AFS_hawkins_government
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.23.a
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = -50
+		add_stability = -0.05
+	}
+	option = {
+		name = hawkins.23.b
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = -200
+	}
+}
+
+#The Workers Green Future
+country_event = {
+	id = hawkins.24
+	title = hawkins.24.t
+	desc = hawkins.24.d
+	picture = event_AFS_environmental
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.24.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Exploiters of Nature Arrested
+country_event = {
+	id = hawkins.25
+	title = hawkins.25.t
+	desc = hawkins.25.d
+	picture = event_AFS_hawkins_government
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.25.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Looking to China
+country_event = {
+	id = hawkins.26
+	title = hawkins.26.t
+	desc = hawkins.26.d
+	picture = event_GLA_xi
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.26.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Environmental Salvation Council Chooses a New Leader to Lead The Nation
+country_event = {
+	id = hawkins.27
+	title = hawkins.27.t
+	desc = hawkins.27.d
+	picture = event_AFS_hawkins_government
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.27.a
+		ai_chance = {
+			factor = 100
+		}
+		AFS_venn = {
+			promote_character = yes
+		}
+	}
+}
+
+#Environmentalists Unite America
+news_event = {
+	id = hawkins.28
+	title = hawkins.28.t
+	desc = hawkins.28.d
+	picture = event_AFS_hawkins_unification
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.28.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    			flag = super_event
+    			value = 53
+			}
+			hidden_effect = {
+				if = { 
+					limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+			    		if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+				    		sound_effect = "AFS_hawkins_unification"
+				    		play_song = "one_minute_of_silence"
+			    		}
+				}
+		    }
+		}
+	}
+}
+
+#Misanthropes Conquer America
+news_event = {
+	id = hawkins.29
+	title = hawkins.29.t
+	desc = hawkins.29.d
+	picture = event_AFS_eco_terror_unification
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.29.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    			flag = super_event
+    			value = 54
+			}
+			hidden_effect = {
+				if = { 
+					limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+			    		if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+				    		sound_effect = "AFS_green_death_cult"
+				    		play_song = "one_minute_of_silence"
+			    		}
+				}
+		    }
+		}
+	}
+}
+
+#Howie Hawkins Meets With Xi Jinping
+country_event = {
+	id = hawkins.30
+	title = hawkins.30.t
+	desc = hawkins.30.d
+	picture = event_GLA_xi
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.30.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#United Nations Grants Back America UNSC Membership
+country_event = {
+	id = hawkins.31
+	title = hawkins.31.t
+	desc = hawkins.31.d
+	picture = event_AFS_united_nations
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.31.a
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = 85
+	}
+}
+
+#Green Army Generals and Commanders Officially Accept Our Rule
+country_event = {
+	id = hawkins.32
+	title = hawkins.32.t
+	desc = hawkins.32.d
+	picture = event_AFS_hawkins_government
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.32.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Canadian Bastards
+country_event = {
+	id = hawkins.33
+	title = hawkins.33.t
+	desc = hawkins.33.d
+	picture = event_AFS_dissidents_purged
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.33.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#New And Green Ideals
+country_event = {
+	id = hawkins.34
+	title = hawkins.34.t
+	desc = hawkins.34.d
+	picture = event_AFS_environmental
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.34.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#The Minds of The Youth
+country_event = {
+	id = hawkins.35
+	title = hawkins.35.t
+	desc = hawkins.35.d
+	picture = event_AFS_hawkins_government
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.35.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Life Under The Social Credit
+country_event = {
+	id = hawkins.36
+	title = hawkins.36.t
+	desc = hawkins.36.d
+	picture = event_AFS_social_credit
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.36.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#The Nuclear Question
+country_event = {
+	id = hawkins.37
+	title = hawkins.37.t
+	desc = hawkins.37.d
+    picture = event_AFS_nuclear_power
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.37.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = hawkins.37.b
+		ai_chance = {
+			factor = 100
+		}
+		add_tech_bonus = {
+            bonus = 0.5
+            uses = 2
+            category = nuclear
+        }
+	}
+}
+
+#Green Economic Transition Complete
+country_event = {
+	id = hawkins.38
+	title = hawkins.38.t
+	desc = hawkins.38.d
+	picture = event_AFS_environmental_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+	}
+	option = {
+		name = hawkins.38.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+add_namespace = mattis
+
+#Meditations
+country_event = {
+	id = mattis.1
+	title = mattis.1.t
+	desc = mattis.1.d
+	picture = event_AFS_mattis_1
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.1.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = mattis.2
+				days = 40
+			}
+		}
+	}
+}
+
+#A Speech To Our Men
+country_event = {
+	id = mattis.2
+	title = mattis.2.t
+	desc = mattis.2.d
+	picture = event_AFS_mattis_speech
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.2.a
+		ai_chance = {
+			factor = 100
+		}
+		add_war_support = 0.05
+		hidden_effect = {
+			country_event = {
+				id = mattis.3
+				days = 50
+			}
+		}
+	}
+}
+
+#The Traitor, And the Man Who Started it All
+country_event = {
+	id = mattis.3
+	title = mattis.3.t
+	desc = mattis.3.d
+	picture = event_AFS_mattis_trump
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.3.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = mattis.4
+				days = 30
+			}
+		}
+	}
+}
+
+#The Perpetrators of Chaos
+country_event = {
+	id = mattis.4
+	title = mattis.4.t
+	desc = mattis.4.d
+	picture = event_AFS_mattis_biden
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.4.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = mattis.5
+				days = 50
+			}
+		}
+	}
+}
+
+#The First President
+country_event = {
+	id = mattis.5
+	title = mattis.5.t
+	desc = mattis.5.d
+	picture = event_AFS_mattis_washington
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.5.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = mattis.19
+				days = 30
+			}
+		}
+	}
+}
+
+#The Attack On Vermin
+country_event = {
+	id = mattis.6
+	title = mattis.6.t
+	desc = mattis.6.d
+	picture = event_AFS_attack
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.6.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Herding The Sheep
+country_event = {
+	id = mattis.7
+	title = mattis.7.t
+	desc = mattis.7.d
+	picture = event_AFS_herd_sheep
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.7.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Washington's Sons and Daughters
+country_event = {
+	id = mattis.8
+	title = mattis.8.t
+	desc = mattis.8.d
+	picture = event_AFS_mattis_washington_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.8.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Americas New Father
+country_event = {
+	id = mattis.9
+	title = mattis.9.t
+	desc = mattis.9.d
+	picture = event_AFS_mattis_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.9.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#A Show of Strength
+country_event = {
+	id = mattis.10
+	title = mattis.10.t
+	desc = mattis.10.d
+	picture = event_AFS_mattis_military
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.10.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#A Revised and Truly Washingtonian Constitution
+country_event = {
+	id = mattis.11
+	title = mattis.11.t
+	desc = mattis.11.d
+	picture = event_AFS_mattis_revised_constitution
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.11.a
+		ai_chance = {
+			factor = 100
+		}
+		custom_effect_tooltip = AFS_renewal_modify_tt
+		add_to_variable = {
+			var = AFS.var_autocratic_level
+			value = 0.01
+			tooltip = autocratic_drift_factor_tt
+		}
+		add_to_variable = {
+			var = AFS.var_pp_level
+			value = 0.03
+			tooltip = political_power_gain_tt
+		}
+		add_to_variable = {
+			var = AFS.var_war_support_level
+			value = 0.03
+			tooltip = war_support_factor_tt
+		}
+		add_to_variable = {
+			var = AFS.var_stability_level
+			value = 0.03
+			tooltip = stability_factor_tt
+		}
+	}
+}
+
+#Rebuilding Washington's Legacy
+country_event = {
+	id = mattis.12
+	title = mattis.12.t
+	desc = mattis.12.d
+	picture = event_AFS_mattis_washington_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.12.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Decaying Savior
+country_event = {
+	id = mattis.13
+	title = mattis.13.t
+	desc = mattis.13.d
+	picture = event_AFS_mattis_ill
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.13.a
+		ai_chance = {
+			factor = 100
+		}
+		activate_mission = AFS_death
+		add_trait = {
+            character = AFS_james_mattis
+            ideology = military_dictatorship
+            trait = AFS_ill
+        }
+		custom_effect_tooltip = AFS_do_focuses_to_make_mattis_alive
+		set_country_flag = AFS_mattis_is_gonna_die
+	}
+}
+
+#Death Has Arrived
+country_event = {
+	id = mattis.14
+	title = mattis.14.t
+	desc = mattis.14.d
+	picture = event_AFS_mattis_death
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.14.a
+		ai_chance = {
+			factor = 100
+		}
+		clr_country_flag = AFS_mattis_is_gonna_die
+		add_country_leader_role = {
+            character = AFS_stanley_mcchrystal
+            promote_leader = yes
+            country_leader = {
+                ideology = military_dictatorship
+                expire = "2200.1.1.1"
+                traits = { AFS_false_savior_trait }
+            }
+        }
+	}
+}
+
+#Rising Above Death
+country_event = {
+	id = mattis.15
+	title = mattis.15.t
+	desc = mattis.15.d
+	picture = event_AFS_mattis_cyborg
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.15.a
+		ai_chance = {
+			factor = 100
+		}
+		promote_character = {
+            character = AFS_james_mattis
+            ideology = military_dictatorship
+        }
+		add_trait = {
+            character = AFS_james_mattis
+            ideology = military_dictatorship
+            trait = AFS_immortal_cyborg
+        }
+		remove_trait = {
+            character = AFS_james_mattis
+            ideology = military_dictatorship
+            trait = AFS_ill
+        }
+		set_country_leader_portrait = {
+	        ideology = military_dictatorship
+	        portrait = "GFX_portrait_Portrait_Eternal_James_Mattis_Vanilla_MAA_copy"
+        }
+		set_country_flag = AFS_mattis_cyborg
+	}
+}
+
+#Americas Military Purification
+news_event = {
+	id = mattis.16
+	title = mattis.16.t
+	desc = mattis.16.d
+	picture = event_AFS_mattis_unification
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.16.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    			flag = super_event
+    			value = 55
+			}
+			hidden_effect = {
+				if = { 
+					limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+			    		if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+				    		sound_effect = "AFS_mattis_unification"
+				    		play_song = "one_minute_of_silence"
+			    		}
+				}
+		    }
+		}
+	}
+}
+
+#Forever Golden
+country_event = {
+	id = mattis.17
+	title = mattis.17.t
+	desc = mattis.17.d
+	picture = event_AFS_golden_age
+	is_triggered_only = no
+	trigger = {
+		tag = AFS
+		has_completed_focus = AFS_an_eternal_golden_age
+		has_country_flag = AFS_mattis_cyborg
+	}
+	mean_time_to_happen = { days = 10 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.17.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#A Nation to The End of Time
+country_event = {
+	id = mattis.18
+	title = mattis.18.t
+	desc = mattis.18.d
+	picture = event_AFS_columbia
+	trigger = {
+		tag = AFS
+		has_completed_focus = AFS_never_again
+		has_country_flag = AFS_mattis_cyborg
+	}
+	mean_time_to_happen = { days = 20 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.18.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Washington's Mission
+country_event = {
+	id = mattis.19
+	title = mattis.19.t
+	desc = mattis.19.d
+	picture = event_AFS_mattis_washington_3
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+		    has_completed_focus = AFS_againist_the_triumvirate
+		}
+	}
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.19.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Justice For America
+country_event = {
+	id = mattis.20
+	title = mattis.20.t
+	desc = mattis.20.d
+	picture = event_AFS_mattis_trump_2
+	is_triggered_only = no
+	trigger = {
+		tag = AFS
+		NOT = {
+			country_exists = USA
+		}
+		has_owned_state = 416
+	}
+	mean_time_to_happen = { days = 0 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.20.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#The Capitol Retaken
+country_event = {
+	id = mattis.21
+	title = mattis.21.t
+	desc = mattis.21.d
+	picture = event_AFS_capitol_taken
+	is_triggered_only = no
+	trigger = {
+		tag = AFS
+		NOT = {
+			country_exists = FRA
+		}
+		has_owned_state = 242
+	}
+	mean_time_to_happen = { days = 0 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.21.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#The Boy Ruler
+country_event = {
+	id = mattis.22
+	title = mattis.22.t
+	desc = mattis.22.d
+	picture = event_AFS_the_boy_ruler
+	is_triggered_only = no
+	trigger = {
+		tag = AFS
+		NOT = {
+			country_exists = FLO
+		}
+		has_owned_state = 580
+	}
+	mean_time_to_happen = { days = 0 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.22.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = mattis.22.b
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Safety And Stability
+country_event = {
+	id = mattis.23
+	title = mattis.23.t
+	desc = mattis.23.d
+	picture = event_AFS_stability
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 0 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = mattis.23.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+add_namespace = vance
+
+#Mike DeWine's March on Columbus
+country_event = {
+	id = vance.1
+	title = vance.1.t
+	desc = vance.1.d
+	picture = event_AFS_mike_dewine_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.1.a
+		ai_chance = {
+			factor = 100
+		}
+		add_popularity = {
+            ideology = republican
+            popularity = 0.15
+        }
+		set_politics = {
+            ruling_party = republican
+            elections_allowed = no
+        }
+		complete_national_focus = AFS_againist_the_triumvirate
+		AFS_mike_dewine_coup_script_effect = yes
+		clr_country_flag = AFS_mike_dewine_coup_available
+	}
+}
+
+#Triumvirate Loyalists Arrested
+country_event = {
+	id = vance.2
+	title = vance.2.t
+	desc = vance.2.d
+	picture = event_AFS_ohio_military
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.2.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { has_idea = AFS_triumvirate_rebels_2 }
+			swap_ideas = {
+			    remove_idea = AFS_triumvirate_rebels_2
+			    add_idea = AFS_triumvirate_rebels_3
+		    }
+		}
+		else = {
+			swap_ideas = {
+			    remove_idea = AFS_triumvirate_rebels
+			    add_idea = AFS_triumvirate_rebels_2
+		    }
+		}
+		add_popularity = {
+            ideology = libertarian_left
+            popularity = -0.1
+        }
+		add_popularity = {
+            ideology = authoritarian_left
+            popularity = -0.1
+        }
+		add_popularity = {
+            ideology = autocratic
+            popularity = -0.1
+        }
+	}
+}
+
+#Mike DeWine Assassinated
+country_event = {
+	id = vance.3
+	title = vance.3.t
+	desc = vance.3.d
+	picture = event_AFS_mike_dewine_dead
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+            kill_ideology_leader = republican
+		    promote_character = AFS_jd_vance
+		}
+	}
+	option = {
+		name = vance.3.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.1
+		add_political_power = -100
+		hidden_effect = {
+			country_event = {
+				id = vance.4
+				days = 1
+			}
+			country_event = {
+			    id = vance.6
+			    days = 10
+		    }
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+}
+
+#J.D Vance Sworn In As President of Ohio
+country_event = {
+	id = vance.4
+	title = vance.4.t
+	desc = vance.4.d
+	picture = event_AFS_jd_vance_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.4.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = 0.01
+		hidden_effect = {
+			country_event = {
+				id = vance.5
+				days = 3
+			}
+		}
+	}
+}
+
+#Triumvirate Strongholds Captured
+country_event = {
+	id = vance.5
+	title = vance.5.t
+	desc = vance.5.d
+	picture = event_AFS_ohio_military_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.5.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { has_idea = AFS_triumvirate_rebels_2 }
+			swap_ideas = {
+			    remove_idea = AFS_triumvirate_rebels_2
+			    add_idea = AFS_triumvirate_rebels_3
+		    }
+		}
+		else = {
+			swap_ideas = {
+			    remove_idea = AFS_triumvirate_rebels
+			    add_idea = AFS_triumvirate_rebels_2
+		    }
+		}
+		add_popularity = {
+            ideology = libertarian_left
+            popularity = -0.1
+        }
+		add_popularity = {
+            ideology = authoritarian_left
+            popularity = -0.1
+        }
+		add_popularity = {
+            ideology = autocratic
+            popularity = -0.1
+        }
+	}
+}
+
+#Thiel's Request
+country_event = {
+	id = vance.6
+	title = vance.6.t
+	desc = vance.6.d
+	picture = event_AFS_peter_thiel_1
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.6.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vance.7
+				days = 0
+			}
+		}
+	}
+	option = {
+		name = vance.6.b
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vance.8
+				days = 0
+			}
+		}
+	}
+}
+
+#Vance's Refusel
+country_event = {
+	id = vance.7
+	title = vance.7.t
+	desc = vance.7.d
+	picture = event_AFS_peter_thiel_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.7.a
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = AFS_normal_vance
+	}
+}
+
+#Vance's Enlightenment
+country_event = {
+	id = vance.8
+	title = vance.8.t
+	desc = vance.8.d
+	picture = event_AFS_peter_thiel_3
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.8.a
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = AFS_enlight_vance
+	}
+}
+
+#Order Restored in Ohio
+country_event = {
+	id = vance.9
+	title = vance.9.t
+	desc = vance.9.d
+	picture = event_AFS_jd_vance_2
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.9.a
+		ai_chance = {
+			factor = 100
+		}
+		swap_ideas = {
+			remove_idea = AFS_choas_and_disorder_2
+			add_idea = AFS_choas_and_disorder_3
+		}
+		complete_national_focus = AFS_follow_mike_dewines_path
+		hidden_effect = {
+			country_event = {
+				id = vance.32
+				days = 1460
+			}
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+}
+
+#Vance Grants Himself Emegenecy Powers
+country_event = {
+	id = vance.10
+	title = vance.10.t
+	desc = vance.10.d
+	picture = event_AFS_jd_vance_3
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.10.a
+		ai_chance = {
+			factor = 100
+		}
+		swap_ideas = {
+			remove_idea = AFS_choas_and_disorder_2
+			add_idea = AFS_choas_and_disorder_3
+		}
+		complete_national_focus = AFS_enlightenment
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+#East or West?
+country_event = {
+	id = vance.11
+	title = vance.11.t
+	desc = vance.11.d
+	picture = event_AFS_biden_or_trump
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.11.a
+		ai_chance = {
+			factor = 100
+		}
+		trigger = {
+			NOT = {
+				OR = {
+					has_government = authoritarian_left
+					has_government = libertarian_left
+				}
+			}
+		}
+	    FRA = {
+		    country_event = {
+			    id = vance.12
+		        days = 0
+		    }
+		}
+	}
+	option = {
+		name = vance.11.b
+		ai_chance = {
+			factor = 100
+		}
+	    USA = {
+		    country_event = {
+			    id = vance.12
+		        days = 0
+		    }
+		}
+	}
+	option = {
+		name = vance.11.c
+		ai_chance = {
+			factor = 100
+		}
+	    add_war_support = 0.05
+	}
+}
+
+#Ohio Wants to Join Our Faction
+country_event = {
+	id = vance.12
+	title = vance.12.t
+	desc = vance.12.d
+	picture = event_GLA_handshake
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.12.a
+		ai_chance = {
+			factor = 100
+		}
+		add_to_faction = AFS
+		AFS = {
+		    country_event = {
+			    id = AFS.12
+		        days = 1
+		    }
+		}
+	}
+	option = {
+		name = vance.12.b
+		ai_chance = {
+			factor = 0
+		}
+		AFS = {
+		    country_event = {
+			    id = AFS.13
+		        days = 1
+		    }
+		}
+	}
+}
+
+#Alliance With The Democrats Or Third Parties?
+country_event = {
+	id = vance.13
+	title = vance.13.t
+	desc = vance.13.d
+	picture = event_GLA_handshake
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.13.a
+		ai_chance = {
+			factor = 100
+		}
+		add_popularity = {
+            ideology = democrat
+            popularity = 0.1
+        }
+	}
+	option = {
+		name = vance.13.b
+		ai_chance = {
+			factor = 100
+		}
+		add_popularity = {
+            ideology = libertarian_right
+            popularity = 0.1
+        }
+	}
+}
+
+#The Balance of Power
+country_event = {
+	id = vance.14
+	title = vance.14.t
+	desc = vance.14.d
+	picture = event_AFS_ohio_capitol_building
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.14.a
+		ai_chance = {
+			factor = 100
+		}
+		add_power_balance_value = {
+			id = ohio_republican_government_bop
+			value = -0.2
+			tooltip_side = republican_control
+		}
+	}
+	option = {
+		name = vance.14.b
+		ai_chance = {
+			factor = 100
+		}
+		add_power_balance_value = {
+			id = ohio_republican_government_bop
+			value = 0.2
+			tooltip_side = cooperative_democracy
+		}
+	}
+}
+
+#Normalcy Returns to Ohio
+country_event = {
+	id = vance.15
+	title = vance.15.t
+	desc = vance.15.d
+	picture = event_AFS_jd_vance_4
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.15.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Popularity of The Democrats Grow
+country_event = {
+	id = vance.16
+	title = vance.16.t
+	desc = vance.16.d
+	picture = event_AFS_democrats
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.16.a
+		ai_chance = {
+			factor = 100
+		}
+		add_popularity = {
+            ideology = democrat
+            popularity = 0.15
+        }
+	}
+}
+
+#Libertarians And Centrist Parties Form a Coalition
+country_event = {
+	id = vance.17
+	title = vance.17.t
+	desc = vance.17.d
+	picture = event_AFS_libertarians
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.17.a
+		ai_chance = {
+			factor = 100
+		}
+		add_popularity = {
+            ideology = libertarian_right
+            popularity = 0.15
+        }
+	}
+}
+
+#Political Polarization Declines
+country_event = {
+	id = vance.18
+	title = vance.18.t
+	desc = vance.18.d
+	picture = event_AFS_political_polarization
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.18.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = 0.03
+	}
+}
+
+#Democrats and Republicans Speak Out Againist Vance's "Consolidation of Power"
+country_event = {
+	id = vance.19
+	title = vance.19.t
+	desc = vance.19.d
+	picture = event_AFS_democrats_speak_out
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.19.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.05
+	}
+}
+
+#The Duke's Orders
+country_event = {
+	id = vance.20
+	title = vance.20.t
+	desc = vance.20.d
+	picture = event_AFS_military_police
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.20.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.1
+		add_command_power = -15
+		add_political_power = -85
+        add_popularity = {
+            ideology = autocratic
+            popularity = 0.05
+        }
+	}
+}
+
+#Large Scale Protests Over Vance's New Government
+country_event = {
+	id = vance.21
+	title = vance.21.t
+	desc = vance.21.d
+	picture = event_AFS_protest
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.21.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.1
+		add_command_power = -15
+		add_political_power = -50
+	}
+}
+
+#Protesters Cleared Up
+country_event = {
+	id = vance.22
+	title = vance.22.t
+	desc = vance.22.d
+	picture = event_AFS_military_police
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.22.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = 0.05
+        add_popularity = {
+            ideology = autocratic
+            popularity = 0.05
+        }
+	}
+}
+
+#Crime, Eliminated. Stability, Restored.
+country_event = {
+	id = vance.23
+	title = vance.23.t
+	desc = vance.23.d
+	picture = event_AFS_stability
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.23.a
+		ai_chance = {
+			factor = 100
+		}
+        add_popularity = {
+            ideology = autocratic
+            popularity = 0.05
+        }
+	}
+}
+
+#Trial of The Cathedral
+country_event = {
+	id = vance.24
+	title = vance.24.t
+	desc = vance.24.d
+	picture = event_AFS_puritans
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.24.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Trial of The Hedonists
+country_event = {
+	id = vance.25
+	title = vance.25.t
+	desc = vance.25.d
+	picture = event_AFS_hedonists
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.25.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#A New Enlightened, and Catholic America
+news_event = {
+	id = vance.26
+	title = vance.26.t
+	desc = vance.26.d
+	picture = event_AFS_nrx_vance_unification
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.26.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    			flag = super_event
+    			value = 56
+			}
+			hidden_effect = {
+				if = { 
+					limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+			    		if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+				    		sound_effect = "AFS_dark_vance"
+				    		play_song = "one_minute_of_silence"
+			    		}
+				}
+		    }
+		}
+	}
+}
+
+#Rumors from Springfield
+country_event = {
+	id = vance.27
+	title = vance.27.t
+	desc = vance.27.d
+	picture = event_AFS_springfield
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.27.a
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			country_event = {
+				id = vance.28
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = vance.27.b
+		ai_chance = {
+			factor = 100
+		}
+		add_power_balance_value = {
+			id = ohio_republican_government_bop
+			value = 0.05
+			tooltip_side = cooperative_democracy
+		}
+	}
+}
+
+#They're Eating The Dogs, They're Eating the Cats.
+country_event = {
+	id = vance.28
+	title = vance.28.t
+	desc = vance.28.d
+	picture = event_AFS_jd_vance_6
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.28.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.02
+		add_power_balance_value = {
+			id = ohio_republican_government_bop
+			value = -0.05
+			tooltip_side = republican_control
+        }
+		hidden_effect = {
+			country_event = {
+				id = vance.29
+				days = 2
+			}
+		}
+	}
+}
+
+#Democrats and Libertarians Disprove The Rumors
+country_event = {
+	id = vance.29
+	title = vance.29.t
+	desc = vance.29.d
+	picture = event_AFS_democrats_speak_out
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.29.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = -0.03
+        add_popularity = {
+            ideology = republican
+            popularity = -0.1
+        }
+	}
+}
+
+#The Columbus Address
+country_event = {
+	id = vance.30
+	title = vance.30.t
+	desc = vance.30.d
+	picture = event_AFS_jd_vance_7
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.30.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Meeting of The Aristocrats
+country_event = {
+	id = vance.31
+	title = vance.31.t
+	desc = vance.31.d
+	picture = event_AFS_aristocrats
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.31.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#2026 Ohio Elections 
+country_event = {
+	id = vance.32
+	title = vance.32.t
+	desc = vance.32.d
+	picture = event_GLA_voting
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.32.a
+		ai_chance = {
+			factor = 100
+		}
+		add_popularity = {
+            ideology = republican
+            popularity = 0.05
+        }
+		hidden_effect = {
+			country_event = {
+				id = vance.33
+				days = 1360
+			}
+		}
+	}
+	option = {
+		name = vance.32.b
+		ai_chance = {
+			factor = 0
+		}
+		trigger = {
+			NOT = {
+                is_ally_with = USA
+			}
+		}
+		add_popularity = {
+            ideology = democrat
+            popularity = 0.05
+        }
+		set_politics = {
+            ruling_party = democrat
+            elections_allowed = yes
+        }
+		hidden_effect = {
+			country_event = {
+				id = vance.33
+				days = 1360
+			}
+		}
+	}
+	option = {
+		name = vance.32.c
+		ai_chance = {
+			factor = 0
+		}
+		trigger = {
+			NOT = {
+				OR = {
+                    is_ally_with = FRA
+					is_ally_with = USA
+				}
+			}
+		}
+		add_popularity = {
+            ideology = libertarian_right
+            popularity = 0.05
+        }
+		set_politics = {
+            ruling_party = libertarian_right
+            elections_allowed = yes
+        }
+		hidden_effect = {
+			country_event = {
+				id = vance.33
+				days = 1360
+			}
+		}
+	}
+}
+
+#Who Will Succeed Vance?
+country_event = {
+	id = vance.33
+	title = vance.33.t
+	desc = vance.33.d
+	picture = event_AFS_jd_vance_5
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.33.a
+		ai_chance = {
+			factor = 75
+		}
+		set_country_flag = AFS_picked_tressel
+		hidden_effect = {
+			country_event = {
+				id = vance.34
+				days = 100
+			}
+		}
+	}
+	option = {
+		name = vance.33.b
+		ai_chance = {
+			factor = 25
+		}
+		set_country_flag = AFS_picked_triantafilou
+		hidden_effect = {
+			country_event = {
+				id = vance.34
+				days = 100
+			}
+		}
+	}
+}
+
+#2030 Ohio Elections 
+country_event = {
+	id = vance.34
+	title = vance.34.t
+	desc = vance.34.d
+	picture = event_GLA_voting
+	is_triggered_only = yes
+	#mean_time_to_happen = { days = 30 }
+	fire_only_once = yes
+	immediate = {
+    
+	}
+	option = {
+		name = vance.34.a
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { has_country_flag = AFS_picked_triantafilou }
+		    add_country_leader_role = {
+                character = AFS_alex_triantafilou
+                promote_leader = yes
+                country_leader = {
+                    ideology = conservative
+                    expire = "2060.1.1.1"
+                    traits = {  }
+                }
+            }
+		}
+		if = {
+			limit = { has_country_flag = AFS_picked_tressel }
+			add_country_leader_role = {
+                character = AFS_jim_tressel
+                promote_leader = yes
+                country_leader = {
+                    ideology = conservative
+                    expire = "2060.1.1.1"
+                    traits = {  }
+                }
+            }
+		}
+	}
+	option = {
+		name = vance.34.b
+		ai_chance = {
+			factor = 0
+		}
+		trigger = {
+			NOT = {
+                is_ally_with = USA
+			}
+		}
+		if = {
+			limit = { NOT = { has_government = democrat } }
+		    add_popularity = {
+                ideology = democrat
+                popularity = 0.05
+            }
+		    set_politics = {
+                ruling_party = democrat
+                elections_allowed = yes
+            }
+		}
+		if = {
+			limit = { has_government = democrat }
+		    add_popularity = {
+                ideology = democrat
+                popularity = 0.05
+            }
+		}
+	}
+	option = {
+		name = vance.34.c
+		ai_chance = {
+			factor = 0
+		}
+		trigger = {
+			NOT = {
+				OR = {
+                    is_ally_with = FRA
+					is_ally_with = USA
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_government = libertarian_right } }
+		    add_popularity = {
+                ideology = libertarian_right
+                popularity = 0.05
+            }
+		    set_politics = {
+                ruling_party = libertarian_right
+                elections_allowed = yes
+            }
+		}
+		if = {
+			limit = { has_government = libertarian_right }
+		    add_popularity = {
+                ideology = libertarian_right
+                popularity = 0.05
+            }
+		}
+	}
+}

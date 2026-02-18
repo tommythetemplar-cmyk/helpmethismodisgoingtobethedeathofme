@@ -1,0 +1,250 @@
+capital = 188
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		early_submarine = 1
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		early_heavy_cruiser = 1
+		early_battleship = 1
+		early_battlecruiser = 1
+		early_carrier = 1
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_secondary_battery = 1
+		basic_fire_control_system = 1
+	}
+}
+set_research_slots = 3
+
+
+
+### Variables
+
+set_variable = {
+	var = RVR.var_pp_level
+	value = 0.05
+}
+set_variable = {
+	var = RVR.var_research_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_compliance_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_abortion_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_stability_level
+	value = 0.05
+}
+set_variable = {
+	var = RVR.war_support_level
+	value = 0.05
+}
+set_variable = {
+	var = RVR.var_exp_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_planning_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_attack_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_defense_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_speed_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_breakthrough_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_digspeed_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_maxdig_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_supply_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_espionage_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_production_start_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_max_production_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_growth_production_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_cg_level
+	value = 0
+}
+set_variable = {
+	var = RVR.var_expectedcg_level
+	value = 0
+}
+
+
+
+
+
+set_politics = {
+	ruling_party = republican
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 25
+	republican = 40
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 35
+	libertarian_left = 0
+}
+
+add_ideas = {
+	
+}
+
+### Country Leaders ###
+## Presidents ##
+# Republicans #
+recruit_character = RVR_robert_mcdonnell
+recruit_character = RVR_amanda_batten
+recruit_character = RVR_kirk_cox
+recruit_character = RVR_glenn_youngkin
+recruit_character = RVR_Barbara_Comstock
+recruit_character = RVR_Denver_Riggleman
+recruit_character = RVR_tommy_norment
+# Libertarians #
+recruit_character = RVR_derrick_maddox
+recruit_character = RVR_robert_sarvis
+recruit_character = RVR_kurt_santini
+## Junta ##
+recruit_character = RVR_william_rapp
+## Boogaloo ##
+#recruit_character = RVR_mike_dunn
+## Monarchs ##
+recruit_character = RVR_jamestowne_society
+recruit_character = RVR_lawrence_shaffner
+recruit_character = RVR_robert_lee_V
+recruit_character = RVR_malcolm_murray
+recruit_character = RVR_george_I
+## Nazis ##
+recruit_character = RVR_luke_lane
+recruit_character = RVR_sigismund_steinhauser
+recruit_character = RVR_council_of_american_patriots
+recruit_character = RVR_james_fields_jr
+recruit_character = RVR_thomas_rousseau
+recruit_character = RVR_peter_cvjetanovic
+## Church ##
+recruit_character = RVR_sergio_de_la_pena
+recruit_character = RVR_jerry_prevo
+recruit_character = RVR_pat_robertson
+
+### Generals ###
+recruit_character = RVR_jeff_w_mathis_III
+recruit_character = RVR_joe_paschal
+recruit_character = RVR_lucian_truscott_IV
+recruit_character = RVR_william_bilbrough

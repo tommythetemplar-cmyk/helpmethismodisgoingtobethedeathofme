@@ -1,0 +1,841 @@
+
+joint_focus = {
+	id = KFC_FRA_VIR_legitimists_in_kentucky
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_legitimists_in_kentucky
+
+	X = 0
+	Y = 0
+
+	offset = {
+		x = -77
+		y = 0
+		trigger = {
+			tag = FRA
+		}
+	}
+	offset = {
+		x = 41
+		y = 13
+		trigger = {
+			tag = VIR
+		}
+	}
+	offset = {
+		x = 3
+		y = 17
+		trigger = {
+			tag = KFC
+		}
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	allow_branch = {
+		FRA = {
+			exists = yes
+		}
+		if = {
+			limit = {
+				tag = KFC
+			}
+			NOT = {
+				has_country_flag = KFC_nazbol_coup_flag
+			}
+		}
+		KFC = {
+			exists = yes
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+		FRA = {
+			exists = yes
+		}
+		KFC = {
+			exists = yes
+			is_in_faction_with = FRA
+		}
+	}
+
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+
+joint_focus = {
+	id = KFC_FRA_VIR_receive_dc_funding
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_receive_dc_funding
+
+	X = 3
+	Y = 1
+	relative_position_id = KFC_FRA_VIR_legitimists_in_kentucky
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_legitimists_in_kentucky
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+		}
+	}
+
+	completion_reward_joint_originator = {
+		KFC = {
+			add_offsite_building = { type = industrial_complex level = 2 }
+		}
+	}
+
+	completion_reward = {
+		add_political_power = 50
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_request_assistance_with_faring_mechanization
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_request_assistance_with_faring_mechanization
+
+	X = 2
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_receive_dc_funding
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_receive_dc_funding
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = industry
+		}
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_rebuild_factories
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_rebuild_factories
+
+	X = 0
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_request_assistance_with_faring_mechanization
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_request_assistance_with_faring_mechanization
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_timed_idea = {
+			idea = KFC_funds_for_rebuilding_idea
+			days = 180
+		}
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_join_research_sharing
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_join_research_sharing
+
+	X = 0
+	Y = 1
+	relative_position_id = KFC_FRA_VIR_receive_dc_funding
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_receive_dc_funding
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+		}
+	}
+		# democrat_kentucky_research
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_to_tech_sharing_group = democrat_kentucky_research
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_fourth_research_slot_locked_behind_state_control
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_fourth_research_slot_locked_behind_state_control
+
+	X = 0
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_join_research_sharing
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_join_research_sharing
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+		tag = KFC
+	}
+
+	completion_reward_joint_originator = {
+		add_research_slot = 1
+	}
+
+	completion_reward = {
+		
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_industrial_revitalization
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_industrial_revitalization
+
+	X = 1
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_fourth_research_slot_locked_behind_state_control
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_fourth_research_slot_locked_behind_state_control
+	}
+	prerequisite = {
+		focus = KFC_FRA_VIR_rebuild_factories
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = KFC_FRA_VIR_expand_infrastructure
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_expand_infrastructure
+
+	X = -3
+	Y = 1
+	relative_position_id = KFC_FRA_VIR_receive_dc_funding
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_receive_dc_funding
+		focus = KFC_FRA_VIR_increase_resource_extraction_efforts
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_espionage_integration
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_espionage_integration
+
+	X = -1
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_expand_infrastructure
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_expand_infrastructure
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = KFC_espionage_integration_idea
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_fortify_the_borders
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_fortify_the_borders
+
+	X = 1
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_expand_infrastructure
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_expand_infrastructure
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = { #cat_fortification
+	}
+
+	completion_reward = {
+		army_experience = 25
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 3
+			category = cat_fortification
+		}
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_scare_trump
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_scare_trump
+
+	X = -1
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_fortify_the_borders
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_fortify_the_borders
+	}
+	prerequisite = {
+		focus = KFC_FRA_VIR_espionage_integration
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = KFC_prepared_against_trump_idea
+	}
+}
+
+joint_focus = {
+	id = KFC_FRA_VIR_increase_resource_extraction_efforts
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_increase_resource_extraction_efforts
+
+	X = -3
+	Y = 1
+	relative_position_id = KFC_FRA_VIR_legitimists_in_kentucky
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_legitimists_in_kentucky
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = VIR
+			tag = KFC
+		}
+	}
+
+	completion_reward_joint_originator = {
+		371 = {
+			add_resource = {
+				type = tungsten
+				amount = 10
+			}
+		}
+		477 = {
+			add_resource = {
+				type = aluminium
+				amount = 8
+			}
+		}
+		375 = {
+			add_resource = {
+				type = aluminium
+				amount = 8
+			}
+		}
+		261 = {
+			add_resource = {
+				type = tungsten
+				amount = 10
+			}
+		}
+	}
+
+	completion_reward = {
+		
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_solve_border_dispute_with_vir
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_solve_border_dispute_with_vir
+
+	X = -2
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_increase_resource_extraction_efforts
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_increase_resource_extraction_efforts
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+		tag = KFC
+	}
+	bypass = {
+		OR = {
+			NOT = { VIR = { is_in_faction_with = FRA } }
+			NOT = { country_exists = VIR }
+		}
+	}
+	completion_reward_joint_originator = {
+		VIR = { transfer_state = 375 }
+		KFC = { remove_state_core = 375 }
+		add_offsite_building = { type = industrial_complex level = 4 }
+	}
+
+	completion_reward = {
+		
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_the_best_of_friends
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_the_best_of_friends
+
+	X = 0
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_solve_border_dispute_with_vir
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_solve_border_dispute_with_vir
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		if = {
+			limit = { is_in_faction_with = FRA }
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 3
+				category = ifv
+			}
+			add_tech_bonus = {
+				bonus = 0.8
+				uses = 3
+				category = cat_heavy_armor
+			}
+			add_tech_bonus = {
+				bonus = 0.8
+				uses = 2
+				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 0.8
+				uses = 3
+				category = infantry_weapons
+			}
+		}
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_joint_training
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_joint_training
+
+	X = 0
+	Y = 1
+	relative_position_id = KFC_FRA_VIR_increase_resource_extraction_efforts
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_increase_resource_extraction_efforts
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.75
+			uses = 3
+			category = land_doctrine
+		}
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_provide_reports_from_kfc_civil_war
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_provide_reports_from_kfc_civil_war
+
+	X = 0
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_joint_training
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_joint_training
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = KFC_lessons_from_war_shared_dem_idea 
+	}
+}
+joint_focus = {
+	id = KFC_FRA_VIR_invade_west_virginia
+	search_filters = { joint }
+	icon = GFX_goal_KFC_FRA_VIR_invade_west_virginia
+
+	X = -1
+	Y = 2
+	relative_position_id = KFC_FRA_VIR_provide_reports_from_kfc_civil_war
+
+	prerequisite = {
+		focus = KFC_FRA_VIR_provide_reports_from_kfc_civil_war
+	}
+	prerequisite = {
+		focus = KFC_FRA_VIR_the_best_of_friends
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = VIR
+			tag = KFC
+		}
+	}
+	available = {
+		is_in_faction_with = FRA
+  		OR = {
+			tag = FRA
+			tag = KFC
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+		create_wargoal = {
+			target = NRA
+			type = annex_everything
+		}
+	}
+
+	completion_reward = {
+		
+	}
+}

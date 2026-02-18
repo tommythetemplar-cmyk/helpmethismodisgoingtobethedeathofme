@@ -1,0 +1,9446 @@
+focus_tree = {
+	id = florida
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FLO
+		}
+	}
+	default = no
+	focus = {
+		id = FLO_funeral_for_eric
+		icon = GFX_goal_generic_funeral_icon
+		cost = 2.00
+		x = 30
+		y = -5
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = {
+				id = florida.1
+			}
+			activate_mission = FLO_jeb_is_clapping
+			hidden_effect = {
+				set_country_flag = eric_trump_funeral_held
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_solidify_control
+		icon = GFX_goal_FLO_StabilizeOurRegieme
+		cost = 3.00
+		x = 30
+		y = -4
+		prerequisite = {
+			focus = FLO_funeral_for_eric
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_meeting
+		icon = GFX_goal_FLO_AMeeting
+		cost = 3.00
+		x = 30
+		y = -3
+		prerequisite = {
+			focus = FLO_solidify_control
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = florida.33 days = 1}
+		}
+
+	}
+	focus = {
+		id = FLO_barron
+		icon = GFX_goal_FLO_Barron
+		cost = 10.00
+		x = 10
+		y = -2
+		available = {
+			always = no
+		}
+		mutually_exclusive = {
+		 focus = FLO_desantis
+		 focus = FLO_fuentes
+		}
+		prerequisite = {
+			focus = FLO_meeting
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+		}
+
+	}
+	focus = {
+		id = FLO_research_slot
+		icon = GFX_goal_florida_research
+		cost = 10
+		x = 2
+		y = 2
+		prerequisite = {
+			focus = FLO_dear_old_dad
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = FLO_research_slot_two
+		icon = GFX_goal_florida_research
+		cost = 10
+		x = 2
+		y = 4
+		available = {
+			num_of_factories > 30
+		}
+		prerequisite = {
+			focus = FLO_research_slot
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = FLO_exterior
+		icon = GFX_goal_kanye_generic
+		cost = 5.00
+		x = 10
+		y = 0
+		available = {
+			has_completed_focus = FLO_Strike_At_Jeb
+			has_country_flag = eric_trump_funeral_held
+		}
+		prerequisite = {
+			focus = FLO_barron
+		}
+		completion_reward = {
+			346 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11007
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 5152
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 4158
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10979
+			}
+			}
+			397 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10987
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 501
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10931
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 3202
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10879
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10856
+			}
+			}
+		}
+	}
+	focus = {
+		id = FLO_interior
+		icon = GFX_goal_jeb_florida
+		cost = 5.00
+		x = 17
+		y = 0
+		prerequisite = {
+			focus = FLO_barron
+		}
+		available = {
+			has_country_flag = eric_trump_funeral_held
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = {
+				id = florida.2
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_dear_old_dad
+		icon = GFX_goal_trump_blue_lives_matter
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 4
+		y = 0
+		completion_reward = {
+			add_ideas = {
+				FLO_trumpism
+			}
+		}
+	}
+	focus = {
+		id = FLO_Barron_System
+		icon = GFX_goal_FLO_barron_system
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_dear_old_dad
+		}
+		x = 4
+		y = 2
+		completion_reward = {
+			353 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 3
+ 				    instant_build = yes
+				}
+			}
+			346 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 3
+ 				    instant_build = yes
+				}
+			}
+			add_ideas = {
+				barronian_system
+			}
+			remove_ideas = {
+				FLO_tourism
+			}
+			hidden_effect = { country_event = { id = florida.15 days = 32 } }
+		}
+
+	}
+	focus = {
+		id = FLO_deracialise_history_of_slavery
+		icon = GFX_goal_das_raycis
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_Barron_System
+		}
+		x = 4
+		y = 3
+		completion_reward = {
+			add_stability = -0.2
+			add_political_power = 80
+			hidden_effect = {
+				country_event = { id = florida.23 days = 14 }
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_modern_slavery
+		icon = GFX_goal_modern_slavery
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_deracialise_history_of_slavery
+		}
+		x = 4
+		y = 4
+		completion_reward = {
+			add_ideas = {
+				FLO_modern_slavery
+			}
+			hidden_effect = {
+				country_event = { id = florida.24 days = 8 }
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_big_brother_barron
+		icon = GFX_goal_FLO_Online_Propaganda_Programs
+		cost = 4.40
+		x = -1
+		y = 1
+		relative_position_id = FLO_modern_slavery
+		prerequisite = {
+			focus = FLO_modern_slavery
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_internet
+		}
+
+	}
+	focus = {
+		id = FLO_online_mewing_forums
+		icon = GFX_goal_FLO_Dominate_The_Internet_icon
+		cost = 4.40
+		x = 0
+		y = 1
+		relative_position_id = FLO_big_brother_barron
+		prerequisite = {
+			focus = FLO_big_brother_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLO_combine_army_national_guard
+		icon = GFX_goal_army_national_guard
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_dear_old_dad
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 6
+		y = 2
+		bypass = {
+			NOT = {
+				has_idea = FLO_army_nationalguard_split
+			}
+		}
+		completion_reward = {
+			remove_ideas = FLO_army_nationalguard_split
+		}
+
+	}
+	focus = {
+		id = FLO_lessons_from_the_chaos
+		icon = GFX_goal_FLO_chaos_first_months
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_combine_army_national_guard
+		}
+		x = 6
+		y = 3
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+			    bonus = 1.0
+			    uses = 2
+			    category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_Doctrinal_Review
+		icon = GFX_goal_FLO_doct_review
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_lessons_from_the_chaos
+		}
+		x = 6
+		y = 4
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_spartanism
+		icon = GFX_goal_FLO_spartanism
+		cost = 2.00
+		available = {
+			has_completed_focus = FLO_Strike_At_Jeb
+		}
+		prerequisite = {
+			focus = FLO_Doctrinal_Review
+		}
+		prerequisite = {
+			focus = FLO_modern_slavery
+		}
+		x = 5
+		y = 5
+		completion_reward = {
+			add_ideas = FLO_spartanism_idea
+		}
+
+	}
+	focus = {
+		id = FLO_Saiyan
+		icon = GFX_goal_florida_men
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_spartanism
+		}
+		x = 5
+		y = 6
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = FLO_spartanism_idea
+			    add_idea = FLO_super_saiyan
+			}
+		}
+
+	}
+	
+	
+	focus = {
+		id = FLO_mogging_the_gays
+		icon = GFX_goal_FLO_Repeal_LGBTQ_Rights
+		cost = 3.00
+		x = -2
+		y = 1
+		relative_position_id = FLO_Saiyan
+		prerequisite = {
+			focus = FLO_Saiyan
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_country_leader_trait = homophobic
+		}
+
+	}
+	focus = {
+		id = FLO_put_women_back_in_their_place_barron
+		icon = GFX_goal_FLO_Put_Women_Back_In_Their_Place
+		cost = 4.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_mogging_the_gays
+		prerequisite = {
+			focus = FLO_mogging_the_gays
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_traditonal_roles
+		}
+
+	}
+	focus = {
+		id = FLO_be_the_alpha
+		icon = GFX_goal_FLO_be_based
+		cost = 4.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_put_women_back_in_their_place_barron
+		prerequisite = {
+			focus = FLO_put_women_back_in_their_place_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			custom_effect_tooltip = 1_FLO_tt
+			add_political_power = 69
+		}
+
+	}
+	focus = {
+		id = FLO_promote_the_sigma_family
+		icon = GFX_goal_FLO_Nuclear_Family
+		cost = 4.40
+		x = 1
+		y = 1
+		relative_position_id = FLO_put_women_back_in_their_place_barron
+		prerequisite = {
+			focus = FLO_put_women_back_in_their_place_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_nuclear_family
+		}
+
+	}
+	
+	
+	
+	focus = {
+		id = FLO_we_all_go_up_to_dixie
+		icon = GFX_goal_attack_csa
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_exterior
+		}
+		mutually_exclusive = {
+			focus = FLO_detente_kanye
+		}
+		x = 8
+		y = 1
+		completion_reward = {
+			add_ideas = FLO_we_all_go_up_to_dixie
+			add_threat = 3
+		}
+
+	}
+	focus = {
+		id = FLO_fortification_effort
+		icon = GFX_goal_florida_fortification_one
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_we_all_go_up_to_dixie
+		}
+		x = 8
+		y = 2
+		completion_reward = {
+			353 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11026
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11021
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11045
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 3531
+			}
+			}
+			397 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 4592
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 5231
+			}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_Fuentes_Line
+		icon = GFX_goal_FLO_fuentes_line
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_fortification_effort
+		}
+		x = 8
+		y = 3
+		completion_reward = {
+			346 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11007
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 5152
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11001
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11006
+			}
+			}
+			397 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10987
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 501
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 2204
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 5491
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10964
+			}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_raid_for_the_panhandle
+		icon = GFX_goal_panhandle_raid
+		cost = 1.00
+		prerequisite = {
+			focus = FLO_Fuentes_Line
+		}
+		x = 8
+		y = 5
+		will_lead_to_war_with = CSA
+		completion_reward = {
+			start_border_war = {
+				change_state_after_war =  no
+    			attacker = {
+        			state = 346
+        			num_provinces = 4
+        			on_win = florida.3
+        			on_lose = florida.4
+       				on_cancel = florida.4
+    			}
+				
+    			defender = {
+        			state = 324
+        			num_provinces = 4
+        			on_win = florida.5
+        			on_lose = florida.6
+        			on_cancel = florida.5
+    			}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_detente_kanye
+		icon = GFX_goal_confederatefriendship
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_exterior
+		}
+		mutually_exclusive = {
+			focus = FLO_we_all_go_up_to_dixie
+		}
+		x = 12
+		y = 1
+		completion_reward = {
+			CSA = {
+				country_event = {
+					id = florida.7
+					hours = 1
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_kanye_industrial_treaty
+		icon = GFX_goal_confederate_industry
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_detente_kanye
+		}
+		x = 12
+		y = 2
+		completion_reward = {
+			397 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				    type = arms_factory
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			324 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_treaty_of_racial_friendship
+		icon = GFX_goal_Florida_interracial_friendship_treaty
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_kanye_industrial_treaty
+		}
+		x = 12
+		y = 4
+		completion_reward = {
+			add_stability = 0.1
+			add_popularity = {
+			    ideology = authoritarian_left
+			    popularity = 0.1
+			}
+			hidden_effect = {
+				country_event = {
+					id = florida.25
+					days = 1
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_Ally_Groypers
+		icon = GFX_goal_demographics_groyper
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_interior
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 16
+		y = 1
+		completion_reward = {
+			add_war_support = 0.01
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			hidden_effect = {
+				country_event = { id = florida.16 days = 1 }
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_barron_creedo
+		icon = GFX_goal_barron_creedo
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_Ally_Groypers
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 15
+		y = 2
+		completion_reward = {
+			add_country_leader_trait = groyper
+			hidden_effect = {
+				country_event = { id = florida.18 days = 25 }
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_useful_idiot
+		icon = GFX_goal_patrick_little_useful_idiot
+		cost = 1.00
+		prerequisite = {
+			focus = FLO_interior
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 18
+		y = 1
+		completion_reward = {
+			add_political_power = 75
+			if = {
+				limit = { NOT = { has_idea = FLO_patrick_little_advisor } }
+				add_ideas = FLO_patrick_little_advisor
+				else = {
+					add_political_power = 150
+				}
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.02
+			}
+			hidden_effect = { country_event = { id = florida.17 hours = 2 } }
+		}
+
+	}
+	focus = {
+		id = FLO_anti_zionism
+		icon = GFX_goal_anti_zionism
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_useful_idiot
+		}
+		prerequisite = {
+			focus = FLO_Ally_Groypers
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 17
+		y = 2
+		completion_reward = {
+			add_ideas = FLO_anti_zionism
+		}
+
+	}
+	focus = {
+		id = FLO_absorb_far_rightists
+		icon = GFX_goal_gamers_rise_up
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_useful_idiot
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 19
+		y = 2
+		completion_reward = {
+			add_manpower = 5000
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = 2000
+			    producer = FLO
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_Strike_At_Jeb
+		icon = GFX_goal_we_wont_clap
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_absorb_far_rightists
+		}
+		prerequisite = {
+			focus = FLO_anti_zionism
+		}
+		prerequisite = {
+			focus = FLO_barron_creedo
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		x = 17
+		y = 3
+		will_lead_to_war_with = JEB
+		bypass = {
+			has_country_flag = please_clap_revolution
+		}
+		completion_reward = {
+			country_event = { id = florida.12 }
+			add_timed_idea = { idea = flo_kill_jeb days = 210 }
+		}
+
+	}
+	focus = {
+		id = FLO_America_First_Supreme
+		icon = GFX_goal_barron_overview
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_Strike_At_Jeb
+		}
+		x = 17
+		y = 5
+		available = {
+			NOT = {
+				country_exists = JEB
+			}
+		}
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 1.00
+			}
+			add_stability = 0.15
+			hidden_effect = {
+				set_country_flag = FLO_INTERIOR_SECURE
+				country_event = { id = florida.14 days = 14 }
+			}
+		}
+
+
+	}
+	focus = {
+		id = FLO_invade_csa
+		icon = GFX_goal_Based_Sherman
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_raid_for_the_panhandle
+		}
+		prerequisite = {
+			focus = FLO_spartanism
+		}
+		available = {
+			has_border_war = no
+		}
+		x = 8
+		y = 6
+		will_lead_to_war_with = CSA
+		completion_reward = {
+			declare_war_on = {
+			    target = CSA
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_absorb_spencer
+		icon = GFX_goal_FLO_spencer
+		cost = 1.00
+		prerequisite = {
+			focus = FLO_Saiyan
+		}
+		prerequisite = {
+			focus = FLO_invade_csa
+		}
+		x = 6
+		y = 7
+		completion_reward = {
+			CSA = {
+				every_unit_leader = {
+        			limit = {
+            			has_id = 1861
+            		}
+            		set_nationality = FLO
+        		}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_hyperborean_race
+		icon = GFX_goal_FLO_End_White_Replacement
+		cost = 4.40
+		x = -1
+		y = 1
+		relative_position_id = FLO_absorb_spencer
+		prerequisite = {
+			focus = FLO_absorb_spencer
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 2000
+		}
+
+	}
+	focus = {
+		id = FLO_concessions_for_black_separatists
+		icon = GFX_goal_flo_afro_american
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_invade_csa
+		}
+		x = 10
+		y = 7
+		completion_reward = {
+			add_ideas = florida_african_american_autonomy
+			add_state_core = 290
+			add_state_core = 320
+			add_state_core = 420
+			add_state_core = 316
+			add_state_core = 388
+		}
+
+	}
+	focus = {
+		id = FLO_panhandle_treaty
+		icon = GFX_goal_FLO_panhandle_treaty
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_America_First_Supreme
+		}
+		prerequisite = {
+			focus = FLO_treaty_of_racial_friendship
+		}
+		x = 13
+		y = 6
+		completion_reward = {
+			CSA = {
+				country_event = {
+					id = florida.10
+					hours = 3
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_Little_Detour
+		icon = GFX_goal_patrick_little_remove_government
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_America_First_Supreme
+		}
+		x = 20
+		y = 6
+		completion_reward = {
+			add_stability = 0.05
+			if = {
+				limit = { has_idea = FLO_patrick_little_advisor }
+				remove_ideas = FLO_patrick_little_advisor
+			}
+			hidden_effect = { set_country_flag = patrick_little_purged country_event = { id = florida.19 } }
+		}
+
+	}
+	focus = {
+		id = FLO_dirty_dirty_patrick
+		icon = GFX_goal_FLO_dirty
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_Little_Detour
+		}
+		x = 20
+		y = 7
+		completion_reward = {
+			add_manpower = 5000
+			hidden_effect = { country_event = { id = florida.20 days = 3 } }
+		}
+
+	}
+	focus = {
+		id = FLO_absorb_klan
+		icon = GFX_goal_FLO_absorb_klan
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_invade_csa
+		}
+		x = 8
+		y = 7
+		completion_reward = {
+			add_state_core = 284
+			add_state_core = 283
+			add_state_core = 325
+			add_state_core = 293
+			add_state_core = 328
+			add_state_core = 329
+			add_state_core = 294
+			add_state_core = 307
+		}
+
+	}
+	focus = {
+		id = FLO_sorry_father
+		icon = GFX_goal_drumpf
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_concessions_for_black_separatists
+		}
+		prerequisite = {
+			focus = FLO_absorb_klan
+		}
+		prerequisite = {
+			focus = FLO_absorb_spencer
+		}
+		mutually_exclusive = {
+			focus = FLO_join_loyalist_coalition
+			focus = FLO_stagnation
+		}
+		x = 8
+		y = 8
+		completion_reward = {
+			add_threat = 15
+			#set_country_leader_ideology = fascism #this is now done through Jeb Event
+			set_cosmetic_tag = FLO_barron_empire
+		}
+
+	}
+	focus = {
+		id = FLO_heading_west
+		icon = GFX_focus_NPA_Intervene_in_Texas
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_sorry_father
+		}
+		x = 5
+		y = 9
+		completion_reward = {
+			add_ideas = {
+				barron_trump_kills_ted_cruz_lol
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_send_klan_louisiana
+		icon = GFX_goal_Klan_Sympathies
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_heading_west
+		}
+		x = 5
+		y = 10
+		completion_reward = {
+			add_state_core = 312
+			add_state_core = 28
+			add_state_core = 43
+			add_state_core = 306
+			add_state_core = 301
+			TEX = {
+				remove_state_core = 312
+				remove_state_core = 28
+				remove_state_core = 43
+				remove_state_core = 306
+				remove_state_core = 301
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_war_plan_blue
+		icon = GFX_goal_Anti_Biden
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_sorry_father
+		}
+		x = 11
+		y = 9
+		completion_reward = {
+			add_ideas = independent_florida_defence_biden
+		}
+
+	}
+	focus = {
+		id = FLO_invade_virginia
+		icon = GFX_goal_Operation_Hunter
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_war_plan_blue
+		}
+		x = 13
+		y = 10
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		available = {
+			OR = {
+				FRA = {
+					has_war = yes
+				}
+				VIR = {
+					is_in_faction = no
+				}
+				strength_ratio = {
+				    tag = FRA
+				    ratio > 0.8
+				}
+			}
+			has_war = no
+		}
+		completion_reward = {
+			declare_war_on = {
+			    target = VIR
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = RVR
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_invade_appalachia
+		icon = GFX_goal_FLO_mountain_mama
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_war_plan_blue
+		}
+		x = 11
+		y = 10
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = KFC
+		available = {
+			has_war = no
+		}
+		completion_reward = {
+			declare_war_on = {
+			    target = NRA
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = KFC
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_invade_rust_belt
+		icon = GFX_goal_FLO_mattis
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_war_plan_blue
+		}
+		x = 9
+		y = 10
+		will_lead_to_war_with = AFS
+		available = {
+			has_war = no
+		}
+		completion_reward = {
+			declare_war_on = {
+			    target = AFS
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_operation_zodiac
+		icon = GFX_goal_Texas
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_send_klan_louisiana
+		}
+		x = 5
+		y = 11
+		will_lead_to_war_with = TEX
+		available = {
+			has_war = no
+		}
+		completion_reward = {
+			declare_war_on = {
+			    target = TEX
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_operation_ice_cream
+		icon = GFX_goal_Anti_Biden_Flag
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_invade_virginia
+		}
+		x = 12
+		y = 11
+		available = {
+			OR = {
+				has_war = no
+				has_war_with = FRA
+			}
+		}
+		bypass = {
+			has_war_with = FRA
+		}
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			declare_war_on = {
+			    target = FRA
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_cleanse_northern_cities
+		icon = GFX_goal_FLO_clean_north_cities
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_operation_ice_cream
+		}
+		x = -1
+		y = 1
+		relative_position_id = FLO_operation_ice_cream
+		available = {
+			NOT = { country_exists = FRA }
+			all_state = {	
+				OR = {
+					NOT = { is_core_of = FRA }
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+		}
+		completion_reward = {	
+			228 = {
+				add_manpower = -200000
+			}
+			222 = {
+				add_manpower = -200000
+			}
+			220 = {
+				add_manpower = -200000
+			}
+			223 = {
+				add_manpower = -200000
+			}
+			242 = {
+				add_manpower = -400000
+			}
+			244 = {
+				add_manpower = -400000
+			}
+			285 = {
+				add_manpower = -400000
+			}
+			set_stability = 1
+			set_war_support = 1
+			add_political_power = 500
+		}
+	}
+	focus = {
+		id = FLO_sigmatize_liberals
+		icon = GFX_goal_FLO_stigmatize_liberals
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_operation_ice_cream
+		}
+		x = 1
+		y = 1
+		relative_position_id = FLO_operation_ice_cream
+		available = {
+			NOT = { country_exists = FRA }
+			all_state = {	
+				OR = {
+					NOT = { is_core_of = FRA }
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT } #Checks for territory controlled by indpendent faction members/puppets
+				}		
+			}
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = { is_core_of = FRA }
+				add_core_of = FLO
+			}
+		}
+	}
+	focus = {
+		id = FLO_crush_the_false_radio
+		icon = GFX_goal_FLO_crush_rr
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_operation_ice_cream
+		}
+		x = 0
+		y = 3
+		relative_position_id = FLO_operation_ice_cream
+		available = {
+		}
+		will_lead_to_war_with = NAB
+		will_lead_to_war_with = NEW
+		completion_reward = {
+			create_wargoal = {
+				target = NEW
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = WBK
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = NAB
+				type = annex_everything 
+			}
+		}
+	}
+	
+	focus = {
+		id = FLO_war_plan_red
+		icon = GFX_goal_Anti_Trump_Flag
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_invade_rust_belt
+		}
+		prerequisite = {
+			focus = FLO_invade_appalachia
+		}
+		prerequisite = {
+			focus = FLO_operation_zodiac
+		}
+		x = 8
+		y = 12
+		available = {
+			has_war = no
+			NOT = {
+				is_in_faction_with = USA
+			}
+		}
+		completion_reward = {
+			add_ideas = FLO_war_plan_red
+			swap_ideas = {
+			    remove_idea = FLO_trumpism
+			    add_idea = FLO_trumpism_without_trump
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_beat_war_drums
+		icon = GFX_goal_war_drums
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_war_plan_red
+		}
+		x = -2
+		y = 1
+		relative_position_id = FLO_war_plan_red
+		completion_reward = {
+			339 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+ 				   type = arms_factory
+ 				   level = 3
+    				instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_whipping_slaves
+		icon = GFX_goal_African_slavery
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_war_plan_red
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_war_plan_red
+		completion_reward = {
+			339 = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+ 				   type = industrial_complex
+ 				   level = 4
+    				instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_training_reserves
+		icon = GFX_goal_focus_army_is_ready
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_war_plan_red
+		}
+		x = 2
+		y = 1
+		relative_position_id = FLO_war_plan_red
+		completion_reward = {
+			add_manpower = 15000
+		}
+
+	}
+	focus = {
+		id = FLO_operation_reagan
+		icon = GFX_goal_Anti_Trump
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_training_reserves
+		}
+		prerequisite = {
+			focus = FLO_beat_war_drums
+		}
+		prerequisite = {
+			focus = FLO_whipping_slaves
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_whipping_slaves
+		available = {
+			has_war = no
+			NOT = {
+				is_in_faction_with = USA
+			}
+		}
+		bypass = {
+			has_war_with = USA
+		}
+		will_lead_to_war_with = USA
+		completion_reward = {
+			declare_war_on = {
+			    target = USA
+			    type = annex_everything
+			}
+			
+		}
+	}
+	focus = {
+		id = FLO_the_younger_blood_triumphs
+		icon = GFX_goal_FLO_barron_killed_trump
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_operation_reagan
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_operation_reagan
+		available = {
+			has_war = no
+			NOT = {
+				country_exists = USA
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = USA }
+				add_core_of = FLO
+			}
+		}
+	}
+	focus = {
+		id = FLO_invade_the_great_lakes
+		icon = GFX_goal_FLO_invade_great_lake
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_the_younger_blood_triumphs
+		}
+		x = 2
+		y = 1
+		relative_position_id = FLO_the_younger_blood_triumphs
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = MIL
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = ISA
+		will_lead_to_war_with = GLA
+		completion_reward = {
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KMT
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MNS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ISA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = DET
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_release_area_51_hyperboreans
+		icon = GFX_goal_FLO_afo_hyperboreans
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_the_younger_blood_triumphs
+		}
+		x = -2
+		y = 1
+		relative_position_id = FLO_the_younger_blood_triumphs
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = NVD
+		will_lead_to_war_with = UNV
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = FIR
+		will_lead_to_war_with = HAM
+		completion_reward = {
+				every_state = {
+					limit = { is_core_of = HOP }
+					add_core_of = TEX
+				}
+				create_wargoal = {
+					type = annex_everything 
+					target = HOP
+				}
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = UNV
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = UTA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = SIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LAS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MOL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = HAM
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = FLO_barron_of_the_mountains
+		icon = GFX_goal_FLO_barron_of_mountainous
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_the_younger_blood_triumphs
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_the_younger_blood_triumphs
+		available = {
+		}
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = IDA
+		completion_reward = {
+			create_wargoal = {
+				target = MON
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_mogging_bernie_sanders
+		icon = GFX_goal_FLO_mog_bernie
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_release_area_51_hyperboreans
+		}
+		x = 1
+		y = 1
+		relative_position_id = FLO_release_area_51_hyperboreans
+		available = {
+		}
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = LIB
+		completion_reward = {
+			create_wargoal = {
+			    target = PRA
+			    type = annex_everything
+			}
+			create_wargoal = {
+					target = CAS
+					type = annex_everything
+				}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = JFR }
+				create_wargoal = {
+					target = JFR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PRC }
+				create_wargoal = {
+					target = PRC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = HLY }
+				create_wargoal = {
+					target = HLY
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CST }
+				create_wargoal = {
+					target = CST
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ACF }
+				create_wargoal = {
+					target = ACF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SAC }
+				create_wargoal = {
+					target = SAC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ABG }
+				create_wargoal = {
+					target = ABG
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = NVD }
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SIL }
+				create_wargoal = {
+					target = SIL
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FIR }
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ORO }
+				create_wargoal = {
+					target = ORO
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = BJC }
+				create_wargoal = {
+					target = BJC
+					type = annex_everything
+				}
+			}
+			create_wargoal = {
+				target = CAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FLO_join_loyalist_coalition
+		icon = GFX_goal_FLO_improve_relations
+		cost = 2.00
+		available = { country_exists = USA } 
+		prerequisite = {
+			focus = FLO_panhandle_treaty
+		}
+		prerequisite = {
+			focus = FLO_dirty_dirty_patrick
+		}
+		mutually_exclusive = {
+			focus = FLO_sorry_father
+			focus = FLO_stagnation
+		}
+		x = 18
+		y = 8
+		bypass = { 
+			is_in_faction_with = USA
+		}
+		completion_reward = {
+			USA = {
+				add_to_faction = FLO
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_come_on_florida
+		icon = GFX_goal_FLO_come_on_florida
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_join_loyalist_coalition
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_join_loyalist_coalition
+		completion_reward = {
+			add_manpower = 1000
+			army_experience = 50
+			USA = {
+				add_manpower = 1000
+				army_experience = 100
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_two_trumps
+		icon = GFX_goal_flo_two_trumps
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_join_loyalist_coalition
+		}
+		x = -2
+		y = 1
+		relative_position_id = FLO_join_loyalist_coalition
+		completion_reward = {
+			add_ideas = florida_versus_joe_biden
+			hidden_effect = {
+				country_event = {
+					id = florida.21
+					days = 4
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_trumpist_naval_base
+		icon = GFX_goal_FLO_nav_bas
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_join_loyalist_coalition
+		}
+		x = 2
+		y = 1
+		relative_position_id = FLO_join_loyalist_coalition
+		completion_reward = {
+			navy_experience = 400
+		}
+
+	}
+	focus = {
+		id = FLO_request_autonomy
+		icon = GFX_goal_FLO_decent_power
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_trumpist_naval_base
+		}
+		prerequisite = {
+			focus = FLO_come_on_florida
+		}
+		prerequisite = {
+			focus = FLO_two_trumps
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_come_on_florida
+		completion_reward = {
+			add_stability = 0.2
+			add_war_support = -0.05
+		}
+
+	}
+	focus = {
+		id = FLO_whip_up_trumpism
+		icon = GFX_goal_cross_rubicon
+		cost = 3.00
+		prerequisite = {
+			focus = FLO_request_autonomy
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_request_autonomy
+		completion_reward = {
+			add_war_support = 0.2
+			hidden_effect = {
+				country_event = { id = florida.26 days = 1 }
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_industrial_florida
+		icon = GFX_goal_Generic_Industrialization
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_whip_up_trumpism
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_whip_up_trumpism
+		completion_reward = {
+			339 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+ 				   type = industrial_complex
+ 				   level = 5
+    				instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_loyal_state
+		icon = GFX_goal_FLO_integration
+		cost = 2.00
+		prerequisite = {
+			focus = FLO_industrial_florida
+		}
+		x = 0
+		y = 1
+		relative_position_id = FLO_industrial_florida
+		completion_reward = {
+			add_political_power = 300
+			add_stability = 0.80
+			USA = {
+				if = {
+					limit = {
+						OR = {
+							has_dlc = "Together for Victory"
+							has_dlc = "Man the Guns"
+						}
+					}
+					set_autonomy = {
+						target = FLO
+						autonomous_state = autonomy_dominion
+						freedom_level = 0.2
+					}
+					else = {
+						puppet = FLO
+					}
+				}
+			}
+			hidden_effect = {
+				add_popularity = {
+				    ideology = autocratic
+				    popularity = 1.00
+				}
+				set_politics = { ruling_party = autocratic }
+			}
+		}
+
+	}
+	#FUENTES#
+	focus = {
+		id = FLO_fuentes
+		icon = GFX_goal_FLO_Fuentes
+		cost = 10.00
+		x = 45
+		y = -2
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FLO_meeting
+		}
+		mutually_exclusive = {
+			focus = FLO_barron
+			focus = FLO_desantis
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			set_cosmetic_tag = FLO_Fuentes_Flag
+			#modify_country_flag = {
+			#	flag = 
+			#	value = 1
+			#}
+			FLO_nick_fuentes = {
+				promote_character = yes
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_a_throne_for_barron
+		icon = GFX_goal_FLO_AThroneForBarron
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = FLO_fuentes
+		prerequisite = {
+			focus = FLO_fuentes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = {
+				FLO_Barron_the_baron
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_malkin_money_moves
+		icon = GFX_goal_FLO_Malkin_Money_Moves
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_a_throne_for_barron
+		prerequisite = {
+			focus = FLO_a_throne_for_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.0
+				uses = 2
+				category = industry
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_solidify_our_regieme
+		icon = GFX_goal_FLO_Solidify_Our_Regime
+		cost = 10.00
+		x = -2
+		y = 1
+		relative_position_id = FLO_a_throne_for_barron
+		prerequisite = {
+			focus = FLO_a_throne_for_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_manpower = -1577
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_master_orator
+		icon = GFX_goal_FLO_Master_Orator
+		cost = 2.00
+		x = 2
+		y = 1
+		relative_position_id = FLO_a_throne_for_barron
+		prerequisite = {
+			focus = FLO_a_throne_for_barron
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_country_leader_trait = master_orator
+		}
+
+	}
+	focus = {
+		id = FLO_expand_groypers
+		icon = GFX_goal_FLO_Expand_Groypers
+		cost = 8.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_solidify_our_regieme
+		prerequisite = {
+			focus = FLO_solidify_our_regieme
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = {
+				FLO_groypers
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_invite_other_radicals
+		icon = GFX_goal_FLO_Invite_Radicals
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_malkin_money_moves
+		prerequisite = {
+			focus = FLO_malkin_money_moves
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.10
+			add_political_power = 150
+		}
+
+	}
+	focus = {
+		id = FLO_dismantle_opposition
+		icon = GFX_goal_FLO_Dismantle_Opposition
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_the_master_orator
+		prerequisite = {
+			focus = FLO_the_master_orator
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.25
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.50
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_juedo_globalist_threat
+		icon = GFX_goal_FLO_JuedoGlobalistThreat
+		cost = 4.40
+		x = 0
+		y = 1
+		relative_position_id = FLO_invite_other_radicals
+		prerequisite = { 
+			focus = FLO_invite_other_radicals
+		}
+		prerequisite = { 
+			focus = FLO_expand_groypers
+		}
+		prerequisite = {
+			focus = FLO_dismantle_opposition
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = {
+				FLO_anti_zionism
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_america_first
+		icon = GFX_goal_FLO_America_First
+		cost = 4.40
+		x = 0
+		y = 1
+		relative_position_id = FLO_the_juedo_globalist_threat
+		available = {
+			has_completed_focus = FLO_jeb_is_done
+		}
+		prerequisite = { 
+			focus = FLO_the_juedo_globalist_threat
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_political_power = 200
+			add_ideas = {
+				FLO_america_first_idea
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_my_america
+		icon = GFX_goal_FLO_My_America
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_america_first
+		mutually_exclusive = {
+			focus = FLO_trumps_america
+		}
+		prerequisite = { 
+			focus = FLO_america_first
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.05
+		}
+
+	}
+	focus = {
+		id = FLO_trumps_america
+		icon = GFX_goal_Donald_Trump_hugging_flag
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_america_first
+		available = { country_exists = USA } 
+		mutually_exclusive = {
+			focus = FLO_my_america
+		}
+		prerequisite = { 
+			focus = FLO_america_first
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = {
+				FLO_trumpism
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_a_meeting_in_denver
+		icon = GFX_focus_MON_Meeting_With_The_Trump
+		cost = 3.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_trumps_america
+		prerequisite = { 
+			focus = FLO_trumps_america
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = florida.34 }
+		}
+
+	}
+	focus = {
+		id = FLO_negotiate_for_the_panhandle_fuentes
+		icon = GFX_goal_FLO_panhandle_treaty
+		cost = 3.00
+		relative_position_id = FLO_a_meeting_in_denver
+		prerequisite = {
+			focus = FLO_expand_equipment_production
+		}
+		prerequisite = {
+			focus = FLO_a_meeting_in_denver
+		}
+		x = -1
+		y = 2
+		completion_reward = {
+			CSA = {
+				country_event = {
+					id = florida.10
+					hours = 3
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_trump_dynasty
+		icon = GFX_goal_flo_two_trumps
+		cost = 5.00
+		x = -1
+		y = 2
+		relative_position_id = FLO_negotiate_for_the_panhandle_fuentes
+		prerequisite = { 
+			focus = FLO_negotiate_for_the_panhandle_fuentes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			remove_ideas = {
+				FLO_Barron_the_baron
+			}
+			add_ideas = {
+				FLO_trump_dynasty_idea
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_a_floridan_fiefdom
+		icon = GFX_goal_FLO_Fiefdom
+		cost = 10.00
+		x = -1
+		y = 2
+		relative_position_id = FLO_trump_dynasty
+		prerequisite = { 
+			focus = FLO_trump_dynasty
+		}
+		prerequisite = { 
+			focus = FLO_fuentes_inf_plan
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			USA = {
+				if = {
+					limit = {
+						OR = {
+							has_dlc = "Together for Victory"
+							has_dlc = "Man the Guns"
+						}
+					}
+					set_autonomy = {
+						target = FLO
+						autonomous_state = autonomy_dominion
+						freedom_level = 0.2
+					}
+					else = {
+						puppet = FLO
+					}
+				}
+			}
+			hidden_effect = {
+				add_popularity = {
+				    ideology = autocratic
+				    popularity = 1.00
+				}
+				set_politics = { ruling_party = autocratic }
+				FLO_nick_fuentes = { promote_character = yes }
+			}
+		}
+
+	}
+	
+	
+	
+	
+	focus = {
+		id = FLO_trumps_navy2
+		icon = GFX_goal_FLO_trumps_navy
+		cost = 3.00
+		relative_position_id = FLO_a_floridan_fiefdom
+		prerequisite = {
+			focus = FLO_a_floridan_fiefdom
+			focus = FLO_loyal_state
+		}
+		x = -6
+		y = 2
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+	focus = {
+		id = FLO_send_excess_funds2
+		icon = GFX_goal_FLO_send_excess_funds_icon
+		cost = 3.00
+		relative_position_id = FLO_trumps_navy2
+		prerequisite = {
+			focus = FLO_trumps_navy2
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			USA = {
+				random_owned_state = {
+					add_building_construction = {
+						type = industrial_complex
+						level = 4
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 4
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_control_trade2
+		icon = GFX_goal_FLO_control_trade_icon
+		cost = 3.00
+		relative_position_id = FLO_trumps_navy2
+		prerequisite = {
+			focus = FLO_trumps_navy2
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 5
+				category = naval_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FLO_raise_tarriffs2
+		icon = GFX_goal_FLO_raise_tariffs
+		cost = 3.00
+		relative_position_id = FLO_control_trade2
+		prerequisite = {
+			focus = FLO_control_trade2
+		}
+		x = 1
+		y = 2
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+			}
+		}
+	}
+	focus = {
+		id = FLO_land_war_contribution2
+		icon = GFX_goal_FLO_contribute_reunification_icon
+		cost = 3.00
+		relative_position_id = FLO_trumps_navy2
+		prerequisite = {
+			focus = FLO_trumps_navy2
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 5
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FLO_patriot_army2
+		icon = GFX_goal_FLO_army_of_patriots_icon
+		cost = 3.00
+		relative_position_id = FLO_land_war_contribution2
+		prerequisite = {
+			focus = FLO_land_war_contribution2
+		}
+		x = -1
+		y = 2
+		completion_reward = {
+			add_war_support = 0.5
+			add_political_power = 100
+			add_manpower = 20000
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FLO_american_first_political_action_conference
+		icon = GFX_goal_FLO_AFPAC
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_my_america
+		prerequisite = { 
+			focus = FLO_my_america
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_faction = "AFPAC"
+		}
+
+	}
+	focus = {
+		id = FLO_a_call_to_arms
+		icon = GFX_goal_FLO_Call_To_Arms
+		cost = 3.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_my_america
+		prerequisite = { 
+			focus = FLO_my_america
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_war_support = 0.20
+		}
+
+	}
+	focus = {
+		id = FLO_strike_into_the_north
+		icon = GFX_goal_FLO_Strike_North
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = FLO_a_call_to_arms
+		mutually_exclusive = {
+			focus = FLO_the_time_is_now
+		}
+		prerequisite = { 
+			focus = FLO_a_call_to_arms
+		}
+		prerequisite = { 
+			focus = FLO_american_first_political_action_conference
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		will_lead_to_war_with = CSA
+		completion_reward = {
+			declare_war_on = {
+			    target = CSA
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_the_time_is_now
+		icon = GFX_goal_FLO_The_Time_Is_Now
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_a_call_to_arms
+		mutually_exclusive = {
+			focus = FLO_strike_into_the_north
+		}
+		prerequisite = { 
+			focus = FLO_a_call_to_arms
+		}
+		prerequisite = { 
+			focus = FLO_american_first_political_action_conference
+		}
+		available = { 
+			has_global_flag = Dixie_Collapse_Global
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = CSB
+		#will_lead_to_war_with = LGB
+		#will_lead_to_war_with = KKK
+		will_lead_to_war_with = AFR
+		#will_lead_to_war_with = ZIO
+		completion_reward = { 
+			declare_war_on = {
+			    target = CSA
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = CSB
+			    type = annex_everything
+			}
+			#declare_war_on = {
+			#    target = LGB
+			#    type = annex_everything
+			#}
+			#declare_war_on = {
+			#    target = KKK
+			#    type = annex_everything
+			#}
+			declare_war_on = {
+			    target = AFR
+			    type = annex_everything
+			}
+			#declare_war_on = {
+			#    target = ZIO
+			#    type = annex_everything
+			#}
+		}
+
+	}
+	focus = {
+		id = FLO_infiltrate_the_CSA
+		icon = GFX_goal_Destroy_Southern_Spirit
+		cost = 5.00
+		x = 3
+		y = 1
+		relative_position_id = FLO_a_call_to_arms
+		prerequisite = { 
+			focus = FLO_a_call_to_arms
+		}
+		prerequisite = { 
+			focus = FLO_american_first_political_action_conference
+		}
+		bypass = { 
+			has_global_flag = Dixie_Collapse_Global
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = { 
+			CSA = {
+				add_stability = -0.05
+				add_war_support = -0.05
+			}
+			add_intel = {
+				target = CSA
+				civilian_intel = 40
+				army_intel = 40
+				navy_intel = 40
+				airforce_intel = 40
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_preach_to_the_lost_cause
+		icon = GFX_goal_FLO_lost_cause
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = FLO_infiltrate_the_CSA
+		prerequisite = { 
+			focus = FLO_infiltrate_the_CSA
+		}
+		prerequisite = { 
+			focus = FLO_strike_into_the_north
+			focus = FLO_the_time_is_now
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_lost_cause_idea
+		}
+	}
+	focus = {
+		id = FLO_recruit_the_klan
+		icon = GFX_goal_FLO_recruit_kkk
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = FLO_preach_to_the_lost_cause
+		available = {
+			FLO = { owns_state = 506 }
+			NOT = { 
+				country_exists = CSA
+				has_war_with = CSA 
+			}
+		}
+		prerequisite = { 
+			focus = FLO_preach_to_the_lost_cause
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_manpower = 100000
+			add_war_support = 0.10
+			add_stability = -0.05
+			add_state_core = 308
+			add_state_core = 264
+			add_state_core = 656
+			add_state_core = 266
+			add_state_core = 331
+			add_state_core = 534
+			add_state_core = 263
+			add_state_core = 293
+			add_state_core = 283
+			add_state_core = 533
+			add_state_core = 282
+			add_state_core = 284
+			add_state_core = 532
+			add_state_core = 325
+			add_state_core = 300
+			add_state_core = 299
+			add_state_core = 507
+			add_state_core = 506
+			add_state_core = 508
+			add_state_core = 290
+			add_state_core = 509
+			add_state_core = 309
+			add_state_core = 329
+			add_state_core = 328
+			add_state_core = 602
+			add_state_core = 324
+			add_state_core = 603
+			add_state_core = 327
+			add_state_core = 323
+			add_state_core = 322
+		}
+	}
+	focus = {
+		id = FLO_march_up_the_coast
+		icon = GFX_goal_FLO_March_Up_The_Coast
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_strike_into_the_north
+		prerequisite = { 
+			focus = FLO_strike_into_the_north
+			focus = FLO_the_time_is_now
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		completion_reward = {
+			declare_war_on = {
+			    target = VIR
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = RVR
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_idiot_nazbol
+		icon = GFX_goal_FLO_Idiot_Nazbol
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = FLO_strike_into_the_north
+		prerequisite = { 
+			focus = FLO_strike_into_the_north
+			focus = FLO_the_time_is_now
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		will_lead_to_war_with = NRA
+		completion_reward = {
+			declare_war_on = {
+			    target = NRA
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fuck_joe_biden
+		icon = GFX_goal_Anti_Biden_Flag
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_the_idiot_nazbol
+		prerequisite = {
+			focus = FLO_the_idiot_nazbol
+		}
+		prerequisite = {
+			focus = FLO_march_up_the_coast
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		bypass = { 
+			has_war_with = FRA 
+		}
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			declare_war_on = {
+			    target = FRA
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_paranoid_conspiracy_theorists
+		icon = GFX_goal_FLO_Maine
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_fuck_joe_biden
+		prerequisite = {
+			focus = FLO_fuck_joe_biden
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			declare_war_on = {
+			    target = NEW
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_restart_a_better_america
+		icon = GFX_goal_FLO_Restart_America
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_paranoid_conspiracy_theorists
+		available = {
+			owns_state = 506
+			owns_state = 283
+			owns_state = 264
+			owns_state = 188
+			owns_state = 242
+			owns_state = 285
+			owns_state = 627
+			#owns_state = 853
+			owns_state = 595
+			owns_state = 597
+			owns_state = 221
+			owns_state = 168
+			owns_state = 558
+		}
+		prerequisite = {
+			focus = FLO_paranoid_conspiracy_theorists
+		}
+		prerequisite = {
+			focus = FLO_recruit_the_klan
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			set_cosmetic_tag = FLO_Fuentes_Flag_2
+			news_event = { id = News_Events.95 days = 1 }
+			every_state = {
+				limit = {
+					is_core_of = CSA
+					is_owned_by = CSA
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = VIR
+					is_owned_by = VIR
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = TIM
+					is_owned_by = TIM
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = FRA
+					is_owned_by = FRA
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = FME
+					is_owned_by = FME
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = ACA
+					is_owned_by = ACA
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = WBK
+					is_owned_by = WBK
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = NAB
+					is_owned_by = NAB
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = NEW
+					is_owned_by = NEW
+				}
+				add_core_of = FLO
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLO_the_great_miami_speech
+		icon = GFX_goal_FLO_miami_speech
+		cost = 3.00
+		x = 5
+		y = 1
+		relative_position_id = FLO_the_juedo_globalist_threat
+		available = {
+			has_completed_focus = FLO_jeb_is_done
+		}
+		prerequisite = {
+			focus = FLO_the_juedo_globalist_threat
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = florida.50 }
+		}
+
+	}
+	
+	
+	focus = {
+		id = FLO_repeal_lgbtq_rights
+		icon = GFX_goal_FLO_Repeal_LGBTQ_Rights
+		cost = 3.00
+		x = 10
+		y = 8
+		relative_position_id = FLO_the_juedo_globalist_threat
+		prerequisite = {
+			focus = FLO_the_great_miami_speech
+			focus = FLO_america_first_values
+			focus = FLO_make_florida_great_again
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_country_leader_trait = homophobic
+		}
+
+	}
+	focus = {
+		id = FLO_put_women_back_in_their_place
+		icon = GFX_goal_FLO_Put_Women_Back_In_Their_Place
+		cost = 4.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_repeal_lgbtq_rights
+		prerequisite = {
+			focus = FLO_repeal_lgbtq_rights
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_traditonal_roles
+		}
+
+	}
+	focus = {
+		id = FLO_be_based
+		icon = GFX_goal_FLO_be_based
+		cost = 4.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_put_women_back_in_their_place
+		prerequisite = {
+			focus = FLO_put_women_back_in_their_place
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			custom_effect_tooltip = 1_FLO_tt
+			add_political_power = 69
+		}
+
+	}
+	focus = {
+		id = FLO_dominate_the_internet
+		icon = GFX_goal_FLO_Online_Propaganda_Programs
+		cost = 4.40
+		x = 1
+		y = 1
+		relative_position_id = FLO_repeal_lgbtq_rights
+		prerequisite = {
+			focus = FLO_repeal_lgbtq_rights
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_internet
+		}
+
+	}
+	focus = {
+		id = FLO_end_white_replacement
+		icon = GFX_goal_FLO_End_White_Replacement
+		cost = 4.40
+		x = -1
+		y = 1
+		relative_position_id = FLO_dominate_the_internet
+		prerequisite = {
+			focus = FLO_dominate_the_internet
+		}
+		prerequisite = {
+			focus = FLO_put_women_back_in_their_place
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 2000
+		}
+
+	}
+	focus = {
+		id = FLO_online_propaganda_programs
+		icon = GFX_goal_FLO_Dominate_The_Internet_icon
+		cost = 4.40
+		x = 1
+		y = 1
+		relative_position_id = FLO_dominate_the_internet
+		prerequisite = {
+			focus = FLO_dominate_the_internet
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLO_promote_the_nuclear_family
+		icon = GFX_goal_FLO_Nuclear_Family
+		cost = 4.40
+		x = 0
+		y = 1
+		relative_position_id = FLO_end_white_replacement
+		prerequisite = {
+			focus = FLO_online_propaganda_programs
+		}
+		prerequisite = {
+			focus = FLO_end_white_replacement
+		}
+		prerequisite = {
+			focus = FLO_be_based
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_nuclear_family
+		}
+
+	}
+	focus = {
+		id = FLO_promote_western_culture
+		icon = GFX_goal_FLO_Promote_Western_Culture
+		cost = 4.40
+		x = -5
+		y = 1
+		relative_position_id = FLO_the_juedo_globalist_threat
+		available = {
+			has_completed_focus = FLO_jeb_is_done
+		}
+		prerequisite = {
+			focus = FLO_the_juedo_globalist_threat
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_pro_western_culture
+		}
+
+	}
+	focus = {
+		id = FLO_european_work_ehtic
+		icon = GFX_goal_FLO_European_Work_Ethic
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_promote_western_culture
+		prerequisite = {
+			focus = FLO_promote_western_culture
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_pro_western_culture
+				add_idea = FLO_pro_western_culture2
+			}
+			remove_ideas = {
+				FLO_tourism
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fuentes_autarky
+		icon = GFX_goal_FLO_Fuentes_Autarky
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_promote_western_culture
+		prerequisite = {
+			focus = FLO_promote_western_culture
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_fuentes_autarky_idea
+		}
+
+	}
+	focus = {
+		id = FLO_expand_our_research_base
+		icon = GFX_goal_FLO_Expand_Our_Research_Base
+		cost = 7.25
+		x = 0
+		y = 1
+		relative_position_id = FLO_fuentes_autarky
+		prerequisite = {
+			focus = FLO_fuentes_autarky
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLO_expand_equipment_production
+		icon = GFX_goal_FLO_Expand_Equipemnt_Production
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_expand_our_research_base
+		prerequisite = {
+			focus = FLO_expand_our_research_base
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_tampa_foundries
+		icon = GFX_goal_FLO_Tampa_Factories
+		cost = 5.00
+		x = 1
+		y = 1
+		available = {
+			owns_state = 353
+		}
+		relative_position_id = FLO_expand_equipment_production
+		prerequisite = {
+			focus = FLO_expand_equipment_production
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			353 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_miami_factories
+		icon = GFX_goal_FLO_Miami_Factories
+		cost = 5.00
+		x = -1
+		y = 1
+		available = {
+			owns_state = 580
+		}
+		relative_position_id = FLO_expand_equipment_production
+		prerequisite = {
+			focus = FLO_expand_equipment_production
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			580 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_industrialize_jacksonville
+		icon = GFX_goal_FLO_Jacksonville_Factories
+		cost = 10.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_miami_factories
+		available = {
+			owns_state = 602
+		}
+		prerequisite = {
+			focus = FLO_miami_factories
+		}
+		prerequisite = {
+			focus = FLO_tampa_foundries
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			602 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fuentes_inf_plan
+		icon = GFX_goal_FLO_Fuentes_INF
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_industrialize_jacksonville
+		prerequisite = {
+			focus = FLO_industrialize_jacksonville
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_infra_plan
+		}
+
+	}
+	focus = {
+		id = FLO_a_military_of_patriots
+		icon = GFX_goal_FLO_Patriot_Army
+		cost = 7.25
+		x = -9
+		y = 2
+		relative_position_id = FLO_promote_western_culture
+		prerequisite = {
+			focus = FLO_promote_western_culture
+			focus = FLO_America_First_Supreme
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+		army_experience = 30
+			remove_ideas = FLO_army_nationalguard_split
+		}
+
+	}
+	focus = {
+		id = FLO_defense_of_our_shores
+		icon = GFX_goal_FLO_Defend_Our_Shores
+		cost = 5.00
+		x = 4
+		y = 1
+		relative_position_id = FLO_a_military_of_patriots
+		prerequisite = {
+			focus = FLO_a_military_of_patriots
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			339 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = dockyard
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+			345 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = dockyard
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_improve_our_destroyers
+		icon = GFX_goal_FLO_Destroyers
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_defense_of_our_shores
+		prerequisite = {
+			focus = FLO_defense_of_our_shores
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			navy_experience = 50
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
+			
+		}
+
+	}
+	focus = {
+		id = FLO_littoral_ship_designs
+		icon = GFX_goal_FLO_Cruisers
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_defense_of_our_shores
+		prerequisite = {
+			focus = FLO_defense_of_our_shores
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			navy_experience = 50
+			add_tech_bonus = {
+				name = cr_bonus_2
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_green_water_navy
+		icon = GFX_goal_FLO_Green_Water_Navy
+		cost = 10.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_improve_our_destroyers
+		prerequisite = {
+			focus = FLO_improve_our_destroyers
+		}
+		prerequisite = {
+			focus = FLO_littoral_ship_designs
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = naval_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_encourage_groyper_enlistment
+		icon = GFX_goal_FLO_Encourace_Groyper_Enlistment
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_a_military_of_patriots
+		prerequisite = {
+			focus = FLO_a_military_of_patriots
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = extensive_conscription
+		}
+
+	}
+	focus = {
+		id = FLO_create_a_trump_tank_model
+		icon = GFX_goal_FLO_Trump_Tank
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_encourage_groyper_enlistment
+		prerequisite = {
+			focus = FLO_encourage_groyper_enlistment
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_modern_weapon_design
+		icon = GFX_goal_FLO_arty
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_encourage_groyper_enlistment
+		prerequisite = {
+			focus = FLO_encourage_groyper_enlistment
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_bonus
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_speed_and_strength
+		icon = GFX_goal_FLO_Speed_And_Strength
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_create_a_trump_tank_model
+		available = {
+			NOT = {
+				has_country_leader = { name = "Barron Trump" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_create_a_trump_tank_model
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = FLO_speed_and_strength_idea
+		}
+
+	}
+	focus = {
+		id = FLO_doctrine_advances
+		icon = GFX_goal_FLO_Doctrine_Advances
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_modern_weapon_design
+		prerequisite = {
+			focus = FLO_modern_weapon_design
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_america_first_army
+		icon = GFX_goal_FLO_America_First_Army
+		cost = 10.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_speed_and_strength
+		available = {
+			NOT = {
+				has_country_leader = { name = "Barron Trump" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_speed_and_strength
+		}
+		prerequisite = {
+			focus = FLO_doctrine_advances
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_speed_and_strength_idea
+				add_idea = FLO_army
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_protecting_our_skies
+		icon = GFX_goal_FLO_Dominate_Our_Skies
+		cost = 5.00
+		x = -4
+		y = 1
+		relative_position_id = FLO_a_military_of_patriots
+		prerequisite = {
+			focus = FLO_a_military_of_patriots
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			397 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = air_base 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = air_base 
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+			346 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = air_base 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = air_base 
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_orlando_air_force_command
+		icon = GFX_goal_FLO_Orlando_Air
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_protecting_our_skies
+		prerequisite = {
+			focus = FLO_protecting_our_skies
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			air_experience = 50
+			add_tech_bonus = {
+				name = CAS_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = cas_bomber
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_new_fighter_models
+		icon = GFX_goal_FLO_New_Fighters
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = FLO_protecting_our_skies
+		prerequisite = {
+			focus = FLO_protecting_our_skies
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = fighter_bonus_2
+				bonus = 1.0
+				uses = 1
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}	
+		}
+
+	}
+	focus = {
+		id = FLO_dominate_the_skies
+		icon = GFX_goal_FLO_Air_Final
+		cost = 10.00
+		x = 1
+		y = 1
+		relative_position_id = FLO_new_fighter_models
+		prerequisite = {
+			focus = FLO_new_fighter_models
+		}
+		prerequisite = {
+			focus = FLO_orlando_air_force_command
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = air_doctrine
+			}	
+		}
+
+	}
+	focus = {
+		id = FLO_not_him_again
+		icon = GFX_goal_FLO_Not_Him_Again
+		cost = 4.00
+		x = 18
+		y = 1
+		relative_position_id = FLO_a_throne_for_barron
+		prerequisite = {
+			focus = FLO_a_throne_for_barron
+			focus = FLO_the_aftermath
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = florida.37 }
+		}
+
+	}
+	focus = {
+		id = FLO_lure_jeb_out
+		icon = GFX_goal_FLO_Lure_Jeb_Out
+		cost = 1.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_not_him_again
+		prerequisite = {
+			focus = FLO_not_him_again
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = florida.12 }
+		}
+
+	}
+	focus = {
+		id = FLO_jeb_is_done
+		icon = GFX_goal_FLO_Jeb_Is_Dead
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = FLO_lure_jeb_out
+		available = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FLO_lure_jeb_out
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			country_event = { id = florida.53 }
+		}
+
+	}
+	#desantis#
+	focus = {
+		id = FLO_desantis
+		icon = GFX_goal_FLO_Desantis
+		cost = 10.00
+		x = 81
+		y = -2
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = FLO_meeting
+		}
+		mutually_exclusive = {
+			focus = FLO_barron
+			focus = FLO_fuentes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			FLO_ron_desantis = {
+				promote_character = yes
+			}
+			set_politics = { ruling_party = republican }
+		}
+
+	}
+	focus = {
+		id = FLO_the_aftermath
+		icon = GFX_goal_FLO_aftermath
+		cost = 1.00
+		relative_position_id = FLO_desantis
+		prerequisite = {
+			focus = FLO_desantis
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			country_event = { id = florida.48 days = 1 }
+			add_stability = -0.10
+			add_popularity = {
+				ideology = republican
+				popularity = 0.05
+			}
+			add_ideas = { 
+				closed_economy
+			}
+			add_ideas = { 
+				civilian_economy
+			}
+			add_ideas = { 
+				disarmed_nation
+			}
+		}
+	}
+	focus = {
+		id = FLO_stabilize_industry
+		icon = GFX_goal_FLO_stabilize_industry
+		cost = 3.00
+		relative_position_id = FLO_the_aftermath
+		prerequisite = {
+			focus = FLO_the_aftermath
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_tourism
+				add_idea = FLO_tourism_2
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_debarronization
+		icon = GFX_goal_FLO_debarronization
+		cost = 2.00
+		relative_position_id = FLO_the_aftermath
+		prerequisite = {
+			focus = FLO_the_aftermath
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = -0.25
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_meet_with_officers
+		icon = GFX_goal_FLO_officer_meeting
+		cost = 2.00
+		relative_position_id = FLO_the_aftermath
+		prerequisite = {
+			focus = FLO_the_aftermath
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			swap_ideas = {
+				remove_idea = FLO_army_nationalguard_split
+				add_idea = FLO_army_nationalguard_split_2
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_promote_republicanism
+		icon = GFX_goal_FLO_promote_gop
+		cost = 2.90
+		relative_position_id = FLO_debarronization
+		prerequisite = {
+			focus = FLO_debarronization
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_popularity = {
+				ideology = republican
+				popularity = 0.10
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_a_return_to_sanity
+		icon = GFX_goal_FLO_return_to_normal
+		cost = 2.00
+		relative_position_id = FLO_promote_republicanism
+		prerequisite = {
+			focus = FLO_promote_republicanism
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 150
+		}
+
+	}
+	focus = {
+		id = FLO_invest_in_agriculture
+		icon = GFX_goal_FLO_invest_in_ag
+		cost = 3.00
+		relative_position_id = FLO_stabilize_industry
+		prerequisite = {
+			focus = FLO_stabilize_industry
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_tourism_2
+				add_idea = FLO_tourism_3
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_floridian_economic_recovery
+		icon = GFX_goal_FLO_economic_recovery
+		cost = 5.00
+		relative_position_id = FLO_invest_in_agriculture
+		prerequisite = {
+			focus = FLO_invest_in_agriculture
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			remove_ideas = FLO_tourism_3
+		}
+
+	}
+	focus = {
+		id = FLO_meritocratic_military_hierarchy
+		icon = GFX_goal_FLO_mil_high
+		cost = 2.00
+		relative_position_id = FLO_meet_with_officers
+		prerequisite = {
+			focus = FLO_meet_with_officers
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+		army_experience = 10
+			swap_ideas = {
+				remove_idea = FLO_army_nationalguard_split_2
+				add_idea = FLO_army_nationalguard_split_3
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_new_floridian_military
+		icon = GFX_goal_FLO_new_military
+		cost = 2.00
+		relative_position_id = FLO_meritocratic_military_hierarchy
+		prerequisite = {
+			focus = FLO_meritocratic_military_hierarchy
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			remove_ideas = FLO_army_nationalguard_split_3
+		}
+	}
+	focus = {
+		id = FLO_floridas_future
+		icon = GFX_goal_FLO_floridas_future
+		cost = 2.00
+		relative_position_id = FLO_floridian_economic_recovery
+		available = {
+			has_completed_focus = FLO_jeb_is_done
+		}
+		prerequisite = {
+			focus = FLO_a_return_to_sanity
+		}
+		prerequisite = {
+			focus = FLO_floridian_economic_recovery
+		} 	
+		prerequisite = {
+			focus = FLO_the_new_floridian_military
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			country_event = { id = florida.49 hours = 4 }
+		}
+
+	}
+	focus = {
+		id = FLO_invest_in_the_armed_forces
+		icon = GFX_goal_FLO_invest_in_armed_forces
+		cost = 5.00
+		relative_position_id = FLO_desantis
+		x = 20
+		y = 0
+		available = {
+			owns_state = 582
+			OR = {
+				has_completed_focus = FLO_scott
+				has_completed_focus = FLO_gaetz
+				has_completed_focus = FLO_desantis2
+				has_completed_focus = FLO_rubio
+				has_completed_focus = FLO_desantis_true
+			}
+		}
+		completion_reward = {
+			army_experience = 25
+			582 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = arms_factory
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_exploit_key_west
+		icon = GFX_goal_FLO_exploit_key_west
+		cost = 5.00
+		relative_position_id = FLO_invest_in_the_armed_forces
+		prerequisite = {
+			focus = FLO_invest_in_the_armed_forces
+		}
+		x = -3
+		y = 1
+		available = {
+			owns_state = 345
+		}
+		completion_reward = {
+			navy_experience = 10
+			345 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 5
+					add_building_construction = {
+						type = dockyard
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_naval_buildup
+		icon = GFX_goal_FLO_naval_buildup
+		cost = 2.00
+		relative_position_id = FLO_exploit_key_west
+		prerequisite = {
+			focus = FLO_exploit_key_west
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			navy_experience = 10
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 2
+				category = dd_tech
+			}
+			add_tech_bonus = {
+				name = bb_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 2
+				category = bb_tech
+			}
+			add_tech_bonus = {
+				name = cv_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 2
+				category = cv_tech
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_admiralty_of_florida
+		icon = GFX_goal_FLO_admirality
+		cost = 3.00
+		relative_position_id = FLO_naval_buildup
+		prerequisite = {
+			focus = FLO_naval_buildup
+		}
+		x = -1.5
+		y = 1
+		completion_reward = {
+			navy_experience = 10
+			add_ideas = {
+				FLO_admiralty
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_tampa_bay_shipyards
+		icon = GFX_goal_FLO_tampa_shipyards
+		cost = 5.00
+		relative_position_id = FLO_naval_buildup
+		prerequisite = {
+			focus = FLO_naval_buildup
+		}
+		x = 1.5
+		y = 1
+		available = {
+			owns_state = 353
+		}
+		completion_reward = {
+			navy_experience = 10
+			353 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 5
+					add_building_construction = {
+						type = dockyard
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_florida_rules_the_waves
+		icon = GFX_goal_FLO_rules_the_waves
+		cost = 2.00
+		relative_position_id = FLO_naval_buildup
+		prerequisite = {
+			focus = FLO_admiralty_of_florida
+		}
+		prerequisite = {
+			focus = FLO_tampa_bay_shipyards
+		}
+		x = 0
+		y = 3
+		completion_reward = {
+			navy_experience = 10
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = naval_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_miami_defense_industry
+		icon = GFX_goal_FLO_miami_defense
+		cost = 5.00
+		relative_position_id = FLO_invest_in_the_armed_forces
+		prerequisite = {
+			focus = FLO_invest_in_the_armed_forces
+		}
+		x = 0
+		y = 1
+		available = {
+			owns_state = 580
+		}
+		completion_reward = {
+			add_ideas = {
+				partial_economic_mobilisation
+			}
+			580 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = arms_factory
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_reestablish_floridian_air_power
+		icon = GFX_goal_FLO_air_power
+		cost = 2.00
+		relative_position_id = FLO_miami_defense_industry
+		prerequisite = {
+			focus = FLO_miami_defense_industry
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			air_experience = 10
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = air_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_new_fighter_designs
+		icon = GFX_goal_FLO_new_fighters_2
+		cost = 2.00
+		relative_position_id = FLO_reestablish_floridian_air_power
+		prerequisite = {
+			focus = FLO_reestablish_floridian_air_power
+		}
+		x = -1.5
+		y = 2
+		completion_reward = {
+			air_experience = 10
+			add_tech_bonus = {
+				name = fighter_bonus_2
+				bonus = 1.0
+				uses = 1
+				technology = early_fighter
+				technology = fighter1
+				technology = fighter2
+				technology = fighter3
+				technology = heavy_fighter1
+				technology = heavy_fighter2
+				technology = heavy_fighter3
+			}	
+		}
+
+	}
+	focus = {
+		id = FLO_bombers_galore
+		icon = GFX_goal_FLO_new_bombers
+		cost = 2.00
+		relative_position_id = FLO_reestablish_floridian_air_power
+		prerequisite = {
+			focus = FLO_reestablish_floridian_air_power
+		}
+		x = 1.5
+		y = 2
+		completion_reward = {
+			air_experience = 10
+			add_tech_bonus = {
+				name = bomber_bonus_2
+				bonus = 1.0
+				uses = 1
+				technology = strategic_bomber1
+				technology = strategic_bomber2
+				technology = strategic_bomber3
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_drop_em_in
+		icon = GFX_goal_FLO_drop_em_in
+		cost = 2.00
+		relative_position_id = FLO_reestablish_floridian_air_power
+		prerequisite = {
+			focus = FLO_new_fighter_designs
+		}
+		prerequisite = {
+			focus = FLO_bombers_galore
+		}
+		x = 0
+		y = 3
+		completion_reward = {
+			air_experience = 10
+			army_experience = 10
+			add_tech_bonus = {
+				name = paratrooper_bonus
+				bonus = 1.0
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = paratroopers3
+			}	
+		}
+
+	}
+	focus = {
+		id = FLO_the_floridian_soldier
+		icon = GFX_goal_FLO_florida_soldier
+		cost = 2.00
+		relative_position_id = FLO_invest_in_the_armed_forces
+		prerequisite = {
+			focus = FLO_invest_in_the_armed_forces
+		}
+		x = 3
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = {
+				name = infantry_bonus
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_army_expansion
+		icon = GFX_goal_FLO_new_military
+		cost = 2.00
+		relative_position_id = FLO_the_floridian_soldier
+		prerequisite = {
+			focus = FLO_the_floridian_soldier
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_ideas = {
+				limited_conscription
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_st_petersburg_motor
+		icon = GFX_goal_FLO_st_petersburg_motor
+		cost = 3.00
+		relative_position_id = FLO_army_expansion
+		prerequisite = {
+			focus = FLO_army_expansion
+		}
+		x = -1.5
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = {
+				name = motorized_bonus
+				bonus = 3.0
+				technology = motorised_infantry
+			}
+			custom_effect_tooltip = 4_FLO_tt
+		}
+
+	}
+	focus = {
+		id = FLO_officer_training_program
+		icon = GFX_goal_FLO_mil_high
+		cost = 3.00
+		relative_position_id = FLO_army_expansion
+		prerequisite = {
+			focus = FLO_army_expansion
+		}
+		x = 1.5
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_ideas = {
+				FLO_generals
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_florida_marches_on
+		icon = GFX_goal_FLO_florida_marches_on
+		cost = 2.00
+		relative_position_id = FLO_army_expansion
+		prerequisite = {
+			focus = FLO_st_petersburg_motor
+		}
+		prerequisite = {
+			focus = FLO_officer_training_program
+		}
+		x = 0
+		y = 3
+		completion_reward = {
+			army_experience = 10
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 3
+				category = land_doctrine
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_floridian_marine_corps
+		icon = GFX_goal_FLO_USMC
+		cost = 4.00
+		relative_position_id = FLO_drop_em_in
+		prerequisite = {
+			focus = FLO_florida_rules_the_waves
+		}
+		prerequisite = {
+			focus = FLO_drop_em_in
+		}
+		prerequisite = {
+			focus = FLO_florida_marches_on
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				name = marine_bonus
+				bonus = 1.0
+				uses = 2
+				technology = marines
+				technology = marines2
+				technology = marines3
+			}
+			add_tech_bonus = {
+				name = invasion_tech_bonus
+				bonus = 1.0
+				uses = 2
+				technology = landing_craft
+			}
+			add_ideas = {
+				FLO_USMC
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_floridian_economy
+		icon = GFX_goal_FLO_floridian_economy
+		cost = 2.00
+		relative_position_id = FLO_desantis
+		x = 9
+		y = 0
+		available = {
+			OR = {
+				has_completed_focus = FLO_scott
+				has_completed_focus = FLO_gaetz
+				has_completed_focus = FLO_desantis2
+				has_completed_focus = FLO_rubio
+				has_completed_focus = FLO_desantis_true
+			}
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.0
+				uses = 3
+				category = industry
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_aircraft_production
+		icon = GFX_goal_FLO_aircraft_production
+		cost = 4.30
+		relative_position_id = FLO_the_floridian_economy
+		prerequisite = {
+			focus = FLO_the_floridian_economy
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = 2_FLO_tt
+			air_experience = 50
+		}
+
+	}
+	focus = {
+		id = FLO_improve_inner_florida_roads
+		icon = GFX_goal_FLO_improve_florida_roads
+		cost = 3.00
+		relative_position_id = FLO_aircraft_production
+		prerequisite = {
+			focus = FLO_aircraft_production
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			build_railway = {
+				path = { 5033 11162 11143 880 11157 11144 6018 }
+			}
+			build_railway = {
+				path = { 11108 11114 2182 11144 }
+			}
+			build_railway = {
+				path = { 11242 5209 11236 5431 11229 2937 3260 }
+			}
+			build_railway = {
+				path = { 11236 1792 581 11274 }
+			}
+			build_railway = {
+				path = { 11157 2946 5941 11207 5431 }
+			}
+			#add_building_construction = {
+			#	type = supply_node
+			#	level = 1
+			#	province = 2182
+			#	instant_build = yes
+			#}
+		}
+	}
+	focus = {
+		id = FLO_floridian_interstate_system
+		icon = GFX_goal_FLO_interstate
+		cost = 3.00
+		relative_position_id = FLO_improve_inner_florida_roads
+		prerequisite = {
+			focus = FLO_improve_inner_florida_roads
+		}
+		x = 0
+		y = 1
+		available = {
+			owns_state = 581 
+			owns_state = 584
+			owns_state = 346
+		}
+		completion_reward = {
+			581 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+			584 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+			346 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_miami_dade_manufacturing
+		icon = GFX_goal_FLO_miami_dale
+		cost = 5.00
+		relative_position_id = FLO_floridian_interstate_system
+		prerequisite = {
+			focus = FLO_floridian_interstate_system
+		}
+		x = 0
+		y = 1
+		available = {
+			owns_state = 580
+		}
+		completion_reward = {
+			580 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = industrial_complex
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_tax_cuts_for_entertainment
+		icon = GFX_goal_FLO_tax_cuts
+		cost = 5.00
+		relative_position_id = FLO_the_floridian_economy
+		prerequisite = {
+			focus = FLO_the_floridian_economy
+		}
+		x = 0
+		y = 1
+		available = {
+			owns_state = 397
+		}
+		completion_reward = {
+			397 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = industrial_complex
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_publix
+		icon = GFX_goal_FLO_publix
+		cost = 2.00
+		relative_position_id = FLO_tax_cuts_for_entertainment
+		prerequisite = {
+			focus = FLO_tax_cuts_for_entertainment
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = 3_FLO_tt
+		}
+
+	}
+	focus = {
+		id = FLO_export_citrus
+		icon = GFX_goal_FLO_citrus
+		cost = 3.00
+		relative_position_id = FLO_publix
+		prerequisite = {
+			focus = FLO_publix
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = { 
+				export_focus
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fund_public_universities
+		icon = GFX_goal_FLO_universities
+		cost = 3.00
+		relative_position_id = FLO_export_citrus
+		prerequisite = {
+			focus = FLO_export_citrus
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLO_expand_port_canaveral
+		icon = GFX_goal_FLO_port_canaveral
+		cost = 5.00
+		relative_position_id = FLO_the_floridian_economy
+		prerequisite = {
+			focus = FLO_the_floridian_economy
+		}
+		x = 2
+		y = 1
+		available = {
+			owns_state = 577
+		}
+		completion_reward = {
+			navy_experience = 50
+			577 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 5
+					add_building_construction = {
+						type = dockyard
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_floridaair
+		icon = GFX_goal_FLO_florida_air
+		cost = 3.00
+		relative_position_id = FLO_expand_port_canaveral
+		prerequisite = {
+			focus = FLO_expand_port_canaveral
+		}
+		x = 0
+		y = 1
+		available = {
+			owns_state = 397
+			owns_state = 346
+		}
+		completion_reward = {
+			air_experience = 50
+			397 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = air_base 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = air_base 
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+			346 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = air_base 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = air_base 
+						level = 4
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_must_be_the_sunshine
+		icon = GFX_goal_FLO_sunshine
+		cost = 2.00
+		relative_position_id = FLO_floridaair
+		prerequisite = {
+			focus = FLO_floridaair
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 200
+		}
+
+	}
+	focus = {
+		id = FLO_florida_is_open_for_buisness
+		icon = GFX_goal_FLO_open
+		cost = 3.00
+		relative_position_id = FLO_must_be_the_sunshine
+		prerequisite = {
+			focus = FLO_must_be_the_sunshine
+		}
+		x = 0
+		y = 1
+		available = {
+			owns_state = 580
+			owns_state = 345
+		}
+		completion_reward = {
+			navy_experience = 50
+			580 = {
+				add_building_construction = {
+					type = naval_base
+					level = 5
+					instant_build = yes
+				}
+			}
+			345 = {
+				add_building_construction = {
+					type = naval_base
+					level = 5
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_a_republican_economy
+		icon = GFX_goal_FLO_REP_economy
+		cost = 5.00
+		relative_position_id = FLO_fund_public_universities
+		prerequisite = {
+			focus = FLO_miami_dade_manufacturing
+		}
+		prerequisite = {
+			focus = FLO_fund_public_universities
+		}
+		prerequisite = {
+			focus = FLO_florida_is_open_for_buisness
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_GOP_econ
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_scott
+		icon = GFX_goal_FLO_scott
+		cost = 10.00
+		relative_position_id = FLO_floridas_future
+		prerequisite = {
+			focus = FLO_floridas_future
+		}
+		mutually_exclusive = {
+			focus = FLO_gaetz
+			focus = FLO_desantis2
+			focus = FLO_rubio
+			focus = FLO_desantis_true
+		}
+		x = 6
+		y = 1
+		available = {
+			always = no
+		}
+		completion_reward = {
+			news_event = { id = News_Events.89 hours = 4 }
+			FLO_rick_scott = {
+				promote_character = yes
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_protect_the_everglades
+		icon = GFX_goal_FLO_protect_the_everglades
+		cost = 3.00
+		relative_position_id = FLO_scott
+		prerequisite = {
+			focus = FLO_scott
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = democrat
+			    popularity = 0.05
+			}
+			add_popularity = {
+			    ideology = libertarian_left
+			    popularity = 0.05
+			}
+			add_stability = 0.05
+			581 = {
+				add_extra_state_shared_building_slots = -10
+			}
+		}
+	}
+	focus = {
+		id = FLO_enchanced_drug_screening
+		icon = GFX_goal_FLO_drug_test
+		cost = 3.00
+		relative_position_id = FLO_scott
+		prerequisite = {
+			focus = FLO_scott
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_mental_health_screenings
+		icon = GFX_goal_FLO_mental_health
+		cost = 3.00
+		relative_position_id = FLO_scott
+		prerequisite = {
+			focus = FLO_scott
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_mental_screen
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_ban_bump_stocks
+		icon = GFX_goal_FLO_ban_bump_stocks
+		cost = 3.00
+		relative_position_id = FLO_protect_the_everglades
+		prerequisite = {
+			focus = FLO_protect_the_everglades
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = democrat
+			    popularity = 0.05
+			}
+			add_popularity = {
+			    ideology = libertarian_left
+			    popularity = 0.05
+			}
+			add_stability = 0.05
+			add_war_support = -0.10
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = -2500
+			    producer = FLO
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_florida_jobs_program
+		icon = GFX_goal_FLO_unemployment_help
+		cost = 3.00
+		relative_position_id = FLO_enchanced_drug_screening
+		prerequisite = {
+			focus = FLO_enchanced_drug_screening
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+			584 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			346 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fund_stem_education
+		icon = GFX_goal_FLO_STEM
+		cost = 3.00
+		relative_position_id = FLO_mental_health_screenings
+		prerequisite = {
+			focus = FLO_mental_health_screenings
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLO_revise_obamacare
+		icon = GFX_goal_FLO_obamacare
+		cost = 3.00
+		relative_position_id = FLO_ban_bump_stocks
+		prerequisite = {
+			focus = FLO_ban_bump_stocks
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = democrat
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_obamacare
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_path_to_citizenship
+		icon = GFX_goal_FLO_citizenship
+		cost = 3.00
+		relative_position_id = FLO_florida_jobs_program
+		prerequisite = {
+			focus = FLO_florida_jobs_program
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 7000
+		}
+
+	}
+	focus = {
+		id = FLO_scholarships_for_students
+		icon = GFX_goal_FLO_tuition
+		cost = 3.00
+		relative_position_id = FLO_fund_stem_education
+		prerequisite = {
+			focus = FLO_fund_stem_education
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = libertarian_left
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_scholarships
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_high_speed_rail_program
+		icon = GFX_goal_FLO_high_speed_rail
+		cost = 3.00
+		relative_position_id = FLO_revise_obamacare
+		prerequisite = {
+			focus = FLO_revise_obamacare
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_rail
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_expand_natural_resources
+		icon = GFX_goal_FLO_resources
+		cost = 3.00
+		relative_position_id = FLO_path_to_citizenship
+		prerequisite = {
+			focus = FLO_path_to_citizenship
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			584 = {
+				add_resource = {
+					type = tungsten
+					amount = 15
+				}
+				add_resource = {
+					type = steel
+					amount = 15
+				}
+			}
+			582 = {
+				add_resource = {
+					type = oil
+					amount = 5
+				}
+				add_resource = {
+					type = aluminium
+					amount = 10
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_better_blue_collar_pay
+		icon = GFX_goal_FLO_blue_collar
+		cost = 3.00
+		relative_position_id = FLO_scholarships_for_students
+		prerequisite = {
+			focus = FLO_scholarships_for_students
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_blue_collar
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fix_the_split
+		icon = GFX_goal_FLO_split
+		cost = 3.00
+		relative_position_id = FLO_high_speed_rail_program
+		prerequisite = {
+			focus = FLO_high_speed_rail_program
+		}
+		prerequisite = {
+			focus = FLO_expand_natural_resources
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			country_event = {
+				id = florida.52
+				days = 5
+			}
+		}
+		completion_reward = {
+			add_stability = 0.10
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+			add_popularity = {
+			    ideology = democrat
+			    popularity = 0.10
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = -1
+			}
+		}
+		
+
+	}
+	focus = {
+		id = FLO_remove_death_penalty
+		icon = GFX_goal_FLO_no_executions
+		cost = 3.00
+		relative_position_id = FLO_high_speed_rail_program
+		prerequisite = {
+			focus = FLO_expand_natural_resources
+		}
+		prerequisite = {
+			focus = FLO_better_blue_collar_pay
+		}
+		x = 3
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = -0.05
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_rubio
+		icon = GFX_goal_FLO_rubio
+		cost = 10.00
+		relative_position_id = FLO_floridas_future
+		prerequisite = {
+			focus = FLO_floridas_future
+		}
+		mutually_exclusive = {
+			focus = FLO_gaetz
+			focus = FLO_desantis2
+			focus = FLO_scott
+			focus = FLO_desantis_true
+		}
+		x = 13
+		y = 1
+		available = {
+			always = no
+		}
+		completion_reward = {
+			news_event = { id = News_Events.91 hours = 4 }
+			FLO_marco_rubio = {
+				promote_character = yes
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_fracking_in_florida
+		icon = GFX_goal_FLO_fracking
+		cost = 3.00
+		relative_position_id = FLO_rubio
+		prerequisite = {
+			focus = FLO_rubio
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+			581 = {
+				add_resource = {
+					type = oil
+					amount = 15
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_balance_the_budget
+		icon = GFX_goal_FLO_balance_budget
+		cost = 3.00
+		relative_position_id = FLO_rubio
+		prerequisite = {
+			focus = FLO_rubio
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_balance
+			}		
+		}
+
+	}
+	focus = {
+		id = FLO_reduce_property_taxes
+		icon = GFX_goal_FLO_lower_property_tax
+		cost = 3.00
+		relative_position_id = FLO_rubio
+		prerequisite = {
+			focus = FLO_rubio
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_political_power = -100
+			add_stability = -0.05
+			353 = {
+				add_extra_state_shared_building_slots = 5
+			}
+			397 = {
+				add_extra_state_shared_building_slots = 5
+			}
+			580 = {
+				add_extra_state_shared_building_slots = 5
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_relations_with_latin_america
+		icon = GFX_goal_FLO_latino_connections
+		cost = 3.00
+		relative_position_id = FLO_fracking_in_florida
+		prerequisite = {
+			focus = FLO_fracking_in_florida
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_manpower = 10000
+			MEX = {
+				add_manpower = -1000
+			}
+			CUB = {
+				add_manpower = -1000
+			}
+			COL = {
+				add_manpower = -1000
+			}
+			DOM = {
+				add_manpower = -1000
+			}
+			BLZ = {
+				add_manpower = -1000
+			}
+			GUA = {
+				add_manpower = -1000
+			}
+			HON = {
+				add_manpower = -1000
+			}
+			ELS = {
+				add_manpower = -1000
+			}
+			NIC = {
+				add_manpower = -1000
+			}
+			PAN = {
+				add_manpower = -1000
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_decentrilize_power
+		icon = GFX_goal_FLO_decent_power
+		cost = 3.00
+		relative_position_id = FLO_balance_the_budget
+		prerequisite = {
+			focus = FLO_balance_the_budget
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_political_power = -100
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = -0.50
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_ban_gambling
+		icon = GFX_goal_FLO_ban_gambling
+		cost = 3.00
+		relative_position_id = FLO_reduce_property_taxes
+		prerequisite = {
+			focus = FLO_reduce_property_taxes
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_work_with_hispanic_community
+		icon = GFX_goal_FLO_work_with_hispanics
+		cost = 3.00
+		relative_position_id = FLO_relations_with_latin_america
+		prerequisite = {
+			focus = FLO_relations_with_latin_america
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = war_economy
+		}
+
+	}
+	focus = {
+		id = FLO_institute_checks_and_balances
+		icon = GFX_goal_FLO_checks_and_balances
+		cost = 3.00
+		relative_position_id = FLO_decentrilize_power
+		prerequisite = {
+			focus = FLO_decentrilize_power
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_checks
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_open_the_markets
+		icon = GFX_goal_FLO_trade
+		cost = 3.00
+		relative_position_id = FLO_ban_gambling
+		prerequisite = {
+			focus = FLO_ban_gambling
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_ideas = {
+				free_trade
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_talk_of_hispanic_unity
+		icon = GFX_goal_FLO_hispanic_unity
+		cost = 3.00
+		relative_position_id = FLO_work_with_hispanic_community
+		prerequisite = {
+			focus = FLO_work_with_hispanic_community
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_hispanic_unity
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_a_bilingual_nation
+		icon = GFX_goal_FLO_bilingual
+		cost = 3.00
+		relative_position_id = FLO_institute_checks_and_balances
+		prerequisite = {
+			focus = FLO_institute_checks_and_balances
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = {
+				FLO_bilingual
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_expand_entertainment
+		icon = GFX_goal_FLO_expand_entirtainment
+		cost = 3.00
+		relative_position_id = FLO_open_the_markets
+		prerequisite = {
+			focus = FLO_open_the_markets
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			397 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_el_presidente
+		icon = GFX_goal_FLO_el_pres
+		cost = 3.00
+		relative_position_id = FLO_expand_entertainment
+		prerequisite = {
+			focus = FLO_talk_of_hispanic_unity
+		}
+		prerequisite = {
+			focus = FLO_a_bilingual_nation
+		}
+		prerequisite = {
+			focus = FLO_expand_entertainment
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.10
+		}
+
+	}
+	focus = {
+		id = FLO_desantis2
+		icon = GFX_goal_FLO_judd
+		cost = 10.00
+		relative_position_id = FLO_floridas_future
+		prerequisite = {
+			focus = FLO_floridas_future
+		}
+		mutually_exclusive = {
+			focus = FLO_gaetz
+			focus = FLO_scott
+			focus = FLO_rubio
+			focus = FLO_desantis_true
+		}
+		x = 0
+		y = 1
+		available = {
+			always = no
+		}
+		completion_reward = {
+			news_event = { id = News_Events.90 hours = 4 }
+			FLO_grady_judd = {
+				promote_character = yes
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_take_on_media
+		icon = GFX_goal_FLO_take_on_media
+		cost = 3.00
+		relative_position_id = FLO_desantis2
+		prerequisite = {
+			focus = FLO_desantis2
+			focus = FLO_desantis_true
+		}
+		x = -3
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_stability = 0.10
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_outlaw_abortion
+		icon = GFX_goal_FLO_abolish_abortions
+		cost = 3.00
+		relative_position_id = FLO_take_on_media
+		prerequisite = {
+			focus = FLO_take_on_media
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = libertarian_left
+			    popularity = -0.05
+			}
+			add_ideas = {
+				FLO_banned_abort
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_ban_crt
+		icon = GFX_goal_FLO_abolish_crt
+		cost = 3.00
+		relative_position_id = FLO_outlaw_abortion
+		prerequisite = {
+			focus = FLO_outlaw_abortion
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_banned_CRT
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_school_choice
+		icon = GFX_goal_FLO_conservative_schools
+		cost = 3.00
+		relative_position_id = FLO_ban_crt
+		prerequisite = {
+			focus = FLO_ban_crt
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLO_tighten_immigration_laws
+		icon = GFX_goal_FLO_outlaw_immigration
+		cost = 3.00
+		relative_position_id = FLO_desantis2
+		prerequisite = {
+			focus = FLO_desantis2
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_manpower = -5000
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			MEX = {
+				add_manpower = 5000
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_armed_guards_in_schools
+		icon = GFX_goal_FLO_school_guard
+		cost = 3.00
+		relative_position_id = FLO_tighten_immigration_laws
+		prerequisite = {
+			focus = FLO_tighten_immigration_laws
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = -5000
+			    producer = FLO
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_support_our_vetrans
+		icon = GFX_goal_FLO_veterans
+		cost = 3.00
+		relative_position_id = FLO_armed_guards_in_schools
+		prerequisite = {
+			focus = FLO_armed_guards_in_schools
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_war_support = 0.15
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_logic_in_a_sea_of_chaos
+		icon = GFX_goal_FLO_logic
+		cost = 3.00
+		relative_position_id = FLO_support_our_vetrans
+		prerequisite = {
+			focus = FLO_support_our_vetrans
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_logic
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_invest_in_NASA
+		icon = GFX_goal_FLO_invest_in_nasa
+		cost = 3.00
+		relative_position_id = FLO_desantis2
+		prerequisite = {
+			focus = FLO_desantis2
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = 7_FLO_tt
+		}
+
+	}
+	focus = {
+		id = FLO_public_speeches
+		icon = GFX_goal_FLO_speeches
+		cost = 3.00
+		relative_position_id = FLO_invest_in_NASA
+		prerequisite = {
+			focus = FLO_invest_in_NASA
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_political_power = 200
+		}
+
+	}
+	focus = {
+		id = FLO_law_and_order
+		icon = GFX_goal_FLO_law_and_order
+		cost = 3.00
+		relative_position_id = FLO_public_speeches
+		prerequisite = {
+			focus = FLO_public_speeches
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			add_ideas = {
+				extensive_conscription
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_american_riot_act
+		icon = GFX_goal_FLO_riot_act
+		cost = 3.00
+		relative_position_id = FLO_law_and_order
+		prerequisite = {
+			focus = FLO_law_and_order
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_riot_act
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_the_florida_man
+		icon = GFX_goal_FLO_florida_man
+		cost = 3.00
+		relative_position_id = FLO_the_american_riot_act
+		prerequisite = {
+			focus = FLO_school_choice
+		}
+		prerequisite = {
+			focus = FLO_logic_in_a_sea_of_chaos
+		}
+		prerequisite = {
+			focus = FLO_the_american_riot_act
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.10
+		}
+
+	}
+	
+	
+	# Efe's Desantis PAth :3
+	focus = {
+		id = FLO_desantis_true
+		icon = GFX_goal_FLO_Desantis
+		cost = 10.00
+		relative_position_id = FLO_floridas_future
+		prerequisite = {
+			focus = FLO_floridas_future
+		}
+		mutually_exclusive = {
+			focus = FLO_scott
+			focus = FLO_desantis2
+			focus = FLO_rubio
+			focus = FLO_gaetz
+		}
+		x = -5
+		y = 1
+		available = {
+			always = no
+		}
+		completion_reward = {
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_lower_corporate_taxes
+		icon = GFX_goal_FLO_tax_cuts
+		cost = 10.00
+		relative_position_id = FLO_desantis_true
+		prerequisite = {
+			focus = FLO_desantis_true
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = FLO_corporate_tax_reduce
+		}
+
+	}
+	focus = {
+		id = FLO_stop_WOKE_Act
+		icon = GFX_goal_TEX_Cut_Progressive_Policies
+		cost = 10.00
+		relative_position_id = FLO_lower_corporate_taxes
+		prerequisite = {
+			focus = FLO_lower_corporate_taxes
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 1
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_eliminate_disney_special_tax_zone
+		icon = GFX_goal_Disney_is_Canceled
+		cost = 10.00
+		relative_position_id = FLO_stop_WOKE_Act
+		prerequisite = {
+			focus = FLO_stop_WOKE_Act
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			397 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = industrial_complex
+					level = 6
+					instant_build = yes
+				}
+			}
+			add_stability = -0.1
+		}
+
+	}
+	focus = {
+		id = FLO_protect_the_second
+		icon = GFX_goal_OBX_The_Second_Amendment
+		cost = 10.00
+		relative_position_id = FLO_eliminate_disney_special_tax_zone
+		prerequisite = {
+			focus = FLO_eliminate_disney_special_tax_zone
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_war_support = 0.15
+			add_stability = 0.1
+			add_political_power = 50
+		}
+
+	}
+	focus = {
+		id = FLO_make_florida_great_again
+		icon = GFX_goal_FLO_come_on_florida
+		cost = 10.00
+		relative_position_id = FLO_protect_the_second
+		prerequisite = {
+			focus = FLO_protect_the_second
+		}
+		prerequisite = {
+			focus = FLO_school_choice
+		}
+		prerequisite = {
+			focus = FLO_abolish_epa
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = FLO_mfga
+		}
+
+	}
+	
+	
+	# Gaetz
+	focus = {
+		id = FLO_gaetz
+		icon = GFX_goal_FLO_gaetz
+		cost = 10.00
+		relative_position_id = FLO_floridas_future
+		prerequisite = {
+			focus = FLO_floridas_future
+		}
+		mutually_exclusive = {
+			focus = FLO_scott
+			focus = FLO_desantis2
+			focus = FLO_rubio
+			focus = FLO_desantis_true
+		}
+		x = -10
+		y = 1
+		available = {
+			always = no
+		}
+		completion_reward = {
+			news_event = { id = News_Events.88 hours = 4 }
+			FLO_matt_gaetz = {
+				promote_character = yes
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_assault_allegations
+		icon = GFX_goal_FLO_assault_alegations
+		cost = 3.00
+		relative_position_id = FLO_gaetz
+		prerequisite = {
+			focus = FLO_gaetz
+		}
+		x = -1
+		y = 1
+		available = {
+			has_political_power > 200
+		}
+		completion_reward = {
+			add_political_power = -200
+			remove_country_leader_trait = controversial
+		}
+
+	}
+	focus = {
+		id = FLO_age_of_consent
+		icon = GFX_goal_FLO_age
+		cost = 3.00
+		relative_position_id = FLO_assault_allegations
+		prerequisite = {
+			focus = FLO_assault_allegations
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_manpower = 1200
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = libertarian_right
+			    popularity = 0.05
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_increase_executions
+		icon = GFX_goal_FLO_executions
+		cost = 3.00
+		relative_position_id = FLO_age_of_consent
+		prerequisite = {
+			focus = FLO_age_of_consent
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_manpower = -1000
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_work_with_fuentes
+		icon = GFX_goal_FLO_work_with_fuentes
+		cost = 3.00
+		relative_position_id = FLO_increase_executions
+		prerequisite = {
+			focus = FLO_increase_executions
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = 5_FLO_tt
+			add_political_power = 50
+		}
+
+	}
+	focus = {
+		id = FLO_decriminalize_weed
+		icon = GFX_goal_FLO_weed_shine
+		cost = 3.00
+		relative_position_id = FLO_gaetz
+		prerequisite = {
+			focus = FLO_gaetz
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_popularity = {
+			    ideology = libertarian_right
+			    popularity = 0.10
+			}
+			country_event = { id = florida.51 }
+		}
+
+	}
+	focus = {
+		id = FLO_reduce_welfare
+		icon = GFX_goal_FLO_reduced_wellfare
+		cost = 3.00
+		relative_position_id = FLO_decriminalize_weed
+		prerequisite = {
+			focus = FLO_decriminalize_weed
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_reduced_wellfare_idea
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_stand_your_ground
+		icon = GFX_goal_FLO_stand_your_ground_shine
+		cost = 3.00
+		relative_position_id = FLO_reduce_welfare
+		prerequisite = {
+			focus = FLO_reduce_welfare
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+			add_war_support = 0.10
+		}
+
+	}
+	focus = {
+		id = FLO_support_israel
+		icon = GFX_goal_FLO_support_jews
+		cost = 3.00
+		relative_position_id = FLO_stand_your_ground
+		prerequisite = {
+			focus = FLO_stand_your_ground
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = -3000
+			    producer = FLO
+			}
+			add_country_leader_trait = FLO_supports_israel
+		}
+
+	}
+	
+	focus = {
+		id = FLO_election_integrity
+		icon = GFX_goal_FLO_voting_integrity
+		cost = 3.00
+		relative_position_id = FLO_gaetz
+		prerequisite = {
+			focus = FLO_gaetz
+			focus = FLO_desantis_true
+		}
+		x = 3
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_voting
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_hunt_antifa
+		icon = GFX_goal_FLO_hunt_antifa
+		cost = 3.00
+		relative_position_id = FLO_election_integrity
+		prerequisite = {
+			focus = FLO_election_integrity
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_manpower = -3520
+			add_stability = -0.05
+			add_war_support = 0.10
+		}
+
+	}
+	focus = {
+		id = FLO_abolish_sex_changes
+		icon = GFX_goal_FLO_anti_trans_shine
+		cost = 3.00
+		relative_position_id = FLO_hunt_antifa
+		prerequisite = {
+			focus = FLO_hunt_antifa
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_abolish_epa
+		icon = GFX_goal_FLO_abolish_epa
+		cost = 3.00
+		relative_position_id = FLO_abolish_sex_changes
+		prerequisite = {
+			focus = FLO_abolish_sex_changes
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			581 = {
+				add_extra_state_shared_building_slots = 5
+			}
+			584 = {
+				add_extra_state_shared_building_slots = 5
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_america_first_values
+		icon = GFX_goal_FLO_america_first_values
+		cost = 3.00
+		relative_position_id = FLO_support_israel
+		prerequisite = {
+			focus = FLO_support_israel
+		}
+		prerequisite = {
+			focus = FLO_work_with_fuentes
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_america_first_idea
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_deportations
+		icon = GFX_goal_FLO_deportations
+		cost = 3.00
+		relative_position_id = FLO_abolish_epa
+		prerequisite = {
+			focus = FLO_support_israel
+			focus = FLO_protect_the_second
+		}
+		prerequisite = {
+			focus = FLO_abolish_epa
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_manpower = -5000
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			MEX = {
+				add_manpower = 5000
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_looking_outwards
+		icon = GFX_goal_FLO_look_outwards
+		cost = 2.00
+		relative_position_id = FLO_remove_death_penalty
+		prerequisite = {
+			focus = FLO_america_first_values
+			focus = FLO_deportations
+			focus = FLO_fix_the_split
+			focus = FLO_remove_death_penalty
+			focus = FLO_the_florida_man
+			focus = FLO_make_florida_great_again
+			focus = FLO_el_presidente
+		}
+		x = -7
+		y = 1
+		completion_reward = {
+			add_political_power = 200
+			add_stability = 0.05
+		}
+
+	}
+	focus = {
+		id = FLO_negotiate_for_the_panhandle
+		icon = GFX_goal_FLO_panhandle_treaty
+		cost = 3.00
+		relative_position_id = FLO_looking_outwards
+		prerequisite = {
+			focus = FLO_looking_outwards
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			CSA = {
+				country_event = {
+					id = florida.10
+					hours = 3
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_loyality
+		icon = GFX_goal_FLO_loyality
+		cost = 5.00
+		available = {
+			NOT = {
+				has_completed_focus = FLO_scott
+			}
+		}
+		relative_position_id = FLO_looking_outwards
+		mutually_exclusive = { focus = FLO_seperation }
+		prerequisite = {
+			focus = FLO_looking_outwards
+		}
+		x = -11
+		y = 1
+		available = {
+			country_exists = USA
+		}
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_ideas = {
+				FLO_trumpism
+			}
+			USA = {
+				add_to_faction = FLO
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLO_pure_trumpism
+		icon = GFX_goal_cross_rubicon
+		cost = 2.00
+		available = {
+			has_completed_focus = FLO_gaetz
+		}
+		relative_position_id = FLO_loyality
+		mutually_exclusive = { focus = FLO_orthodox_trumpism }
+		mutually_exclusive = { focus = FLO_trumps_law_enforcement }
+		mutually_exclusive = { focus = FLO_trumps_hispanic_connection }
+		prerequisite = {
+			focus = FLO_loyality
+		}
+		x = -6
+		y = 1
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = FLO_america_first_summit
+		icon = GFX_goal_FLO_america_first_conference
+		cost = 2.00
+		relative_position_id = FLO_pure_trumpism
+		prerequisite = {
+			focus = FLO_pure_trumpism
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			country_event = {
+				id = florida.54
+			} 
+		}
+	}
+	focus = {
+		id = FLO_improve_relations_with_loyalists
+		icon = GFX_goal_FLO_improve_relations
+		cost = 3.00
+		relative_position_id = FLO_pure_trumpism
+		prerequisite = {
+			focus = FLO_pure_trumpism
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+			USA = {
+				add_opinion_modifier = { target = FLO modifier = large_increase }
+			}
+			add_opinion_modifier = { target = USA modifier = large_increase }
+			IDA = {
+				add_opinion_modifier = { target = FLO modifier = large_increase }
+			}
+			add_opinion_modifier = { target = IDA modifier = large_increase }
+			NEW = {
+				add_opinion_modifier = { target = NEW modifier = large_increase }
+			}
+		}
+	}
+	focus = {
+		id = FLO_fuentes_tour
+		icon = GFX_goal_FLO_fuentes_tour
+		cost = 5.00
+		relative_position_id = FLO_pure_trumpism
+		prerequisite = {
+			focus = FLO_improve_relations_with_loyalists
+		}
+		prerequisite = {
+			focus = FLO_america_first_summit
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			add_political_power = 50
+			USA = {
+				add_timed_idea = {
+					idea = FLO_fuentes_tour_idea
+					days = 150
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLO_orthodox_trumpism
+		icon = GFX_goal_FLO_orthodox_trumpism
+		cost = 2.00
+		available = {
+			has_completed_focus = FLO_desantis_true
+		}
+		relative_position_id = FLO_loyality
+		mutually_exclusive = { focus = FLO_trumps_law_enforcement }
+		mutually_exclusive = { focus = FLO_pure_trumpism }
+		mutually_exclusive = { focus = FLO_trumps_hispanic_connection }
+		prerequisite = {
+			focus = FLO_loyality
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = FLO_trumps_right_hand
+		icon = GFX_goal_FLO_being_the_right_hand
+		cost = 2.00
+		relative_position_id = FLO_orthodox_trumpism
+		prerequisite = {
+			focus = FLO_orthodox_trumpism
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			USA = {
+				add_political_power = 100
+			}
+			army_experience = 50
+		}
+	}
+	focus = {
+		id = FLO_extradite_traitors
+		icon = GFX_goal_FLO_extradute_the_traitors
+		cost = 3.00
+		relative_position_id = FLO_orthodox_trumpism
+		prerequisite = {
+			focus = FLO_orthodox_trumpism
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+			add_stability = 0.2
+		}
+	}
+	focus = {
+		id = FLO_a_model_state
+		icon = GFX_goal_FLO_models_state
+		cost = 5.00
+		relative_position_id = FLO_orthodox_trumpism
+		prerequisite = {
+			focus = FLO_trumps_right_hand
+		}
+		prerequisite = {
+			focus = FLO_extradite_traitors
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			add_war_support = 0.2
+			add_manpower = 20000
+		}
+	}
+	
+	
+	focus = {
+		id = FLO_trumps_law_enforcement
+		icon = GFX_goal_FLO_trumps_police
+		cost = 2.00
+		available = {
+			has_completed_focus = FLO_the_florida_man
+		}
+		relative_position_id = FLO_loyality
+		mutually_exclusive = { focus = FLO_orthodox_trumpism }
+		mutually_exclusive = { focus = FLO_pure_trumpism }
+		mutually_exclusive = { focus = FLO_trumps_hispanic_connection }
+		prerequisite = {
+			focus = FLO_loyality
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_manpower = -2500
+			USA = {
+				add_manpower = 2500
+			}
+		}
+	}
+	focus = {
+		id = FLO_keeping_the_peace
+		icon = GFX_goal_FLO_keep_the_peace
+		cost = 5.00
+		relative_position_id = FLO_trumps_law_enforcement
+		prerequisite = {
+			focus = FLO_trumps_law_enforcement
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_political_power = 100
+			USA = {
+				add_stability = 0.10
+				add_popularity = {
+					ideology = republican
+					popularity = 0.10
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_florida_police_academy
+		icon = GFX_goal_FLO_police_acad
+		cost = 3.00
+		relative_position_id = FLO_trumps_law_enforcement
+		prerequisite = {
+			focus = FLO_trumps_law_enforcement
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 4
+				category = military_police_tech
+			}
+		}
+	}
+	focus = {
+		id = FLO_trumps_finest
+		icon = GFX_goal_FLO_trumps_finest
+		cost = 3.00
+		relative_position_id = FLO_trumps_law_enforcement
+		prerequisite = {
+			focus = FLO_keeping_the_peace
+		}
+		prerequisite = {
+			focus = FLO_florida_police_academy
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			add_political_power = 50
+			USA = {
+				add_ideas = FLO_trumps_finest_idea
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLO_trumps_hispanic_connection
+		icon = GFX_goal_FLO_trumps_hispanic
+		cost = 2.00
+		available = {
+			has_completed_focus = FLO_el_presidente
+		}
+		relative_position_id = FLO_loyality
+		mutually_exclusive = { focus = FLO_orthodox_trumpism }
+		mutually_exclusive = { focus = FLO_pure_trumpism }
+		mutually_exclusive = { focus = FLO_trumps_law_enforcement }
+		prerequisite = {
+			focus = FLO_loyality
+		}
+		x = 6
+		y = 1
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.10	
+		}
+	}
+	focus = {
+		id = FLO_improve_hispanic_opinion
+		icon = GFX_goal_FLO_improve_hispanic
+		cost = 2.00
+		relative_position_id = FLO_trumps_hispanic_connection
+		prerequisite = {
+			focus = FLO_trumps_hispanic_connection
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.05
+			}
+			MEX = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			GUA = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			BLZ = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			ELS = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			NIC = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			COS = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			PAN = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			CUB = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+			DOM = {
+				add_opinion_modifier = { target = USA modifier = large_increase }
+			}
+		}
+	}
+	focus = {
+		id = FLO_attract_immigrants
+		icon = GFX_goal_FLO_attract_immagrants
+		cost = 5.00
+		relative_position_id = FLO_trumps_hispanic_connection
+		prerequisite = {
+			focus = FLO_trumps_hispanic_connection
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			MEX = {
+				add_manpower = -10000
+			}
+			GUA = {
+				add_manpower = -10000
+			}
+			BLZ = {
+				add_manpower = -10000
+			}
+			ELS = {
+				add_manpower = -10000
+			}
+			NIC = {
+				add_manpower = -10000
+			}
+			COS = {
+				add_manpower = -10000
+			}
+			PAN = {
+				add_manpower = -10000
+			}
+			CUB = {
+				add_manpower = -10000
+			}
+			DOM = {
+				add_manpower = -10000
+			}
+			add_manpower = 90000
+		}
+	}
+	focus = {
+		id = FLO_ship_workers_to_denver
+		icon = GFX_goal_FLO_export_workers
+		cost = 5.00
+		relative_position_id = FLO_trumps_hispanic_connection
+		prerequisite = {
+			focus = FLO_attract_immigrants
+		}
+		prerequisite = {
+			focus = FLO_improve_hispanic_opinion
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			add_manpower = -45000
+			USA = { 
+				add_ideas = FLO_workers
+			}
+		}
+	}
+	
+	focus = {
+		id = FLO_integration
+		icon = GFX_goal_FLO_integration
+		cost = 3.00
+		relative_position_id = FLO_ship_workers_to_denver
+		prerequisite = {
+			focus = FLO_trumps_finest
+			focus = FLO_fuentes_tour
+			focus = FLO_ship_workers_to_denver
+			focus = FLO_a_model_state
+		}
+		mutually_exclusive = { focus = FLO_command_zone }
+		x = -3
+		y = 1
+		completion_reward = {
+			USA = {
+				if = {
+					limit = {
+						OR = {
+							has_dlc = "Together for Victory"
+							has_dlc = "Man the Guns"
+						}
+					}
+					set_autonomy = {
+						target = FLO
+						autonomous_state = autonomy_dominion
+						freedom_level = 0.2
+					}
+					else = {
+						puppet = FLO
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_command_zone
+		icon = GFX_goal_FLO_cmz
+		cost = 3.00
+		relative_position_id = FLO_ship_workers_to_denver
+		prerequisite = {
+			focus = FLO_trumps_finest
+			focus = FLO_fuentes_tour
+			focus = FLO_a_model_state
+		}
+		mutually_exclusive = { focus = FLO_integration }
+		x = -9
+		y = 1
+		completion_reward = {
+			USA = {
+				if = {
+					limit = {
+						OR = {
+							has_dlc = "Together for Victory"
+							has_dlc = "Man the Guns"
+						}
+					}
+					set_autonomy = {
+						target = FLO
+						autonomous_state = autonomy_dominion
+						freedom_level = 0.2
+					}
+					else = {
+						puppet = FLO
+					}
+				}
+			}
+			set_cosmetic_tag = FLO_command_zone_cosmetic
+		}
+	}
+	
+	focus = {
+		id = FLO_trumps_navy
+		icon = GFX_goal_FLO_trumps_navy
+		cost = 3.00
+		relative_position_id = FLO_integration
+		prerequisite = {
+			focus = FLO_integration
+			focus = FLO_command_zone
+		}
+		x = -3
+		y = 1
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+	focus = {
+		id = FLO_send_excess_funds
+		icon = GFX_goal_FLO_send_excess_funds_icon
+		cost = 3.00
+		relative_position_id = FLO_trumps_navy
+		prerequisite = {
+			focus = FLO_trumps_navy
+		}
+		x = 0
+		y = 2
+		completion_reward = {
+			USA = {
+				random_owned_state = {
+					add_building_construction = {
+						type = industrial_complex
+						level = 4
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 4
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_control_trade
+		icon = GFX_goal_FLO_control_trade_icon
+		cost = 3.00
+		relative_position_id = FLO_trumps_navy
+		prerequisite = {
+			focus = FLO_trumps_navy
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 5
+				category = naval_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FLO_raise_tarriffs
+		icon = GFX_goal_FLO_raise_tariffs
+		cost = 3.00
+		relative_position_id = FLO_control_trade
+		prerequisite = {
+			focus = FLO_control_trade
+		}
+		x = 1
+		y = 2
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 4
+			}
+		}
+	}
+	focus = {
+		id = FLO_land_war_contribution
+		icon = GFX_goal_FLO_contribute_reunification_icon
+		cost = 3.00
+		relative_position_id = FLO_trumps_navy
+		prerequisite = {
+			focus = FLO_trumps_navy
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 5
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FLO_patriot_army
+		icon = GFX_goal_FLO_army_of_patriots_icon
+		cost = 3.00
+		relative_position_id = FLO_land_war_contribution
+		prerequisite = {
+			focus = FLO_land_war_contribution
+		}
+		x = -1
+		y = 2
+		completion_reward = {
+			add_war_support = 0.5
+			add_political_power = 100
+			add_manpower = 20000
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FLO_seperation
+		icon = GFX_goal_FLO_seperation
+		cost = 5.00
+		available = {
+			#NOT = {
+			#	has_completed_focus = FLO_gaetz
+			#}
+		}
+		relative_position_id = FLO_looking_outwards
+		mutually_exclusive = { focus = FLO_loyality }
+		prerequisite = {
+			focus = FLO_looking_outwards
+		}
+		x = 11
+		y = 1
+		completion_reward = {
+			add_popularity = {
+			    ideology = republican
+			    popularity = -0.10
+			}
+			add_stability = -0.10
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = FLO_peace_will_prevail
+		icon = GFX_goal_FLO_peace_will_prevail
+		cost = 5.00
+		available = {
+			has_completed_focus = FLO_scott
+		}
+		relative_position_id = FLO_seperation
+		mutually_exclusive = { 
+			focus = FLO_make_america_florida
+			focus = FLO_blue_lives_above_all_else
+			focus = FLO_declare_hispanic_america 
+		}
+		prerequisite = {
+			focus = FLO_seperation
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+		}
+	}
+	focus = {
+		id = FLO_but_war_can_still_come
+		icon = GFX_goal_FLO_but_war
+		cost = 2.00
+		relative_position_id = FLO_peace_will_prevail
+		prerequisite = {
+			focus = FLO_peace_will_prevail
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = FLO_by_land
+		icon = GFX_goal_FLO_by_land
+		cost = 5.00
+		relative_position_id = FLO_but_war_can_still_come
+		prerequisite = {
+			focus = FLO_but_war_can_still_come
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			add_war_support = 0.05
+			346 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11007
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 5152
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11001
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 11006
+			}
+			}
+			397 = {
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10987
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 501
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 2204
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 5491
+			}
+			add_building_construction = {
+			    type = bunker
+			    level = 1
+			    instant_build = yes
+			    province = 10964
+			}
+			}
+		}
+	}
+	focus = {
+		id = FLO_by_air
+		icon = GFX_goal_FLO_by_air
+		cost = 5.00
+		relative_position_id = FLO_but_war_can_still_come
+		prerequisite = {
+			focus = FLO_but_war_can_still_come
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_war_support = 0.05
+			397 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = anti_air_building 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = anti_air_building 
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+			346 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = anti_air_building 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = anti_air_building 
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+			580 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = anti_air_building 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = anti_air_building 
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLO_by_sea
+		icon = GFX_goal_FLO_by_sea
+		cost = 5.00
+		relative_position_id = FLO_but_war_can_still_come
+		prerequisite = {
+			focus = FLO_but_war_can_still_come
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_war_support = 0.05
+			353 = {
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 11112
+			}
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 5979
+			}
+			}
+			580 = {
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 3280
+			}
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 11244
+			}
+			}
+			582 = {
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 3241
+			}
+			}
+			345 = {
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 12172
+			}
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 12173
+			}
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 12174
+			}
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 12175
+			}
+			add_building_construction = {
+			    type = coastal_bunker
+			    level = 5
+			    instant_build = yes
+			    province = 6240
+			}
+			}
+		}
+	}
+	focus = {
+		id = FLO_peace_at_all_costs
+		icon = GFX_goal_FLO_peace_at_all_costs
+		cost = 2.00
+		relative_position_id = FLO_but_war_can_still_come
+		prerequisite = {
+			focus = FLO_by_sea
+		}
+		prerequisite = {
+			focus = FLO_by_air
+		}
+		prerequisite = {
+			focus = FLO_by_land
+		}
+		mutually_exclusive = {
+			focus = FLO_offensive_defense
+		}
+		x = -1
+		y = 2
+		completion_reward = {
+			add_ideas = {volunteer_only}
+			add_war_support = -0.05
+			add_stability = 0.10
+		}
+	}
+	focus = {
+		id = FLO_offensive_defense
+		icon = GFX_goal_FLO_attack_defend
+		cost = 2.00
+		relative_position_id = FLO_but_war_can_still_come
+		prerequisite = {
+			focus = FLO_by_sea
+		}
+		prerequisite = {
+			focus = FLO_by_air
+		}
+		prerequisite = {
+			focus = FLO_by_land
+		}
+		mutually_exclusive = {
+			focus = FLO_peace_at_all_costs
+		}
+		x = 1
+		y = 2
+		completion_reward = {
+			unlock_decision_category_tooltip = FLO_caribbean_unification_cat
+			add_war_support = 0.1
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = FLO_intervene_in_conflicts_around_us
+		icon = GFX_goal_FLO_stabilize_the_caribbean
+		cost = 2.00
+		relative_position_id = FLO_offensive_defense
+		prerequisite = {
+			focus = FLO_offensive_defense
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			create_faction = "Caribbean Shield"
+		}
+	}
+	focus = {
+		id = FLO_ally_dominican_republic
+		icon = GFX_goal_FLO_ally_dr
+		cost = 2.00
+		relative_position_id = FLO_intervene_in_conflicts_around_us
+		prerequisite = {
+			focus = FLO_intervene_in_conflicts_around_us
+		}
+		mutually_exclusive = { 
+			focus = FLO_restore_order_on_hispanola
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_to_faction = DOM
+		}
+	}
+	focus = {
+		id = FLO_humanitarian_aid
+		icon = GFX_goal_FLO_bring_humanitarian_aid
+		cost = 2.00
+		relative_position_id = FLO_ally_dominican_republic
+		prerequisite = {
+			focus = FLO_ally_dominican_republic
+			#focus = FLO_restore_order_on_hispanola
+		}
+		available = {
+			DOM = { is_in_faction_with = FLO }
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			if = {
+				limit = { DOM = { is_in_faction_with = FLO } }
+				puppet = DOM
+			}
+		}
+	}
+	focus = {
+		id = FLO_restore_order_in_cuba
+		icon = GFX_goal_FLO_order_to_cuba
+		cost = 2.00
+		relative_position_id = FLO_ally_dominican_republic
+		prerequisite = {
+			focus = FLO_ally_dominican_republic
+			focus = FLO_restore_order_on_hispanola
+		}
+		prerequisite = {
+			focus = FLO_bahamas_threat
+		}
+		x = -1
+		y = 2
+		will_lead_to_war_with = CUB
+		will_lead_to_war_with = CUC
+		will_lead_to_war_with = GTB
+		completion_reward = {
+			create_wargoal = {
+				target = CUB
+				type = puppet_wargoal_focus
+			}
+			create_wargoal = {
+				target = CUC
+				type = puppet_wargoal_focus
+			}
+			create_wargoal = {
+				target = GTB
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+	focus = {
+		id = FLO_intervene_venezuela
+		icon = GFX_goal_FLO_intervene_venezuela
+		cost = 2.00
+		relative_position_id = FLO_restore_order_in_cuba
+		prerequisite = {
+			focus = FLO_restore_order_in_cuba
+		}
+		x = -1
+		y = 1
+		will_lead_to_war_with = VEN
+		completion_reward = {
+			create_wargoal = {
+				target = VEN
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+	focus = {
+		id = FLO_freedom_to_nicaragua
+		icon = GFX_goal_FLO_freedom_for_nicaragua
+		cost = 2.00
+		relative_position_id = FLO_restore_order_in_cuba
+		prerequisite = {
+			focus = FLO_restore_order_in_cuba
+		}
+		x = 1
+		y = 1
+		will_lead_to_war_with = NIC
+		completion_reward = {
+			create_wargoal = {
+				target = NIC
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+	focus = {
+		id = FLO_preempt_crises
+		icon = GFX_goal_FLO_preempt_crisis
+		cost = 2.00
+		relative_position_id = FLO_offensive_defense
+		prerequisite = {
+			focus = FLO_offensive_defense
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			army_experience = 50
+			navy_experience = 100
+			air_experience = 50
+		}
+	}
+	focus = {
+		id = FLO_restore_order_on_hispanola
+		icon = GFX_goal_FLO_order_to_hispanola
+		cost = 2.00
+		relative_position_id = FLO_preempt_crises
+		prerequisite = {
+			focus = FLO_preempt_crises
+		}
+		mutually_exclusive = { 
+			focus = FLO_ally_dominican_republic
+		}
+		x = 1
+		y = 1
+		will_lead_to_war_with = HBI
+		will_lead_to_war_with = HAI
+		completion_reward = {
+			create_wargoal = {
+				target = HAI
+				type = puppet_wargoal_focus
+			}
+			create_wargoal = {
+				target = HBI
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+	focus = {
+		id = FLO_bahamas_threat
+		icon = GFX_goal_FLO_bahamas_threat
+		cost = 2.00
+		relative_position_id = FLO_preempt_crises
+		prerequisite = {
+			focus = FLO_preempt_crises
+		}
+		x = 0
+		y = 2
+		will_lead_to_war_with = BAH
+		completion_reward = {
+			create_wargoal = {
+				target = BAH
+				type = annex_everything
+			}
+			every_state = {
+				limit = { is_core_of = BAH }
+				add_core_of = FLO
+			}
+		}
+	}
+	focus = {
+		id = FLO_expel_foreign_influence_from_pr
+		icon = GFX_goal_FLO_expel_foreigners_in_pr
+		cost = 2.00
+		relative_position_id = FLO_bahamas_threat
+		prerequisite = {
+			focus = FLO_bahamas_threat
+		}
+		x = -1
+		y = 1
+		will_lead_to_war_with = PUE
+		completion_reward = {
+			create_wargoal = {
+				target = PUE
+				type = annex_everything
+			}
+			every_state = {
+				limit = { is_core_of = PUE }
+				add_core_of = FLO
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLO_blue_lives_above_all_else
+		icon = GFX_goal_FLO_police_lives
+		cost = 5.00
+		available = {
+			has_completed_focus = FLO_the_florida_man
+		}
+		relative_position_id = FLO_seperation
+		mutually_exclusive = { 
+			focus = FLO_make_america_florida
+			focus = FLO_peace_will_prevail 
+			focus = FLO_declare_hispanic_america 
+		}
+		prerequisite = {
+			focus = FLO_seperation
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			set_politics = { ruling_party = autocratic }
+			news_event = { id = News_Events.94 days = 1 }
+			remove_ideas = {
+				FLO_logic
+			}
+			set_cosmetic_tag = FLO_Judd_Flag
+			FLO_judge_judd = {
+				promote_character = yes
+			}
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FLO_sieze_judicial_power
+		icon = GFX_goal_FLO_sieze_judge
+		cost = 2.00
+		relative_position_id = FLO_blue_lives_above_all_else
+		prerequisite = {
+			focus = FLO_blue_lives_above_all_else
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = FLO_eliminate_representation
+		icon = GFX_goal_FLO_representation
+		cost = 2.00
+		relative_position_id = FLO_sieze_judicial_power
+		prerequisite = {
+			focus = FLO_sieze_judicial_power
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_stability = -0.05
+			add_political_power = 200
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = FLO_combine_police_and_military
+		icon = GFX_goal_FLO_combine
+		cost = 5.00
+		relative_position_id = FLO_sieze_judicial_power
+		prerequisite = {
+			focus = FLO_sieze_judicial_power
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 4
+				category = military_police_tech
+			}	
+		}
+	}
+	focus = {
+		id = FLO_army_of_judges
+		icon = GFX_goal_FLO_dredd
+		cost = 2.00
+		relative_position_id = FLO_eliminate_representation
+		prerequisite = {
+			focus = FLO_combine_police_and_military
+		}
+		prerequisite = {
+			focus = FLO_eliminate_representation
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_ideas = {
+				FLO_judges
+			}
+		}
+	}
+	focus = {
+		id = FLO_army_of_executioners
+		icon = GFX_goal_FLO_army_of_executioners
+		cost = 2.00
+		relative_position_id = FLO_army_of_judges
+		prerequisite = {
+			focus = FLO_army_of_judges
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_judges
+				add_idea = FLO_judges2
+			}
+		}
+	}
+	focus = {
+		id = FLO_back_the_blue
+		icon = GFX_goal_FLO_back_blue
+		cost = 2.00
+		relative_position_id = FLO_army_of_judges
+		prerequisite = {
+			focus = FLO_army_of_judges
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.1
+			}
+			add_manpower = 50000
+		}
+	}
+	focus = {
+		id = FLO_safe_and_secure
+		icon = GFX_goal_FLO_safe_and_secure
+		cost = 2.00
+		relative_position_id = FLO_army_of_executioners
+		prerequisite = {
+			focus = FLO_army_of_executioners
+		}
+		prerequisite = {
+			focus = FLO_back_the_blue
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 1
+			}
+			add_war_support = 1
+			add_stability = 1
+		}
+	}
+	focus = {
+		id = FLO_bring_authority_to_northern_lawlessness
+		icon = GFX_goal_FLO_bring_law_order_to_confed
+		cost = 2.00
+		relative_position_id = FLO_army_of_judges
+		prerequisite = {
+			focus = FLO_patriot_front
+			focus = FLO_army_of_judges
+		}
+		x = 3
+		y = 1
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = CSB
+		will_lead_to_war_with = KKK
+		will_lead_to_war_with = LGB
+		will_lead_to_war_with = SCA
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = AFR
+		will_lead_to_war_with = ARK
+		completion_reward = {
+				create_wargoal = {
+					target = CSA
+					type = annex_everything
+				}
+				IF = { 
+					limit = { country_exists = KKK }
+					create_wargoal = {
+						target = KKK
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = LGB }
+					create_wargoal = {
+						target = LGB
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = sca }
+					create_wargoal = {
+						target = sca
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ZIO }
+					create_wargoal = {
+						target = ZIO
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ARK }
+					create_wargoal = {
+						target = ARK
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = AFR }
+					create_wargoal = {
+						target = AFR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = CSB }
+					create_wargoal = {
+						target = CSB
+						type = annex_everything
+					}
+				}
+		}
+	}
+	focus = {
+		id = FLO_judge_texan_seperatism
+		icon = GFX_goal_FLO_judge_texan_separatism
+		cost = 2.00
+		relative_position_id = FLO_bring_authority_to_northern_lawlessness
+		prerequisite = {
+			focus = FLO_bring_authority_to_northern_lawlessness
+		}
+		x = 1
+		y = 1
+		available = {
+			NOT = {
+				country_exists = CSA
+			}
+		}
+		completion_reward = {
+			War_on_texas_collapse_tags = yes
+		}
+	}
+	focus = {
+		id = FLO_the_heart_of_the_confederacy
+		icon = GFX_goal_FLO_heart_of_confederacy
+		cost = 2.00
+		relative_position_id = FLO_bring_authority_to_northern_lawlessness
+		prerequisite = {
+			focus = FLO_bring_authority_to_northern_lawlessness
+		}
+		x = -1
+		y = 1
+		available = {
+			NOT = {
+				country_exists = CSA
+			}
+		}
+		will_lead_to_war_with = KFC
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		completion_reward = {
+				create_wargoal = {
+					target = NRA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KFC
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = RVR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = VIR
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = FLO_a_south_built_on_law_and_order
+		icon = GFX_goal_FLO_south_built_on_law_and_order
+		cost = 2.00
+		relative_position_id = FLO_judge_texan_seperatism
+		prerequisite = {
+			focus = FLO_judge_texan_seperatism
+		}
+		prerequisite = {
+			focus = FLO_the_heart_of_the_confederacy
+		}
+		x = -1
+		y = 1
+		available = {
+			NOT = {
+				country_exists = RVR
+				country_exists = VIR
+				country_exists = TEX
+				country_exists = KFC
+				country_exists = NRA
+				country_exists = CSA
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = CSA }
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = { is_core_of = VIR }
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = { is_core_of = RVR }
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = { is_core_of = KFC }
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = { is_core_of = TEX }
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = { is_core_of = NRA }
+				add_core_of = FLO
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FLO_make_america_florida
+		icon = GFX_goal_FLO_make_america_florida
+		cost = 5.00
+		available = {
+			OR = {
+				has_completed_focus = FLO_america_first_values
+				has_completed_focus = FLO_make_florida_great_again
+			}
+		}
+		relative_position_id = FLO_seperation
+		mutually_exclusive = { 
+			focus = FLO_peace_will_prevail 
+			focus = FLO_blue_lives_above_all_else 
+			focus = FLO_declare_hispanic_america 
+		}
+		prerequisite = {
+			focus = FLO_seperation
+		}
+		x = 8
+		y = 1
+		completion_reward = {
+			set_cosmetic_tag = FLO_MAF_ct
+		}
+	}
+	focus = {
+		id = FLO_purple_hats
+		icon = GFX_goal_FLO_purple_is_new_red
+		cost = 5.00
+		relative_position_id = FLO_make_america_florida
+		prerequisite = {
+			focus = FLO_make_america_florida
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_political_power = 50
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = FLO_our_own_trumpist_thought
+		icon = GFX_goal_FLO_new_trump_school_thought
+		cost = 5.00
+		relative_position_id = FLO_make_america_florida
+		prerequisite = {
+			focus = FLO_make_america_florida
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_political_power = -15
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FLO_patriot_front
+		icon = GFX_goal_FLO_create_patriot_front
+		cost = 5.00
+		relative_position_id = FLO_purple_hats
+		prerequisite = {
+			focus = FLO_our_own_trumpist_thought
+		}
+		prerequisite = {
+			focus = FLO_purple_hats
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_manpower = 50000
+			add_war_support = 0.15
+		}
+	}
+	focus = {
+		id = FLO_begin_distancing_from_trump
+		icon = GFX_goal_FLO_distance_from_trump
+		cost = 5.00
+		relative_position_id = FLO_patriot_front
+		prerequisite = {
+			focus = FLO_patriot_front
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = -0.25
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FLO_deal_with_the_devil_question
+		icon = GFX_goal_FLO_deal_with_dem_devil
+		cost = 5.00
+		relative_position_id = FLO_patriot_front
+		prerequisite = {
+			focus = FLO_patriot_front
+		}
+		x = 1
+		y = 2
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.1
+			}
+			add_political_power = 20
+		}
+	}
+	focus = {
+		id = FLO_separate_maga_from_trump
+		icon = GFX_goal_FLO_separate_MAGA_from_trump
+		cost = 5.00
+		relative_position_id = FLO_deal_with_the_devil_question
+		prerequisite = {
+			focus = FLO_deal_with_the_devil_question
+		}
+		prerequisite = {
+			focus = FLO_begin_distancing_from_trump
+		}
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+			add_war_support = 0.2
+			add_stability = 0.2
+			add_political_power = -100
+		}
+	}
+	focus = {
+		id = FLO_the_next_phase
+		icon = GFX_goal_FLO_the_next_phase
+		cost = 0
+		relative_position_id = FLO_separate_maga_from_trump
+		prerequisite = {
+			focus = FLO_separate_maga_from_trump
+		}
+		prerequisite = {
+			focus = FLO_a_south_built_on_law_and_order
+		}
+		x = -1
+		y = 2
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = FLO_the_thieves_of_the_swamp
+		icon = GFX_goal_FLO_swamp_thieves
+		cost = 5.00
+		relative_position_id = FLO_the_next_phase
+		prerequisite = {
+			focus = FLO_the_next_phase
+		}
+		x = -3
+		y = 1
+		will_lead_to_war_with = FRA
+		will_lead_to_war_with = NEW
+		will_lead_to_war_with = AFS
+		completion_reward = {
+				create_wargoal = {
+					target = FRA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NEW
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NAB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = WBK
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = TIM
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = FLO_the_false_prophet
+		icon = GFX_goal_FLO_false_prophet
+		cost = 5.00
+		relative_position_id = FLO_the_next_phase
+		prerequisite = {
+			focus = FLO_the_next_phase
+		}
+		x = 3
+		y = 1
+		will_lead_to_war_with = USA
+		will_lead_to_war_with = GLA
+		will_lead_to_war_with = NPA
+		will_lead_to_war_with = DET
+		completion_reward = {
+			create_wargoal = {
+					target = USA
+					type = annex_everything
+			}
+			create_wargoal = {
+				target = NPA
+				type = annex_everything
+			}
+				create_wargoal = {
+					target = GLA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KMT
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MNS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ISA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = DET
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = FLO_the_great_red_menace
+		icon = GFX_goal_FLO_red_menace
+		cost = 5.00
+		relative_position_id = FLO_the_next_phase
+		prerequisite = {
+			focus = FLO_the_next_phase
+		}
+		x = 0
+		y = 1
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = IDA
+		will_lead_to_war_with = SIN
+		completion_reward = {
+			declare_war_on = {
+			    target = PRA
+			    type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = JFR }
+				create_wargoal = {
+					target = JFR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PRC }
+				create_wargoal = {
+					target = PRC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = HLY }
+				create_wargoal = {
+					target = HLY
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CST }
+				create_wargoal = {
+					target = CST
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ACF }
+				create_wargoal = {
+					target = ACF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SAC }
+				create_wargoal = {
+					target = SAC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ABG }
+				create_wargoal = {
+					target = ABG
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = NVD }
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SIL }
+				create_wargoal = {
+					target = SIL
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FIR }
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ORO }
+				create_wargoal = {
+					target = ORO
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = BJC }
+				create_wargoal = {
+					target = BJC
+					type = annex_everything
+				}
+			}
+			create_wargoal = {
+					target = CAS
+					type = annex_everything
+				}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MON
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = UTA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = HOP
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = SIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LAS
+				type = annex_everything
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = FLO_declare_hispanic_america
+		icon = GFX_goal_FLO_declare_hispanic
+		cost = 10.00
+		available = {
+			has_completed_focus = FLO_el_presidente
+		}
+		relative_position_id = FLO_seperation
+		mutually_exclusive = { 
+			focus = FLO_blue_lives_above_all_else 
+			focus = FLO_make_america_florida
+			focus = FLO_peace_will_prevail 
+		}
+		select_effect = {
+			hidden_effect = {
+				country_event = {
+					id = florida.58
+					days = 10
+				}
+			}
+		}
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = FLO_seperation
+		}
+		x = -8
+		y = 1
+		completion_reward = {
+				set_party_name = { 
+					ideology = autocratic
+					long_name = "The House of Rubio"
+					name = "HOR"
+				}
+				set_politics = { ruling_party = autocratic }
+				add_war_support = 0.10
+				remove_ideas = {
+					FLO_checks
+				}
+				set_cosmetic_tag = FLO_hispanic_america
+				FLO_king_rubio= {
+					promote_character = yes
+				}
+				add_popularity = {
+					ideology = autocratic
+					popularity = 0.05
+				}
+			every_state = {
+				limit = {
+					is_core_of = CUB
+					is_owned_by = CUB
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = GTB
+					is_owned_by = GTB
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = BAH
+					is_owned_by = BAH
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = HAI
+					is_owned_by = HAI
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = DOM
+					is_owned_by = DOM
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = JAM
+					is_owned_by = JAM
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = CAY
+					is_owned_by = CAY
+				}
+				add_core_of = FLO
+			}
+			every_state = {
+				limit = {
+					is_core_of = TAT
+					is_owned_by = TAT
+				}
+				add_core_of = FLO
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_bahamas
+		icon = GFX_goal_FLO_RQ_bahamas
+		cost = 5.00
+		relative_position_id = FLO_declare_hispanic_america
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_declare_hispanic_america
+		}
+		x = -1
+		y = 1
+		will_lead_to_war_with = BAH
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			declare_war_on = {
+			    target = BAH
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_cuba
+		icon = GFX_goal_FLO_RQ_cuba
+		cost = 5.00
+		relative_position_id = FLO_declare_hispanic_america
+		prerequisite = {
+			focus = FLO_declare_hispanic_america
+		}
+		x = 1
+		y = 1
+		will_lead_to_war_with = CUB
+		will_lead_to_war_with = GTB
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			#custom_effect_tooltip = unfinished_content_warning_tooltip
+			declare_war_on = {
+			    target = CUB
+			    type = annex_everything
+			}		
+			declare_war_on = {
+			    target = GTB
+			    type = annex_everything
+			}
+		}
+	}
+	
+	focus = {
+		id = FLO_reconquista_de_hispaniola
+		icon = GFX_goal_FLO_RQ_hispaniola
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_cuba
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_cuba
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_bahamas
+		}
+		x = -1
+		y = 1
+		will_lead_to_war_with = HAI
+		will_lead_to_war_with = DOM
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			declare_war_on = {
+			    target = HAI
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = DOM
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_jamaica
+		icon = GFX_goal_FLO_RQ_jamaica
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_hispaniola
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_hispaniola
+		}
+		x = -2
+		y = 1
+		will_lead_to_war_with = JAM
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			declare_war_on = {
+			    target = JAM
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_cayman
+		icon = GFX_goal_FLO_RQ_GC
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_jamaica
+		prerequisite = {
+			focus = FLO_reconquista_de_jamaica
+		}
+		x = -1
+		y = 1
+		will_lead_to_war_with = CAY
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			declare_war_on = {
+			    target = CAY
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_puerto_rico
+		icon = GFX_goal_FLO_RQ_TT
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_jamaica
+		prerequisite = {
+			focus = FLO_reconquista_de_jamaica
+		}
+		x = 1
+		y = 1
+		will_lead_to_war_with = TAT
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			declare_war_on = {
+			    target = TAT
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_centro_america
+		icon = GFX_goal_Conquer_Central_America
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_hispaniola
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+				country_exists = CUC
+				country_exists = CUB
+				country_exists = HAI
+				country_exists = HBI
+				country_exists = DOM
+				country_exists = BAH
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_hispaniola
+		}
+		x = 2
+		y = 1
+		will_lead_to_war_with = GUA
+		will_lead_to_war_with =  BLZ
+		will_lead_to_war_with =  HON
+		will_lead_to_war_with =  ELS
+		will_lead_to_war_with = NIC
+		will_lead_to_war_with = COS
+		will_lead_to_war_with = PAN
+		will_lead_to_war_with = CHI
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = GUA
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BLZ
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HON
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ELS
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NIC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = COS
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CHI
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAN
+				}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_gran_colombia
+		icon = GFX_goal_Restore_Viceroyalty_of_New_Granada
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_centro_america
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_centro_america
+		}
+		x = 2
+		y = 2
+		will_lead_to_war_with = COL
+		will_lead_to_war_with = VEN
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = COL
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = VEN
+				}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_mexico
+		icon = GFX_goal_Invade_Mexico_king_cruz
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_centro_america
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_centro_america
+		}
+		x = -1
+		y = 1
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = MEX
+		will_lead_to_war_with = WMX
+		will_lead_to_war_with = PVB
+		will_lead_to_war_with = CAR 
+		will_lead_to_war_with = ADF 
+		will_lead_to_war_with = ZAP
+		will_lead_to_war_with = YUC
+		will_lead_to_war_with = BJC
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = RMX
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = MEX
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = WMX
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PVB
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CAR
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ADF
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ZAP
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = YUC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BJC
+				}
+				every_state = {
+					limit = { is_core_of = MEX }
+					add_core_of = FLO
+				}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_alta_california
+		icon = GFX_goal_Reverse_the_Cession
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_mexico
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_mexico
+		}
+		x = 1
+		y = 1
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = NVD
+		will_lead_to_war_with = UNV
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = FIR
+		will_lead_to_war_with = HAM
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = JFR 
+		will_lead_to_war_with = PRC 
+		will_lead_to_war_with = HLY 
+		will_lead_to_war_with = CST 
+		will_lead_to_war_with = ACF 
+		will_lead_to_war_with = SAC 
+		will_lead_to_war_with = ABG 
+		will_lead_to_war_with = NVD 
+		will_lead_to_war_with = SIL 
+		will_lead_to_war_with = FIR 
+		will_lead_to_war_with = ORO
+		will_lead_to_war_with = BJC
+		completion_reward = {
+				every_state = {
+					limit = { is_core_of = HOP }
+					add_core_of = FLO
+				}
+				every_state = {
+					limit = { is_core_of = UTA }
+					add_core_of = FLO
+				}
+				every_state = {
+					limit = { is_core_of = AFO }
+					add_core_of = FLO
+				}
+				every_state = {
+					limit = { is_core_of = LAS }
+					add_core_of = FLO
+				}
+				every_state = {
+					limit = { is_core_of = MOL }
+					add_core_of = FLO
+				}
+				every_state = {
+					limit = { is_core_of = SIN }
+					add_core_of = FLO
+				}
+				create_wargoal = {
+					type = annex_everything 
+					target = HOP
+				}
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = UNV
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = UTA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = SIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LAS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MOL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PRA
+				}
+				if = { 
+					limit = { country_exists = JFR }
+					create_wargoal = {
+						target = JFR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = PRC }
+					create_wargoal = {
+						target = PRC
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = HLY }
+					create_wargoal = {
+						target = HLY
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = CST }
+					create_wargoal = {
+						target = CST
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ACF }
+					create_wargoal = {
+						target = ACF
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SAC }
+					create_wargoal = {
+						target = SAC
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ABG }
+					create_wargoal = {
+						target = ABG
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = NVD }
+					create_wargoal = {
+						target = NVD
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SIL }
+					create_wargoal = {
+						target = SIL
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FIR }
+					create_wargoal = {
+						target = FIR
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = ORO }
+					create_wargoal = {
+						target = ORO
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = BJC }
+					create_wargoal = {
+						target = BJC
+						type = annex_everything
+					}
+				}
+				every_state = {
+					limit = {
+						is_core_of = PRA
+					}
+					add_core_of = FLO
+				}
+		}
+	}
+	focus = {
+		id = FLO_unirse_con_cruz
+		icon = GFX_goal_Hispanic_Candidate
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_mexico
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+			TEX = {
+				has_completed_focus = TEX_the_hispanic_candidate
+				is_ai = yes
+			}
+			is_ai = no
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_mexico
+		}
+		x = -3
+		y = 1
+		mutually_exclusive = { focus = FLO_reconquista_de_tejas }
+		will_lead_to_war_with = JAM
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			annex_country = {
+				target = TEX
+				transfer_troops = yes
+			}
+		}
+	}
+	focus = {
+		id = FLO_reconquista_de_tejas
+		icon = GFX_goal_I_Was_Never_Against_Immigration
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_mexico
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_mexico
+		}
+		x = -1
+		y = 1
+		mutually_exclusive = { focus = FLO_unirse_con_cruz }
+		will_lead_to_war_with = TEX
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			declare_war_on = {
+			    target = TEX
+			    type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FLO_estado_panhispanico
+		icon = GFX_goal_Follow_Duty
+		cost = 5.00
+		relative_position_id = FLO_reconquista_de_tejas
+		available = { 
+			NOT = {
+ 				has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_tejas
+			focus = FLO_unirse_con_cruz
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_alta_california
+		}
+		prerequisite = {
+			focus = FLO_reconquista_de_gran_colombia
+		}
+		available = {
+			has_war = no
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			every_owned_state = {
+				add_core_of = FLO
+			}
+			news_event = {
+				id = national_guard.16
+				days = 2
+			}
+			hidden_effect = {
+				country_event = {
+					id = florida.58
+					days = 1
+				}
+			}
+		}
+	}
+	#JEB#
+	focus = {
+		id = FLO_stagnation
+		icon = GFX_goal_FLO_Stagnation
+		cost = 5.00
+		prerequisite = {
+			focus = FLO_dirty_dirty_patrick
+		}
+		mutually_exclusive = {
+			focus = FLO_sorry_father
+			focus = FLO_join_loyalist_coalition
+		}
+		x = 24
+		y = 8
+		allow_branch = {
+			#always = no
+		}
+		completion_reward = {
+			add_ideas = { 
+				FLO_stag_1
+			}
+			add_ideas = { 
+				closed_economy
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_we_need_more_time
+		icon = GFX_goal_FLO_we_need_more_time
+		cost = 3.00
+		relative_position_id = FLO_stagnation
+		prerequisite = {
+			focus = FLO_stagnation
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_stag_1
+				add_idea = FLO_stag_2				
+			}
+			add_ideas = { 
+				tot_economic_mobilisation
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_enemies_all_around
+		icon = GFX_goal_FLO_enemies_all_around
+		cost = 3.00
+		relative_position_id = FLO_we_need_more_time
+		prerequisite = {
+			focus = FLO_we_need_more_time
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLO_stag_2
+				add_idea = FLO_stag_3				
+			}
+			add_ideas = { 
+				scraping_the_barrel
+			}
+		}
+
+	}
+	
+	focus = {
+		id = FLO_internal_dissidence
+		icon = GFX_goal_FLO_internal_dissadence
+		cost = 4.40
+		relative_position_id = FLO_enemies_all_around
+		prerequisite = {
+			focus = FLO_enemies_all_around
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_country_leader_trait = FLO_paranoid
+			country_event = {
+				id = florida.40		
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_jail_trump_supporters
+		icon = GFX_goal_FLO_jail_trump_supporters
+		cost = 4.40
+		relative_position_id = FLO_enemies_all_around
+		prerequisite = {
+			focus = FLO_enemies_all_around
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			remove_ideas = FLO_trumpism
+			add_stability = -0.05
+		}
+
+	}
+	focus = {
+		id = FLO_punish_the_military
+		icon = GFX_goal_FLO_punish_military
+		cost = 4.40
+		relative_position_id = FLO_jail_trump_supporters
+		prerequisite = {
+			focus = FLO_jail_trump_supporters
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = FLO_punished_military
+		}
+
+	}
+	focus = {
+		id = FLO_the_brutus_to_my_caesar
+		icon = GFX_goal_FLO_the_brutus_to_my_caesar
+		cost = 4.40
+		relative_position_id = FLO_internal_dissidence
+		prerequisite = {
+			focus = FLO_internal_dissidence
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			country_event = {
+				id = florida.41			
+			}
+		}
+
+	}
+	focus = {
+		id = FLO_personality_cult
+		icon = GFX_goal_FLO_Barron_or_death
+		cost = 4.40
+		relative_position_id = FLO_enemies_all_around
+		prerequisite = {
+			focus = FLO_enemies_all_around
+		}
+		x = 2
+		y = 1
+		completion_reward = {
+			add_manpower = -8500
+			add_stability = -0.25
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.50
+			}
+			
+		}
+	}
+	focus = {
+		id = FLO_government_surveillance
+		icon = GFX_goal_FLO_gov_spying
+		cost = 4.40
+		relative_position_id = FLO_personality_cult
+		prerequisite = {
+			focus = FLO_personality_cult
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = FLO_gov_spying
+		}
+
+	}
+	focus = {
+		id = FLO_the_prison_riot
+		icon = GFX_goal_FLO_prison_riot
+		cost = 2.00
+		relative_position_id = FLO_the_brutus_to_my_caesar
+		prerequisite = {
+			focus = FLO_the_brutus_to_my_caesar
+		}
+		prerequisite = {
+			focus = FLO_punish_the_military
+		}
+		prerequisite = {
+			focus = FLO_government_surveillance
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			country_event = {
+				id = florida.42
+			}
+			#custom_effect_tooltip = unfinished_content_warning_tooltip
+		}
+
+	}
+	
+	
+	#focus = {
+	#	id = FLO_fifth
+	#	icon = GFX_goal_FLO_fifth_column
+	#	cost = 5.00
+	#	relative_position_id = FLO_estado_panhispanico
+	#	available = { 
+	#		has_country_leader = { name = "Ron DeSantis" ruling_only = yes }
+	#	}
+	#	prerequisite = {
+	#		focus = FLO_estado_panhispanico
+	#	}
+	#	x = 1
+	#	y = 1
+	#	completion_reward = {
+	#		news_event = { id = News_Events.99 days = 1 }
+	#		FLO_caesar_desantis = {
+	#			promote_character = yes
+	#		}
+	#		set_party_name = { 
+	#			ideology = autocratic
+	#			long_name = "House of New Rome"
+	#			name = "HNR"
+	#		}
+	#		set_politics = { ruling_party = autocratic }
+	#		add_war_support = 0.10
+	#		add_popularity = {
+	#		    ideology = autocratic
+	#		    popularity = 0.15
+	#		}
+	#		remove_ideas = {
+	#			FLO_checks
+	#		}
+	#		set_cosmetic_tag = FLO_new_rome_tag
+	#	}
+	#}
+#	focus = {
+#		id = FLO_stagnation
+#		icon = GFX_goal_FLO_Stagnation
+#		cost = 5.00
+#		prerequisite = {
+#			focus = FLO_dirty_dirty_patrick
+#		}
+#		mutually_exclusive = {
+#			focus = FLO_sorry_father
+#			focus = FLO_join_loyalist_coalition
+#		}
+#		x = 24
+#		y = 8
+#		completion_reward = {
+#			add_ideas = { 
+#				FLO_stag_1
+#			}
+#			add_ideas = { 
+#				closed_economy
+#			}
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_we_need_more_time
+#		icon = GFX_goal_FLO_we_need_more_time
+#		cost = 3.00
+#		relative_position_id = FLO_stagnation
+#		prerequisite = {
+#			focus = FLO_stagnation
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			swap_ideas = {
+#				remove_idea = FLO_stag_1
+#				add_idea = FLO_stag_2				
+#			}
+#			add_ideas = { 
+#				tot_economic_mobilisation
+#			}
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_enemies_all_around
+#		icon = GFX_goal_FLO_enemies_all_around
+#		cost = 3.00
+#		relative_position_id = FLO_we_need_more_time
+#		prerequisite = {
+#			focus = FLO_we_need_more_time
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			swap_ideas = {
+#				remove_idea = FLO_stag_2
+#				add_idea = FLO_stag_3				
+#			}
+#			add_ideas = { 
+#				scraping_the_barrel
+#			}
+#		}
+
+#	}
+#	
+#	focus = {
+#		id = FLO_internal_dissidence
+#		icon = GFX_goal_FLO_internal_dissadence
+#		cost = 4.40
+#		relative_position_id = FLO_enemies_all_around
+#		prerequisite = {
+#			focus = FLO_enemies_all_around
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			add_country_leader_trait = FLO_paranoid
+#			country_event = {
+#				id = florida.40		
+#			}
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_jail_trump_supporters
+#		icon = GFX_goal_FLO_jail_trump_supporters
+#		cost = 4.40
+#		relative_position_id = FLO_enemies_all_around
+#		prerequisite = {
+#			focus = FLO_enemies_all_around
+#		}
+#		x = -2
+#		y = 1
+#		completion_reward = {
+#			remove_ideas = FLO_trumpism
+#			add_stability = -0.05
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_punish_the_military
+#		icon = GFX_goal_FLO_punish_military
+#		cost = 4.40
+#		relative_position_id = FLO_jail_trump_supporters
+#		prerequisite = {
+#			focus = FLO_jail_trump_supporters
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			add_ideas = FLO_punished_military
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_the_brutus_to_my_caesar
+#		icon = GFX_goal_FLO_the_brutus_to_my_caesar
+#		cost = 4.40
+#		relative_position_id = FLO_internal_dissidence
+#		prerequisite = {
+#			focus = FLO_internal_dissidence
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			country_event = {
+#				id = florida.41			
+#			}
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_personality_cult
+#		icon = GFX_goal_FLO_Barron_or_death
+#		cost = 4.40
+#		relative_position_id = FLO_enemies_all_around
+#		prerequisite = {
+#			focus = FLO_enemies_all_around
+#		}
+#		x = 2
+#		y = 1
+#		completion_reward = {
+#			add_manpower = -8500
+#			add_stability = -0.25
+#			add_popularity = {
+#			    ideology = autocratic
+#			    popularity = 0.50
+#			}
+#			
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_government_surveillance
+#		icon = GFX_goal_FLO_gov_spying
+#		cost = 4.40
+#		relative_position_id = FLO_personality_cult
+#		prerequisite = {
+#			focus = FLO_personality_cult
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			add_ideas = FLO_gov_spying
+#		}
+
+#	}
+#	focus = {
+#		id = FLO_the_prison_riot
+#		icon = GFX_goal_FLO_prison_riot
+#		cost = 2.00
+#		relative_position_id = FLO_the_brutus_to_my_caesar
+#		prerequisite = {
+#			focus = FLO_the_brutus_to_my_caesar
+#		}
+#		prerequisite = {
+#			focus = FLO_punish_the_military
+#		}
+#		prerequisite = {
+#			focus = FLO_government_surveillance
+#		}
+#		x = 0
+#		y = 1
+#		completion_reward = {
+#			country_event = {
+#				id = florida.42
+#			}
+#			custom_effect_tooltip = unfinished_content_warning_tooltip
+#		}
+
+#	}
+	
+	
+	
+	
+	
+	
+	continuous_focus_position = { x = 2600 y = 700 }
+
+}

@@ -1,0 +1,41 @@
+
+state={
+	id=87
+	name="STATE_87"
+	resources={
+		oil=13.000
+		rubber=22.000
+	}
+
+	history={
+		owner = TEX
+		add_core_of = TEX
+		victory_points = {
+			1807 5 
+		}
+		victory_points = {
+			3565 15 
+		}
+		victory_points = {
+			2996 10 
+		}
+		victory_points = {
+			3979 12 
+		}
+		buildings = {
+			infrastructure = 6
+			industrial_complex = 2
+			synthetic_refinery = 1
+
+		}
+
+	}
+
+	provinces={
+		474 769 1218 1974 2996 3234 3239 3565 3645 3840 3979 4061 4754 5729 6019 10467 10520 10552 10670 10693 10709 
+	}
+	manpower=1027366
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+}

@@ -1,0 +1,437 @@
+HOP_native_war_cat = {
+
+	HOP_tick_tock = {
+
+		icon = military_operation
+
+		allowed = {
+			always = no
+		}
+		available = {
+			OR = {
+				has_war = no
+				NAV = { has_capitulated = yes }
+			}
+		}
+		visible = {
+			has_government = autocratic
+		}
+
+
+		is_good = no
+
+		days_mission_timeout = 70
+
+		timeout_effect = {
+			add_stability = -0.05
+			effect_tooltip = { NAV = { country_event = { id = hoya_heya.4 } } }
+			custom_effect_tooltip = NAV_nazis_are_in_big_trouble_tt
+			if = {
+				limit = {
+					is_ai = yes
+					NAV = { is_ai = yes }
+				}
+				load_oob = "HOP_cheaters"
+			}
+		}
+
+		complete_effect = {
+			add_stability = 0.05
+		}
+
+
+	}
+	HOP_tick_tock_nav = {
+
+		icon = military_operation
+
+		allowed = {
+			always = no
+		}
+		available = {
+			has_capitulated = yes
+		}
+		visible = {
+			#
+		}
+
+
+		is_good = yes
+
+		days_mission_timeout = 70
+
+		timeout_effect = {
+			country_event = { id = hoya_heya.4 }
+		}
+
+		complete_effect = {
+			
+		}
+
+
+	}
+}
+
+HOP_human_sacrifice_cat = {
+	HOP_blow_up_joe_rogan = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 143
+			NOT = {
+				country_exists = TEX
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_boil_nick_fuentes = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 580
+			NOT = {
+				country_exists = FLO
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_skin_hasan_piker = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 304
+			NOT = {
+				country_exists = PRA
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_dissolve_tim_walz_in_acid = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 111
+			NOT = {
+				country_exists = MIL
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_defenstration_of_mitch_mcconnell = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 242
+			NOT = {
+				country_exists = FRA
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_brazen_bull_vince_mcmahon = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 416
+			NOT = {
+				country_exists = USA
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_blood_eagle_leafy_is_here = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 411
+			NOT = {
+				country_exists = UTA
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_scaphism_j_j_mccullough = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 105
+			NOT = {
+				country_exists = VAN
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_feast_on_stephen_a_smiths_innards = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 223
+			NOT = {
+				country_exists = NYC
+				country_exists = FRA
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+	HOP_turn_calvin_robinson_into_a_human_candle = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = HOP
+		}
+
+		visible = {
+			has_idea = HOP_satanic_reich
+		}
+
+		available = {
+			owns_state = 190
+			NOT = {
+				country_exists = GLA
+				has_idea = HOP_sacrificial_boon
+			}
+		}
+
+		
+		fire_only_once = yes
+		
+		cost = 25
+		
+		complete_effect = {
+			add_timed_idea = {
+				idea = HOP_sacrificial_boon
+				days = 70
+			}
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+}

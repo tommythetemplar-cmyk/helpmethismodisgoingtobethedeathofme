@@ -1,0 +1,473 @@
+characters = {
+
+	### Country Leaders ###
+	VIR_ralph_northam = {
+		name = VIR_ralph_northam
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/Ralph_Northam.dds"
+				small = "gfx/interface/ideas/VIR/ralph_northam.dds"
+			}
+		}
+		country_leader = {
+			traits = { unpopular_governor eager_collaborator_Biden }
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VIR_ralph_northam_advisor
+			cost = 100
+			allowed = {
+				original_tag = VIR
+			}
+			visible = {
+				original_tag = VIR
+			}
+			available = {
+			}
+			traits = {
+				 VIR_ralph_northam_advisor_trait
+			}
+		}
+	}
+	VIR_terry_mcauliffe = {
+		name = VIR_terry_mcauliffe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/terry_mcauliffe.dds"
+				small = "gfx/interface/ideas/VIR/terry_mcauliffe.dds"
+			}
+		}
+		country_leader = {
+			traits = { unpopular_governor eager_collaborator_Biden }
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VIR_terry_mcauliffe_advisor
+			cost = 100
+			allowed = {
+				original_tag = VIR
+			}
+			visible = {
+				original_tag = VIR
+			}
+			available = {
+			}
+			traits = {
+				 VIR_terry_mcauliffe_advisor_trait
+			}
+		}
+	}
+	VIR_antifa_leader = {
+		name = "ANTIFA Council"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/VIR_antifa.dds"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = syndicalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	VIR_Patrisse_culors = {
+		name = "Patrisse Cullors"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/VIR_Patrisse_culors.dds"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	VIR_jill_stein = {
+		name = "Jill Stein"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/VIR_jill_stein.dds"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = democratic_socialism 
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {  }
+			ideology = eco_fascism 
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	VIR_hunter_biden = {
+		name = VIR_hunter_biden
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/Hunter_Biden.dds"
+			}
+		}
+		country_leader = {
+			traits = { hedonist crack_king legitimacy_questioned }
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	VIR_the_pentagon = {
+		name = "The Pentagon"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/the_pentagon.dds"
+			}
+		}
+		country_leader = {
+			traits = { RVR_Neutral_in_Civil_War }
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	VIR_haz_al_din_infrared = {
+		name = "Haz Al-Din"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/haz_al_din_infrared.dds"
+			}
+			army = {
+				large = "gfx/leaders/NRA/NRA_Haz_Infrared.dds"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = nazbol
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality engineer_officer infantry_leader desert_fox politically_connected } 
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+                has_completed_focus = VIR_links_with_the_appalachian_popular_front        
+			}
+		}
+	}
+	NRA_Jackson_Hinkle = {
+		name = NRA_Jackson_Hinkle
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Jackson_Hinkle.dds"
+			}
+		}
+		country_leader = {
+			traits = {  }
+			ideology = nazbol
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality trickster politically_connected } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+                has_completed_focus = VIR_links_with_the_appalachian_popular_front        
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	VIR_timothy_p_williams = {
+		name = VIR_timothy_p_williams
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/Timothy_P_Williams_General.dds"
+				large = "gfx/leaders/VIR/Timothy_P_Williams.png"
+			}
+		}
+		field_marshal = {
+			traits = { bearer_of_artillery logistics_wizard organizer } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 6
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = VIR_timothy_p_williams_advisor
+			cost = 100
+			allowed = {
+				original_tag = VIR
+			}
+			visible = {
+				original_tag = VIR
+			}
+			available = {
+			}
+			traits = {
+				 VIR_army_chief
+			}
+		}
+	}
+	VIR_cedric_t_wins = {
+		name = VIR_cedric_t_wins
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/Cedric_T_Wins_General.dds"
+				large = "gfx/leaders/VIR/Cedric_T_Wins.tga"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer bearer_of_artillery } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 14051615
+		}
+	}
+	VIR_jh_binford_peay_III = {
+		name = VIR_jh_binford_peay_III
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/JH_Binford_Peay_III_General.dds"
+				large = "gfx/leaders/VIR/JH_Binford_Peay_III.tga"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero bearer_of_artillery jungle_rat } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = 14051616
+		}
+	}
+	VIR_john_andonie = {
+		name = VIR_john_andonie
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/John_Andonie_General.dds"
+				large = "gfx/leaders/VIR/John_Andonie.png"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer organizer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 14051617
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VIR_john_andonie_advisor
+			cost = 100
+			allowed = {
+				original_tag = VIR
+			}
+			visible = {
+				original_tag = VIR
+			}
+			available = {
+			}
+			traits = {
+				 army_armored_3
+			}
+		}
+	}
+	VIR_mark_anderson = {
+		name = VIR_mark_anderson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/Mark_Anderson_General.dds"
+				large = "gfx/leaders/VIR/Mark_Anderson.png"
+			}
+		}
+		corps_commander = {
+			traits = { bearer_of_artillery } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 14051618
+		}
+	}
+	VIR_anthony_adrian = {
+		name = VIR_anthony_adrian
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/Anthony_Adrian_General.dds"
+				large = "gfx/leaders/VIR/Anthony_Adrian.png"
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer combined_arms_expert } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 14051619
+		}
+	}
+	VIR_robert_moreschi = {
+		name = VIR_robert_moreschi
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/Robert_Moreschi_General.dds"
+				large = "gfx/leaders/VIR/Robert_Moreschi.png"
+			}
+		}
+		corps_commander = {
+			traits = { inspirational_leader } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	VIR_john_m_rhodes = {
+		name = VIR_john_m_rhodes
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/John_M_Rhodes_General.dds"
+				large = "gfx/leaders/VIR/John_M_Rhodes.png"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer infantry_leader } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	VIR_joseph_dinonno = {
+		name = VIR_joseph_dinonno
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/Joseph_DiNonno_General.dds"
+				large = "gfx/leaders/VIR/Joseph_DiNonno.png"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	VIR_k_weedon_gallagher = {
+		name = VIR_k_weedon_gallagher
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/K_Weedon_Gallagher_General.dds"
+				large = "gfx/leaders/VIR/K_Weedon_Gallagher.png"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer engineer_officer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	VIR_james_w_ring = {
+		name = VIR_james_w_ring
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/VIR/James_W_Ring_General.dds"
+				large = "gfx/leaders/VIR/James_W_Ring.png"
+			}
+		}
+		corps_commander = {
+			traits = { army_aviaton_background combined_arms_expert } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VIR_james_w_ring_advisor
+			cost = 100
+			allowed = {
+				original_tag = VIR
+			}
+			visible = {
+				original_tag = VIR
+			}
+			available = {
+			}
+			traits = {
+				 VIR_drone_man
+			}
+		}
+	}
+	
+	# Navy #
+	VIR_jeffery_hathaway = {
+		name = VIR_jeffery_hathaway
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/VIR/Jeffery_Hathaway_Admiral.dds"
+				large = "gfx/leaders/VIR/Jeffery_Hathaway.png"
+			}
+		}
+		navy_leader = {
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 5
+			coordination_skill = 4
+			legacy_id = 14051622
+		}
+	}
+	VIR_john_burhoe = {
+		name = VIR_john_burhoe
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/VIR/John_Burhoe_Admiral.dds"
+				large = "gfx/leaders/VIR/John_Burhoe.png"
+			}
+		}
+		navy_leader = {
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 4
+			legacy_id = 14051623
+		}
+	}
+}

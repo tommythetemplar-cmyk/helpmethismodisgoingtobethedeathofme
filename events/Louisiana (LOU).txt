@@ -1,0 +1,466 @@
+add_namespace = lou_csa
+
+
+
+#Confederate collapse, become free
+country_event = {
+	id = lou_csa.1
+	title = lou_csa.1.t
+	desc = lou_csa.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = lou_csa.1.a
+		set_autonomy = {
+			target = LOU
+			autonomous_state = autonomy_free
+			end_wars = yes
+			end_civil_wars = yes
+		}
+		set_country_flag = lou_csa_intervention_kanyeists
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#Louisiana requests the rest of louisiana
+country_event = {
+	id = lou_csa.2
+	title = lou_csa.2.t
+	desc = lou_csa.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = lou_csa.2.a
+		ai_chance = { factor = 100 }
+		LOU = {
+			transfer_state = 315
+			transfer_state = 611
+			transfer_state = 316
+			transfer_state = 317
+			transfer_state = 307
+			transfer_state = 609
+			transfer_state = 612
+		}
+	}
+	option = { #no
+		ai_chance = { factor = 0 }
+		name = lou_csa.2.a
+	}
+}
+#Cajun CSA Collapse
+country_event = {
+	id = lou_csa.3
+	title = lou_csa.3.t
+	desc = lou_csa.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = lou_csa.3.a
+		set_country_flag = lou_csa_intervention_cajuns
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#Western Kanye Bulwark
+country_event = {
+	id = lou_csa.4
+	title = lou_csa.4.t
+	desc = lou_csa.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = lou_csa.4.a
+		add_political_power = 50
+		add_war_support = 0.2
+		set_country_flag = LOU_kanyeist_western_bulwark_flag
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+#Louisiana requests Arkansas
+country_event = {
+	id = lou_csa.5
+	title = lou_csa.5.t
+	desc = lou_csa.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = lou_csa.5.a
+		ai_chance = { factor = 100 }
+		LOU = {
+			transfer_state = 279
+			transfer_state = 536
+			transfer_state = 535
+			transfer_state = 267
+			transfer_state = 265
+			transfer_state = 505
+			add_state_core = 279
+			add_state_core = 536
+			add_state_core = 535
+			add_state_core = 267
+			add_state_core = 265
+			add_state_core = 505
+		}
+	}
+	option = { #no
+		ai_chance = { factor = 0 }
+		name = lou_csa.5.a
+	}
+}
+
+#Plans for a better tmrw
+country_event = {
+	id = lou_csa.6
+	title = lou_csa.6.t
+	desc = lou_csa.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = lou_csa.6.a
+		add_stability = 0.1
+		add_political_power = 50
+	}
+}
+#inner party elections
+country_event = {
+	id = lou_csa.7
+	title = lou_csa.7.t
+	desc = lou_csa.7.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #right
+		name = lou_csa.7.a
+		complete_national_focus = LOU_the_right
+	}
+	option = { #left
+		name = lou_csa.7.b 
+		promote_character = {
+			character = LOU_tony_campolo
+			ideology = theocracy
+		}
+		complete_national_focus = LOU_the_left
+	}
+}
+#story of genesis patriarchal tho
+country_event = {
+	id = lou_csa.8
+	title = lou_csa.8.t
+	desc = lou_csa.8.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #right
+		name = lou_csa.8.a
+		add_ideas = LOU_patriarchy_genesis
+	}
+}
+#opening of orphanages
+country_event = {
+	id = lou_csa.9
+	title = lou_csa.9.t
+	desc = lou_csa.9.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #right
+		name = lou_csa.9.a
+		add_stability = 0.1
+		add_political_power = 50
+	}
+}
+
+#trials after csa collapse begin
+country_event = {
+	id = lou_csa.10
+	title = lou_csa.10.t
+	desc = lou_csa.10.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.10.a
+		swap_ideas = {
+			remove_idea = LOU_csa_ruined_politics
+			add_idea = LOU_csa_ruined_politics2
+		}
+	}
+}
+#trials klan
+country_event = {
+	id = lou_csa.11
+	title = lou_csa.11.t
+	desc = lou_csa.11.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.11.a
+		remove_ideas = LOU_csa_klan_resistance
+	}
+}
+#trials afrikan
+country_event = {
+	id = lou_csa.12
+	title = lou_csa.12.t
+	desc = lou_csa.12.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.12.a
+		remove_ideas = LOU_csa_afrikan_resistance
+	}
+}
+#trials libertarian
+country_event = {
+	id = lou_csa.13
+	title = lou_csa.13.t
+	desc = lou_csa.13.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.13.a
+		remove_ideas = LOU_csa_libertarian_resistance
+	}
+}
+#trials zionist
+country_event = {
+	id = lou_csa.14
+	title = lou_csa.14.t
+	desc = lou_csa.14.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.14.a
+		remove_ideas = LOU_csa_zionist_resistance
+	}
+}
+#trials federalist
+country_event = {
+	id = lou_csa.15
+	title = lou_csa.15.t
+	desc = lou_csa.15.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.15.a
+		remove_ideas = LOU_csa_federalist_resistance
+	}
+}
+#trials libertarian
+country_event = {
+	id = lou_csa.16
+	title = lou_csa.16.t
+	desc = lou_csa.16.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.16.a
+		remove_ideas = LOU_csa_unionist_resistance
+	}
+}
+#dixie general trials
+country_event = {
+	id = lou_csa.17
+	title = lou_csa.17.t
+	desc = lou_csa.17.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_csa.17.a
+		swap_ideas = {
+			remove_idea = LOU_csa_ruined_politics2
+			add_idea = LOU_csa_ruined_politics3
+		}
+	}
+}
+
+#LOU demands hawaii and alaska
+country_event = {
+	id = lou_csa.18
+	title = lou_csa.18.t
+	desc = lou_csa.18.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = lou_csa.18.a
+		LOU = {
+			annex_country  = {
+				target = ROOT 
+			}
+		}
+		
+	}
+	option = { #no
+		name = lou_csa.18.b
+		LOU = {
+			create_wargoal = {
+				target = ROOT
+				type = annex_everything
+			}
+		}
+	}
+}
+
+
+#confederate forces intervene to take louisiana
+news_event = {
+	id = lou_csa.19
+	title = lou_csa.19.t
+	desc = lou_csa.19.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = lou_csa.19.a
+		trigger = {
+			NOT = { tag = LOU }
+		}
+	}
+	option = { 
+		name = lou_csa.19.a
+		add_dynamic_modifier = {
+			modifier = LOU_armed_forces
+		}
+		trigger = {
+			tag = LOU
+		}
+	}
+}
+
+
+# Cajuns
+add_namespace = lou_cajuns
+
+
+#meeting of the military high command
+country_event = {
+	id = lou_cajuns.1
+	title = lou_cajuns.1.t
+	desc = lou_cajuns.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_cajuns.1.a
+		
+	}
+}
+#need for assistance for independence
+country_event = {
+	id = lou_cajuns.2
+	title = lou_cajuns.2.t
+	desc = lou_cajuns.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_cajuns.2.a
+		
+	}
+}
+#ask for foreign aid
+country_event = {
+	id = lou_cajuns.3
+	title = lou_cajuns.3.t
+	desc = lou_cajuns.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_cajuns.3.a
+		swap_ideas = {
+			remove_idea = LOU_neglected_industry
+			add_idea = LOU_neglected_industry2
+		}
+	}
+}
+#declare independence
+country_event = {
+	id = lou_cajuns.4
+	title = lou_cajuns.4.t
+	desc = lou_cajuns.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_cajuns.4.a
+		CSA = {
+			set_autonomy = {
+				target = LOU
+				autonomous_state = autonomy_free
+				end_wars = yes
+				end_civil_wars = yes
+			}
+		}
+		
+	}
+}
+#cajun coup
+country_event = {
+	id = lou_cajuns.5
+	title = lou_cajuns.5.t
+	desc = lou_cajuns.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_cajuns.5.a
+		set_politics = {
+			ruling_party = libertarian_left
+		}
+		add_popularity = {
+			ideology = libertarian_left
+			popularity = 0.2
+		}
+		set_cosmetic_tag = LOU_cajun
+	}
+}
+#cajun intervention in canada
+country_event = {
+	id = lou_cajuns.6
+	title = lou_cajuns.6.t
+	desc = lou_cajuns.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = lou_cajuns.6.a
+		create_wargoal = {
+			target = CAN
+			type = annex_everything
+		}
+		create_wargoal = {
+			target = ONT
+			type = annex_everything
+		}
+		create_wargoal = {
+			target = MRT
+			type = annex_everything
+		}
+		create_wargoal = {
+			target = PTR
+			type = annex_everything
+		}
+		if = { 
+			limit = { is_ai = no }
+			puppet = que
+		}
+	}
+}
+
+
+
+
+
+

@@ -1,0 +1,22 @@
+state={
+	id=560
+	name="STATE_560"
+	provinces={
+		1204 4007 
+	}
+		history={
+			owner = GLA
+			add_core_of = GLA
+			add_core_of = AFS
+			
+			victory_points = {
+			1204 1 #Traverse City
+		}
+			buildings={
+				infrastructure = 4
+			}
+		}
+	manpower=42528
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

@@ -1,0 +1,2154 @@
+focus_tree = {
+	id = the_klan
+	country = {
+		factor = 0
+		modifier = {
+			add = 10 # should be 10
+			tag = KKK			
+		}
+	}
+	#industrial branch
+	focus = {
+		id = KKK_REBUILD_1
+		icon = GFX_goal_focusrebuildapurerdixie
+
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 4
+		y = 1 
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_rebuild_1
+		}
+	}
+
+	focus = {
+		id = KKK_infra
+		icon = GFX_goal_focusrepairourroads
+
+		prerequisite = { focus = KKK_REBUILD_1 }
+		x = 5
+		y = 2
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_timed_idea = {
+    				idea = KKK_rebuild_infra
+    				days = 270
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_infra_N
+		icon = GFX_goal_focusrepairurbaninfrastructure
+
+		prerequisite = { focus = KKK_infra }
+		x = 5
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+    					type = infrastructure
+    					level = 3
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_docks
+		icon = GFX_goal_focusreopendamageddockyards
+
+		prerequisite = { focus = KKK_infra_N }
+		x = 5
+		y = 6
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { is_coastal = yes }
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+    					type = dockyard
+    					level = 3
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_infra_C
+		icon = GFX_goal_focusexpandinfrastructuredevelopment2
+
+		prerequisite = { focus = KKK_infra }
+		x = 7
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+    					type = infrastructure
+    					level = 3
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_mix_fac
+		icon = GFX_goal_focusamericancorporatism
+
+		prerequisite = { focus = KKK_infra_C }
+		x = 7
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+				}
+				add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_REBUILD_2
+		icon = GFX_goal_focusbuildupourindustry
+
+		prerequisite = { focus = KKK_REBUILD_1 }
+		x = 3
+		y = 2
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = { 
+  				remove_idea = KKK_rebuild_1
+  				add_idea = KKK_rebuild_2
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_force_labour
+		icon = GFX_goal_focusforcethemtowork
+
+		prerequisite = { focus = KKK_REBUILD_2 }
+		x = 1
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = -0.1
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 3
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_civs
+		icon = GFX_goal_focusregainindustrialcapacity
+
+		prerequisite = { focus = KKK_REBUILD_2 }
+		x = 3
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_mils
+		icon = GFX_goal_focusprepareforthecomingstrom
+
+		prerequisite = { focus = KKK_civs }
+		x = 3
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = arms_factory
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_research_slot
+		icon = GFX_goal_focusreopenuniversities
+
+		prerequisite = { focus = KKK_mils }
+		x = 3
+		y = 6
+		cost = 7
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = KKK_slavery
+		icon = GFX_goal_focusputthemintheirplace
+
+		prerequisite = { focus = KKK_force_labour }
+		x = 1
+		y = 5
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_slavery 
+		}
+	}
+	#political
+
+
+	focus = {
+		id = KKK_celebrate_our_victory
+		icon = GFX_goal_Birth_of_a_Nation
+
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 15
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 125
+			add_stability = 0.25
+		}
+	}
+
+	focus = {
+		id = KKK_disband_the_militias
+		icon = GFX_goal_Disband_the_Militias
+
+		prerequisite = { focus = KKK_celebrate_our_victory}
+		x = 14
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			delete_unit_template_and_units = {
+    				division_template = "militias"
+    				disband = yes
+			}
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = KKK_enforce_loyalty
+		icon = GFX_goal_Stepback_Military_Rule
+
+		prerequisite = { focus = KKK_celebrate_our_victory}
+		x = 16
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_manpower = -650
+			every_controlled_state = {
+				add_compliance = 5
+			}
+		}
+	}
+
+
+	focus = {
+		id = KKK_The_decion
+		icon = GFX_goal_Discuss_the_Future
+
+		prerequisite = { focus = KKK_enforce_loyalty}
+		prerequisite = { focus = KKK_disband_the_militias}
+		x = 15
+		y = 3
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+    				id = kkk.1
+    				days = 3
+			} 
+		}
+	}
+
+	focus = {
+		id = KKK_slow_and_stedy
+		icon = GFX_goal_A_Traditional_Approach
+		available = {always = no}
+		mutually_exclusive = { focus = KKK_prepare_for_total_war}
+		prerequisite = { focus = KKK_The_decion}
+		x = 12
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = 0.15
+		}
+	}
+
+	focus = {
+		id = KKK_prepare_for_total_war
+		icon = GFX_goal_Younger_Leadership
+		available = {always = no}
+		mutually_exclusive = { focus = KKK_slow_and_stedy}
+		prerequisite = { focus = KKK_The_decion}
+		x = 18
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_war_support = 0.15
+
+		}
+	}
+
+	focus = {
+		id =  KKK_igthers
+		icon = GFX_goal_focusknightsofthesky
+
+
+		prerequisite = { focus = KKK_prepare_for_total_war}
+		x = 17
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = light_fighter
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_cas
+		icon = GFX_goal_focusrainhelluponthem
+
+		prerequisite = { focus = KKK_igthers}
+		x = 17
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cas_bomber
+			}
+		}
+	}
+	focus = {
+		id =  KKK_tac
+		icon = GFX_goal_focusbombthetraitors
+
+
+		prerequisite = { focus = KKK_cas}
+		x = 17
+		y = 8
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = tactical_bomber
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_air_doc
+		icon = GFX_goal_focusadaptourdoctrines
+
+
+		prerequisite = { focus = KKK_igthers}
+		x = 15
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = air_doctrine
+			}	
+			air_experience = 25
+		}
+	}
+
+
+	focus = {
+		id =  KKK_land_doc
+		icon = GFX_goal_focusadaptourtactics
+
+
+		prerequisite = { focus = KKK_prepare_for_total_war}
+		x = 19
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 2
+    				category = land_doctrine
+			}	
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id =  KKK_mechanised
+		icon = GFX_goal_focusthearmyofthefuture
+
+
+		prerequisite = { focus = KKK_land_doc}
+		x = 19
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cat_mechanized_equipment
+			}	
+		}
+	}
+
+	focus = {
+		id =  KKK_marines
+		icon = GFX_goal_focusthemarniesoftheklan
+
+		prerequisite = { focus = KKK_land_doc}
+		x = 21
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = marine_tech
+			}	
+		}
+	}
+
+
+
+	focus = {
+		id =  KKK_naval_doc
+		icon = GFX_goal_focusamphibioustactics
+
+
+		prerequisite = { focus = KKK_marines}
+		x = 22
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 2
+    				category = naval_doctrine
+			}	
+			navy_experience = 35
+		}
+	}
+
+
+	focus = {
+		id =  KKK_ships
+		icon = GFX_goal_focusagreenwaternavy
+		prerequisite = { focus =  KKK_naval_doc}
+		x = 22
+		y = 8
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 0.8
+    				uses = 5
+    				category = naval_equipment
+			}	
+
+		}
+	}
+
+	focus = {
+		id =  KKK_army
+		icon = GFX_goal_focusthearmyoftheklan
+
+
+		prerequisite = { focus = KKK_mechanised}
+		x = 19
+		y = 8
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = armor
+			}	
+		}
+	}
+
+	focus = {
+		id =  KKK_purge
+		icon = GFX_goal_focusoperation
+
+
+		prerequisite = { focus = KKK_army}
+		prerequisite = { focus = KKK_tac}
+		x = 18
+		y = 9
+		cost = 10
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = KKK_purge_te
+			add_ideas = KKK_purge
+			activate_mission = KKK_time
+			country_event = {
+    				id = kkk.2
+    				days = 6
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_miami
+		icon = GFX_goal_focuspurgemiami
+
+
+		prerequisite = { focus = KKK_purge}
+
+		x = 17
+		y = 10
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			580 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_lou
+		icon = GFX_goal_focuspurgelouisiana
+
+
+		prerequisite = { focus = KKK_purge_miami }
+
+		x = 17
+		y = 11
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			312 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_TEX
+		icon = GFX_goal_focuspurgetexas
+
+
+		prerequisite = { focus = KKK_purge_lou }
+
+		x = 17
+		y = 12
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			55 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_HOP
+		icon = GFX_goal_focuspurgenewmexico
+
+
+		prerequisite = { focus = KKK_purge_TEX }
+
+		x = 17
+		y = 13
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			40 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id =  KKK_purge_MOL
+		icon = GFX_goal_focuspurgemolossia
+
+
+		prerequisite = { focus = KKK_purge_HOP }
+
+		x = 16
+		y = 14
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			487 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_salt
+		icon = GFX_goal_focuspurgesaltlakecity
+
+
+		prerequisite = { focus = KKK_purge_HOP }
+
+		x = 18
+		y = 14
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			411 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_PRA
+		icon = GFX_goal_focuscleansecalifornia
+
+		prerequisite = { focus = KKK_purge_MOL }
+		prerequisite = { focus = KKK_purge_salt }
+
+		x = 17
+		y = 15
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			304 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_VIR
+		icon = GFX_goal_focuspurgevirgania
+
+
+		prerequisite = { focus = KKK_purge_miami  }
+
+		x = 14
+		y = 11
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			188 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id =  KKK_purge_WV
+		icon = GFX_goal_focuspurgewestvirgania
+
+
+		prerequisite = { focus = KKK_purge_VIR }
+
+		x = 12
+		y = 12
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			403 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_FRA
+		icon = GFX_goal_focuspurgetheracetraitors
+
+
+		prerequisite = { focus = KKK_purge_VIR }
+
+		x = 14
+		y = 12
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			242 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_FRA_2
+		icon = GFX_goal_focuskeeppushingnorth
+
+		prerequisite = { focus = KKK_purge_FRA }
+		prerequisite = { focus = KKK_purge_WV}
+
+		x = 12
+		y = 13
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			624 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_FME
+		icon = GFX_goal_focuspurgenewengland
+
+		prerequisite = { focus = KKK_purge_FRA_2}
+
+
+		x = 10
+		y = 14
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			172 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_FAS
+		icon = GFX_goal_focuspurgeohio
+
+		prerequisite = { focus = KKK_purge_FRA_2}
+
+
+		x = 12
+		y = 14
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			396 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_GLA
+		icon = GFX_goal_focuspurgethegreatlakes
+
+		prerequisite = { focus = KKK_purge_FRA_2}
+
+
+		x = 14
+		y = 14
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			198 = {
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id =  KKK_purge_USA
+		icon = GFX_goal_focusheisnotourman
+
+		prerequisite = { focus = KKK_purge_GLA focus = KKK_purge_PRA}
+		prerequisite = { focus = KKK_purge_FME focus = KKK_purge_PRA}
+		prerequisite = { focus = KKK_purge_FAS focus = KKK_purge_PRA}
+
+		x = 13
+		y = 16
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_state = { limit = { OR = { state = 375 state = 207 state = 255 state = 416}}
+				add_claim_by = KKK
+				owner = {
+					KKK = {
+						declare_war_on = {
+    							target = PREV
+    							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_offensive_focus
+		icon = GFX_goal_focusprioritizetheoffvenive
+
+
+		prerequisite = { focus = KKK_purge}
+
+		x = 23
+		y = 10
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_purge_always_offensive
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_fill_lines
+		icon = GFX_goal_focusfillthelines
+
+
+		prerequisite = { focus = KKK_purge_offensive_focus }
+
+		x = 20
+		y = 11
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_purge_fill_the_lines
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_stream_line_training
+		icon = GFX_goal_focusfirebaptism
+
+
+		prerequisite = { focus = KKK_purge_fill_lines }
+
+		x = 20
+		y = 12
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_purge_stream_line_training
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_David_conscription
+		icon = GFX_goal_focusspencersconscription
+
+
+		prerequisite = { focus = KKK_purge_stream_line_training }
+
+		x = 20
+		y = 13
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_purge_klans_conscription
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_force_the_to_work
+		icon = GFX_goal_focuslabourcamps
+
+
+		prerequisite = { focus = KKK_purge_offensive_focus }
+
+		x = 24
+		y = 11
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = new_occup
+		}
+	}
+
+
+	focus = {
+		id =  KKK_purge_total_war
+		icon = GFX_goal_focustotalwarmobilisation
+
+
+		prerequisite = { focus = KKK_purge_force_the_to_work }
+
+		x = 22
+		y = 12
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = tot_economic_mobilisation
+
+		}
+	}
+
+	focus = {
+		id =  KKK_direct_line_of_comunication
+		icon = GFX_goal_focusdirectcommand
+
+
+		prerequisite = { focus = KKK_purge_force_the_to_work }
+
+		x = 24
+		y = 13
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_purge_direct_line_of_comunication
+		}
+	}
+
+
+	focus = {
+		id =  KKK_purge_motor
+		icon = GFX_goal_focuspushforfurthermotorisation
+
+
+		prerequisite = { focus = KKK_purge_force_the_to_work }
+
+		x = 26
+		y = 12
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_purge_motor_production
+		}
+	}
+
+	focus = {
+		id =  KKK_purge_tanks_or_mecha
+		icon = GFX_goal_focusthefocusofarmoredvehicleproduction
+
+
+		prerequisite = { focus = KKK_purge_motor }
+
+		x = 26
+		y = 13
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+    				id = kkk.4
+    				days = 2
+			}
+		}
+	}
+
+#First klan path
+
+	focus = {
+		id = KKK_military_control
+		icon = GFX_goal_focusthemilitarymandate
+		available = {always = no}
+		mutually_exclusive = { focus = KKK_keep_old_leadership}
+		prerequisite = { focus = KKK_slow_and_stedy}
+		x = 11
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = KKK_control_from_shadows
+		icon = GFX_goal_focusunseenbutincontrolfixed
+
+
+		prerequisite = { focus = KKK_military_control}
+		x = 9
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_1k_secret_council
+			country_event = {
+    				id = kkk.6
+    				days = 7
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_close_the_border
+		icon = GFX_goal_focusclosetheborder
+
+
+		prerequisite = { focus = KKK_control_from_shadows}
+		x = 9
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_1k_closed_borders_1
+			
+		}
+	}
+
+	focus = {
+		id = KKK_deploy_secret_police
+		icon = GFX_goal_focusourownsecretpolice
+
+
+		prerequisite = { focus = KKK_close_the_border}
+		x = 9
+		y = 9
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+    				remove_idea = KKK_1k_closed_borders_1
+    				add_idea = KKK_1k_closed_borders_2
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_expand_spionage_operations
+		icon =  GFX_goal_focusdoubletheintelligencebudget
+
+
+		prerequisite = { focus = KKK_control_from_shadows}
+		x = 7
+		y = 7
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_1k_control_from_the_shadows_1
+			
+		}
+	}
+
+	focus = {
+		id = KKK_the_klan_knows_all
+		icon = GFX_goal_focusrevivetheudc
+
+
+		prerequisite = { focus = KKK_expand_spionage_operations}
+		x = 7
+		y = 9
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+    				remove_idea = KKK_1k_control_from_the_shadows_1
+    				add_idea = KKK_1k_control_from_the_shadows_2
+			}
+			
+		}
+	}
+
+	focus = {
+		id = KKK_may_the_klan_spread
+		icon = GFX_goal_focusspreadtheklansinfluence
+
+
+		prerequisite = { focus = KKK_the_klan_knows_all}
+		prerequisite = { focus = KKK_deploy_secret_police}
+		x = 8
+		y = 10
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_1k_May_the_klan_spread
+			hidden_effect = {
+				country_event = {
+    					id = kkk.7
+    					days = 14
+				} 
+			}
+		}
+	}
+
+
+	focus = {
+		id = KKK_FLO_5
+		icon = GFX_goal_focusactivateourcellsinflordia
+
+
+		prerequisite = { focus = KKK_may_the_klan_spread}
+
+		x = 5
+		y = 11
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			FLO = {
+				set_country_flag = {
+    					flag = KKK_5th_columb
+    					value = 1
+				}
+				if = {
+					limit = {has_dlc = "La Resistance"}
+					custom_effect_tooltip = KKK_Insurgenciable_dlc
+				}
+				else = {
+					custom_effect_tooltip = KKK_Insurgenciable_ndlc
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_VIR_5
+		icon = GFX_goal_focussetvirginiaalight
+
+
+		prerequisite = { focus = KKK_FLO_5}
+
+		x = 4
+		y = 12
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			VIR = {
+				set_country_flag = {
+    					flag = KKK_5th_columb
+    					value = 1
+				}
+				if = {
+					limit = {has_dlc = "La Resistance"}
+					custom_effect_tooltip = KKK_Insurgenciable_dlc
+				}
+				else = {
+					custom_effect_tooltip = KKK_Insurgenciable_ndlc
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_KFC_5
+		icon = GFX_goal_focusthekentuckyuprising
+
+
+		prerequisite = { focus = KKK_FLO_5}
+
+		x = 6
+		y = 12
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			KFC = {
+				set_country_flag = {
+    					flag = KKK_5th_columb
+    					value = 1
+				}
+				if = {
+					limit = {has_dlc = "La Resistance"}
+					custom_effect_tooltip = KKK_Insurgenciable_dlc
+				}
+				else = {
+					custom_effect_tooltip = KKK_Insurgenciable_ndlc
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_TEX_5
+		icon = GFX_goal_focusinfiltratetexas
+
+
+		prerequisite = { focus = KKK_KFC_5}
+		prerequisite = { focus = KKK_VIR_5}
+
+		x = 5
+		y = 13
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			TEX = {
+				set_country_flag = {
+    					flag = KKK_5th_columb
+    					value = 1
+				}
+				if = {
+					limit = {has_dlc = "La Resistance"}
+					custom_effect_tooltip = KKK_Insurgenciable_dlc
+				}
+				else = {
+					custom_effect_tooltip = KKK_Insurgenciable_ndlc
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_reb_FRA
+		icon = GFX_goal_focusoperationfork
+
+
+		prerequisite = { focus = KKK_TEX_5}
+
+		x = 6
+		y = 14
+		cost = 15
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    				id = kkk.14
+    				days = 70
+    				random_days = 14
+			}
+		}
+
+		completion_reward = {
+			declare_war_on = {
+    				target = FRA
+    				type = annex_everything
+			}
+			division_template = {
+    				name = "Klan men"
+    				is_locked = yes
+   				 regiments = {
+       					infantry = { x = 0 y = 0 }
+        				infantry = { x = 0 y = 1 }
+        				infantry = { x = 0 y = 2 }
+        				infantry = { x = 0 y = 3 }
+        				infantry = { x = 0 y = 4 }
+    				} 
+			}
+			FRA = {
+				random_controlled_state = {
+					create_unit = {
+						division = "division_template = \"Klan men\"	start_experience_factor = 0.1	start_equipment_factor = 0.8"
+						owner = KKK
+						allow_spawning_on_enemy_provs = yes
+						count = 4
+					}
+				}
+				random_controlled_state = {
+					create_unit = {
+						division = "division_template = \"Klan men\"	start_experience_factor = 0.1	start_equipment_factor = 0.8"
+						owner = KKK
+						allow_spawning_on_enemy_provs = yes
+						count = 4
+					}
+				}
+			}	
+		}
+	}
+
+	focus = {
+		id = KKK_reb_USA
+		icon = GFX_goal_focusoperationknife
+
+
+		prerequisite = { focus = KKK_TEX_5}
+
+		x = 4
+		y = 14
+		cost = 15
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    				id = kkk.9
+    				days = 70
+    				random_days = 14
+			}
+		}
+
+		completion_reward = {
+			declare_war_on = {
+    				target = USA
+    				type = annex_everything
+			}
+			division_template = {
+    				name = "Klan men"
+    				is_locked = yes
+   				 regiments = {
+       					infantry = { x = 0 y = 0 }
+        				infantry = { x = 0 y = 1 }
+        				infantry = { x = 0 y = 2 }
+        				infantry = { x = 0 y = 3 }
+        				infantry = { x = 0 y = 4 }
+    				} 
+			}
+			USA = {
+				random_controlled_state = {
+					create_unit = {
+						division = "division_template = \"Klan men\"	start_experience_factor = 0.1	start_equipment_factor = 0.8"
+						owner = KKK
+						allow_spawning_on_enemy_provs = yes
+						count = 4
+					}
+				}
+				random_controlled_state = {
+					create_unit = {
+						division = "division_template = \"Klan men\"	start_experience_factor = 0.1	start_equipment_factor = 0.8"
+						owner = KKK
+						allow_spawning_on_enemy_provs = yes
+						count = 4
+					}
+				}
+			}	
+		}
+	}
+
+#David duke path
+
+	focus = {
+		id = KKK_keep_old_leadership
+		icon = GFX_goal_The_Duke_Reigns_Supreme
+		available = {always = no}
+		mutually_exclusive = { focus = KKK_military_control}
+		prerequisite = { focus = KKK_slow_and_stedy}
+		x = 13
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 35
+		}
+	}
+
+	focus = {
+		id = KKK_unite_the_right
+		icon = GFX_goal_focusunitetheright
+		prerequisite = { focus = KKK_keep_old_leadership}
+		x = 13
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_2k_unite_the_right
+			create_faction = traditionalist
+			country_event = {
+    				id = kkk.10
+    				days = 1
+			} 
+		}
+	}
+
+	focus = {
+		id = KKK_hop_inv
+		icon = GFX_goal_focusailgnthenazis
+		prerequisite = { focus = KKK_unite_the_right}
+		x = 13
+		y = 8
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			unlock_decision_category_tooltip = KKK_faction
+			HOP = {
+				country_event = {
+    					id = kkk.13
+    					days = 1
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_join_army_exercises
+		icon = GFX_goal_focusjointmilitarytraining
+		prerequisite = { focus = KKK_hop_inv}
+		x = 13
+		y = 9
+		cost = 15
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country = {
+				limit = {is_in_faction_with = KKK}
+				army_experience = 30
+				add_doctrine_cost_reduction = {
+					cost_reduction = 0.5
+					uses = 2
+					category = land_doctrine
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_joint_industrial_works
+		icon = GFX_goal_focusrightwingindustry
+		prerequisite = { focus = KKK_hop_inv}
+		x = 15
+		y = 9
+		cost = 20
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country = {
+				limit = {is_in_faction_with = KKK}
+				random_owned_controlled_state = {
+					add_building_construction = {
+	    					type = arms_factory
+	    					level = 2
+	    					instant_build = yes
+					}
+					add_building_construction = {
+	    					type = industrial_complex
+	    					level = 1
+	    					instant_build = yes
+					}
+				add_extra_state_shared_building_slots = 3
+			 }	
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_secure_flo
+		icon = GFX_goal_focussecureflordia
+		prerequisite = { focus = KKK_unite_the_right}
+		x = 11
+		y = 8
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+		bypass = {
+			FLO = {
+				is_in_faction_with = KKK
+			}
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			create_wargoal = {
+    				type = annex_everything
+    				target = FLO
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_mobilise
+		icon = GFX_goal_focusmobilzethewhiteman
+		prerequisite = { focus = KKK_secure_flo}
+		x = 11
+		y = 9
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = KKK_2k_army_expansion
+			country_event = {
+    				id = kkk.11
+    				days = 1
+			} 
+		}
+	}
+
+	focus = {
+		id = KKK_secure_VIR
+		icon = GFX_goal_focusreestabilshcontrolovervirgaina
+		prerequisite = { focus =  KKK_mobilise}
+		x = 10
+		y = 10
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+		bypass = {
+			VIR = {
+				is_in_faction_with = KKK
+			}
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			create_wargoal = {
+    				type = annex_everything
+    				target =VIR
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_reunify
+		icon = GFX_goal_focusuniteawhiteamerica
+		prerequisite = { focus =  KKK_mobilise}
+		x = 10
+		y = 11
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			set_country_flag = reunification_wars
+			unlock_decision_tooltip = reunification_wars
+			country_event = {
+    				id = kkk.12
+    				days = 1
+			} 
+		}
+	}
+
+	focus = {
+		id = KKK_industrial_expansion
+		icon = GFX_goal_focuseconomicmobilzation
+		prerequisite = { focus =  KKK_mobilise}
+		x = 12
+		y = 10
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+	    				type = arms_factory
+	    				level = 3
+	    				instant_build = yes
+				}
+			add_extra_state_shared_building_slots = 3
+			 }
+		}
+	}
+
+	focus = {
+		id = KKK_tanks
+		icon = GFX_goal_focusbuildatankcore
+		prerequisite = { focus = KKK_military_control focus = KKK_keep_old_leadership}
+		x = 11
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+   	 			category = armor
+			}
+		}
+	}
+
+	focus = {
+		id = KKK_planes
+		icon = GFX_goal_focusruletheskies
+		prerequisite = { focus = KKK_tanks}
+		x = 11
+		y = 7
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 0.9
+    				uses = 3
+   	 			category = air_equipment
+			}
+		}
+	}
+}
+
+

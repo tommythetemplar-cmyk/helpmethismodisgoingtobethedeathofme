@@ -1,0 +1,31 @@
+LAS_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+		original_tag = LAS
+	}
+	
+	priority = 90
+	
+	visible = {
+	}
+}
+
+LAS_orange_boys_on_patrol_cat = {
+	icon = usa_congress
+	allowed = {
+		original_tag = LAS
+	}
+
+	priority = 190
+
+}
+
+LAS_orange_young_guard_coup = {
+	icon = usa_congress
+	allowed = {
+		original_tag = LAS
+	}
+
+	priority = 150
+}

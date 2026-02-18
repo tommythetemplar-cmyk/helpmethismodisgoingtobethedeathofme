@@ -1,0 +1,1257 @@
+add_namespace = florida
+
+#eric trump funeral
+country_event = {
+	id = florida.1
+	title = florida.1.t
+	desc = florida.1.d
+	picture = event_barron_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.1.a
+	}
+}
+#acosta-ribas power struggle
+country_event = {
+	id = florida.2
+	title = florida.2.t
+	desc = florida.2.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#acosta
+	option = {
+		name = florida.2.a
+		ai_chance = { factor = 50 }
+		army_experience = 2
+		hidden_effect = {
+			set_country_flag = sided_with_ribas
+		}
+	}
+	#ribas
+	option = {
+		name = florida.2.b
+		ai_chance = { factor = 50 }
+		add_manpower = 500
+		hidden_effect = {
+			set_country_flag = sided_with_acosta
+		}
+	}
+}
+#winning Kanye border raid
+country_event = {
+	id = florida.3
+	title = florida.3.t
+	desc = florida.3.d
+	picture = event_kanye_01
+	is_triggered_only = yes
+	option = {
+		name = florida.3.a
+		add_manpower = 1000
+		add_equipment_to_stockpile = {
+		    type = infantry_equipment
+		    amount = 1400
+		    producer = CSA
+		}
+		add_equipment_to_stockpile = {
+		    type = support_equipment
+		    amount = 500
+		    producer = CSA
+		}
+	}
+}
+#losing Kanye border raid
+country_event = {
+	id = florida.4
+	title = florida.4.t
+	desc = florida.4.d
+	picture = event_kanye_01
+	is_triggered_only = yes
+	option = {
+		name = florida.4.a
+		army_experience = 20
+		add_political_power = -100
+	}
+}
+#Kanye event for beating FLO
+country_event = {
+	id = florida.5
+	title = florida.5.t
+	desc = florida.5.d
+	picture = event_barron_01
+	is_triggered_only = yes
+	option = {
+		name = florida.5.a
+		army_experience = 55
+		air_experience = 5
+	}
+}
+#Kanye event for losing to FLO
+country_event = {
+	id = florida.6
+	title = florida.6.t
+	desc = florida.6.d
+	picture = event_barron_02
+	is_triggered_only = yes
+	option = {
+		name = florida.6.a
+		add_manpower = -700
+		add_stability = -0.05
+	}
+}
+#FLO wants military access
+country_event = {
+	id = florida.7
+	title = florida.7.t
+	desc = florida.7.d
+	#picture = event_barron_02
+	is_triggered_only = yes
+	fire_only_once = yes
+	#yeah
+	option = {
+		name = florida.7.a
+		ai_chance = { factor = 100 }
+		FLO = { 
+			country_event = {
+				id = florida.8
+				hours = 4
+			}
+		}
+	}
+	#fuck off child
+	option = {
+		name = florida.7.b
+		ai_chance = { factor = 0 }
+		FLO = {
+			country_event = {
+				id = florida.9
+				hours = 4
+			}
+		}
+	}
+}
+#Kanye accepts
+country_event = {
+	id = florida.8
+	title = florida.8.t
+	desc = florida.8.d
+	picture = event_kanye_trump_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.8.a
+		give_military_access = CSA
+		CSA = {
+			give_military_access = FLO
+		}
+	}
+}
+#Kanye says no :(
+country_event = {
+	id = florida.9
+	title = florida.9.t
+	desc = florida.9.d
+	picture = event_kanye_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.9.a
+		add_political_power = -150
+	}
+}
+#panhandle treaty
+country_event = {
+	id = florida.10
+	title = florida.10.t
+	desc = florida.10.d
+	#picture = event_barron_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#hell yeah
+	option = {
+		name = florida.10.a
+		ai_chance = { factor = 100 }
+		add_timed_idea = { idea = floridian_panhandle_purchase days = 100 }
+		FLO = {
+			transfer_state = 324
+			transfer_state = 327
+			transfer_state = 323
+			transfer_state = 322
+			transfer_state = 603
+			transfer_state = 602
+		}
+	}
+	#FUCK OFF BITCH!!!!
+	option = {
+		name = florida.10.b
+		ai_chance = { factor = 0 }
+		FLO = {
+			country_event = { id = florida.11 hours = 5 }
+		}
+	}
+}
+#kanye why would you say something so mean ;(
+country_event = {
+	id = florida.11
+	title = florida.11.t
+	desc = florida.11.d
+	picture = event_kanye_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	# :(
+	option = {
+		name = florida.11.a
+		add_stability = -0.3
+		add_war_support = 0.4
+	}
+}
+#Fuentes reports Jeb is revolting
+country_event = {
+	id = florida.12
+	title = florida.12.t
+	desc = florida.12.d
+	picture = event_florida_house
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.12.a
+		hidden_effect = { 
+			 country_event = { 
+				id = florida.13 
+				hours = 6 
+			} 
+			set_country_flag = please_clap_revolution set_capital = 353 
+		}
+		#set_party_name = { 
+		   # ideology = autocratic
+		   # long_name = FLO_america_first_party_long 
+		   # name = FLO_america_first_party
+		#}
+		if = {
+			limit = {
+				has_country_flag = sided_with_ribas
+			}
+			FLO_julio_acosta = {
+				set_nationality = JEB
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = sided_with_acosta
+			}
+			FLO_rafael_ribas = {
+				set_nationality = JEB
+			}
+		}
+        hidden_effect = {
+        	every_unit_leader = {
+        		set_unit_leader_flag = barron_loyalist
+        	}
+        }
+	}
+}
+#Jeb revolt begins
+country_event = {
+	id = florida.13
+	title = florida.13.t
+	desc = florida.13.d
+	picture = event_jeb_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			JEB = {
+				add_state_core = 339
+				transfer_state = 339
+				add_state_core = 581
+				transfer_state = 581
+				transfer_state = 580
+				add_state_core = 580
+				add_state_core = 584
+				transfer_state = 584
+				load_oob = "JEB_revolt"
+			}
+			#transfer_units_fraction= {
+			#    target = JEB
+			#	size = 0.001
+			#	stockpile_ratio = 0.0
+			#	army_ratio = 0.3
+			#	navy_ratio = 0.01
+			#	air_ratio = 0.0
+			#    keep_unit_leaders_trigger = {
+			#      has_unit_leader_flag = barron_loyalist
+			#	}
+			#}
+
+			declare_war_on = {
+			    target = JEB
+			    type = annex_everything
+			}
+			every_state = {
+				limit = { is_core_of = FLO }
+				add_core_of = Jeb
+			}
+		}
+	}
+	option = {
+		name = florida.13.a
+		hidden_effect = {
+			news_event = { id = florida.28 }
+			country_event = { id = florida.29 days = 2 }
+			TEX = {
+				country_event = {
+					id = texas.1
+					days = 1
+				}
+			}
+		}
+	}
+}
+#flavour event- Barron bullying Jeb
+country_event = {
+	id = florida.14
+	title = florida.14.t
+	desc = florida.14.d
+	picture = event_jeb_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.14.a
+	}
+}
+#flavour event- Barronian system
+country_event = {
+	id = florida.15
+	title = florida.15.t
+	desc = florida.15.d
+	picture = event_barron_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.15.a
+	}
+}
+#flavour event- nick rallying supporters
+country_event = {
+	id = florida.16
+	title = florida.16.t
+	desc = florida.16.d
+	picture = event_fuentes_03
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.16.a
+	}
+}
+#flavour event- patrick little is recruited
+country_event = {
+	id = florida.17
+	title = florida.17.t
+	desc = florida.17.d
+	picture = event_patrick_little_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.17.a
+	}
+}
+#flavour event- nick and barron chilling (barron's creedo)
+country_event = {
+	id = florida.18
+	title = florida.18.t
+	desc = florida.18.d
+	picture = event_fuentes_02
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.18.a
+	}
+}
+#flavour event- patrick little purged
+country_event = {
+	id = florida.19
+	title = florida.19.t
+	desc = florida.19.d
+	picture = event_patrick_little_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.19.a
+	}
+}
+#flavour event- patrick loses it all
+country_event = {
+	id = florida.20
+	title = florida.20.t
+	desc = florida.20.d
+	picture = event_patrick_little_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.20.a
+	}
+}
+#flavour event- Jeb is handed over to Donald
+country_event = {
+	id = florida.21
+	title = florida.21.t
+	desc = florida.21.d
+	picture = event_jeb_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.21.a
+	}
+}
+#le Sam Hyde event
+country_event = {
+	id = florida.22
+	title = florida.22.t
+	desc = florida.22.d
+	picture = event_sam_hyde_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.22.a
+		add_corps_commander_role = {
+		  	Character = FLO_sam_hyde_advisor
+		  	traits = { media_personality inflexible_strategist guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+}
+#flavour event- nonracial slavery
+country_event = {
+	id = florida.23
+	title = florida.23.t
+	desc = florida.23.d
+	picture = event_barron_02
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.23.a
+	}
+}
+#flavour event - florida gulag
+country_event = {
+	id = florida.24
+	title = florida.24.t
+	desc = florida.24.d
+	picture = event_barron_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.24.a
+	}
+}
+#flavour event - kanye X barron
+country_event = {
+	id = florida.25
+	title = florida.25.t
+	desc = florida.25.d
+	picture = event_kanye_trump_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.25.a
+	}
+}
+#Pro-Donald fuentes speech
+country_event = {
+	id = florida.26
+	title = florida.26.t
+	desc = florida.26.d
+	picture = event_fuentes_03
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.26.a
+	}
+}
+#country_event = {
+#	id = florida.27
+#	title = florida.27.t
+#	desc = florida.27.d
+#	picture = event_Romanov
+#	trigger = {
+#		has_country_flag = please_clap_revolution
+#		NOT = {
+#			country_exists = JEB
+#		}
+#	}
+#	fire_only_once = yes
+#	option = { #Sure?
+#		name = florida.27.a
+#		RMV = {
+#			add_state_core = 345
+#			transfer_state = 345
+#		}
+#		345 = {
+#			set_state_name = "New Saint Petersburg"
+#			clr_state_flag =  part_of_america
+#		}
+#		ai_chance = { factor = 60 }
+#		add_timed_idea = { idea = Romanov_Purchase days = 120 }
+#	}
+#	option = { #Sure? Play as Romanovs
+#		name = florida.27.b
+#		RMV = {
+#			add_state_core = 345
+#			transfer_state = 345
+#		}
+#		345 = {
+#			set_state_name = "New Saint Petersburg"
+#			clr_state_flag =  part_of_america
+#		}
+#		RMV = { change_tag_from = FLO }
+#		add_timed_idea = { idea = Romanov_Purchase days = 120 }
+#	}
+#	option = { #No wtf
+#		name = florida.27.c
+#		
+#		ai_chance = { factor = 40 }
+#	}
+#}
+#Jebicide News Event
+news_event = {
+	id = florida.28
+	title = florida.28.t
+	desc = florida.28.d
+	picture = event_news_jeb_revolt
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = florida.28.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 2
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "jeb_revolt"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+#Conch Republic becomes free
+country_event = {
+	id = florida.29
+	title = florida.29.t
+	desc = florida.29.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			RMV = {
+				add_state_core = 345
+				transfer_state = 345
+				#country_event = { id = florida.30 days = 3 }
+				inherit_technology = FLO
+			}
+		}
+	}
+	option = {
+		name = florida.29.a
+		add_political_power = -50
+	}
+	#play as
+	option = {
+		name = florida.29.b
+		add_political_power = -50
+		RMV = { change_tag_from = FLO }
+	}
+}
+#Romanov Buyout
+country_event = {
+	id = florida.30
+	title = florida.30.t
+	desc = florida.30.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#not like we have a choice...
+	option = {
+		name = florida.30.a
+		ai_chance = { factor = 10 }
+		hidden_effect = { set_cosmetic_tag = RMV_empire_cosmetic }
+		add_timed_idea = { idea = Romanov_Purchase days = 120 }
+		add_ideas = {
+			RMV_offshore_tax_haven
+			RMV_Anton_Bakov
+			RMV_mercenary_base
+			RMV_conch_republic
+			RMV_conch_empire
+			RMV_nicholas_iii
+		}
+		add_stability = -0.10
+		news_event = { id = florida.31 }
+		add_manpower = 13000
+		division_template = {
+			name = "Russian Division"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			support = {
+				military_police = { x = 0 y = 0 }
+			}
+		}
+		345 = {
+			create_unit = {
+				division = "name = \"Russian Mercenaries\" division_template = \"Russian Division\" start_experience_factor = 0.4" 
+				owner = RMV
+			}
+			create_unit = {
+				division = "name = \"Novorossiyan Mercenaries\" division_template = \"Russian Division\" start_experience_factor = 0.5" 
+				owner = RMV
+			}
+			create_unit = {
+				division = "name = \"Byelarussian Mercenaries\" division_template = \"Russian Division\" start_experience_factor = 0.3" 
+				owner = RMV
+			}
+		}
+	}
+	#obviously not
+	option = {
+		name = florida.30.b
+		ai_chance = { factor = 90 }
+		add_stability = 0.10
+		add_country_flag = conch_has_no_protection
+	}
+}
+#news event for Romanov Purchase
+news_event = {
+	id = florida.31
+	title = florida.31.t
+	desc = florida.31.d
+	picture = GFX_news_event_064
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = florida.31.a
+	}
+}
+#Florida reintegrates the Conch Republic
+country_event = {
+	id = florida.32
+	title = florida.32.t
+	desc = florida.32.d
+	#picture =
+	trigger = {
+		tag = FLO
+		NOT = { country_exists = JEB }
+		RMV = { has_country_flag = conch_has_no_protection }
+	}
+	fire_only_once = yes
+	option = {
+		name = florida.32.a
+		annex_country = { target = RMV }
+	}
+	
+}
+
+country_event = {
+	id = florida.33
+	title = florida.33.t
+	desc = florida.33.d
+	is_triggered_only = yes
+	picture = Barron_walking
+	fire_only_once = yes
+	option = {
+		name = florida.33.a
+		complete_national_focus = FLO_barron
+		country_event = {
+			id = florida.45
+		}
+	}
+	option = {
+		name = florida.33.b
+		complete_national_focus = FLO_fuentes
+		country_event = {
+			id = florida.46
+		}
+	}
+	option = {
+		name = florida.33.c
+		complete_national_focus = FLO_desantis
+		country_event = {
+			id = florida.47
+		}
+	}
+}
+
+country_event = {
+	id = florida.34
+	title = florida.34.t
+	desc = florida.34.d
+	is_triggered_only = yes
+	picture = Fuentes_Trump
+	fire_only_once = yes
+	option = {
+		name = florida.34.a
+		USA = {
+				add_to_faction = FLO
+			}
+	}
+}
+
+country_event = {
+	id = florida.35
+	title = florida.35.t
+	desc = florida.35.d
+	is_triggered_only = yes
+	picture = Fuentes_Event
+	fire_only_once = yes
+	option = {
+		name = florida.35.a
+		NEW = {
+			country_event = Resistance.23
+		}
+	}	
+}
+country_event = {
+	id = florida.36
+	title = florida.36.t
+	desc = florida.36.d
+	is_triggered_only = yes
+	picture = Maine_Failed
+	fire_only_once = yes
+	option = {
+		name = florida.36.a
+			#USA = {
+			#	country_event = 
+			#}
+	}	
+}
+country_event = {
+	id = florida.37
+	title = florida.37.t
+	desc = florida.37.d
+	is_triggered_only = yes
+	picture = Jeb_Event
+	fire_only_once = yes
+	option = {
+		name = florida.37.a
+	}	
+}
+
+country_event = {
+	id = florida.40
+	title = florida.40.t
+	desc = florida.40.d
+	is_triggered_only = yes
+	picture = FLO_governors_office
+	fire_only_once = yes
+	option = {
+		name = florida.40.a
+		hidden_effect = {
+			remove_ideas = FLO_sam_hyde_advisor 
+			remove_ideas = FLO_ashley_moody_advisor
+			remove_ideas = FLO_black_panther_guy_advisor
+			remove_ideas = FLO_kkk_guy_advisor
+			remove_ideas = FLO_neo_nazi_guy_advisor
+			set_country_flag = FLO_many_char_unavailable_flag
+		}
+		add_manpower = -5
+	}	
+}
+
+country_event = {
+	id = florida.41
+	title = florida.41.t
+	desc = florida.41.d
+	is_triggered_only = yes
+	picture = light
+	fire_only_once = yes
+	option = {
+		name = florida.41.a
+		hidden_effect = { 
+			remove_ideas = FLO_nick_fuentes_advisor 
+			set_country_flag = FLO_fuentes_unavailable_flag
+		}
+		add_manpower = -1
+	}	
+}
+
+country_event = {   
+	id = florida.42
+	title = florida.42.t
+	desc = florida.42.d
+	is_triggered_only = yes
+	picture = Grey_Eye
+	fire_only_once = yes
+	option = {
+		name = florida.42.a
+		hidden_effect = {
+			country_event = {
+			id = florida.43
+			hours = 12
+			}
+		}
+	}	
+}
+
+country_event = {   
+	id = florida.43
+	title = florida.43.t
+	desc = florida.43.d
+	is_triggered_only = yes
+	picture = Grey_Eye
+	fire_only_once = yes
+	option = {
+		name = florida.43.a
+		hidden_effect = {
+			country_event = {
+			id = florida.44
+			hours = 12
+			}
+		}
+	}	
+}
+
+country_event = {
+    id = florida.44
+    title = florida.44.t
+    desc = florida.44.d
+    is_triggered_only = yes
+    picture = Jeb_is_back
+    fire_only_once = yes
+    option = {
+        name = florida.44.a
+			GKJ = { change_tag_from = FLO }
+			GKJ = {
+				inherit_technology = FLO
+				every_state = {
+					limit = {
+						is_core_of = FLO
+					}
+					add_core_of = GKJ
+				}
+				every_country_division = {
+					destroy_unit = yes
+				}
+				annex_country = {
+					target = FLO
+					transfer_troops = yes
+				}
+			}
+    }
+}
+
+country_event = {
+	id = florida.45
+	title = florida.45.t
+	desc = florida.45.d
+	picture = Barron_walking
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.45.a
+	}
+}
+
+country_event = {
+	id = florida.46
+	title = florida.46.t
+	desc = florida.46.d
+	picture = Fuentes_Trump
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.46.a
+	}
+}
+
+country_event = {
+	id = florida.47
+	title = florida.47.t
+	desc = florida.47.d
+	picture = desantis_1
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.47.a
+	}
+}
+
+country_event = {
+	id = florida.48
+	title = florida.48.t
+	desc = florida.48.d
+	picture = trump_and_desantis
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.48.a
+	}
+}
+
+country_event = {
+	id = florida.49
+	title = florida.49.t
+	desc = florida.49.d
+	picture = florida_election
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = florida.49.e
+		complete_national_focus = FLO_rubio
+	}
+	option = {
+		name = florida.49.b
+		complete_national_focus = FLO_scott
+	}
+	option = {
+		name = florida.491.a
+		country_event = florida.491
+	}
+}
+country_event = {
+	id = florida.491
+	title = florida.49.t
+	desc = florida.49.d
+	picture = florida_election
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = florida.49.f
+		complete_national_focus = FLO_desantis_true
+	}
+	option = {
+		name = florida.49.c
+		complete_national_focus = FLO_desantis2
+	}
+	option = {
+		name = florida.49.a
+		complete_national_focus = FLO_gaetz
+	}
+	option = {
+		name = florida.491.b
+		country_event = florida.49
+	}
+}
+
+country_event = {
+	id = florida.50
+	title = florida.50.t
+	desc = florida.50.d
+	picture = event_fuentes_03
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.50.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = florida.51
+	title = florida.51.t
+	desc = florida.51.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.51.a
+		add_ideas = {
+			FLO_weed_taxed
+		}
+		add_popularity = {
+			ideology = republican
+			popularity = 0.05
+		}
+	}
+	option = {
+		name = florida.51.b
+		add_ideas = {
+			FLO_weed_untaxed
+		}
+		add_popularity = {
+			ideology = libertarian_right
+			popularity = 0.05
+		}
+	}
+}
+
+country_event = {
+	id = florida.52
+	title = florida.52.t
+	desc = florida.52.d
+	picture = event_brady_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.52.a
+		custom_effect_tooltip = 6_FLO_tt
+	}
+}
+	
+country_event = {
+	id = florida.53
+	title = florida.53.t
+	desc = florida.53.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.53.a
+	}
+}
+
+country_event = {
+	id = florida.54
+	title = florida.54.t
+	desc = florida.54.d
+	picture = event_fuentes_03
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.54.a
+		hidden_effect = { 
+			 country_event = { 
+				id = florida.55 
+				hours = 144
+			} 
+		}
+	}
+}
+
+country_event = {
+	id = florida.55
+	title = florida.55.t
+	desc = florida.55.d
+	picture = event_fuentes_03
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.55.a
+		USA = {
+			add_political_power = 150
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+		IDA = {
+			add_political_power = 150
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+		NEW = {
+			add_political_power = 150
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+}
+
+country_event = {
+	id = florida.56
+	title = florida.56.t
+	desc = florida.56.d
+	picture = event_joey_diaz_1 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.56.a
+		hidden_effect = { 
+			 country_event = { 
+				id = florida.57
+				hours = 72
+			} 
+		}
+	}
+}
+
+country_event = {
+	id = florida.57
+	title = florida.57.t
+	desc = florida.57.d
+	picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.57.a
+	}
+}
+
+country_event = {
+	id = florida.58
+	title = florida.58.t
+	desc = florida.58.d
+	picture = event_st_john_river
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = florida.58.a
+		hidden_effect = { 
+			news_event = { id = News_Events.93 days = 1 }
+			country_event = {
+				id = florida.56
+				days = 70
+			}
+		}
+	}
+	option = {
+		name = florida.58.b
+		set_politics = { ruling_party = republican }
+		set_cosmetic_tag = FLO
+		FLO_ron_desantis = {
+			promote_character = yes
+		}
+		hidden_effect = {
+			custom_effect_tooltip = FLO_caesar_desantis_unfinished_tt
+			hidden_effect = {
+				news_event = { id = News_Events.99 days = 1 }
+				FLO_caesar_desantis = {
+					promote_character = yes
+				}
+				set_party_name = { 
+					ideology = autocratic
+					long_name = "House of New Rome"
+					name = "HNR"
+				}
+				set_politics = { ruling_party = autocratic }
+				add_war_support = 0.10
+				add_popularity = {
+					ideology = autocratic
+					popularity = 0.15
+				}
+				remove_ideas = {
+					FLO_checks
+				}
+				set_cosmetic_tag = FLO_new_rome_tag
+				load_focus_tree = caesar_desantis
+			}
+		}
+	}
+}
+
+add_namespace = caesar_desantis
+
+# Abolishing the house - part 1 (ides of march reference)
+country_event = {
+	id = caesar_desantis.1
+	title = caesar_desantis.1.t
+	desc = caesar_desantis.1.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.1.a
+		hidden_effect = {
+			country_event = {
+				id = caesar_desantis.2
+				hours = 2
+			}
+		}
+	}
+}
+# Abolishing the house - part 2 (ides of march reference)
+country_event = {
+	id = caesar_desantis.2
+	title = caesar_desantis.2.t
+	desc = caesar_desantis.2.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.2.a
+		hidden_effect = {
+			country_event = {
+				id = caesar_desantis.3
+				hours = 16
+			}
+		}
+	}
+	option = {
+		name = caesar_desantis.2.b
+		hidden_effect = {
+			country_event = {
+				id = caesar_desantis.4
+				hours = 18
+			}
+		}
+	}
+}
+# Abolishing the house - part 3 (ides of march reference) - assassination
+country_event = {
+	id = caesar_desantis.3
+	title = caesar_desantis.3.t
+	desc = caesar_desantis.3.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.3.a
+		hidden_effect = {
+			country_event = {
+				id = caesar_desantis.5
+				hours = 4
+			}
+		}
+	}
+}
+# Abolishing the house - part 4 (ides of march reference) - assassination failed
+country_event = {
+	id = caesar_desantis.4
+	title = caesar_desantis.4.t
+	desc = caesar_desantis.4.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.4.a
+	}
+}
+# Abolishing the house - part 5 (ides of march reference) - augustus (judd) takes power
+country_event = {
+	id = caesar_desantis.5
+	title = caesar_desantis.5.t
+	desc = caesar_desantis.5.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.5.a
+	}
+}
+# Abolishing the house - part 6 (ides of march reference) - antony (gaetz) is purged
+country_event = {
+	id = caesar_desantis.6
+	title = caesar_desantis.6.t
+	desc = caesar_desantis.6.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.6.a
+	}
+}
+# Abolishing the house - part 7 (ides of march reference) - cleopatra (nunez) is found
+country_event = {
+	id = caesar_desantis.7
+	title = caesar_desantis.7.t
+	desc = caesar_desantis.7.d
+	#picture = event_joey_diaz_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = caesar_desantis.7.a
+	}
+}

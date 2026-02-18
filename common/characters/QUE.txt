@@ -1,0 +1,159 @@
+characters={
+
+	### Country Leaders ###
+	QUE_yves_francois_blanchet = {
+		name = QUE_yves_francois_blanchet
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/Blanchet.tga"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { QUE_blanchet_trait_1 }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	QUE_sylvain_brouillette = {
+		name = QUE_sylvain_brouillette
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/brouillette.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			traits = { fascist_militia_leader }
+			expire = "2060.1.1.1"
+		}
+	}
+	QUE_francois_legault = {
+		name = "François Legault"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/francois_legault.tga"
+				small = "gfx/interface/ideas/QUE/francois_legault_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/QUE/francois_legault.tga"
+				small = "gfx/interface/ideas/QUE/francois_legault_advisor.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = { QUE_premier_of_quebec }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = QUE_francois_legault_advisor
+			cost = 150
+			allowed = {
+				original_tag = QUE
+			}
+			visible = {
+				original_tag = QUE
+			}
+			available = {
+				has_government = libertarian_left
+			}
+			traits = {
+				QUE_premier_of_quebec
+			}
+		}
+	}
+	QUE_ruba_ghazal = {
+		name = "Ruba Ghazal"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/ruba_ghazal.tga"
+			}
+		}
+		country_leader = {
+			ideology = progressive
+			traits = {}
+		}
+	}
+	QUE_jean_louis_themis = {
+		name = "Jean-Louis Thémis"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/jean_louis_themis.tga"
+			}
+		}
+		country_leader = {
+			ideology = populist_conservatism #note for if anyone makes Quebec content- maybe give this guy a unique ideology? he's really fucking interesting and weird. Has come up with this ideology where society is run by farmers and chefs. Seems deadly serious about it too.
+			traits = {}
+		}
+	}
+	#the communists
+	QUE_pierre_chenier = {
+		name = "Pierre Chénier"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/Pierre_Chenier.tga"
+			}
+		}
+		country_leader = {
+			ideology = communism
+			traits = { QUE_quebecois_lenin }
+		}
+	}
+	QUE_christine_dandenault = {
+		name = "Christine Dandenault"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/Christine_Dandenault.tga"
+			}
+		}
+	}
+	QUE_genevieve_royer = {
+		name = "Genevieve Royer"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/Genevieve_Royer.tga"
+			}
+		}
+	}
+	QUE_claude_moreau = {
+		name = "Claude Moreau"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/Claude_Moreau.tga"
+			}
+		}
+	}
+
+	#ADVISORS
+	QUE_alain_lagace = {
+		name = "Alain Lagacé"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/QUE/alain_lagace_advisor.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/QUE/alain_lagace_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = QUE_alain_lagace_advisor
+			cost = 150
+			allowed = {
+				original_tag = QUE
+			}
+			visible = {
+				original_tag = QUE
+			}
+			available = {
+				
+			}
+			traits = {
+				QUE_kimulator
+			}
+		}
+	}
+}

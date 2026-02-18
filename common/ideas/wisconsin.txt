@@ -1,0 +1,1482 @@
+ideas = {
+
+	#### STARTING IDEAS ####
+
+	country = {
+		KMT_coalition_of_the_willing = {
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			allowed = { original_tag = KMT }
+			modifier = {
+				political_power_factor = -0.25
+				war_support_factor = 0.10
+				stability_factor = -0.15
+				conscription_factor = 0.05
+				libertarian_right_acceptance = -50
+				republican_acceptance = 10
+				democrat_acceptance = 10
+				libertarian_left_acceptance = 10
+				autocratic_acceptance = 10
+			}
+		}
+	
+
+		KMT_weather_underground_militia = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = authoritarian_left }
+			modifier = {
+				political_power_factor = -0.05
+				war_support_factor = 0.05
+				stability_factor = -0.05
+				modifier_army_sub_unit_militia_attack_factor = 0.05
+				modifier_army_sub_unit_militia_defence_factor = 0.05
+				modifier_army_sub_unit_militia_speed_factor = 0.1
+			}
+		}
+	
+
+		KMT_struggling_industry = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			cancel = { 
+              num_of_civilian_factories > 9
+            }
+			modifier = {
+				production_factory_max_efficiency_factor = -0.10
+				production_factory_efficiency_gain_factor = -0.10
+				production_speed_buildings_factor = -0.25
+			
+				custom_modifier_tooltip = KMT_ten_or_more_factories_tt
+			}
+		}
+		
+		
+		KMT_poorly_organized_state = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				conscription_factor = -0.75
+				training_time_factor = 0.25
+			}
+		}
+
+	#### OTHER IDEAS ####
+
+
+		KMT_rallying_the_wisconsinites = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			modifier = {
+				weekly_manpower = 1000
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				production_speed_buildings_factor = 0.15
+			}
+		}
+
+
+		KMT_treaty_with_det = {
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+            modifier = {
+				custom_modifier_tooltip = KMT_tomah_pact_tt
+            }
+            cancel = { 
+              NOT = { country_exists = GLA }
+            }
+            on_remove = {
+				if = {
+					limit = {
+						AND = {
+							tag = KMT
+							any_owned_state = { has_dynamic_modifier = { modifier = det_claimed_state } }
+						}
+					}					
+                	country_event = {
+                  		id = wisconsin.11
+                  		days = 2
+               		}
+            	}
+
+				else_if = {
+					limit = {
+						AND = {
+							tag = DET
+							any_owned_state = { has_dynamic_modifier = { modifier = kmt_claimed_state } }
+						}
+					}					
+                	country_event = {
+                  		id = wisconsin.12
+                  		days = 2
+               		}
+            	}
+        	}
+		}
+
+
+		KMT_agency_expanded = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				operative_slot = 1
+				agency_upgrade_time = -0.15
+			}
+		}
+	
+
+		KMT_guerrilla = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.1
+				army_speed_factor = 0.05
+				army_morale_factor = 0.05
+				cas_damage_reduction = 0.15
+				dig_in_speed_factor = 0.15
+				pocket_penalty = -0.3
+				org_loss_when_moving = -0.1
+				army_org_factor = -0.1
+			}
+		}
+	
+
+		KMT_weather_underground_militia_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = authoritarian_left }
+			modifier = {
+				political_power_factor = -0.10
+				war_support_factor = 0.10
+				stability_factor = -0.10
+				modifier_army_sub_unit_militia_attack_factor = 0.15
+				modifier_army_sub_unit_militia_defence_factor = 0.15
+				modifier_army_sub_unit_militia_speed_factor = 0.15
+				authoritarian_left_drift = 0.02
+			}
+		}
+
+
+		KMT_forest_division = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				custom_modifier_tooltip = KMT_forest_division_tt
+			}
+		}
+
+
+		KMT_the_fight_of_our_lives = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			cancel = { 
+            	NOT = { country_exists = GLA }
+            }
+			modifier = {
+				surrender_limit = 0.1
+				political_power_gain = 0.1
+				stability_factor = 0.05
+				war_support_factor = 0.10
+				offensive_war_stability_factor = 0.8
+				equipment_capture = 0.1
+				industry_free_repair_factor = 0.1
+				intel_network_gain_factor = 0.5
+				weekly_manpower = 300
+				custom_modifier_tooltip = KMT_tomah_pact_tt
+			}
+		}
+
+
+		KMT_forward = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			targeted_modifier = {
+				tag = GLA
+				attack_bonus_against = 0.3
+   				breakthrough_bonus_against = 0.05
+			}
+		}
+
+
+		KMT_holding_the_line = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			modifier = {
+				production_speed_bunker_factor = 0.5
+				production_speed_infrastructure_factor = 0.15
+				production_speed_supply_node_factor = 1
+				production_speed_rail_way_factor = 0.4
+			}			
+		}
+
+
+		KMT_the_fight_of_our_lives_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			cancel = {
+            	NOT = { country_exists = GLA }
+            }
+			targeted_modifier = {
+			    tag = GLA
+			    defense_bonus_against = 0.1
+			}
+			modifier = {
+				surrender_limit = 0.15
+				political_power_gain = 0.1
+				stability_factor = 0.05
+				war_support_factor = 0.10
+				offensive_war_stability_factor = 0.8
+				equipment_capture = 0.1
+				industry_free_repair_factor = 0.1
+				intel_network_gain_factor = 0.5
+				weekly_manpower = 300
+				custom_modifier_tooltip = KMT_tomah_pact_tt
+			}
+		}
+
+
+		KMT_dairy_industry_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				monthly_population = 0.05
+				stability_factor = 0.05
+				out_of_supply_factor = -0.05
+				production_speed_buildings_factor = 0.05 
+			}
+		}
+
+
+		KMT_transportation_effort_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }	
+			modifier = {
+				production_speed_infrastructure_factor = 0.1
+				production_speed_rail_way_factor = 0.1
+				production_speed_supply_node_factor = 0.3
+			}
+		}
+
+
+		KMT_coalition_of_the_willing_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }		
+			modifier = {
+				political_power_factor = -0.35
+				war_support_factor = 0.05
+				stability_factor = -0.15
+			}
+		}
+
+
+		KMT_entryism = {
+			allowed = { original_tag = KMT NOT = { has_government = authoritarian_left } }
+			allowed_civil_war = { always = yes }
+			cancel = { has_government = authoritarian_left }
+			on_remove = {
+				if = {
+					limit = { has_government = authoritarian_left }
+					add_political_power = 50
+				}
+				else_if = {
+					limit = {
+						has_idea = KMT_weather_underground_militia
+					}
+					swap_ideas = {
+    					remove_idea = KMT_weather_underground_militia
+    					add_idea = KMT_weather_underground_militia_2
+					}
+				}
+				else = {
+					swap_ideas = {
+    					remove_idea = KMT_weather_underground_militia_1
+    					add_idea = KMT_weather_underground_militia_2
+					}
+				}
+			}
+			modifier = {
+				political_power_cost = 0.3
+				stability_factor = -0.05
+				weekly_manpower = -200
+				consumer_goods_factor = 0.1
+				party_popularity_stability_factor = -0.5
+				custom_modifier_tooltip = KMT_entryism_end_tt
+			}
+		}
+
+
+		KMT_weather_underground_militia_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				modifier_army_sub_unit_militia_attack_factor = 0.025
+				modifier_army_sub_unit_militia_defence_factor = 0.025
+				modifier_army_sub_unit_militia_speed_factor = 0.025
+			}
+			on_add = {
+				retire_character = KMT_Bill_Ayers
+				retire_character = KMT_Bernardine_Dohrn
+				set_division_force_allow_recruiting = { division_template = "Weathermen Militia" }
+				set_division_template_lock = { division_template = "Weathermen Militia" is_locked = no }
+			}
+		}
+
+
+		KMT_republican_wisconsin = {
+			allowed = { original_tag = KMT has_government = republican }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				republican_drift = 0.05
+				war_support_factor = 0.05
+				consumer_goods_factor = -0.1
+			}
+		}
+
+
+		KMT_republican_wisconsin_1 = {
+			allowed = { original_tag = KMT has_government = republican }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				republican_drift = 0.07
+				war_support_factor = 0.05
+				stability_factor = -0.05
+				political_power_gain = 0.35
+				consumer_goods_factor = -0.1
+			}
+		}
+
+
+		KMT_republican_wisconsin_2 = {
+			allowed = { original_tag = KMT has_government = republican }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				republican_drift = 0.08
+				war_support_factor = 0.05
+				stability_factor = 0.05
+				political_power_gain = 0.20
+				consumer_goods_factor = -0.15
+			}
+		}
+
+
+		KMT_abortion_complete_ban = {
+			allowed = { original_tag = KMT has_government = republican }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				republican_drift = 0.02
+				monthly_population = 0.1
+				stability_factor = -0.05
+			}
+		}
+
+
+		KMT_abortion_partial_ban = {
+			allowed = { original_tag = KMT has_government = republican }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				monthly_population = 0.07
+			}
+		}
+
+
+		KMT_republican_wisconsin_3 = {
+			allowed = { original_tag = KMT has_government = republican }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				republican_drift = 0.1
+				war_support_factor = 0.1
+				stability_factor = 0.1
+				political_power_gain = 0.25
+				consumer_goods_factor = -0.2
+			}
+		}
+
+
+		KMT_democrat_wisconsin = {
+			allowed = { original_tag = KMT has_government = democrat }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				democrat_drift = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_speed_buildings_factor = 0.05 
+			}
+		}
+
+
+		KMT_democrat_wisconsin_1 = {
+			allowed = { original_tag = KMT has_government = democrat }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				democrat_drift = 0.07
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = 0.1
+			}
+		}
+
+
+		KMT_democrat_wisconsin_2 = {
+			allowed = { original_tag = KMT has_government = democrat }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				democrat_drift = 0.08
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = 0.15
+				political_power_gain = 0.25
+			}
+		}
+
+
+		public_healthcare_system = {
+			allowed = { original_tag = KMT has_government = democrat }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				stability_factor = 0.05
+				army_morale_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05 
+				consumer_goods_factor = 0.05
+				political_power_cost = 0.1
+			}
+		}
+
+
+		KMT_democrat_wisconsin_3 = {
+			allowed = { original_tag = KMT has_government = democrat }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				democrat_drift = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = 0.05
+				political_power_gain = 0.30
+			}
+		}
+
+
+		KMT_guerrilla_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_speed_factor = 0.1
+				army_morale_factor = 0.1
+				cas_damage_reduction = 0.15
+				dig_in_speed_factor = 0.15
+				pocket_penalty = -0.3
+				org_loss_when_moving = -0.15
+				army_org_factor = -0.05
+			}
+		}
+
+
+		KMT_traditional_army = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_attack_factor = 0.075
+				army_defence_factor = 0.075
+				army_org_factor = 0.15	
+				max_dig_in = -1
+				max_planning_factor = 0.15
+			}
+		}
+
+
+		KMT_military_infraestructure_buildup = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				production_speed_air_base_factor = 0.15
+				production_speed_anti_air_building_factor = 0.15
+				production_speed_rocket_site_factor = 0.15
+				production_speed_radar_station_factor = 0.15
+				production_speed_bunker_factor = 0.05
+				production_speed_coastal_bunker_factor = 0.05
+			}
+		}
+
+
+		KMT_mass_producing_basic_guns = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.15 instant = yes
+					reliability = -0.02 instant = yes
+				}
+			}
+		}
+
+
+		KMT_vietnam_learning = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_attack_against_major_factor = 0.05
+				army_defence_against_major_factor = 0.1
+				dig_in_speed = 1	
+				max_dig_in = 2
+			}
+		}
+
+
+		KMT_guerrilla_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_speed_factor = 0.1
+				army_morale_factor = 0.1
+				cas_damage_reduction = 0.15
+				dig_in_speed_factor = 0.15
+				pocket_penalty = -0.3
+				org_loss_when_moving = -0.15
+				army_org_factor = -0.05
+				supply_consumption_factor = -0.15
+				no_supply_grace = 36
+				out_of_supply_factor = -0.15
+			}
+		}
+
+
+		KMT_guerrilla_3 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.2
+				army_speed_factor = 0.1
+				army_morale_factor = 0.1
+				cas_damage_reduction = 0.15
+				dig_in_speed_factor = 0.15
+				pocket_penalty = -0.3
+				org_loss_when_moving = -0.15
+				supply_consumption_factor = -0.15
+				no_supply_grace = 36
+				out_of_supply_factor = -0.15
+				conscription = 0.02
+				max_planning_factor = 0.1
+				planning_speed = 0.2
+			}
+		}
+
+
+		KMT_artillery_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			equipment_bonus = {
+				artillery = {
+					soft_attack = 0.15 instant = yes
+					hard_attack = 0.05 instant = yes
+					breakthrough = 0.05 instant = yes
+					defense = 0.15 instant = yes
+				}
+			}
+		}
+
+
+		KMT_traditional_army_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.15	
+				max_dig_in = -1
+				max_planning_factor = 0.15
+				army_speed_factor = 0.2
+			}
+		}
+
+
+		KMT_traditional_army_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_attack_factor = 0.2
+				breakthrough_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.2
+				max_dig_in = -1
+				max_planning_factor = 0.2
+				army_speed_factor = 0.2
+			}
+		}
+
+
+		KMT_moving_forward = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_speed_factor = 0.05
+				research_speed_factor = 0.1
+			}
+		}
+
+
+		KMT_glorious_army = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_speed_factor = 0.05
+				experience_gain_army = 0.5
+				conscription_factor = 0.1
+			}
+		}
+
+
+		KMT_airforce = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				air_accidents_factor = -0.05
+				air_agility_factor = 0.1
+				air_attack_factor = 0.01
+				air_defence_factor = 0.01
+			}
+		}
+
+
+		KMT_airforce_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				air_accidents_factor = -0.05
+				air_agility_factor = 0.1
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				ground_attack_factor = 0.1
+				air_night_penalty = -0.2
+				air_training_xp_gain_factor = 0.25
+			}
+		}
+
+
+		KMT_airforce_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				air_accidents_factor = -0.15
+				air_agility_factor = 0.15
+				air_attack_factor = 0.15
+				air_defence_factor = 0.15
+				ground_attack_factor = 0.1
+				air_night_penalty = -0.2
+				air_training_xp_gain_factor = 0.25
+				air_wing_xp_loss_when_killed_factor = -0.15
+				air_ace_generation_chance_factor = 0.5
+			}
+		}
+
+
+		KMT_navy = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				convoy_retreat_speed = 0.25
+				experience_gain_navy_unit_factor = 0.1
+				naval_morale_factor = 0.3
+			}
+		}
+
+
+		KMT_navy_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				convoy_retreat_speed = 0.25
+				experience_gain_navy_unit_factor = 0.15
+				naval_morale_factor = 0.3
+				naval_coordination = 0.3
+				navy_anti_air_attack_factor = 0.1
+				naval_critical_effect_factor = -0.1
+			}
+		}
+
+
+		KMT_navy_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				convoy_retreat_speed = 0.3
+				experience_gain_navy_unit_factor = 0.15
+				naval_morale_factor = 0.3
+				naval_coordination = 0.3
+				navy_anti_air_attack_factor = 0.1
+				naval_critical_effect_factor = -0.1
+				convoy_raiding_efficiency_factor = 0.2
+				naval_retreat_speed = 0.3
+				naval_speed_factor = 0.3
+			}
+		}
+
+
+		KMT_navy_3 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				convoy_retreat_speed = 0.3
+				experience_gain_navy_unit_factor = 0.15
+				naval_morale_factor = 0.3
+				naval_coordination = 0.3
+				navy_anti_air_attack_factor = 0.1
+				naval_critical_effect_factor = -0.1
+				convoy_raiding_efficiency_factor = 0.2
+				naval_retreat_speed = 0.3
+				naval_speed_factor = 0.3
+				naval_hit_chance = 0.25
+				naval_damage_factor = 0.25
+				naval_defense_factor = 0.25
+			}
+		}
+
+
+		KMT_navy_4 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				convoy_retreat_speed = 0.3
+				experience_gain_navy_unit_factor = 0.15
+				naval_morale_factor = 0.3
+				naval_coordination = 0.3
+				navy_anti_air_attack_factor = 0.1
+				naval_critical_effect_factor = -0.1
+				convoy_raiding_efficiency_factor = 0.2
+				naval_retreat_speed = 0.3
+				naval_speed_factor = 0.3
+				naval_hit_chance = 0.25
+				naval_damage_factor = 0.25
+				naval_defense_factor = 0.25
+				air_carrier_night_penalty_reduction_factor = 0.25
+			}
+		}
+
+
+		KMT_airforce_3 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				air_accidents_factor = -0.15
+				air_agility_factor = 0.15
+				air_attack_factor = 0.15
+				air_defence_factor = 0.15
+				ground_attack_factor = 0.1
+				air_night_penalty = -0.2
+				air_training_xp_gain_factor = 0.25
+				air_wing_xp_loss_when_killed_factor = -0.15
+				air_ace_generation_chance_factor = 0.5
+				navy_carrier_air_agility_factor = 0.1
+				sortie_efficiency = 0.2
+			}
+		}
+
+
+		KMT_new_industry = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05 
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+
+		KMT_new_industry_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.15 
+				production_factory_max_efficiency_factor = 0.15
+				production_oil_factor = 0.05
+				stability_factor = -0.05
+				war_support_factor = 0.05
+			}
+		}
+
+
+		KMT_new_industry_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.05 
+				production_factory_max_efficiency_factor = 0.05
+				industry_free_repair_factor = 0.1
+				consumer_goods_factor = -0.1
+				global_building_slots = 1
+				stability_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+
+
+		KMT_dairy_industry_idea_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				monthly_population = 0.1
+				stability_factor = 0.05
+				out_of_supply_factor = -0.05
+				production_speed_buildings_factor = 0.05
+				supply_node_range = 0.1
+				supply_combat_penalties_on_core_factor = -0.15
+			}
+		}
+
+
+		KMT_steel_belt = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.2
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+
+		KMT_dairy_industry_idea_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				monthly_population = 0.15
+				stability_factor = 0.1
+				out_of_supply_factor = -0.1
+				production_speed_buildings_factor = 0.1
+				supply_node_range = 0.1
+				supply_combat_penalties_on_core_factor = -0.15
+			}
+		}
+
+
+		KMT_research = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				military_industrial_organization_research_bonus = 0.1
+				research_speed_factor = 0.1
+			}
+		}
+
+
+		KMT_nuclear_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				research_speed_factor = 0.05
+				nuclear_production_factor = 0.25
+				production_speed_industrial_complex_factor = 0.05
+				stability_factor = -0.05
+				political_power_gain = 0.1
+			}
+		}
+
+
+		KMT_renewables_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				stability_factor = 0.1
+				political_power_cost = 0.1
+				fuel_gain_factor = -0.15
+				consumer_goods_factor = -0.05
+			}
+		}
+
+
+		KMT_gas_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				country_resource_oil = 50
+				stability_factor = -0.1
+				political_power_gain = 0.1
+				fuel_gain_factor = 0.1
+			}
+		}
+
+
+		KMT_steel_belt_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				stability_factor = 0.15
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.2
+			}
+		}
+
+
+		KMT_real_american_spirit_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				political_power_gain = 0.25
+				army_attack_factor = 0.1
+				production_speed_arms_factory_factor = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+
+		KMT_great_lakes_unbound_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				consumer_goods_factor = -0.05
+				construction_speed_factor = 0.10
+				army_org_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+
+
+		KMT_socialized_healthcare = {
+			allowed = {
+				original_tag = KMT
+			}
+			cancel = {
+				NOT = {
+					OR = {
+						has_government = authoritarian_left
+						has_government = libertarian_left
+					}
+				}
+			}
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				monthly_population = 0.1
+				political_power_cost = 0.05
+				authoritarian_left_drift = 0.02
+			}
+		}
+
+
+		KMT_permanent_revolution_idea = {
+			allowed = {
+				original_tag = KMT
+			}
+			cancel = {
+				NOT = {
+					OR = {
+						has_government = authoritarian_left
+						has_government = libertarian_left
+					}
+				}
+			}
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				authoritarian_left_drift = 0.05
+				war_support_factor = 0.1
+				political_power_gain = 0.3
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+
+
+		KMT_weather_underground_militia_3 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = authoritarian_left }
+			modifier = {
+				war_support_factor = 0.10
+				stability_factor = -0.15
+				modifier_army_sub_unit_militia_attack_factor = 0.15
+				modifier_army_sub_unit_militia_defence_factor = 0.15
+				modifier_army_sub_unit_militia_speed_factor = 0.15
+				authoritarian_left_drift = 0.05
+			}
+		}
+
+
+		KMT_weather_underground_militia_4 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = libertarian_left }
+			modifier = {
+				war_support_factor = 0.05
+				modifier_army_sub_unit_militia_attack_factor = 0.15
+				modifier_army_sub_unit_militia_defence_factor = 0.15
+				modifier_army_sub_unit_militia_speed_factor = 0.15
+			}
+		}
+
+
+		KMT_permanent_revolution_idea_1 = {
+			allowed = {
+				original_tag = KMT
+			}
+			cancel = {
+				NOT = {
+					OR = {
+						has_government = authoritarian_left
+						has_government = libertarian_left
+					}
+				}
+			}
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				libertarian_left_drift = 0.05
+				stability_factor = 0.1
+				political_power_gain = 0.3
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+
+
+		KMT_prepared_for_an_invasion = {
+			allowed = {
+				original_tag = KMT
+			}
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				army_morale_factor = 0.05
+				recon_factor_while_entrenched = 0.1
+				army_core_defence_factor = 0.1
+				army_defence_against_major_factor = 0.05
+				army_attack_against_major_factor = 0.05
+			}
+		}
+
+
+		KMT_state_defense_idea = {
+			allowed = {	original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				drift_defence_factor = 0.2
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				army_defence_factor = 0.1
+			}
+		}
+
+
+		KMT_state_defense_idea_1 = {
+			allowed = {	original_tag = KMT }
+			allowed_civil_war = { always = yes }		
+			modifier = {
+				drift_defence_factor = 0.2
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				army_defence_factor = 0.1
+				authoritarian_left_drift = 0.05
+			}
+		}
+
+
+		KMT_weather_underground_militia_5 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = authoritarian_left }
+			modifier = {
+				war_support_factor = 0.10
+				stability_factor = -0.10
+				modifier_army_sub_unit_militia_attack_factor = 0.2
+				modifier_army_sub_unit_militia_defence_factor = 0.2
+				modifier_army_sub_unit_militia_speed_factor = 0.2
+				authoritarian_left_drift = 0.05
+			}
+		}
+
+
+		KMT_feeding_the_poor = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				stability_weekly = 0.002
+				political_power_cost = 0.05
+				libertarian_left_drift = 0.05
+				weekly_manpower = 1000
+			}
+		}
+
+
+		KMT_reliefing_the_middle_class = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { always = yes }
+			modifier = {
+				stability_weekly = 0.002
+				consumer_goods_factor = 0.1
+				libertarian_left_drift = 0.05
+				production_speed_buildings_factor = 0.2
+				research_speed_factor = 0.25			
+			}
+		}
+
+
+		KMT_unholy_coalition = {
+			allowed_civil_war = { always = yes }
+			allowed = { original_tag = KMT }
+			modifier = {
+				political_power_factor = -0.15
+				war_support_factor = 0.15
+				stability_factor = -0.10
+				conscription_factor = 0.05
+				libertarian_right_acceptance = 10
+				libertarian_left_acceptance = 10
+				autocratic_acceptance = 10
+			}
+		}
+
+
+		KMT_sabotage = {
+			allowed_civil_war = { always = yes }
+			allowed = { original_tag = KMT }
+			modifier = {
+				political_power_factor = -0.5
+				stability_factor = -0.10
+				encryption_factor = -0.5
+				production_speed_buildings_factor = -0.5
+				army_attack_factor = -0.25	
+				army_defence_factor = -0.25
+			}
+		}
+
+
+		KMT_push = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }
+			modifier = {
+				army_attack_factor = 0.3
+   				breakthrough_factor = 0.05
+			}
+		}
+
+
+		KMT_its_ok_to_be_white_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }
+			modifier = {
+				stability_factor = 0.1
+   				political_power_factor = 0.25
+			}
+		}
+
+
+		KMT_yockey_imperium = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }
+			modifier = {
+				stability_weekly = 0.002
+				war_support_weekly = 0.002
+				offensive_war_stability_factor = 0.25
+				justify_war_goal_time = -0.5
+			}
+		}
+
+		KMT_rallying_the_snyder_bros = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				weekly_manpower = 1500
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				political_power_factor = 0.15
+			}
+		}
+
+		KMT_the_spartans = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				army_core_defence_factor = 0.15
+				surrender_limit = 0.1
+				production_lack_of_resource_penalty_factor = -0.25
+			}
+		}
+
+		KMT_the_persians = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				conscription = 0.05
+				army_speed_factor = 0.05
+				army_attack_factor = 0.05
+			}
+		}
+
+		KMT_affsp = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				stability_weekly = 0.001
+				monthly_population = 0.1
+				political_power_cost = 0.1
+			}
+		}
+
+		KMT_ecospiritualism_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				political_power_factor = 0.1
+				libertarian_left_drift = 0.01
+			}
+		}
+
+		KMT_ecospiritualism_idea_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				political_power_factor = 0.1
+				libertarian_left_drift = 0.05
+			}
+		}
+
+		KMT_caring_state = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				stability_weekly = 0.001
+				political_power_cost = 0.1
+				research_speed_factor = 0.25
+			}
+		}
+
+		KMT_ecospiritualism_idea_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.1
+				political_power_factor = 0.15
+				libertarian_left_drift = 0.05
+				experience_gain_army = 0.05
+				experience_gain_navy = 0.02
+				experience_gain_air = 0.02
+			}
+		}
+
+		KMT_interfaith_dialogue_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				stability_factor = 0.2
+				political_power_factor = 0.1
+				libertarian_left_drift = 0.03
+			}
+		}
+
+		KMT_interfaith_dialogue_idea_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				stability_factor = 0.25
+				war_support_factor = 0.1
+				political_power_factor = 0.15
+				libertarian_left_drift = 0.05
+				army_attack_factor = 0.2
+			}
+		}
+
+		KMT_revenge = {
+			allowed = { original_tag = KMT }
+			targeted_modifier = {
+				tag = HLY
+				attack_bonus_against = 2
+   				breakthrough_bonus_against = 1
+			}
+		}
+
+		KMT_border_turret_initiative = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes
+			modifier = {
+				war_support_factor = 0.1
+				army_defence_factor = 0.2
+				production_speed_bunker_factor = 0.75
+				production_speed_anti_air_building_factor = 0.5
+			}
+		}
+
+		KMT_coalition_of_the_willing_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { NOT = { has_government = authoritarian_left } }		
+			modifier = {
+				political_power_factor = 0.05
+				war_support_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+
+		KMT_catholic_america_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }	
+			modifier = {
+				political_power_cost = 0.15
+				consumer_goods_factor = 0.15
+				war_support_factor = 0.05
+				stability_factor = 0.05
+				autocratic_drift = 0.01
+			}
+		}
+
+		KMT_catholic_america_idea_1 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }	
+			modifier = {
+				political_power_cost = 0.1
+				consumer_goods_factor = 0.1
+				war_support_factor = 0.1
+				stability_factor = 0.1
+				autocratic_drift = 0.03
+			}
+		}
+
+		KMT_catholic_america_idea_2 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }	
+			modifier = {
+				political_power_cost = 0.05
+				consumer_goods_factor = 0.05
+				war_support_factor = 0.15
+				stability_factor = 0.15
+				autocratic_drift = 0.07
+				resistance_growth_on_our_occupied_states = 0.1
+				conscription_factor = 0.05
+			}
+		}
+
+		KMT_rallying_the_faithful = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }	
+			modifier = {
+				weekly_manpower = 250
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		KMT_deus_vult_idea = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }	
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.05
+				air_superiority_bonus_in_combat = 0.05
+				army_strength_factor = 0.05
+				max_planning_factor = 0.25
+			}
+		}
+
+		KMT_catholic_america_idea_3 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = { has_government = autocratic }	
+			modifier = {
+				war_support_factor = 0.15
+				stability_factor = 0.15
+				autocratic_drift = 0.1
+				resistance_growth_on_our_occupied_states = 0.15
+				conscription_factor = 0.1
+				compliance_gain = 0.05
+			}
+		}
+		KMT_catholic_america_idea_4 = {
+			allowed = { original_tag = KMT }
+			allowed_civil_war = yes	
+			modifier = {
+				war_support_factor = 0.2
+				stability_factor = 0.2
+				resistance_growth_on_our_occupied_states = 0.2
+				conscription_factor = 0.2
+				compliance_gain = 0.1
+			}
+		}
+
+
+	}
+
+
+	industrial_concern = {
+	
+		KMT_john_deere = {
+			picture = john_deere
+			allowed = {
+				original_tag = KMT
+			}
+			available = {
+			    has_completed_focus = KMT_dairy_industry
+			}			
+			cost = 50
+			removal_cost = 0			
+			research_bonus = {
+				industry = 0.05
+			}
+			modifier = {
+				consumer_goods_factor = 0.15
+				political_power_gain = 0.1
+			}
+			traits = { industrial_concern }
+		}
+
+		KMT_kohler = {			
+			picture = kohler
+			allowed = {
+				original_tag = KMT
+			}
+			available = {
+			    has_completed_focus = KMT_manufactoring_industry
+			}			
+			cost = 150
+			removal_cost = 0			
+			research_bonus = {
+				industry = 0.15
+			}			
+			traits = { industrial_concern }
+		}
+
+		KMT_milwaukee_tool = {			
+			picture = milwaukee_tool
+			allowed = {
+				original_tag = KMT
+			}
+			available = {
+			    has_completed_focus = KMT_tech_revolution
+			}			
+			cost = 150
+			removal_cost = 0			
+			research_bonus = {
+				electronics = 0.15
+				industry = 0.05
+			}			
+			traits = { electronics_concern }
+		}
+
+		KMT_wec_energy = {			
+			picture = wec_energy
+			allowed = {
+				original_tag = KMT
+			}
+			available = {
+			    has_completed_focus = KMT_restore_focus_on_energy_plan
+			}			
+			cost = 150
+			removal_cost = 0
+			modifier = {
+				country_resource_oil = 25
+			}			
+			research_bonus = {
+				synth_resources = 0.15
+			}			
+			traits = { refinery_concern }
+		}
+
+	}
+}

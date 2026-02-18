@@ -1,0 +1,52 @@
+capital = 498
+oob = "HAI_2021"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	tech_support = 1
+
+	transport = 1
+}
+
+country_event = {
+	id = carribean.2
+	days = 96
+}
+
+set_convoys = 10
+
+add_ideas = {
+
+	HAI_failed_state
+}
+
+
+### Country Leaders ###
+recruit_character = HAI_jovenel_moise
+recruit_character = HAI_christian_sanon
+recruit_character = HAI_jean_charles_moise
+recruit_character = HAI_rene_monplaisir
+recruit_character = HAI_jacques_eduoard_alexis
+recruit_character = HAI_evans_paul
+
+	#GENERALS#
+recruit_character = HAI_jodel_lessage
+recruit_character = HAI_derby_guerrier
+
+set_politics = {
+	ruling_party = republican
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	autocratic = 0
+	republican = 50
+	democrat = 20
+	authoritarian_left = 30
+}
+
+

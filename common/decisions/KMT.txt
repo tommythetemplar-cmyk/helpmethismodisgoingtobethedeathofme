@@ -1,0 +1,533 @@
+KMT_counter_revolution_mission = {
+
+	KMT_counter_revolution = {
+	
+		icon = GFX_decision_generic_civil_support
+
+		priority = 10
+
+		allowed = { 
+			original_tag = KMT
+		}
+
+		available = {
+			has_completed_focus = KMT_weathermen_coup
+			has_completed_focus = KMT_permanent_revolution
+		}
+
+		days_mission_timeout = 200
+
+		fire_only_once = yes
+
+		activation = {
+			has_completed_focus = KMT_weathermen_coup
+		}
+
+		is_good = no
+
+		complete_effect = {
+			add_stability = 0.1
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 0.05
+			}
+		}
+
+		timeout_effect = {
+			add_stability = -0.1
+			country_event = wisconsin.35
+		}
+
+		cancel_effect = {
+			add_stability = 0.1
+		}
+	}
+
+	KMT_propaganda = {
+		icon = GFX_decision_generic_political_rally
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 75
+		fire_only_once = no
+		days_remove = 50
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_new_identity_on_the_lakes
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_cr
+			}
+		}
+		modifier = {
+			political_power_cost = 0.1
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_cr
+				days = 50
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 0.05
+			}
+		}
+	}
+
+	KMT_raid_weapons = {
+		icon = GFX_decision_generic_confiscation
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		days_remove = 75
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_raid_weapon_storages
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_cr
+			}
+		}
+		modifier = {
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_cr
+				days = 75
+				value = 1
+			}
+			add_stability = -0.025
+		}
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = KMT
+			}
+			add_days_mission_timeout = {
+				mission = KMT_counter_revolution
+				days = 30
+			}
+		}
+	}
+
+	KMT_arm_black_militias = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		days_remove = 50
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_black_power
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_cr
+			}
+			has_equipment = {
+				infantry_equipment > 500
+			}
+		}
+		modifier = {
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_cr
+				days = 50
+				value = 1
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -500
+			}
+		}
+		remove_effect = {
+			add_manpower = 1000
+			add_days_mission_timeout = {
+				mission = KMT_counter_revolution
+				days = 50
+			}
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 0.01
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 0.01
+			}
+		}
+	}
+
+}
+
+KMT_nehlen_missions = {
+
+	KMT_natalism = {
+		icon = GFX_decision_gre_paying_ifc_debt
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 5
+		}
+		visible = {
+			has_completed_focus = KMT_our_platform
+		}
+		available = {
+		}
+		complete_effect = {
+			add_manpower = 10000
+		}
+	}
+
+	KMT_white_supremacy = {
+		icon = GFX_decision_generic_confiscation
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 5
+		}
+		visible = {
+			has_completed_focus = KMT_our_platform
+		}
+		available = {
+		}
+		complete_effect = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.05
+			}
+		}
+	}
+
+	KMT_protectionism = {
+		icon = GFX_decision_generic_break_treaty
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		ai_will_do = {
+			base = 5
+		}
+		visible = {
+			has_completed_focus = KMT_our_platform
+		}
+		available = {
+		}
+		complete_effect = {
+			add_stability = 0.05
+		}
+	}
+
+	KMT_anti_semitism = {
+		icon = GFX_decision_ger_reichskommissariats
+		allowed = {
+			original_tag = KMT
+		}
+		custom_cost_trigger = {
+			command_power > 44
+		}
+		custom_cost_text = decision_cost_CP_50
+		fire_only_once = no
+		ai_will_do = {
+			base = 5
+		}
+		visible = {
+			has_completed_focus = KMT_destroy_the_jewish_conspiracy
+		}
+		available = {
+		}
+		complete_effect = {
+			add_political_power = 50
+		}
+	}
+
+	KMT_help_the_klan = {
+		icon = GFX_decision_generic_industry
+		allowed = {
+			original_tag = KMT
+		}
+		custom_cost_trigger = {
+			has_equipment = { infantry_equipment > 1999 }
+		}
+		custom_cost_text = decision_cost_IE_2000
+		fire_only_once = no
+		ai_will_do = {
+			base = 5
+		}
+		days_remove = 50
+		visible = {
+			has_completed_focus = KMT_support_some_allies
+		}
+		available = {
+			KKK = { exists = yes }
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		remove_effect = {
+			KKK = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2000
+					producer = KMT
+				}
+			}
+			KMT = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -2000
+					producer = KMT
+				}
+				add_stability = 0.05
+				add_war_support = 0.05
+			}
+		}
+	}
+
+	KMT_help_the_nazis = {
+		icon = GFX_decision_generic_industry
+		allowed = {
+			original_tag = KMT
+		}
+		custom_cost_trigger = {
+			has_equipment = { infantry_equipment > 1999 }
+		}
+		custom_cost_text = decision_cost_IE_2000
+		fire_only_once = no
+		ai_will_do = {
+			base = 5
+		}
+		days_remove = 50
+		visible = {
+			has_completed_focus = KMT_support_some_allies
+		}
+		available = {
+			HOP = { exists = yes }
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		remove_effect = {
+			HOP = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2000
+					producer = KMT
+				}
+			}
+			KMT = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -2000
+					producer = KMT
+				}
+				add_stability = 0.05
+				add_war_support = 0.05
+			}
+		}
+	}
+
+	KMT_remember_yockey = {
+		icon = GFX_decision_generic_speech
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 200
+		fire_only_once = yes
+		ai_will_do = {
+			base = 5
+		}
+		visible = {
+			has_completed_focus = KMT_america_as_it_should_be
+		}
+		available = {
+			OR = {
+				any_allied_country = { controls_state = 242 }
+				KMT = { controls_state = 242 }
+			}
+		}
+		complete_effect = {
+			add_ideas = KMT_yockey_imperium
+		}
+	}
+
+}
+
+KMT_judicial_balance_of_power_category = {
+
+	KMT_appoint_loyal_judge = {
+		icon = GFX_decision_SWI_elect_confederation_president
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 75
+		fire_only_once = no
+		days_remove = 100
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_claim_america
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_jud
+			}
+		}
+		modifier = {
+			
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_jud
+				days = 100
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_power_balance_value = {
+				id = KMT_judicial_bop
+				value = -0.15
+				tooltip_side = executive_authority
+			}
+		}
+	}
+
+	KMT_give_power_to_executive = {
+		icon = GFX_decision_generic_confiscation
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		days_remove = 50
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_claim_america
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_jud
+			}
+		}
+		modifier = {
+			
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_jud
+				days = 50
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_power_balance_value = {
+				id = KMT_judicial_bop
+				value = -0.05
+				tooltip_side = executive_authority
+			}
+		}
+	}
+
+	KMT_give_power_to_judicial = {
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 50
+		fire_only_once = no
+		days_remove = 50
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_claim_america
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_jud
+			}
+		}
+		modifier = {
+			
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_jud
+				days = 50
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_power_balance_value = {
+				id = KMT_judicial_bop
+				value = 0.05
+				tooltip_side = judiciary_authority
+			}
+		}
+	}
+
+	KMT_send_constitucional_questions = {
+		icon = GFX_decision_eng_trade_unions_support
+		allowed = {
+			original_tag = KMT
+		}
+		cost = 20
+		fire_only_once = no
+		days_remove = 200
+		ai_will_do = {
+			base = 50
+		}
+		visible = {
+			has_completed_focus = KMT_claim_america
+		}
+		available = {
+			NOT = {
+				has_country_flag = KMT_doing_jud
+			}
+		}
+		modifier = {
+			
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = KMT_doing_jud
+				days = 200
+				value = 1
+			}
+		}
+		remove_effect = {
+			add_power_balance_value = {
+				id = KMT_judicial_bop
+				value = 0.2
+				tooltip_side = judiciary_authority
+			}
+		}
+	}
+
+}

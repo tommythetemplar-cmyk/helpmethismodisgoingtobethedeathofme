@@ -1,0 +1,18 @@
+characters={
+
+	### Country Leaders ###
+	NCA_roy_cooper = {
+		name = NCA_roy_cooper
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NCA/cooper.dds"
+			}
+		}
+		country_leader = {
+			traits = { }
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,2065 @@
+
+joint_focus = {
+	id = SCA_FRA_southern_reconstruction
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_southern_reconstruction
+
+	X = 0
+	Y = 0
+
+	offset = {
+		x = -82
+		y = 7
+		trigger = {
+			tag = FRA
+		}
+	}
+	offset = {
+		x = 43
+		y = 1
+		trigger = {
+			tag = SCA
+		}
+	}
+	offset = {
+		x = 30
+		y = 7
+		trigger = {
+			NOT = {	
+				OR = {
+					tag = SCA
+					tag = FRA
+				}
+			}
+		}
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	allow_branch = {
+		SCA = {
+			#exists = YES
+		}
+	}
+	available = {
+		SCA = {
+			is_in_faction_with = FRA
+			OR = { 
+				has_completed_focus = SCA_Puppet
+				has_completed_focus = SCA_Joining_The_Faction
+			}
+		}
+	}
+
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_strengthen_garrisons
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_strengthen_garrisons
+
+	X = 6
+	Y = 1
+	relative_position_id = SCA_FRA_southern_reconstruction
+
+	prerequisite = {
+		focus = SCA_FRA_southern_reconstruction
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_war_support = 0.15
+		add_manpower = 5000
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_the_legitimist_cause
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_the_legitimist_cause
+
+	X = -4
+	Y = 1
+	relative_position_id = SCA_FRA_strengthen_garrisons
+
+	prerequisite = {
+		focus = SCA_FRA_strengthen_garrisons
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = SCA_legitimist_army_idea
+	}
+}
+joint_focus = {
+	id = SCA_FRA_joint_war_games
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_joint_war_games
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_the_legitimist_cause
+
+	prerequisite = {
+		focus = SCA_FRA_the_legitimist_cause
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		army_experience = 35
+		add_war_support = 0.1
+	}
+}
+joint_focus = {
+	id = SCA_FRA_recruitment_campaigns
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_recruitment_campaigns
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_the_legitimist_cause
+
+	prerequisite = {
+		focus = SCA_FRA_the_legitimist_cause
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = SCA_legitimist_army_idea
+			add_idea = SCA_legitimist_army2_idea
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_dixie_and_the_yanks_united
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_dixie_and_the_yanks_united
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_joint_war_games
+
+	prerequisite = {
+		focus = SCA_FRA_recruitment_campaigns
+	}
+
+	prerequisite = {
+		focus = SCA_FRA_joint_war_games
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = SCA_legitimist_army2_idea
+			add_idea = SCA_legitimist_army3_idea
+		}
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_icrease_armaments_factories_subsidies
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_icrease_armaments_factories_subsidies
+
+	X = 0
+	Y = 1
+	relative_position_id = SCA_FRA_strengthen_garrisons
+
+	prerequisite = {
+		focus = SCA_FRA_strengthen_garrisons
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_expand_southern_airbases
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_expand_southern_airbases
+
+	X = 0
+	Y = 1
+	relative_position_id = SCA_FRA_icrease_armaments_factories_subsidies
+
+	prerequisite = {
+		focus = SCA_FRA_icrease_armaments_factories_subsidies
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_building_construction = {
+				type = air_base
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_building_construction = {
+				type = air_base
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_building_construction = {
+				type = air_base
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_building_construction = {
+				type = air_base
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_reopen_dockyards
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_reopen_dockyards
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_expand_southern_airbases
+
+	prerequisite = {
+		focus = SCA_FRA_expand_southern_airbases
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		random_owned_controlled_state = {
+			limit = { is_coastal = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+			type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_coastal = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+			type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_expand_fuel_reserves
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_expand_fuel_reserves
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_expand_southern_airbases
+
+	prerequisite = {
+		focus = SCA_FRA_expand_southern_airbases
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = SCA_fuel_reserves_idea
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_joint_weapons_development
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_joint_weapons_development
+
+	X = 4
+	Y = 1
+	relative_position_id = SCA_FRA_strengthen_garrisons
+
+	prerequisite = {
+		focus = SCA_FRA_strengthen_garrisons
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = infantry_weapons
+		}
+		add_tech_bonus = {
+			bonus = 0.8
+			uses = 2
+			category = artillery
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_special_research_division
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_special_research_division
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_joint_weapons_development
+
+	prerequisite = {
+		focus = SCA_FRA_joint_weapons_development
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_breakthrough_progress = {
+			specialization = specialization_air
+			value = 1
+		}
+		add_breakthrough_progress = {
+			specialization = specialization_land
+			value = 1
+		}
+		add_breakthrough_progress = {
+			specialization = specialization_naval
+			value = 1
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_modern_warfare
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_modern_warfare
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_joint_weapons_development
+
+	prerequisite = {
+		focus = SCA_FRA_joint_weapons_development
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 3
+				category = ifv
+			}
+			add_tech_bonus = {
+				bonus = 0.8
+				uses = 3
+				category = cat_heavy_armor
+			}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_research_group
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_research_group
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_special_research_division
+
+	prerequisite = {
+		focus = SCA_FRA_special_research_division
+	}
+
+	prerequisite = {
+		focus = SCA_FRA_modern_warfare
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_to_tech_sharing_group = southern_democrat_research
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_developing_the_south
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_developing_the_south
+
+	X = -8
+	Y = 1
+	relative_position_id = SCA_FRA_southern_reconstruction
+
+	prerequisite = {
+		focus = SCA_FRA_southern_reconstruction
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+			tag = GEO
+			tag = CSB
+			tag = ZIO
+			tag = LGB
+			tag = APA
+			tag = ABM
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 2
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_developing_the_carolinas
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_developing_the_carolinas
+
+	X = -6
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_south
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_south
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = SCA
+			tag = NCA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_integrate_infrastructure
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_integrate_infrastructure
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_carolinas
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_carolinas
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = SCA
+			tag = NCA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_attract_investors_to_carolina
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_attract_investors_to_carolina
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_carolinas
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_carolinas
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_carolina_unification
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_carolina_unification
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_integrate_infrastructure
+
+	prerequisite = {
+		focus = SCA_FRA_integrate_infrastructure
+	}
+
+	prerequisite = {
+		focus = SCA_FRA_attract_investors_to_carolina
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = NCA
+		}
+	}
+	available = {
+		tag = SCA
+		country_exists = NCA
+	}
+
+	completion_reward_joint_originator = {
+		SCA = {
+			set_cosmetic_tag = OBX_United_Carolina
+			annex_country = {
+				target = NCA
+				transfer_troops = yes
+			}
+			every_state = {
+				limit = {
+					is_core_of = NCA
+				}
+				add_core_of = SCA
+			}
+		}
+	}
+
+	completion_reward = {
+		
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_developing_the_south_atlantic
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_developing_the_south_atlantic
+
+	X = -2
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_south
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_south
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = GEO
+			tag = ABM
+			tag = CSB
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = GEO
+					tag = ABM
+					tag = CSB
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = GEO
+					country_exists = ABM
+					country_exists = CSB
+				}
+			}
+			SCA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_reopen_georgia_tech
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_reopen_georgia_tech
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_south_atlantic
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_south_atlantic
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = GEO
+			tag = ABM
+			tag = CSB
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = SCA
+					tag = GEO
+					tag = ABM
+					tag = CSB
+				}
+			}
+			add_research_slot = 1
+		}
+	}
+
+	completion_reward = {
+	}
+}
+joint_focus = {
+	id = SCA_FRA_reopen_major_ports
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_reopen_major_ports
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_south_atlantic
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_south_atlantic
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = GEO
+			tag = ABM
+			tag = CSB
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = SCA
+					tag = GEO
+					tag = ABM
+					tag = CSB
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { is_coastal = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+	}
+}
+joint_focus = {
+	id = SCA_FRA_develop_metro_areas
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_develop_metro_areas
+
+	X = 0
+	Y = 1
+	relative_position_id = SCA_FRA_reopen_major_ports
+
+	prerequisite = {
+		focus = SCA_FRA_reopen_major_ports
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = GEO
+			tag = ABM
+			tag = CSB
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = GEO
+					tag = ABM
+					tag = CSB
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = GEO
+					country_exists = ABM
+					country_exists = CSB
+				}
+			}
+			SCA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = SCA
+					tag = GEO
+					tag = ABM
+					tag = CSB
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+	}
+}
+joint_focus = {
+	id = SCA_FRA_the_southern_manufacturing_boom
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_the_southern_manufacturing_boom
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_develop_metro_areas
+
+	prerequisite = {
+		focus = SCA_FRA_reopen_georgia_tech
+	}
+
+	prerequisite = {
+		focus = SCA_FRA_develop_metro_areas
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = GEO
+			tag = ABM
+			tag = CSB
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = GEO
+					tag = ABM
+					tag = CSB
+					tag = SCA
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = GEO
+					country_exists = ABM
+					country_exists = CSB
+				}
+			}
+			SCA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_developing_the_mississippi
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_developing_the_mississippi
+
+	X = 2
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_south
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_south
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = LGB
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = MIS
+					tag = LGB
+					tag = ARK
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = LGB
+					country_exists = MIS
+					country_exists = ARK
+				}
+			}
+			SCA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_expand_gulf_trade
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_expand_gulf_trade
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_mississippi
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_mississippi
+		focus = SCA_FRA_developing_the_south_atlantic
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = LGB
+			tag = MIS
+			tag = ARK
+			tag = ABM
+			tag = CSB
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_political_power = 50
+	}
+}
+joint_focus = {
+	id = SCA_FRA_invest_in_cashcrop_production
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_invest_in_cashcrop_production
+
+	X = 0
+	Y = 1
+	relative_position_id = SCA_FRA_expand_gulf_trade
+
+	prerequisite = {
+		focus = SCA_FRA_expand_gulf_trade
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = LGB
+			tag = MIS
+			tag = ARK
+			tag = ABM
+			tag = CSB
+			tag = GEO
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = SCA_cashcrops_idea
+	}
+}
+joint_focus = {
+	id = SCA_FRA_poverty_relief_aid
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_poverty_relief_aid
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_mississippi
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_mississippi
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = LGB
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = MIS
+					tag = LGB
+					tag = ARK
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = LGB
+					country_exists = MIS
+					country_exists = ARK
+				}
+			}
+			SCA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+joint_focus = {
+	id = SCA_FRA_modernize_rural_infrastructure
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_modernize_rural_infrastructure
+
+	X = 0
+	Y = 1
+	relative_position_id = SCA_FRA_poverty_relief_aid
+
+	prerequisite = {
+		focus = SCA_FRA_poverty_relief_aid
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = LGB
+			tag = MIS
+			tag = ARK
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+        random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = SCA_FRA_developing_appalachia
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_developing_appalachia
+
+	X = 6
+	Y = 1
+	relative_position_id = SCA_FRA_developing_the_south
+
+	prerequisite = {
+		focus = SCA_FRA_developing_the_south
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = ZIO
+			tag = APA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = APA
+					tag = ZIO
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = ZIO
+					country_exists = APA
+				}
+			}
+			SCA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+joint_focus = {
+	id = SCA_FRA_exploit_natural_resources
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_exploit_natural_resources
+
+	X = 1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_appalachia
+
+	prerequisite = {
+		focus = SCA_FRA_developing_appalachia
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = ZIO
+			tag = APA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+		add_resource = {
+			type = aluminium
+			amount = 25
+			state = 266
+		}
+		add_resource = {
+			type = aluminium
+			amount = 25
+			state = 280
+		}
+		add_resource = {
+			type = aluminium
+			amount = 25
+			state = 300
+		}
+		add_resource = {
+			type = steel
+			amount = 75
+			state = 262
+		}
+		add_resource = {
+			type = tungsten
+			amount = 50
+			state = 333
+		}
+		add_resource = {
+			type = tungsten
+			amount = 25
+			state = 289
+		}
+	}
+
+	completion_reward = {
+	}
+}
+joint_focus = {
+	id = SCA_FRA_reviving_the_automotive_industry
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_reviving_the_automotive_industry
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_developing_appalachia
+
+	prerequisite = {
+		focus = SCA_FRA_developing_appalachia
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = ZIO
+			tag = APA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+joint_focus = {
+	id = SCA_FRA_increase_energy_output
+	search_filters = { joint }
+	icon = GFX_goal_SCA_FRA_increase_energy_output
+
+	X = -1
+	Y = 1
+	relative_position_id = SCA_FRA_exploit_natural_resources
+
+	prerequisite = {
+		focus = SCA_FRA_exploit_natural_resources
+	}
+
+	prerequisite = {
+		focus = SCA_FRA_reviving_the_automotive_industry
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = SCA
+			tag = ZIO
+			tag = APA
+		}
+	}
+	available = {
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_ideas = SCA_tennessee_energy_idea
+	}
+}

@@ -1,0 +1,418 @@
+characters={
+
+	### Country Leaders ###
+	HLY_dwayne_johnson = {
+		name = HLY_dwayne_johnson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/the_rock.dds"
+			}
+			army = {
+				small = "GFX_idea_Dwayne_The_Rock_Johnson_ADV"
+				large = "gfx/leaders/HLY/the_rock.dds"
+			}
+		}
+		country_leader = {
+			traits = { the_rock socialite_connections }
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { media_personality } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 1888
+			visible = { NOT = { has_cosmetic_tag = LA_Autonomous_Zone } }
+		}
+	}
+	HLY_cinderella = {
+		name = HLY_cinderella
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Cinderella.dds"
+			}
+		}
+		country_leader = {
+			traits = { the_glass_shoe }
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_elsa = {
+		name = HLY_elsa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Elsa.dds"
+			}
+		}
+		country_leader = {
+			traits = { queen_of_ice }
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_belle = {
+		name = HLY_belle
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Belle.dds"
+			}
+		}
+		country_leader = {
+			traits = { tale_old_as_time }
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_quentin_tarantino = {
+		name = HLY_quentin_tarantino
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Quentin_Tarantino.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = anarcho_capitalism
+		}
+	}
+	HLY_christopher_nolan = {
+		name = HLY_christopher_nolan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Christopher_Nolan.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+		}
+	}
+	HLY_stephen_spielberg = {
+		name = HLY_stephen_spielberg
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Stephen_Spielberg.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = technocracy
+		}
+	}
+	HLY_lana_del_rey = {
+		name = HLY_lana_del_rey
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/LanaDelRey.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Authoritarian_Liberalism
+		}
+	}
+	HLY_alex_villanueva = {
+		name = HLY_alex_villanueva
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Alex_Villanueva.dds"
+			}
+		}
+		country_leader = {
+			traits = { }
+			ideology = Authoritative_Democracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HYL_leonardo_dicaprio = {
+		name = HYL_leonardo_dicaprio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/dicaprio.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/HLY/Leonardo_DiCaprio_General.dds"
+				large = "gfx/leaders/HLY/dicaprio.tga"
+			}
+		}
+		country_leader = {
+			traits = { socialite_connections }
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1891
+			visible = { NOT = { has_cosmetic_tag = LA_Autonomous_Zone } }
+		}
+	}
+	HYL_walter_elias_disney_miller = {
+		name = HYL_walter_elias_disney_miller
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/WEDM_Portrait.tga"
+			}
+		}
+		country_leader = {
+			traits = { inexperienced_imperialist inexperienced_monarch socialite_connections }
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HYL_walt_disney = {
+		name = HYL_walt_disney
+		portraits = {
+			civilian = {
+				large = "GFX_Mr_Disney_Animated"
+			}
+		}
+		country_leader = {
+			traits = { dictator railroad_enthusiast ww_one_trauma endless_slumber }
+			ideology = corporatocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_james_gorman = {
+		name = HLY_james_gorman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/James_Gorman.dds"
+			}
+		}
+		country_leader = {
+			traits = { ruthless_businessman }
+			ideology = corporatocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_anarchy = {
+		name = HLY_anarchy
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Rioters.tga"
+			}
+		}
+		country_leader = {
+			traits = { No_Government }
+			ideology = anarchism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_snoop_dogg = {
+		name = HLY_snoop_dogg
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Snoop_Dogg.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_kendrick_lamar = {
+		name = HLY_kendrick_lamar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Kendrick_Lamar.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_david_joo = {
+		name = HLY_david_joo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HLY/Joo.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = populist_conservatism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	HLY_carson_nonce = { #PRA Anarchist Collapse Leader
+		name = HLY_carson_nonce
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Carson_Nonce.tga"
+			}
+		}
+		country_leader = {
+			traits = { revolutionary_general anarchist_zeal }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	HLY_bob_iger = {
+		name = HLY_bob_iger
+		portraits = {
+			army = {
+				small = "GFX_idea_Bob_Iger"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PM_Iger
+			cost = 150
+			allowed = {
+				tag = HLY
+			}
+			visible = {
+				has_completed_focus = Prime_Minister_Iger
+			}
+			available = {
+				
+			}
+			traits = {
+				Iger 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	HYL_brad_pitt = {
+		name = HYL_brad_pitt
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HLY/Brad_Pitt_General.dds"
+				large = "gfx/leaders/HLY/brad_pitt.tga"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1889
+			visible = { NOT = { has_cosmetic_tag = LA_Autonomous_Zone } }
+		}
+	}
+	HYL_laurence_fishburne = {
+		name = HYL_laurence_fishburne
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HLY/Laurence_Fishburne_General.dds"
+				large = "gfx/leaders/HLY/fishburne.tga"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1890
+			visible = { NOT = { has_cosmetic_tag = LA_Autonomous_Zone } }
+		}
+	}
+	HYL_wyatt_russell = {
+		name = HYL_wyatt_russell
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HLY/Wyatt_Russell_General.dds"
+				large = "gfx/leaders/HLY/Wyatt_Russell.tga"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = A_Propaganda_Masterpiece }
+		}
+	}
+	HYL_operator_m = {
+		name = HYL_operator_m
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HLY/Walking_Copyright_Infringement_General.dds"
+				large = "gfx/leaders/HLY/Operator_M.png"
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 3
+			attack_skill = 6
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = King_Disney }
+		}
+	}
+	HYL_operator_d = {
+		name = HYL_operator_d
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HLY/Walking_Copyright_Infringement_General.dds"
+				large = "gfx/leaders/HLY/Operator_D.png"
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 6
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = King_Disney }
+		}
+	}
+	HYL_operator_g = {
+		name = HYL_operator_g
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HLY/Walking_Copyright_Infringement_General.dds"
+				large = "gfx/leaders/HLY/Operator_G.png"
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 6
+			logistics_skill = 1
+			visible = { has_completed_focus = King_Disney }
+		}
+	}
+}

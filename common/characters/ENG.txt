@@ -1,0 +1,203 @@
+characters={
+
+	### Country Leaders ###
+	ENG_priti_patel = {
+		name = "Priti Patel"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/poggers.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_PRITI_PATEL"
+			ideology = establishment
+			traits = { ENG_home_secretary }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ENG_kier_starmer = {
+		name = "Kier Starmer"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/Kier_Starmer.dds"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ENG_nicola_sturgeon = {
+		name = ENG_nicola_sturgeon
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/Nicola_Sturgeon.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazbol
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ENG_arlene_foster = {
+		name = ENG_arlene_foster #note- this character is obsolete as I am replacing the DUP with Reform UK.
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/Arlene_Foster.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ENG_richard_tice = {
+		name = ENG_richard_tice
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/richard_tice.png"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {}
+		}
+	}
+	ENG_bambos_charalmabous  = {
+		name = "Bambos Charalambous"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/bambos_charalambous.png"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {
+				ENG_minister_for_colonies
+			}
+		}
+	}
+	ENG_matthew_murphy = {
+		name = "Matthew Murphy"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_matthew_peter_murphy.tga"
+				small = "gfx/interface/ideas/ENG/matthew_murphy_advisor.dds"
+			}
+		}
+	}
+
+
+	#advisors
+	ENG_francis_urquhart = {
+		name = "Francis Urquhart"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ENG/francis_urquhart.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_francis_urquhart
+			allowed = {
+				original_tag = ENG
+			}
+			traits = {
+				silent_workhorse
+			}
+		}
+	}
+	ENG_albert_bryan_jr = {
+		name = "Albert Bryan Jr."
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ENG/al_bryan_jr.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_al_bryan
+			allowed = {
+				original_tag = ENG
+			}
+			traits = {
+				ENG_governor_of_us_virgin_islands
+			}
+			removal_cost = -1
+		}
+	}
+	ENG_sandra_mason = {
+		name = "Sandra Mason"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ENG/sandra_mason.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_sandra_mason
+			allowed = {
+				original_tag = ENG
+			}
+			traits = {
+				ENG_governor_of_barbados
+			}
+			removal_cost = -1
+		}
+	}
+	ENG_sir_lewis_hamilton = {
+		name = "Sir Lewis Hamilton"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ENG/ENG_sir_lewis_hamilton_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_sir_lewis_hamilton_advisor
+			allowed = {
+				original_tag = ENG
+			}
+			traits = {
+				ENG_sir_lewis_hamilton_advisor_trait
+			}
+			visible = {
+				has_country_flag = ENG_lewis_retired_flag
+			}
+			removal_cost = -1
+		}
+	}
+
+	#generals
+	ENG_mark_carleton_smith = {
+		name = BEF_mark_carleton_smith
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BEF/Mark_Carlton_Smith.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/BEF/Mark_Carleton_Smith_General.dds"
+				large = "gfx/leaders/BEF/Mark_Carlton_Smith.tga"
+			}
+		}
+		field_marshal = {
+			traits={ career_officer infantry_officer } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = 17759
+		}
+	}
+}

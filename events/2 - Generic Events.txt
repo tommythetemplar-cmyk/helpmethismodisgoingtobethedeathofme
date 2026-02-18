@@ -1,0 +1,86 @@
+add_namespace = _zzz #zzz cuz Biden is sleeping, and generic is already used by the base game generic events.
+add_namespace = resources
+
+# ZZZ events #
+country_event = {
+	id = _zzz.1 #reunification ultiatum
+	title = _zzz.1.t
+	desc = _zzz.1.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = _zzz.1.a #be a pussy and accept
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				is_puppet_of = FROM
+			}
+		}
+		FROM = {
+			annex_country = {
+    				target = ROOT
+    				transfer_troops = yes
+			}
+		}
+	}
+	option = {
+		name = _zzz.1.b #be a chad and denny
+		ai_chance = {
+			factor = 2
+		}
+		leave_faction = yes
+		FROM = {
+			set_autonomy = {
+    				target = ROOT
+    				autonomy_state = autonomy_free
+			}
+			create_wargoal = {
+    				type = annex_everything
+    				target = ROOT
+			}
+		}
+	}
+}
+
+country_event = { #Become America decision
+	id = _zzz.2 
+	title = _zzz.2.t
+	desc = _zzz.2.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Become America
+		name = _zzz.2.a 
+		set_cosmetic_tag = PRA_United_States_of_America
+	}
+	option = { #Remain current cosmetic tag
+		name = _zzz.2.b 
+		add_political_power = 50
+	}
+}
+
+country_event = { #invite to faction
+	id = _zzz.3
+	title = _zzz.3.t
+	desc = _zzz.3.d
+	is_triggered_only = yes
+	#fire_only_once = yes #don't do this for generic events!
+	option = { #Yu
+		name = _zzz.3.a 
+		ai_chance = {
+			factor = 1
+		}
+		FROM = {
+			add_to_faction = ROOT
+		}
+	}
+	option = { #Nu
+		name = _zzz.3.b 
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+
+

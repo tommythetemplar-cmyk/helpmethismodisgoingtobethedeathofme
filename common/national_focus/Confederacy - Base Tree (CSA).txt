@@ -1,0 +1,1927 @@
+focus_tree = {
+	id = csa_base
+	country = {
+		factor = 0
+		modifier = {
+			add = 15
+			tag = CSA			
+		}
+	}
+	default = no
+        continuous_focus_position = { x = 500 y = 2000}
+	focus = {
+		id = CSA_loans
+		icon = GFX_goal_takeloans
+		#allow_branch = {
+
+		#}
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 5
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_timed_idea = {
+    				idea = CSA_loans
+    				days = 370
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_building_slot
+		icon = GFX_goal_clearrubble
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = CSA_loans }
+		x = 4
+		y = 2
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			283 = {
+				add_extra_state_shared_building_slots = 1
+			}			
+		}
+	}
+
+	focus = {
+		id = CSA_home_production
+		icon = GFX_goal_increaselocalproduction
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = CSA_loans }
+		x = 6
+		y = 2
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_offsite_building = { type = industrial_complex level = 1 }			
+		}
+	}
+
+	focus = {
+		id = CSA_reopen_the_mines
+		icon = GFX_goal_reopenmines
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_1}
+		prerequisite = { focus = CSA_building_slot }
+		prerequisite = { focus = CSA_home_production }
+		x = 2
+		y = 3
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			307 = {
+					add_resource = {
+    					type = steel
+    					amount = 12
+				}
+			}	
+		}
+	}
+
+
+	focus = {
+		id = CSA_reopen_the_new_orleans_port
+		icon = GFX_goal_New_Orleans
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_1}
+		prerequisite = { focus = CSA_building_slot }
+		prerequisite = { focus = CSA_home_production }
+		x = 4
+		y = 3
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			316 = {
+				add_building_construction = {
+    					type = naval_base
+    					level = 3
+    					instant_build = yes
+    					province = 10878
+				}
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_rebuild_atlanta
+		icon = GFX_goal_rebuildatlanta
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_1}
+		prerequisite = { focus = CSA_building_slot }
+		prerequisite = { focus = CSA_home_production }
+		x = 6
+		y = 3
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_victory_points = {
+				province = 4731
+				value = 5
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_rebuild_infra
+		icon = GFX_goal_Try_A_Different_Route
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_1}
+		prerequisite = { focus = CSA_building_slot }
+		prerequisite = { focus = CSA_home_production }
+		x = 8
+		y = 3
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			291 = {
+				add_building_construction = {
+    					type = infrastructure
+    					level = 3
+    					instant_build = yes
+				}
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_restore_universities
+		icon = GFX_goal_restoretheacademia
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_2}
+		prerequisite = { focus = CSA_rebuild_atlanta }
+		prerequisite = { focus = CSA_reopen_the_new_orleans_port }
+		prerequisite = { focus = CSA_reopen_the_mines }
+		prerequisite = { focus = CSA_rebuild_infra}
+		x = 2
+		y = 4
+		cost = 4
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_research_slot = 1
+		}
+	}
+
+
+
+	focus = {
+		id = CSA_spread_propaganda
+		icon = GFX_goal_Confederate_Statues
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_2}
+		prerequisite = { focus = CSA_rebuild_atlanta }
+		prerequisite = { focus = CSA_reopen_the_new_orleans_port }
+		prerequisite = { focus = CSA_reopen_the_mines }
+		prerequisite = { focus = CSA_rebuild_infra}
+		x = 4
+		y = 4
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = CSA_rebuild_dockyards
+		icon = GFX_goal_rebuild_costal_dockyards
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_2}
+		prerequisite = { focus = CSA_rebuild_atlanta }
+		prerequisite = { focus = CSA_reopen_the_new_orleans_port }
+		prerequisite = { focus = CSA_reopen_the_mines }
+		prerequisite = { focus = CSA_rebuild_infra}
+		x = 6
+		y = 4
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			320 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    					type = dockyard
+    					level = 1
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_rebuild_civs
+		icon = GFX_goal_rebuildindustry
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_2}
+		prerequisite = { focus = CSA_rebuild_atlanta }
+		prerequisite = { focus = CSA_reopen_the_new_orleans_port }
+		prerequisite = { focus = CSA_reopen_the_mines }
+		prerequisite = { focus = CSA_rebuild_infra}
+		x = 8
+		y = 4
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			290 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_fund_tank_r
+		icon = GFX_goal_fundmilitary
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_3}
+		prerequisite = { focus = CSA_rebuild_civs }
+		prerequisite = { focus = CSA_rebuild_dockyards }
+		prerequisite = { focus = CSA_spread_propaganda }
+		prerequisite = { focus = CSA_restore_universities }
+		x = 4
+		y = 6
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_tech_bonus = {
+    				bonus = 0.5
+    				uses = 1
+    				category = armor
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_fund_gun_r
+		icon = GFX_Focus_Study_Submachineguns
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_3}
+		prerequisite = { focus = CSA_rebuild_civs }
+		prerequisite = { focus = CSA_rebuild_dockyards }
+		prerequisite = { focus = CSA_spread_propaganda }
+		prerequisite = { focus = CSA_restore_universities }
+		x = 6
+		y = 6
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			add_tech_bonus = {
+    				bonus = 0.5
+    				uses = 1
+    				category = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_mils
+		icon = GFX_goal_FRA_Expand_Military_Industries
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_3}
+		prerequisite = { focus = CSA_rebuild_civs }
+		prerequisite = { focus = CSA_rebuild_dockyards }
+		prerequisite = { focus = CSA_spread_propaganda }
+		prerequisite = { focus = CSA_restore_universities }
+		x = 8
+		y = 5
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			271 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id = CSA_repay_loans
+		icon = GFX_goal_repayloans
+		#allow_branch = {
+
+		#}
+		available = { has_idea = CSA_ruined_economy_3}
+		prerequisite = { focus = CSA_rebuild_civs }
+		prerequisite = { focus = CSA_rebuild_dockyards }
+		prerequisite = { focus = CSA_spread_propaganda }
+		prerequisite = { focus = CSA_restore_universities }
+		x = 2
+		y = 5
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = rebuild_progres
+    				value = 1
+			}
+			remove_ideas = CSA_loans
+			country_event = {
+    				id = south.31
+    				days = 2
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_sort_out_the_mess
+		icon = GFX_focus_its_about_sending_a_message
+		#allow_branch = {
+
+		#}
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 23
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 120
+			country_event = {
+    				id = south.32
+    				days = 0
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_the_right_hand_man
+		icon = GFX_goal_Proud_Boys
+
+		prerequisite = { focus = CSA_sort_out_the_mess }
+		x = 23
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = CSA_enrique_Tarrio
+			country_event = {
+    				id = south.33
+    				days = 0
+			}
+			hidden_effect = {
+				country_event = {
+    					id = maga.18
+    					days = 0
+    					#random_hours = 3
+				}				
+			}
+		}
+	}
+
+
+	focus = {
+		id = CSA_Confederate_nostalgia
+		icon = GFX_focus_usa_honor_the_confederacy
+
+		prerequisite = { focus = CSA_the_right_hand_man }
+		x = 28
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = CSA_southern_nostalgia
+		}
+	}
+
+	focus = {
+		id = CSA_restore_segregation
+		icon = GFX_goal_Generic_Divided_Government
+
+		prerequisite = { focus = CSA_Confederate_nostalgia }
+		x = 30
+		y = 4
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 28
+			country_event = {
+    				id = south.41
+    				days = 0
+			}			
+		}
+	}
+
+	focus = {
+		id = CSA_segregate_the_police
+		icon = GFX_goal_no_police
+
+		prerequisite = { focus = CSA_restore_segregation }
+		x = 30
+		y = 5
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.1		
+		}
+	}
+
+	focus = {
+		id = CSA_unite_the_people
+		icon = GFX_goal_confederatefriendship
+
+		prerequisite = { focus = CSA_Confederate_nostalgia }
+		x = 26
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 45
+		}
+	}
+
+	focus = {
+		id = CSA_One_struggle
+		icon = GFX_goal_Generic_Army_Unity
+
+		prerequisite = { focus = CSA_unite_the_people }
+		x = 26
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.15
+			country_event = {
+    				id = south.36
+    				days = 1
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_Condeme_extrism_limited
+		icon = GFX_PB_Generic_Ban_Fascism
+		mutually_exclusive = { focus = CSA_Condeme_extrism_all } 
+		prerequisite = { focus = CSA_One_struggle }
+		x = 24
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = 0.05
+			country_event = {
+    				id = south.37
+    				days = 1
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_Condeme_extrism_all
+		icon = GFX_goal_AME_anti_segregationist_films
+		mutually_exclusive = { focus = CSA_Condeme_extrism_limited } 
+		prerequisite = { focus = CSA_One_struggle }
+		x = 26
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = black_strike
+    				value = 1
+			}
+			custom_effect_tooltip = CSA_angy_bkl
+			modify_country_flag = {
+    				flag = kkk_strike
+    				value = 1
+			}
+			custom_effect_tooltip = CSA_angy_kkk	
+			add_to_variable = {
+				var = sexy_x
+				value = 25
+			}
+			clamp_variable = {
+				var = sexy_x
+				min = -245
+				max = 5
+			}
+			custom_effect_tooltip = CSA_west_power_growth
+		}
+	}
+
+	focus = {
+		id = CSA_Centralise_power
+		icon = GFX_focus_ITA_Centralize
+
+		prerequisite = { focus = CSA_Condeme_extrism_all focus = CSA_Condeme_extrism_limited }
+		x = 25
+		y = 7
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_to_variable = {
+				var = sexy_x
+				value = 25
+			}
+			clamp_variable = {
+				var = sexy_x
+				min = -245
+				max = 5
+			}
+			custom_effect_tooltip = CSA_west_power_growth
+			add_political_power = 70			
+		}
+	}
+
+	focus = {
+		id = CSA_the_comittie
+		icon = GFX_goal_Confederate_council
+
+		prerequisite = { focus = CSA_Centralise_power }
+		x = 25
+		y = 8
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = CSA_the_comittie
+			country_event = {
+    				id = south.38
+    				days = 1
+			}						
+		}
+	}
+
+	focus = {
+		id = CSA_Glorify_the_csa
+		icon = GFX_goal_Glorify_the_Confederacy
+
+		prerequisite = { focus = CSA_Confederate_nostalgia }
+		x = 28
+		y = 4
+		cost = 4
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+			add_political_power = 35			
+		}
+	}
+
+	focus = {
+		id = CSA_condem_slavery
+		icon = GFX_goal_Condemn_Slavery
+
+		prerequisite = { focus = CSA_Glorify_the_csa }
+		x = 28
+		y = 5
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = kkk_strike
+    				value = 1
+			}
+			custom_effect_tooltip = CSA_angy_kkk	
+			add_popularity = {
+    				ideology = autocratic
+    				popularity = 0.15
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_Glorify_confederate_generals
+		icon = GFX_goal_Gods_and_Generals
+
+		prerequisite = { focus = CSA_condem_slavery }
+		x = 28
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = CSA_dixie_general_heratage
+		}
+	}
+
+	focus = {
+		id = CSA_Lee_doctrine
+		icon = GFX_goal_Legacy_of_Lee
+
+		prerequisite = { focus = CSA_Glorify_confederate_generals }
+		x = 28
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = CSA_lee_model
+			country_event = {
+    				id = south.39
+    				days = 1
+			}
+
+		}
+	}
+
+	focus = {
+		id = CSA_a_southern_army
+		icon = GFX_goal_Confederate_Army
+
+		prerequisite = { focus = CSA_the_right_hand_man }
+		x = 20
+		y = 3
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = CSA_fortify_the_floridan_borden
+		icon = GFX_goal_fortifythefloridaborder
+
+		prerequisite = { focus = CSA_a_southern_army }
+		x = 16
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_controlled_state = { limit = { any_neighbor_state = { is_controlled_by = FLO}}
+				add_building_construction = {
+    					type = bunker
+    					level = 3
+    					instant_build = yes
+    					province = {
+        					all_provinces = yes
+       						limit_to_border = yes
+    					}
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id = CSA_fortify_the_trump_borden
+		icon = GFX_goal_fortifythetrumpborder
+
+		prerequisite = { focus = CSA_fortify_the_floridan_borden }
+		x = 16
+		y = 5
+		cost = 4
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_controlled_state = { limit = { any_neighbor_state = { is_controlled_by = USA}}
+				add_building_construction = {
+    					type = bunker
+    					level = 2
+    					instant_build = yes
+    					province = {
+        					all_provinces = yes
+       						limit_to_border = yes
+    					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_fortify_the_texas_borden
+		icon = GFX_goal_fortifythetexanborder
+
+		prerequisite = { focus = CSA_fortify_the_floridan_borden }
+		x = 14
+		y = 5
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_controlled_state = { limit = { any_neighbor_state = { is_controlled_by = TEX}}
+				add_building_construction = {
+    					type = bunker
+    					level = 2
+    					instant_build = yes
+    					province = {
+        					all_provinces = yes
+       						limit_to_border = yes
+    					}
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id = CSA_update_doctrines
+		icon = GFX_goal_Generic_Military_Planning
+
+		prerequisite = { focus = CSA_a_southern_army }
+		x = 20
+		y = 4
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.75
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+
+	focus = {
+		id = CSA_equipment_update
+		icon = GFX_Focus_Rifle_Production
+
+		prerequisite = { focus = CSA_update_doctrines }
+		x = 20
+		y = 5
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_artillery_update
+		icon = GFX_goal_Generic_Artillery_Shells
+
+		prerequisite = { focus = CSA_equipment_update }
+		x = 20
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = artillery
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_start_an_airforce
+		icon = GFX_goal_dixie_airforce
+
+		prerequisite = { focus = CSA_a_southern_army }
+		x = 18
+		y = 4
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = light_fighter
+			}
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = drones
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_figthers_purchase
+		icon = GFX_goal_Generic_Cash_and_Carry
+
+		prerequisite = { focus = CSA_start_an_airforce }
+		x = 18
+		y = 5
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    				type = small_plane_airframe
+    				amount = 25
+    				producer = CSA
+			}
+		}
+	}
+
+
+	focus = {
+		id = CSA_cas_boomers_rb_1
+		icon = GFX_goal_Generic_Jet_Fighters
+
+		prerequisite = { focus = CSA_figthers_purchase }
+		x = 18
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cas_bomber
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_tac_boomers_rb_1
+		icon = GFX_goal_Lay_Waste_to_the_Yankees
+
+		prerequisite = { focus = CSA_figthers_purchase }
+		x = 14
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = tactical_bomber
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_naval_boomers_rb_1
+		icon = GFX_goal_safeguardthefleet
+
+		prerequisite = { focus = CSA_tac_boomers_rb_1}
+		x = 16
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = naval_bomber
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_strat_boomers_rb_1
+		icon = GFX_goal_strikethefurthest_yank
+
+		prerequisite = { focus = CSA_tac_boomers_rb_1}
+		x = 14
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cat_strategic_bomber
+			}
+		}
+	}
+
+	focus = {
+		id = CAS_armor_research
+		icon = GFX_goal_Focus_Examine_Foreign_Tanks
+
+		prerequisite = { focus = CSA_artillery_update }
+		prerequisite = { focus = CSA_cas_boomers_rb_1 }
+		x = 19
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = armor
+			}
+		}
+	}
+
+	focus = {
+		id = CAS_light_armor_research
+		icon = GFX_goal_Generic_Purchase_Tanks_Focus
+
+		prerequisite = { focus = CAS_armor_research }
+		mutually_exclusive = { focus = CSA_medium_armor_research } 
+		mutually_exclusive = {
+			focus = CSA_heavy_armor_research
+		}
+
+		x = 18
+		y = 8
+		cost = 4
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cat_light_armor
+			}
+		}
+	}
+
+	focus = {
+		id = CAS_light_armor_unit
+		icon = GFX_goal_Generic_Tank_through_Wall
+
+		prerequisite = { focus = CAS_light_armor_research }
+
+		x = 18
+		y = 9
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			division_template = {
+    				name = "Dixie's tanks"
+    				regiments = {
+					light_armor = { x = 0 y = 0}
+					light_armor = { x = 0 y = 1}
+					light_armor = { x = 0 y = 2}
+					light_armor = { x = 0 y = 3}
+					light_armor = { x = 0 y = 4}
+					light_armor = { x = 1 y = 0}
+					motorized = { x = 2 y = 0 }
+					motorized = { x = 2 y = 1 }
+					motorized = { x = 2 y = 2 }
+					motorized = { x = 2 y = 3 }
+    				}
+			}
+			290 ={
+				create_unit = {
+    				division = "name = \"The mobile Lee unit\" division_template = \"Dixie's tanks\" start_experience_factor = 0.0 start_equipment_factor = 0.7"
+    				owner = CSA
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_medium_armor_research
+		icon = GFX_goal_modernizethem3lee
+		mutually_exclusive = {
+			focus = CAS_light_armor_research
+		}
+		prerequisite = { focus = CAS_armor_research }
+
+		x = 20
+		y = 8
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cat_medium_armor
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_heavy_armor_research
+		icon = GFX_goal_m5_Stonewall
+		mutually_exclusive = {
+			focus = CAS_light_armor_research
+		}
+		prerequisite = { focus = CSA_medium_armor_research }
+
+		x = 20
+		y = 9
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+    				bonus = 1
+    				uses = 1
+    				category = cat_heavy_armor
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_segregate_the_army
+		icon = GFX_goal_Focus_ENG_Military_Loyalties
+
+		prerequisite = { focus = CSA_a_southern_army }
+		x = 22
+		y = 4
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			modify_country_flag = {
+    				flag = kkk_strike
+    				value = -1
+			}
+			custom_effect_tooltip = CSA_happy_kkk 				
+		}
+	}
+
+	focus = {
+		id = CSA_segregated_budgets
+		icon = GFX_Focus_goal_state_economy
+
+		prerequisite = { focus = CSA_segregate_the_army }
+		x = 22
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+    				id = south.34
+    				days = 0
+			}						
+		}
+	}
+
+	focus = {
+		id = CSA_integrate_paramilitaries
+		icon = GFX_goal_Generic_Military_Constitution
+
+		prerequisite = { focus = CSA_segregated_budgets }
+		x = 22
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+    				id = south.35
+    				days = 0
+			}						
+		}
+	}
+
+	#Foreign policy branch
+
+	focus = {
+		id = CSA_interventionism
+		icon = GFX_goal_CSA_interventionism
+		allow_branch = {
+			or = {
+				country_exists = D01
+				has_completed_focus = CSA_interventionism
+			}
+		}
+		#prerequisite = { focus = CSA_restore_segregation }
+		x = 36
+		y = 1
+		cost = 0
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+					
+		}
+	}
+
+	focus = {
+		id = CSA_Help_NRA
+		icon = GFX_goal_CSA_Help_NRA
+		available = { 
+			NRA = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_interventionism }
+		x = 35
+		y = 2
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = NRA
+				limit = {has_government = autocratic}	
+				country_event = {
+    					id = south.83
+    					days = 3
+				}
+				effect_tooltip = {
+					add_equipment_to_stockpile = {
+    						type = infantry_equipment
+    						amount = 1000
+    						producer = CSA
+					}
+				}			
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_Help_KFC
+		icon = GFX_goal_CSA_Help_KFC
+		available = { 
+			KFC = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_interventionism }
+		x = 37
+		y = 2
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = KFC
+				limit = {has_government = autocratic}	
+				country_event = {
+    					id = south.83
+    					days = 3
+				}
+				effect_tooltip = {
+					add_equipment_to_stockpile = {
+    						type = infantry_equipment
+    						amount = 1000
+    						producer = CSA
+					}
+				}			
+			}	
+		}
+	}
+
+
+
+
+	focus = {
+		id = CSA_KFC_mil_acces
+		icon = GFX_goal_CSA_KFC_mil_acces
+		available = { 
+			KFC = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_Help_KFC }
+		x = 37
+		y = 4
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = KFC
+				limit = {has_government = autocratic}	
+				diplomatic_relation = {
+    					country = CSA
+    					relation = military_access
+    					active = yes
+				}			
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_KFC_nap
+		icon = GFX_goal_confederatefriendship
+		available = { 
+			KFC = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_Help_KFC }
+		x = 39
+		y = 3
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = KFC
+				limit = {has_government = autocratic}	
+				diplomatic_relation = {
+    					country = CSA
+    					relation = non_aggression_pact
+    					active = yes
+				}			
+			}	
+		}
+	}
+
+
+	focus = {
+		id = CSA_KFC_incursion #Operation Jefferson
+		icon = GFX_goal_CSA_KFC_incursion
+		available = { 
+			KFC = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_KFC_nap }
+		x = 39
+		y = 5
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = KFC
+				limit = {has_government = autocratic}	
+				country_event = {
+    					id = south.87
+    					days = 3
+				}
+				effect_tooltip = {	
+					261 = {
+						create_unit = {
+							division = "division_template = \"counter revolutionaries\"	start_experience_factor = 0.25	start_equipment_factor = 1"
+							owner = PREV
+							allow_spawning_on_enemy_provs = yes
+							count = 4
+						}						
+					}
+				}		
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_KFC_invest
+		icon = GFX_goal_CSA_KFC_invest
+		available = { 
+			KFC = {
+				NOT = {has_civil_war = yes}
+				has_government = autocratic
+			
+			}
+		}
+		prerequisite = { focus = CSA_KFC_mil_acces }
+		x = 37
+		y = 6
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			KFC = {
+				country_event = {
+    					id = south.88
+    					days = 3
+				}
+				effect_tooltip = {
+
+					random_owned_controlled_state = {
+						add_extra_state_shared_building_slots = 3
+						add_building_construction = {
+							type = industrial_complex
+							level = 3
+							instant_build = yes
+						} 
+					}
+				}
+	
+			}
+				
+		}
+	}
+
+	focus = {
+		id = CSA_bomb_NRA
+		icon = GFX_goal_strikethefurthest_yank
+		available = { 
+			NRA = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_Help_NRA }
+		x = 35
+		y = 4
+		cost = 2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = NRA
+				limit = {has_government = authoritarian_left}	
+				country_event = {
+    					id = south.85
+    					days = 3
+				}			
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_ask_NRA
+		icon = GFX_goal_CSA_ask_NRA
+		available = { 
+			NRA = {
+				NOT = {has_civil_war = yes}
+				has_government = autocratic
+			}
+		}
+		prerequisite = { focus = CSA_bomb_NRA }
+		x = 35
+		y = 6
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			NRA = {	
+				country_event = {
+    					id = south.86
+    					days = 3
+				}
+				custom_effect_tooltip = needs_approval
+				effect_tooltip = {
+					every_country_with_original_tag = {
+    						original_tag_to_check = KFC
+						limit = {NOT = {has_government = autocratic}}	
+						NRA = {
+							declare_war_on = {
+    								target = PREV
+    								type = annex_everything
+							}
+						}
+					}
+				}							
+			}	
+		}
+	}
+
+
+
+	focus = {
+		id = CSA_NRA_nap
+		icon = GFX_goal_confederatefriendship
+		available = { 
+			NRA = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_Help_NRA }
+		x = 33
+		y = 3
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = NRA
+				limit = {has_government = autocratic}	
+				diplomatic_relation = {
+    					country = CSA
+    					relation = non_aggression_pact
+    					active = yes
+				}			
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_advisors_NRA
+		icon = GFX_goal_CSA_advisors_NRA
+		available = { 
+			NRA = {
+				has_civil_war = yes
+			}
+		}
+		prerequisite = { focus = CSA_NRA_nap }
+		x = 33
+		y = 5
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country_with_original_tag = {
+    				original_tag_to_check = NRA
+				limit = {has_government = autocratic}	
+				country_event = {
+    					id = south.84
+    					days = 3
+				}
+				effect_tooltip = {
+					add_ideas = CSA_NRA_advisors
+				}			
+			}	
+		}
+	}
+
+	focus = {
+		id = CSA_faction
+		icon = GFX_goal_Confederate_Army
+		available = { 
+			NRA = {
+				NOT = {has_civil_war = yes}
+				has_government = autocratic
+			}
+			KFC = {
+				NOT = {has_civil_war = yes}
+				has_government = autocratic
+			
+			}
+		}
+		prerequisite = { focus = CSA_ask_NRA }
+		prerequisite = { focus = CSA_KFC_invest }
+		x = 36
+		y = 7
+		cost = 1
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			NRA = {	
+				country_event = {
+    					id = south.89
+    					days = 3
+				}
+				custom_effect_tooltip = needs_approval							
+			}	
+			effect_tooltip = { #Yeezy club
+				create_faction = "The Apalachian Yeezy Club"
+				add_to_faction = NRA
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_invade_AFS
+		icon = GFX_goal_CSA_Help_KFC
+		available = { 
+			is_in_faction = yes
+		}
+		prerequisite = { focus = CSA_faction }
+
+		x = 36
+		y = 9
+		cost = 3
+		will_lead_to_war_with = AFS
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			create_wargoal = {
+    				type = puppet_wargoal_focus
+    				target = AFS
+			}
+		}
+	}
+
+	focus = {
+		id = CSA_puppet_AFS
+		icon = GFX_focus_usa_honor_the_confederacy
+		available = { 
+			is_in_faction = yes
+			NOT = {country_exists = AFS}
+		}
+
+		prerequisite = { focus = CSA_invade_AFS}
+		x = 36
+		y = 10
+		cost = 0
+		will_lead_to_war_with = AFS
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			release_puppet = AFS
+		}
+	}
+}

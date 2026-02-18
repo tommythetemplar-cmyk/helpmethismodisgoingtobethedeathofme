@@ -1,0 +1,5355 @@
+focus_tree = {
+	id = rio_grande_national_guard
+	
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = RIO
+		}
+	}
+	
+	
+	default = no
+	continuous_focus_position = { x = 50 y = 3000 }
+
+###########Starting Tree
+	focus = {
+		id = RIO_national_guard_state
+		icon = GFX_goal_focuspowertothenationalguard
+		cost = 5
+		x = 20
+		y = 0
+		select_effect = { country_event = national_guard.1 }
+		allow_branch = {
+			NOT = { 
+				has_country_flag = rio_freedom
+				has_country_flag = loyal_state
+			}
+		}
+		completion_reward = {
+			add_manpower = 50000
+			add_political_power = 100
+		}
+
+	}
+	focus = {
+		id = RIO_set_up_refugee_camps
+		icon = GFX_goal_focussetuprefugeecamps
+		x = 0
+		y = 1
+		relative_position_id = RIO_national_guard_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_national_guard_state
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = RIO_orders_from_the_top
+		icon = GFX_goal_focusordersfromthetop
+		x = 0
+		y = 1
+		relative_position_id = RIO_set_up_refugee_camps
+		cost = 5
+		prerequisite = {
+			focus = RIO_set_up_refugee_camps
+		}
+		completion_reward = {
+			country_event = national_guard.2
+		}
+
+	}
+	focus = {
+		id = RIO_stabilize_the_border
+		icon = GFX_goal_focusstableborder
+		x = 0
+		y = 2
+		relative_position_id = RIO_orders_from_the_top
+		cost = 5
+		prerequisite = {
+			focus = RIO_orders_from_the_top
+		}
+		completion_reward = {
+			641 = { set_demilitarized_zone = no }
+			79 = { set_demilitarized_zone = no }
+			659 = {
+				set_demilitarized_zone = no
+			}
+			remove_ideas = MEX_slow_the_fuck_down
+			division_template = {
+				name = "National Guard"
+				#is_locked = yes
+				division_cap = 30 
+				#division_names_group = USA_INF_01
+				priority = 1
+				template_counter = 60
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					cavalry = { x = 2 y = 0 }
+				}
+				support = {
+					military_police = { x = 0 y = 0 }
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"National Guard Expeditionary Force\"  division_template = \"National Guard\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"National Guard Expeditionary Force\"  division_template = \"National Guard\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"National Guard Expeditionary Force\"  division_template = \"National Guard\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 1
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"National Guard Expeditionary Force\"  division_template = \"National Guard\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"National Guard Expeditionary Force\"  division_template = \"National Guard\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 3
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"National Guard Expeditionary Force\"  division_template = \"National Guard\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 1
+				}
+			}
+			division_template = {
+				name = "Settler Militias"
+				#is_locked = yes
+				division_cap = 30 
+				#division_names_group = USA_INF_01
+				priority = 1
+				template_counter = 60
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+				}
+				support = {
+					military_police = { x = 0 y = 0 }
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Settler Militias\"  division_template = \"Settler Militias\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Settler Militias\"  division_template = \"Settler Militias\"  start_experience_factor = 1.0"
+					owner = RIO
+					count = 3
+				}
+			}
+			division_template = {
+				name = "Migrant Volunteers"
+				#is_locked = yes
+				division_cap = 30 
+				#division_names_group = USA_INF_01
+				priority = 1
+				template_counter = 60
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Refugee Volunteers\"  division_template = \"Migrant Volunteers\"  start_experience_factor = 0"
+					owner = RIO
+					count = 1
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Refugee Volunteers\"  division_template = \"Migrant Volunteers\"  start_experience_factor = 0"
+					owner = RIO
+					count = 1
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Refugee Volunteers\"  division_template = \"Migrant Volunteers\"  start_experience_factor = 0"
+					owner = RIO
+					count = 1
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Refugee Volunteers\"  division_template = \"Migrant Volunteers\"  start_experience_factor = 0"
+					owner = RIO
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Refugee Volunteers\"  division_template = \"Migrant Volunteers\"  start_experience_factor = 0"
+					owner = RIO
+					count = 1
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Refugee Volunteers\"  division_template = \"Migrant Volunteers\"  start_experience_factor = 0"
+					owner = RIO
+					count = 1
+				}
+			}
+		}
+
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+#########Loyalty
+
+	focus = {
+		id = RIO_reap_fruits_of_loyalty
+		icon = GFX_goal_focusloyaltotexas
+		x = -4
+		y = 1
+		mutually_exclusive = { focus = RIO_our_judgement_is_better }
+		relative_position_id = RIO_orders_from_the_top
+		cost = 5
+		prerequisite = {
+			focus = RIO_orders_from_the_top
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.1
+			}
+		}
+
+	}
+	focus = {
+		id = RIO_receive_additional_funds
+		icon = GFX_goal_focushandmoney
+		x = -1
+		y = 1
+		relative_position_id = RIO_reap_fruits_of_loyalty
+		cost = 5
+		prerequisite = {
+			focus = RIO_reap_fruits_of_loyalty
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = RIO_additional_funds
+				days = 250
+			}
+		}
+
+	}
+	focus = {
+		id = RIO_give_them_jobs
+		icon = GFX_goal_focuscreatenewjobs
+		x = 1
+		y = 1
+		relative_position_id = RIO_receive_additional_funds
+		cost = 5
+		prerequisite = {
+			focus = RIO_receive_additional_funds
+		}
+		prerequisite = {
+			focus = RIO_invite_texan_volunteers
+		}
+		completion_reward = {
+			every_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_citizenship_for_military_service
+		icon = GFX_goal_focusconscripts
+		x = -1
+		y = 1
+		relative_position_id = RIO_receive_additional_funds
+		cost = 5
+		prerequisite = {
+			focus = RIO_receive_additional_funds
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_manpower = 10000
+		}
+
+	}
+	focus = {
+		id = RIO_invite_texan_volunteers
+		icon = GFX_goal_focusrequesttroops
+		x = 1
+		y = 1
+		relative_position_id = RIO_reap_fruits_of_loyalty
+		cost = 5
+		prerequisite = {
+			focus = RIO_reap_fruits_of_loyalty
+		}
+		completion_reward = {
+			79 = { add_manpower = 50000 }
+		}
+
+	}
+	focus = {
+		id = RIO_speed_up_naturalization
+		icon = GFX_goal_focusrights
+		x = 1
+		y = 1
+		relative_position_id = RIO_invite_texan_volunteers
+		cost = 5
+		prerequisite = {
+			focus = RIO_invite_texan_volunteers
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_migrant_crisis
+				add_idea = RIO_migrant_crisis2
+			}
+		}
+
+	}
+	focus = {
+		id = RIO_the_autonomous_state
+		icon = GFX_goal_focusautonomy
+		x = 2
+		y = 1
+		relative_position_id = RIO_citizenship_for_military_service
+		cost = 5
+		prerequisite = {
+			focus = RIO_speed_up_naturalization
+		}
+		prerequisite = {
+			focus = RIO_citizenship_for_military_service
+		}
+		prerequisite = {
+			focus = RIO_give_them_jobs
+		}
+		completion_reward = {
+			country_event = national_guard.3
+			set_country_flag = loyal_state
+			mark_focus_tree_layout_dirty = yes
+		}
+
+	}
+
+##########Independence
+
+	focus = {
+		id = RIO_our_judgement_is_better
+		icon = GFX_goal_focusburntexas
+		x = 4
+		y = 1
+		relative_position_id = RIO_orders_from_the_top
+		cost = 5
+		mutually_exclusive = { focus = RIO_reap_fruits_of_loyalty }
+		prerequisite = {
+			focus = RIO_orders_from_the_top
+		}
+		completion_reward = {
+		}
+
+	}
+	focus = {
+		id = RIO_stockpile_weapons
+		icon = GFX_goal_focushideindustry
+		x = 1
+		y = 1
+		relative_position_id = RIO_our_judgement_is_better
+		cost = 5
+		prerequisite = {
+			focus = RIO_our_judgement_is_better
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = TEX
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = TEX
+			}
+		}
+
+	}
+	focus = {
+		id = RIO_divert_funds
+		icon = GFX_goal_focusmoneyarrow
+		x = -1
+		y = 1
+		relative_position_id = RIO_our_judgement_is_better
+		cost = 5
+		prerequisite = {
+			focus = RIO_our_judgement_is_better
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = RIO_diverted_funds
+				days = 250
+			}
+		}
+
+	}
+	focus = {
+		id = RIO_the_national_guard_only
+		icon = GFX_goal_focuswalkthenarrowpath
+		x = 0
+		y = 2
+		relative_position_id = RIO_our_judgement_is_better
+		cost = 5
+		prerequisite = {
+			focus = RIO_stockpile_weapons
+		}
+		prerequisite = {
+			focus = RIO_divert_funds
+		}
+		mutually_exclusive = { 
+			focus = RIO_recruit_the_migrants
+			focus = RIO_recruit_texan_rangers
+		}
+		completion_reward = {
+			army_experience = 50
+			add_command_power = 50
+			add_war_support = 0.1
+			set_country_flag = nat_guard_alone 
+		}
+
+	}
+	focus = {
+		id = RIO_recruit_the_migrants
+		icon = GFX_goal_focusseekmigranthelp
+		x = -2
+		y = 2
+		relative_position_id = RIO_our_judgement_is_better
+		cost = 5
+		prerequisite = {
+			focus = RIO_stockpile_weapons
+		}
+		prerequisite = {
+			focus = RIO_divert_funds
+		}
+		mutually_exclusive = { 
+			focus = RIO_the_national_guard_only
+			focus = RIO_recruit_texan_rangers
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_migrant_crisis
+				add_idea = RIO_migrant_crisis2
+			}
+			set_country_flag = migrants_help 
+		}
+
+	}
+	focus = {
+		id = RIO_recruit_texan_rangers
+		icon = GFX_goal_focusallythesettlers
+		x = 2
+		y = 2
+		relative_position_id = RIO_our_judgement_is_better
+		cost = 5
+		prerequisite = {
+			focus = RIO_stockpile_weapons
+		}
+		prerequisite = {
+			focus = RIO_divert_funds
+		}
+		mutually_exclusive = { 
+			focus = RIO_recruit_the_migrants
+			focus = RIO_the_national_guard_only
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = TEX
+			}
+			add_manpower = 50000
+			set_country_flag = settlers_help
+		}
+
+	}
+	
+	focus = {
+		id = RIO_independence
+		icon = GFX_goal_focusdeclareindpendence
+		x = 0
+		y = 1
+		relative_position_id = RIO_the_national_guard_only
+		cost = 5
+		prerequisite = {
+			focus = RIO_recruit_texan_rangers
+			focus = RIO_recruit_the_migrants
+			focus = RIO_the_national_guard_only
+		}
+		completion_reward = {
+			country_event = national_guard.4
+			TEX = { country_event = national_guard.5 }
+			remove_ideas = RIO_texas_puppet
+			set_country_flag = rio_freedom
+			mark_focus_tree_layout_dirty = yes
+		}
+
+	}
+
+	
+	
+	############### The Loyal State ####################
+	
+	###Consolidating Power
+	focus = {
+		id = RIO_a_loyal_state
+		icon = GFX_goal_focusthetoolofthemaster
+		x = -15
+		y = 2
+		relative_position_id = RIO_the_autonomous_state
+		cost = 5
+		available = { has_country_flag = loyal_state }
+		allow_branch = {
+			has_country_flag = loyal_state
+		}
+		offset = {
+			x = 0
+			y = -15
+			trigger = {
+				has_completed_focus = RIO_a_loyal_state
+			}
+		}
+		#prerequisite = {
+		#	focus = RIO_the_autonomous_state
+		#}
+		completion_reward = {
+			set_cosmetic_tag = RIO_South_Texas
+			mark_focus_tree_layout_dirty = yes
+		}
+
+	}
+	
+	focus = {
+		id = RIO_purge_those_unloyal
+		icon = GFX_goal_focuspowerrio
+		x = -4
+		y = 1
+		relative_position_id = RIO_a_loyal_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_loyal_state
+		}
+		mutually_exclusive = { focus = RIO_reconciliation }
+		completion_reward = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.2
+			}
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = RIO_dissolve_the_settlers_association
+		icon = GFX_goal_focusnomoresettlers
+		x = -1
+		y = 1
+		relative_position_id = RIO_purge_those_unloyal
+		cost = 5
+		prerequisite = {
+			focus = RIO_purge_those_unloyal
+		}
+		completion_reward = {
+			remove_ideas = RIO_american_settlers
+		}
+	}
+	focus = {
+		id = RIO_reduce_migrant_autonomy
+		icon = GFX_goal_focusweakenunions
+		x = 1
+		y = 1
+		relative_position_id = RIO_purge_those_unloyal
+		cost = 5
+		prerequisite = {
+			focus = RIO_purge_those_unloyal
+		}
+		completion_reward = {
+			remove_ideas = RIO_migrant_crisis2
+		}
+	}
+	focus = {
+		id = RIO_the_sword_of_texas
+		icon = GFX_goal_focusbecomethesword
+		x = -1
+		y = 1
+		relative_position_id = RIO_reduce_migrant_autonomy
+		cost = 5
+		prerequisite = {
+			focus = RIO_reduce_migrant_autonomy
+		}
+		prerequisite = {
+			focus = RIO_dissolve_the_settlers_association
+		}
+		prerequisite = {
+			focus = RIO_absorb_border_patrol
+			focus = RIO_work_with_border_patrol
+		}
+		completion_reward = {
+			add_ideas = RIO_sword_of_texas
+		}
+	}
+	focus = {
+		id = RIO_claim_the_greater_rio
+		icon = GFX_goal_focusexpandrio
+		x = -1
+		y = 1
+		relative_position_id = RIO_the_sword_of_texas
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_sword_of_texas
+		}
+		completion_reward = {
+			643 = { add_core_of = RIO }
+			385 = { add_core_of = RIO }
+			642 = { add_core_of = RIO }
+			550 = { add_core_of = RIO }
+			385 = { add_core_of = RIO } 
+		}
+	}
+	focus = {
+		id = RIO_notify_texas
+		icon = GFX_goal_focusmeetthehigherups
+		x = 1
+		y = 1
+		relative_position_id = RIO_the_sword_of_texas
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_sword_of_texas
+		}
+		completion_reward = {
+			TEX = { country_event = national_guard.6 }
+		}
+	}
+	focus = {
+		id = RIO_the_time_is_now
+		icon = GFX_goal_focuswhenthetimeisright
+		x = 1
+		y = 1
+		relative_position_id = RIO_claim_the_greater_rio
+		cost = 5
+		prerequisite = {
+			focus = RIO_notify_texas
+		}
+		prerequisite = {
+			focus = RIO_claim_the_greater_rio
+		}
+		will_lead_to_war_with = MEX
+		will_lead_to_war_with = ADF
+		will_lead_to_war_with = YUC
+		will_lead_to_war_with = BJC
+		will_lead_to_war_with = ZAP
+		will_lead_to_war_with = WMX
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = CAR
+		will_lead_to_war_with = ZAP
+		completion_reward = {
+			if = { 
+				limit = { country_exists = MEX } 
+				declare_war_on = {
+					target = MEX
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = MEX
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = ADF } 
+				declare_war_on = {
+					target = ADF
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = ADF
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = PVB } 
+				declare_war_on = {
+					target = PVB
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = PVB
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = YUC } 
+				declare_war_on = {
+					target = YUC
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = YUC
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = ZAP } 
+				declare_war_on = {
+					target = ZAP
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = ZAP
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = WMX } 
+				declare_war_on = {
+					target = WMX
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = WMX
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = BJC } 
+				declare_war_on = {
+					target = BJC
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = BJC
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = CAR } 
+				declare_war_on = {
+					target = CAR
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = CAR
+						type = annex_everything
+					}
+				}
+			}
+			if = { 
+				limit = { country_exists = RMX } 
+				declare_war_on = {
+					target = RMX
+					type = annex_everything
+				}
+				TEX = {
+					declare_war_on = {
+						target = RMX
+						type = annex_everything
+					}
+				}
+			}
+			add_timed_idea = {
+				idea = RIO_time_to_strike
+				days = 250
+			}
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = RIO_reconciliation
+		icon = GFX_goal_focuscoop
+		x = 4
+		y = 1
+		relative_position_id = RIO_a_loyal_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_loyal_state
+		}
+		mutually_exclusive = { focus = RIO_purge_those_unloyal }
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = RIO_cooperate_with_settlers_association
+		icon = GFX_goal_focusmeetwithsettlers
+		x = 1
+		y = 1
+		relative_position_id = RIO_reconciliation
+		cost = 5
+		prerequisite = {
+			focus = RIO_reconciliation
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_american_settlers
+				add_idea = RIO_american_settlers2
+			}
+		}
+	}
+	focus = {
+		id = RIO_build_migrant_unions
+		icon = GFX_goal_focusexpandunions
+		x = -1
+		y = 1
+		relative_position_id = RIO_reconciliation
+		cost = 5
+		prerequisite = {
+			focus = RIO_reconciliation
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_migrant_crisis2
+				add_idea = RIO_migrant_idea
+			}
+		}
+	}
+	focus = {
+		id = RIO_the_shield_of_texas
+		icon = GFX_goal_focusactastheshield
+		x = -1
+		y = 1
+		relative_position_id = RIO_cooperate_with_settlers_association
+		cost = 5
+		prerequisite = {
+			focus = RIO_build_migrant_unions
+		}
+		prerequisite = {
+			focus = RIO_cooperate_with_settlers_association
+		}
+		prerequisite = {
+			focus = RIO_absorb_border_patrol
+			focus = RIO_work_with_border_patrol
+		}
+		completion_reward = {
+			add_war_support = 0.5
+			add_command_power = 200
+			add_ideas = RIO_shield_of_texas
+		}
+	}
+	focus = {
+		id = RIO_await_the_call
+		icon = GFX_goal_focusawaitthecall
+		x = -1
+		y = 1
+		relative_position_id = RIO_the_shield_of_texas
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_shield_of_texas
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_shield_of_texas
+				add_idea = RIO_shield_of_texas2
+			}
+		}
+	}
+	focus = {
+		id = RIO_attract_investment
+		icon = GFX_goal_focusaproperindustry
+		x = 1
+		y = 1
+		relative_position_id = RIO_the_shield_of_texas
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_shield_of_texas
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory 
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_integrate_new_lands
+		icon = GFX_goal_focusclaimgreaterrio
+		x = 1
+		y = 1
+		relative_position_id = RIO_await_the_call
+		cost = 5
+		prerequisite = {
+			focus = RIO_await_the_call
+		}
+		prerequisite = {
+			focus = RIO_attract_investment
+		}
+		completion_reward = {
+			643 = { add_core_of = RIO }
+			385 = { add_core_of = RIO }
+			642 = { add_core_of = RIO }
+			550 = { add_core_of = RIO }
+			385 = { add_core_of = RIO } 
+		}
+	}
+	
+	
+	
+	focus = {
+		id = RIO_work_with_border_patrol
+		icon = GFX_goal_focusworkwithborderpatrol
+		x = 3
+		y = 1
+		relative_position_id = RIO_purge_those_unloyal
+		cost = 5
+		prerequisite = {
+			focus = RIO_purge_those_unloyal
+			focus = RIO_reconciliation
+		}
+		mutually_exclusive = { focus = RIO_absorb_border_patrol }
+		completion_reward = {
+			add_ideas = RIO_border_patrol_cooperation
+		}
+	}
+	focus = {
+		id = RIO_absorb_border_patrol
+		icon = GFX_goal_focusannexborderpatrol
+		x = -3
+		y = 1
+		relative_position_id = RIO_reconciliation
+		cost = 5
+		prerequisite = {
+			focus = RIO_reconciliation
+			focus = RIO_purge_those_unloyal
+		}
+		mutually_exclusive = { focus = RIO_work_with_border_patrol }
+		completion_reward = {
+			add_ideas = RIO_border_patrol_absorbed
+		}
+	}
+	focus = {
+		id = RIO_appease_the_natives
+		icon = GFX_goal_focusboostmorale
+		x = -1
+		y = 1
+		relative_position_id = RIO_absorb_border_patrol
+		cost = 5
+		prerequisite = {
+			focus = RIO_absorb_border_patrol
+			focus = RIO_work_with_border_patrol
+		}
+		completion_reward = {
+			add_ideas = RIO_boost_morale
+		}
+	}
+	
+	
+	##Loyalist industry
+	
+	focus = {
+		id = RIO_modernize_infrastructure
+		icon = GFX_goal_focushighwaywithtrain
+		x = 11
+		y = 1
+		relative_position_id = RIO_a_loyal_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_loyal_state
+		}
+		completion_reward = {
+			every_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure 
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_harmony_between_the_3_races
+		icon = GFX_goal_focusriounity
+		x = 0
+		y = 1
+		relative_position_id = RIO_modernize_infrastructure
+		cost = 5
+		prerequisite = {
+			focus = RIO_modernize_infrastructure
+		}
+		completion_reward = {
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = RIO_a_new_land_of_the_free
+		icon = GFX_goal_focusanewlandofthefree
+		x = -2
+		y = 1
+		relative_position_id = RIO_modernize_infrastructure
+		cost = 5
+		prerequisite = {
+			focus = RIO_modernize_infrastructure
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_a_new_home_of_the_brave
+		icon = GFX_goal_focushomeofthebrave
+		x = 1
+		y = 1
+		relative_position_id = RIO_a_new_land_of_the_free
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_new_land_of_the_free
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_a_different_border_wall
+		icon = GFX_goal_focusmachinetooling
+		x = 2
+		y = 1
+		relative_position_id = RIO_modernize_infrastructure
+		cost = 5
+		prerequisite = {
+			focus = RIO_modernize_infrastructure
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 4
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = RIO_our_nation_as_the_wall
+		icon = GFX_goal_focusournationasthewall
+		x = -1
+		y = 1
+		relative_position_id = RIO_a_different_border_wall
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_different_border_wall
+		}
+		completion_reward = {
+			add_ideas = RIO_our_nation_as_the_wall
+		}
+	}
+	
+	focus = {
+		id = RIO_a_deal_with_the_devil
+		icon = GFX_goal_focusdealwiththedevil
+		x = 7
+		y = 2
+		relative_position_id = RIO_a_loyal_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_loyal_state
+		}
+		completion_reward = {
+			add_ideas = RIO_loyal_deal_devil
+		}
+	}
+	focus = {
+		id = RIO_we_have_black_gold
+		icon = GFX_goal_focusexpolitoil
+		x = 1
+		y = 1
+		relative_position_id = RIO_a_deal_with_the_devil
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_deal_with_the_devil
+		}
+		completion_reward = {
+			IF = { 
+				limit = { has_idea = RIO_loyal_deal_devil }
+				swap_ideas = {
+					remove_idea = RIO_loyal_deal_devil
+					add_idea = RIO_loyal_deal_devil_2
+				}
+			}
+			IF = { 
+				limit = { has_idea = RIO_loyal_deal_devil2 }
+				swap_ideas = {
+					remove_idea = RIO_loyal_deal_devil2
+					add_idea = RIO_loyal_deal_devil3
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_the_nra_factory
+		icon = GFX_goal_focusnrafactory
+		x = -1
+		y = 1
+		relative_position_id = RIO_a_deal_with_the_devil
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_deal_with_the_devil
+		}
+		completion_reward = {
+			IF = { 
+				limit = { has_idea = RIO_loyal_deal_devil }
+				swap_ideas = {
+					remove_idea = RIO_loyal_deal_devil
+					add_idea = RIO_loyal_deal_devil2
+				}
+			}
+			IF = { 
+				limit = { has_idea = RIO_loyal_deal_devil_2 }
+				swap_ideas = {
+					remove_idea = RIO_loyal_deal_devil_2
+					add_idea = RIO_loyal_deal_devil3
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	##Loyalist Army
+	focus = {
+		id = RIO_form_armed_forces
+		icon = GFX_goal_focusindenpentmilitary
+		x = -10
+		y = 1
+		relative_position_id = RIO_a_loyal_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_a_loyal_state
+		}
+		completion_reward = {
+			add_ideas = RIO_loyal_army
+		}
+	}
+	focus = {
+		id = RIO_merge_the_branches
+		icon = GFX_goal_focusarmyandnationalguard
+		x = -2
+		y = 1
+		relative_position_id = RIO_form_armed_forces
+		cost = 5
+		prerequisite = {
+			focus = RIO_form_armed_forces
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_loyal_army
+				add_idea = RIO_loyal_army2
+			}
+		}
+	}
+	focus = {
+		id = RIO_maximize_conscription
+		icon = GFX_goal_focusmilita
+		x = -1
+		y = 1
+		relative_position_id = RIO_merge_the_branches
+		cost = 5
+		prerequisite = {
+			focus = RIO_merge_the_branches
+		}
+		mutually_exclusive = { focus = RIO_proffesionalize_the_army }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_loyal_army2
+				add_idea = RIO_loyal_army_conscription
+			}
+		}
+	}
+	focus = {
+		id = RIO_scrape_the_barrel
+		icon = GFX_goal_focusscrapingthebarrel
+		x = 0
+		y = 1
+		relative_position_id = RIO_maximize_conscription
+		cost = 5
+		prerequisite = {
+			focus = RIO_maximize_conscription
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_loyal_army_conscription
+				add_idea = RIO_loyal_army_conscription2
+			}
+		}
+	}
+	focus = {
+		id = RIO_proffesionalize_the_army
+		icon = GFX_goal_focusproffesionaltraining
+		x = 1
+		y = 1
+		relative_position_id = RIO_merge_the_branches
+		cost = 5
+		prerequisite = {
+			focus = RIO_merge_the_branches
+		}
+		mutually_exclusive = { focus = RIO_maximize_conscription }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_loyal_army2
+				add_idea = RIO_proffessional_army
+			}
+		}
+	}
+	focus = {
+		id = RIO_request_foreign_advisors
+		icon = GFX_goal_focusinviteforeigncommanders
+		x = 0
+		y = 1
+		relative_position_id = RIO_proffesionalize_the_army
+		cost = 5
+		prerequisite = {
+			focus = RIO_proffesionalize_the_army
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_proffessional_army
+				add_idea = RIO_proffessional_army2
+			}
+		}
+	}
+	focus = {
+		id = RIO_import_planes
+		icon = GFX_goal_focusjets
+		x = 2
+		y = 1
+		relative_position_id = RIO_form_armed_forces
+		cost = 5
+		prerequisite = {
+			focus = RIO_form_armed_forces
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_1
+				amount = 100
+				producer = TEX
+			}
+			add_ideas = RIO_loyal_airforce
+		}
+	}
+	focus = {
+		id = RIO_develop_native_designs
+		icon = GFX_goal_focusnativedesigns
+		x = 1
+		y = 1
+		relative_position_id = RIO_import_planes
+		cost = 5
+		prerequisite = {
+			focus = RIO_import_planes
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = light_air
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = medium_air
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = heavy_air
+			}
+		}
+	}
+	focus = {
+		id = RIO_build_new_airfields
+		icon = GFX_goal_focusourfirstairports
+		x = -1
+		y = 1
+		relative_position_id = RIO_import_planes
+		cost = 5
+		prerequisite = {
+			focus = RIO_import_planes
+		}
+		completion_reward = {
+			every_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_train_with_texan_aces
+		icon = GFX_goal_focustexanaces
+		x = -1
+		y = 1
+		relative_position_id = RIO_develop_native_designs
+		cost = 5
+		prerequisite = {
+			focus = RIO_develop_native_designs
+		}
+		prerequisite = {
+			focus = RIO_build_new_airfields
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_loyal_airforce
+				add_idea = RIO_loyal_airforce2
+			}
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+	############### The Independent State ####################
+	
+	###Consolidating Power
+	
+	focus = {
+		id = RIO_new_freedom
+		icon = GFX_goal_focus_rio_independence
+		x = 15
+		y = 2
+		relative_position_id = RIO_independence
+		cost = 1
+		#prerequisite = {
+		#	focus = RIO_reap_fruits_of_loyalty
+		#}
+		allow_branch = {
+			#has_country_flag = rio_freedom
+		}
+		offset = {
+			x = 0
+			y = -15
+			trigger = {
+				has_completed_focus = RIO_new_freedom
+			}
+		}
+		available = { has_country_flag = rio_freedom }
+		completion_reward = {
+			add_political_power = 50
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	focus = {
+		id = RIO_problems_rear
+		icon = GFX_goal_focus_cracks_form_rio
+		x = 0
+		y = 1
+		relative_position_id = RIO_new_freedom
+		cost = 1
+		prerequisite = {
+			focus = RIO_new_freedom
+		}
+		completion_reward = {
+			add_stability = -0.1
+		}
+	}
+	focus = {
+		id = RIO_the_rift_forms
+		icon = GFX_goal_focus_illusion_shatters_rio
+		x = 0
+		y = 1
+		relative_position_id = RIO_problems_rear
+		cost = 5
+		prerequisite = {
+			focus = RIO_problems_rear
+		}
+		completion_reward = { #  
+			IF = { 
+				limit = { has_country_flag = nat_guard_alone }
+				country_event = national_guard.7
+				clr_country_flag = nat_guard_alone
+			}
+			IF = { 
+				limit = { has_country_flag = migrants_help }
+				country_event = national_guard.8
+				clr_country_flag = migrants_help
+			}
+			IF = { 
+				limit = { has_country_flag = settlers_help }
+				country_event = national_guard.9
+				clr_country_flag = settlers_help
+			}
+		}
+	}
+	
+	
+	# National Guard #
+	
+	
+	focus = {
+		id = RIO_national_guard_on_top
+		icon = GFX_goal_focus_natguard_victory
+		x = 0
+		y = 1
+		relative_position_id = RIO_the_rift_forms
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_rift_forms
+		}
+		mutually_exclusive = {
+			focus = RIO_migrants_topple_the_guard
+			focus = RIO_settlers_association_control
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 1
+			}
+			delete_unit = {
+				division_template = "Migrant Volunteers"
+			}
+			delete_unit = {
+				division_template = "Settler Militias"
+			}
+		}
+	}
+	focus = {
+		id = RIO_enact_marshal_law
+		icon = GFX_goal_focus_martial_law
+		x = 0
+		y = 1
+		relative_position_id = RIO_national_guard_on_top
+		cost = 5
+		prerequisite = {
+			focus = RIO_national_guard_on_top
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = RIO_martial_law
+				days = 360
+			}
+		}
+	}
+	focus = {
+		id = RIO_full_military_takeover
+		icon = GFX_goal_focus_full_military_takeover
+		x = 0
+		y = 1
+		relative_position_id = RIO_enact_marshal_law
+		cost = 5
+		prerequisite = {
+			focus = RIO_enact_marshal_law
+		}
+		completion_reward = {
+			add_ideas = RIO_military_state
+		}
+	}
+	focus = {
+		id = RIO_institute_censorship
+		icon = GFX_goal_focus_censorship
+		x = 0
+		y = 1
+		relative_position_id = RIO_full_military_takeover
+		cost = 5
+		prerequisite = {
+			focus = RIO_full_military_takeover
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_military_state
+				add_idea = RIO_military_state2
+			}
+		}
+	}
+	focus = {
+		id = RIO_dissolve_settlers_association
+		icon = GFX_goal_focus_dissolve_settlers_association
+		x = 2
+		y = 1
+		relative_position_id = RIO_enact_marshal_law
+		cost = 5
+		prerequisite = {
+			focus = RIO_enact_marshal_law
+		}
+		completion_reward = {
+			set_party_name = {
+				ideology = republican
+				name = TEX_republican_banned
+				long_name = TEX_republican_banned
+			}
+			add_popularity = {
+				ideology = republican
+				popularity = -1
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_integrate_the_militias_into_the_guard
+		icon = GFX_goal_focus_integrate_militias
+		x = 0
+		y = 1
+		relative_position_id = RIO_dissolve_settlers_association
+		cost = 5
+		prerequisite = {
+			focus = RIO_dissolve_settlers_association
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_american_settlers
+				add_idea = RIO_militias_integrated_into_guard
+			}
+		}
+	}
+	focus = {
+		id = RIO_dissolve_migrant_unions
+		icon = GFX_goal_focus_dissolve_unions
+		x = -2
+		y = 1
+		relative_position_id = RIO_enact_marshal_law
+		cost = 5
+		prerequisite = {
+			focus = RIO_enact_marshal_law
+		}
+		completion_reward = {
+			set_party_name = {
+				ideology = democrat
+				name = TEX_republican_banned
+				long_name = TEX_republican_banned
+			}
+			set_party_name = {
+				ideology = libertarian_left
+				name = TEX_republican_banned
+				long_name = TEX_republican_banned
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = -1
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -1
+			}
+			add_stability = 0.1
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_halt_migration
+		icon = GFX_goal_focus_close_south_border
+		x = 0
+		y = 1
+		relative_position_id = RIO_dissolve_migrant_unions
+		cost = 5
+		prerequisite = {
+			focus = RIO_dissolve_migrant_unions
+		}
+		completion_reward = {
+			remove_ideas = RIO_migrant_crisis
+		}
+	}
+	focus = {
+		id = RIO_an_army_with_a_state
+		icon = GFX_goal_focus_rio_army_with_state
+		x = 2
+		y = 1
+		relative_position_id = RIO_halt_migration
+		cost = 5
+		prerequisite = {
+			focus = RIO_halt_migration
+		}
+		prerequisite = {
+			focus = RIO_integrate_the_militias_into_the_guard
+		}
+		prerequisite = {
+			focus = RIO_institute_censorship
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_military_state2
+				add_idea = RIO_military_state3
+			}
+		}
+	}
+	focus = {
+		id = RIO_the_solution_to_a_problem
+		icon = GFX_goal_focusthesolutiontoaproblem
+		x = 0
+		y = 1
+		relative_position_id = RIO_an_army_with_a_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_an_army_with_a_state
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_military_state3
+				add_idea = RIO_military_state4
+			}
+		}
+	}
+	
+	focus = {
+		id = RIO_Invite_Scientists
+		icon = GFX_goal_focusinviteforeignexperts
+		x = 4
+		y = 1
+		relative_position_id = RIO_the_solution_to_a_problem
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_solution_to_a_problem
+		}
+		completion_reward = {
+			add_ideas = RIO_Scientists
+		}
+	}
+	
+	focus = {
+		id = RIO_Citizenship_For_Military_Service
+		icon = GFX_goal_focusgreencardsformilitaryservice
+		x = -4
+		y = 1
+		relative_position_id = RIO_the_solution_to_a_problem
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_solution_to_a_problem
+		}
+		completion_reward = {
+			add_stability = -0.10
+			add_war_support = -0.10
+			add_ideas = RIO_New_Recruits
+		}
+	}
+	
+	
+	
+	focus = {
+		id = RIO_war_plans
+		icon = GFX_goal_focusdraftwarplans
+		x = 0
+		y = 1
+		relative_position_id = RIO_the_solution_to_a_problem
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_solution_to_a_problem
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_military_state4
+				add_idea = RIO_military_state5
+			}
+		}
+	}
+	
+	focus = {
+		id = RIO_Improve_Logistics
+		icon = GFX_goal_focusassessthelogisticalsituation
+		x = -3
+		y = 1
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_war_plans
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 2
+				category = artillery
+			}
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 1
+				category = cat_anti_air
+			}
+			
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 1
+				category = cat_anti_tank
+			}
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 2
+				category = support_tech
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Pavel_New_Roads
+		icon = GFX_goal_focuspavenewroads
+		x = -4
+		y = 2
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_Improve_Logistics
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			add_ideas = RIO_Better_Roads 
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Jobs_For_Loyalty
+		icon = GFX_goal_focuselevatetheloyal
+		x = -4
+		y = 3
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_Pavel_New_Roads
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			add_ideas = RIO_New_Jobs
+			
+			add_political_power = -75
+			add_stability = 0.03
+			add_war_support = -0.07
+			
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = RIO_Upgrade_Our_Equipment
+		icon = GFX_goal_focusupgradeourequipment
+		x = 3
+		y = 1
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_war_plans
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	
+	focus = {
+		id = RIO_Train_The_Troops
+		icon = GFX_goal_focusthoroughtraining
+		x = 4
+		y = 2
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_Upgrade_Our_Equipment
+		}
+		completion_reward = {
+			army_experience = 50
+			navy_experience = 50
+			air_experience = 50
+		}
+	}
+	
+	focus = {
+		id = RIO_Study_New_Military_Doctrines
+		icon = GFX_goal_focusstudynewmilitarydoctrines
+		x = 4
+		y = 3
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_Train_The_Troops
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+			
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = air_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = RIO_remember_our_duty
+		icon = GFX_goal_focusrememberthemission
+		x = 0
+		y = 1
+		relative_position_id = RIO_war_plans
+		cost = 5
+		prerequisite = {
+			focus = RIO_war_plans
+		}
+		completion_reward = {
+			add_ideas = RIO_duty
+		}
+	}
+	focus = {
+		id = RIO_expand_our_domain
+		icon = GFX_goal_focussecurethesouthandwest
+		x = 0
+		y = 1
+		relative_position_id = RIO_remember_our_duty
+		cost = 5
+		prerequisite = {
+			focus = RIO_remember_our_duty
+		}
+		will_lead_to_war_with = MEX
+		will_lead_to_war_with = ADF
+		will_lead_to_war_with = YUC
+		will_lead_to_war_with = BJC
+		will_lead_to_war_with = ZAP
+		will_lead_to_war_with = WMX
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = CAR
+		will_lead_to_war_with = ZAP
+		completion_reward = {
+			if = { 
+				limit = { country_exists = MEX } 
+				declare_war_on = {
+					target = MEX
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ADF } 
+				declare_war_on = {
+					target = ADF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PVB } 
+				declare_war_on = {
+					target = PVB
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = YUC } 
+				declare_war_on = {
+					target = YUC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ZAP } 
+				declare_war_on = {
+					target = ZAP
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = WMX } 
+				declare_war_on = {
+					target = WMX
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = BJC } 
+				declare_war_on = {
+					target = BJC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CAR } 
+				declare_war_on = {
+					target = CAR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = RMX } 
+				declare_war_on = {
+					target = RMX
+					type = annex_everything
+				}
+			}
+			add_timed_idea = {
+				idea = RIO_time_to_strike
+				days = 100
+			}
+		}
+	}
+	focus = {
+		id = RIO_continue_marching
+		icon = GFX_goal_focuscontinuemarching
+		x = 0
+		y = 1
+		relative_position_id = RIO_expand_our_domain
+		cost = 5
+		prerequisite = {
+			focus = RIO_expand_our_domain
+		}
+		available = { has_completed_focus = RIO_remember_our_duty }
+		completion_reward = {
+			modify_timed_idea = {
+				idea = RIO_time_to_strike
+				days = 250
+			}
+			643 = { add_core_of = RIO }
+			385 = { add_core_of = RIO }
+			642 = { add_core_of = RIO }
+			550 = { add_core_of = RIO }
+			385 = { add_core_of = RIO } 
+			384 = { add_core_of = RIO }
+			387 = { add_core_of = RIO }
+			148 = { add_core_of = RIO }
+			638 = { add_core_of = RIO }
+			337 = { add_core_of = RIO }
+			137 = { add_core_of = RIO }
+			38 = { add_core_of = RIO }
+			22 = { add_core_of = RIO }
+			660 = { add_core_of = RIO }
+			15 = { add_core_of = RIO }
+			311 = { add_core_of = RIO }
+			653 = { add_core_of = RIO }
+			338 = { add_core_of = RIO }
+			636 = { add_core_of = RIO }
+		}
+	}
+	focus = {
+		id = RIO_fulfilled_mission
+		icon = GFX_goal_focusmissioncomplete
+		x = 0
+		y = 1
+		relative_position_id = RIO_continue_marching
+		cost = 5
+		prerequisite = {
+			focus = RIO_continue_marching
+		}
+		prerequisite = {
+			focus = RIO_import_resources
+		}
+		prerequisite = {
+			focus = RIO_deny_ethnic_cleansing
+		}
+		completion_reward = {
+			set_cosmetic_tag = RIO_border_state
+			every_state = {
+				limit = { is_core_of = RIO }
+				remove_core_of = MEX
+			}
+			release_puppet = MEX
+			MEX = { set_cosmetic_tag = RIO_mex_occupation }
+			news_event = {
+				id = national_guard.15
+				days = 2
+			}
+		}
+	}
+	focus = {
+		id = RIO_reestablish_texan_ties
+		icon = GFX_goal_focusreaproachmentwithtexas2
+		x = 2
+		y = 1
+		relative_position_id = RIO_remember_our_duty
+		cost = 5
+		prerequisite = {
+			focus = RIO_remember_our_duty
+		}
+		completion_reward = {
+			diplomatic_relation = {
+				country = TEX
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+	}
+	focus = {
+		id = RIO_import_resources
+		icon = GFX_goal_focusimportresources
+		x = 0
+		y = 1
+		relative_position_id = RIO_reestablish_texan_ties
+		cost = 5
+		prerequisite = {
+			focus = RIO_reestablish_texan_ties
+		}
+		completion_reward = {
+			add_ideas = RIO_imported_resources
+		}
+	}
+	focus = {
+		id = RIO_migrant_resettlement_programs
+		icon = GFX_goal_focusinviteillegalslivinginamerica
+		x = -2
+		y = 1
+		relative_position_id = RIO_remember_our_duty
+		cost = 5
+		prerequisite = {
+			focus = RIO_remember_our_duty
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_manpower = 50000
+			}
+			random_owned_state = {
+				add_manpower = 50000
+			}
+			random_owned_state = {
+				add_manpower = 50000
+			}
+			random_owned_state = {
+				add_manpower = 50000
+			}
+		}
+	}
+	focus = {
+		id = RIO_deny_ethnic_cleansing
+		icon = GFX_goal_deny_epic_cleansing
+		x = 0
+		y = 1
+		relative_position_id = RIO_migrant_resettlement_programs
+		cost = 5
+		prerequisite = {
+			focus = RIO_migrant_resettlement_programs
+		}
+		completion_reward = {
+			add_ideas = RIO_international_blind_eye
+		}
+	}
+	
+	
+	focus = {
+		id = RIO_spanish_as_AN_official_language
+		icon = GFX_goal_focus_spanish_book
+		x = 5
+		y = 1
+		relative_position_id = RIO_national_guard_on_top
+		cost = 5
+		prerequisite = {
+			focus = RIO_national_guard_on_top
+			focus = RIO_migrants_topple_the_guard
+		}
+		completion_reward = {
+			add_ideas = RIO_recognize_spanish
+		}
+	}
+	focus = {
+		id = RIO_promote_hispanic_work_ethic
+		icon = GFX_goal_focus_spanish_work
+		x = 0
+		y = 1
+		relative_position_id = RIO_spanish_as_AN_official_language
+		cost = 5
+		prerequisite = {
+			focus = RIO_spanish_as_AN_official_language
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_recognize_spanish
+				add_idea = RIO_recognize_spanish2
+			}
+		}
+	}
+	focus = {
+		id = RIO_christianity_as_State_religion
+		icon = GFX_goal_focus_catholic_values
+		x = -1
+		y = 1
+		relative_position_id = RIO_promote_hispanic_work_ethic
+		cost = 5
+		prerequisite = {
+			focus = RIO_promote_hispanic_work_ethic
+		}
+		completion_reward = {
+			add_ideas = RIO_catholic
+		}
+	}
+	focus = {
+		id = RIO_eradicate_corruption
+		icon = GFX_goal_focus_eradicate_corruption
+		x = 1
+		y = 1
+		relative_position_id = RIO_promote_hispanic_work_ethic
+		cost = 5
+		available = { NOT = { has_completed_focus = RIO_our_own_devils } } 
+		prerequisite = {
+			focus = RIO_promote_hispanic_work_ethic
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_recognize_spanish2
+				add_idea = RIO_recognize_spanish3
+			}
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_english_as_AN_official_language
+		icon = GFX_goal_focus_english_book
+		x = -5
+		y = 1
+		relative_position_id = RIO_national_guard_on_top
+		cost = 5
+		prerequisite = {
+			focus = RIO_national_guard_on_top
+			focus = RIO_settlers_association_control
+		}
+		completion_reward = {
+			add_ideas = RIO_recognize_english
+		}
+	}
+	focus = {
+		id = RIO_citizenship_for_americans
+		icon = GFX_goal_focus_american_citizenship
+		x = 0
+		y = 1
+		relative_position_id = RIO_english_as_AN_official_language
+		cost = 5
+		prerequisite = {
+			focus = RIO_english_as_AN_official_language
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_recognize_english
+				add_idea = RIO_recognize_english2
+			}
+		}
+	}
+	focus = {
+		id = RIO_invite_investments
+		icon = GFX_goal_focus_business_deals
+		x = -1
+		y = 1
+		relative_position_id = RIO_citizenship_for_americans
+		cost = 5
+		prerequisite = {
+			focus = RIO_citizenship_for_americans
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_american_gov_structure
+		icon = GFX_goal_focus_constitution_influence
+		x = 1
+		y = 1
+		relative_position_id = RIO_citizenship_for_americans
+		cost = 5
+		prerequisite = {
+			focus = RIO_citizenship_for_americans
+		}
+		available = { NOT = { has_completed_focus = RIO_deal_with_the_devil } } 
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_recognize_english2
+				add_idea = RIO_recognize_english3
+			}
+			add_research_slot = 1
+		}
+	}
+	
+	
+	
+	# Refugees/Migrants #
+	
+	
+	focus = {
+		id = RIO_migrants_topple_the_guard
+		icon = GFX_goal_focus_rio_mexican
+		x = 10
+		y = 1
+		relative_position_id = RIO_the_rift_forms
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_rift_forms
+		}
+		mutually_exclusive = {
+			focus = RIO_national_guard_on_top
+			focus = RIO_settlers_association_control
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = democrat
+			}
+			create_country_leader = {
+				name = "Santana Tijerina"
+				picture = "gfx/leaders/MEX/Santana_Armando_Guadiana_Tijerina.tga"
+				ideology = progressive
+				traits = {}
+				expire = "2060.1.1.1"
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.2
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 0.1
+			}
+			delete_unit = {
+				division_template = "National Guard"
+			}
+			delete_unit = {
+				division_template = "Settler Militias"
+			}
+		}
+	}
+	focus = {
+		id = RIO_our_own_devils
+		icon = GFX_goal_RIO_Our_Own_Devils
+		x = 4
+		y = 1
+		relative_position_id = RIO_migrants_topple_the_guard
+		cost = 5
+		prerequisite = {
+			focus = RIO_migrants_topple_the_guard
+		}
+		available = { NOT = { has_completed_focus = RIO_eradicate_corruption } }
+		completion_reward = {
+			add_ideas = RIO_cartels
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_work_with_cartels
+		icon = GFX_goal_focus_rio_cartel2
+		x = 0
+		y = 1
+		relative_position_id = RIO_our_own_devils
+		cost = 5
+		prerequisite = {
+			focus = RIO_our_own_devils
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_cartels
+				add_idea = RIO_cartels2
+			}
+		}
+	}
+	focus = {
+		id = RIO_fuel_american_drug_trade
+		icon = GFX_goal_focus_drug_money
+		x = 0
+		y = 1
+		relative_position_id = RIO_work_with_cartels
+		cost = 5
+		prerequisite = {
+			focus = RIO_work_with_cartels
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_cartels2
+				add_idea = RIO_cartels3
+			}
+		}
+	}
+	focus = {
+		id = RIO_return_land_to_rightful_owners
+		icon = GFX_goal_focus_rio_rightful_land
+		x = 0
+		y = 1
+		relative_position_id = RIO_migrants_topple_the_guard
+		cost = 5
+		prerequisite = {
+			focus = RIO_migrants_topple_the_guard
+		}
+		completion_reward = {
+			every_owned_state = {
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = RIO_restructure_administration
+		icon = GFX_goal_focus_restructure_admin
+		x = 0
+		y = 1
+		relative_position_id = RIO_return_land_to_rightful_owners
+		cost = 5
+		prerequisite = {
+			focus = RIO_return_land_to_rightful_owners
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.3
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 0.15
+			}
+			swap_ideas = {
+				remove_idea = RIO_migrant_crisis2
+				add_idea = RIO_migrant_rule
+			}
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_eradicate_nat_guard_influence
+		icon = GFX_goal_focus_migrant_destroy_natguard
+		x = 0
+		y = 1
+		relative_position_id = RIO_restructure_administration
+		cost = 5
+		prerequisite = {
+			focus = RIO_restructure_administration
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = -1
+			}
+			add_political_power = 50
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = RIO_trial_of_the_settlers
+		icon = GFX_goal_focus_settlers_trial
+		x = 2
+		y = 1
+		relative_position_id = RIO_return_land_to_rightful_owners
+		cost = 5
+		prerequisite = {
+			focus = RIO_return_land_to_rightful_owners
+		}
+		completion_reward = {
+			country_event = national_guard.10
+		}
+	}
+	focus = {
+		id = RIO_settler_sentencing
+		icon = GFX_goal_focus_settler_verdict
+		x = 0
+		y = 1
+		relative_position_id = RIO_trial_of_the_settlers
+		cost = 5
+		prerequisite = {
+			focus = RIO_trial_of_the_settlers
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = RIO_trial_of_the_natguard
+		icon = GFX_goal_focus_natguard_trial
+		x = -2
+		y = 1
+		relative_position_id = RIO_return_land_to_rightful_owners
+		cost = 5
+		prerequisite = {
+			focus = RIO_return_land_to_rightful_owners
+		}
+		completion_reward = {
+			country_event = national_guard.11
+		}
+	}
+	focus = {
+		id = RIO_natguard_sentencing
+		icon = GFX_goal_focus_natguard_verdict
+		x = -0
+		y = 1
+		relative_position_id = RIO_trial_of_the_natguard
+		cost = 5
+		prerequisite = {
+			focus = RIO_trial_of_the_natguard
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = RIO_proclaim_hispanic_supremacy
+		icon = GFX_goal_focus_rio_hispanic_supremacy
+		x = 0
+		y = 1
+		relative_position_id = RIO_eradicate_nat_guard_influence
+		cost = 5
+		prerequisite = {
+			focus = RIO_eradicate_nat_guard_influence
+		}
+		prerequisite = {
+			focus = RIO_natguard_sentencing
+		}
+		prerequisite = {
+			focus = RIO_settler_sentencing
+		}
+		completion_reward = {
+			set_cosmetic_tag = RIO_mexican
+			hidden_effect = {
+				country_event = {
+					id = national_guard.13
+					days = 10
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = RIO_enter_the_fray
+		icon = GFX_goal_focus_surrounded_chaos
+		x = 0
+		y = 1
+		relative_position_id = RIO_proclaim_hispanic_supremacy
+		cost = 1
+		prerequisite = {
+			focus = RIO_proclaim_hispanic_supremacy
+		}
+		completion_reward = {
+			add_ideas = RIO_hispanic_state
+		}
+	}
+	focus = {
+		id = RIO_greater_rio
+		icon = GFX_goal_focus_green_rio_grande
+		x = 0
+		y = 1
+		relative_position_id = RIO_enter_the_fray
+		cost = 5
+		prerequisite = {
+			focus = RIO_enter_the_fray
+		}
+		completion_reward = {
+			643 = { add_core_of = RIO }
+			385 = { add_core_of = RIO }
+			642 = { add_core_of = RIO }
+			550 = { add_core_of = RIO }
+			385 = { add_core_of = RIO } 
+			384 = { add_core_of = RIO }
+			387 = { add_core_of = RIO }
+			148 = { add_core_of = RIO }
+			638 = { add_core_of = RIO }
+			660 = { add_core_of = RIO }
+			314 = { add_core_of = RIO }
+			301 = { add_core_of = RIO }
+			310 = { add_core_of = RIO }
+			50 = { add_core_of = RIO }
+			43 = { add_core_of = RIO }
+			57 = { add_core_of = RIO }
+			53 = { add_core_of = RIO }
+		}
+	}
+	focus = {
+		id = RIO_aztec_descendants
+		icon = GFX_goal_focusaztecdescendants
+		x = 0
+		y = 1
+		relative_position_id = RIO_greater_rio
+		cost = 5
+		prerequisite = {
+			focus = RIO_greater_rio
+		}
+		completion_reward = {
+			add_ideas = RIO_aztec_child
+		}
+	}
+	focus = {
+		id = RIO_tejas
+		icon = GFX_goal_focus_texas
+		x = -4
+		y = 1
+		relative_position_id = RIO_enter_the_fray
+		cost = 5
+		prerequisite = {
+			focus = RIO_enter_the_fray
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = TEX }
+				add_claim_by = RIO
+			}
+			add_ideas = {
+				RIO_revanchism
+			}
+		}
+	}
+	focus = {
+		id = RIO_reclaim_stolen_land
+		icon = GFX_goal_focus_swords_america
+		x = 2
+		y = 1
+		relative_position_id = RIO_tejas
+		cost = 5
+		prerequisite = {
+			focus = RIO_tejas
+			focus = RIO_greater_rio
+		}
+		will_lead_to_war_with = TEX
+		completion_reward = {
+			declare_war_on = {
+				target = TEX
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = RIO_alamo_was_mexican_victory
+		icon = GFX_goal_focusrewritehistory
+		x = 0
+		y = 1
+		relative_position_id = RIO_reclaim_stolen_land
+		cost = 5
+		prerequisite = {
+			focus = RIO_reclaim_stolen_land
+		}
+		available = { NOT = { country_exists = TEX } }
+		completion_reward = {
+			army_experience = 50
+			add_stability = 0.2
+			add_war_support = 0.2
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = RIO_reintegrate_tejas
+		icon = GFX_goal_focus_tejas
+		x = -2
+		y = 1
+		relative_position_id = RIO_reclaim_stolen_land
+		cost = 5
+		prerequisite = {
+			focus = RIO_reclaim_stolen_land
+		}
+		prerequisite = {
+			focus = RIO_contact_migrants
+		}
+		available = { NOT = { country_exists = TEX } }
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = TEX }
+				add_core_of = RIO 
+			}
+		}
+	}
+	focus = {
+		id = RIO_reverse_the_cession
+		icon = GFX_goal_focus_reverse_cession
+		x = 2
+		y = 1
+		relative_position_id = RIO_reintegrate_tejas
+		cost = 5
+		prerequisite = {
+			focus = RIO_reintegrate_tejas
+		}
+		will_lead_to_war_with = NAV
+		will_lead_to_war_with = TOH
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = HOP
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = HOP }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = NAV }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = TOH }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = LAS }
+				add_core_of = RIO
+			}
+			if = {
+				limit = { country_exists = HOP }
+				create_wargoal = {
+					type = annex_everything
+					target = HOP
+				}
+			}
+			if = {
+				limit = { country_exists = NAV }
+				create_wargoal = {
+					type = annex_everything
+					target = NAV
+				}
+			}
+			if = {
+				limit = { country_exists = TOH }
+				create_wargoal = {
+					type = annex_everything
+					target = TOH
+				}
+			}
+			if = {
+				limit = { country_exists = LAS }
+				create_wargoal = {
+					type = annex_everything
+					target = LAS
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_new_mexico_for_mexicans
+		icon = GFX_goal_focusnewmexicoformexicans
+		x = 1
+		y = 1
+		relative_position_id = RIO_reverse_the_cession
+		cost = 5
+		prerequisite = {
+			focus = RIO_reverse_the_cession
+		}
+		available = {
+			NOT = {
+				country_exists = TEX
+				country_exists = HOP
+				country_exists = TOH
+				country_exists = NAV
+			}
+		}
+		completion_reward = {
+			352 = { add_manpower = 50000 }
+			310 = { add_manpower = 50000 }
+		}
+	}
+	focus = {
+		id = RIO_conquer_alta_california
+		icon = GFX_goal_focus_mexican_invade_cali
+		x = 0
+		y = 1
+		relative_position_id = RIO_reintegrate_tejas
+		cost = 5
+		prerequisite = {
+			focus = RIO_reintegrate_tejas
+		}
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = JFR
+		will_lead_to_war_with = HLY
+		will_lead_to_war_with = CST
+		completion_reward = {
+			create_wargoal = {
+			    target = PRA
+			    type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = JFR }
+				create_wargoal = {
+					target = JFR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PRC }
+				create_wargoal = {
+					target = PRC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = HLY }
+				create_wargoal = {
+					target = HLY
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CST }
+				create_wargoal = {
+					target = CST
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ACF }
+				create_wargoal = {
+					target = ACF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SAC }
+				create_wargoal = {
+					target = SAC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ABG }
+				create_wargoal = {
+					target = ABG
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = NVD }
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SIL }
+				create_wargoal = {
+					target = SIL
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FIR }
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ORO }
+				create_wargoal = {
+					target = ORO
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = { is_core_of = PRA }
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_protect_floridian_hispanics
+		icon = GFX_goal_focus_florida_hispanics
+		x = -1
+		y = 1
+		relative_position_id = RIO_reverse_the_cession
+		cost = 5
+		prerequisite = {
+			focus = RIO_reverse_the_cession
+		}
+		prerequisite = {
+			focus = RIO_conquer_alta_california
+		}
+		will_lead_to_war_with = FLO
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = FLO }
+				add_core_of = RIO
+			}
+			create_wargoal = {
+				target = FLO
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = RIO_contact_migrants
+		icon = GFX_goal_focus_contact_migrants
+		x = -1
+		y = 1
+		relative_position_id = RIO_tejas
+		cost = 5
+		prerequisite = {
+			focus = RIO_tejas
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_revanchism
+				add_idea = RIO_revanchism2
+			}
+		}
+	}
+	focus = {
+		id = RIO_mexico
+		icon = GFX_goal_focus_mexico
+		x = 4
+		y = 1
+		relative_position_id = RIO_enter_the_fray
+		cost = 1
+		prerequisite = {
+			focus = RIO_enter_the_fray
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = MEX }
+				add_claim_by = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_join_the_civil_war
+		icon = GFX_goal_focus_civil_war_contendor
+		x = -2
+		y = 1
+		relative_position_id = RIO_mexico
+		cost = 5
+		prerequisite = {
+			focus = RIO_mexico
+			focus = RIO_greater_rio
+		}
+		will_lead_to_war_with = MEX
+		will_lead_to_war_with = ADF
+		will_lead_to_war_with = YUC
+		will_lead_to_war_with = BJC
+		will_lead_to_war_with = ZAP
+		will_lead_to_war_with = WMX
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = CAR
+		will_lead_to_war_with = ZAP
+		completion_reward = {
+			if = { 
+				limit = { country_exists = MEX } 
+				declare_war_on = {
+					target = MEX
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ADF } 
+				declare_war_on = {
+					target = ADF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PVB } 
+				declare_war_on = {
+					target = PVB
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = YUC } 
+				declare_war_on = {
+					target = YUC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ZAP } 
+				declare_war_on = {
+					target = ZAP
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = WMX } 
+				declare_war_on = {
+					target = WMX
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = BJC } 
+				declare_war_on = {
+					target = BJC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CAR } 
+				declare_war_on = {
+					target = CAR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = RMX } 
+				declare_war_on = {
+					target = RMX
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_learn_from_experience
+		icon = GFX_goal_focuslearnfromexperience
+		x = 0
+		y = 1
+		relative_position_id = RIO_join_the_civil_war
+		cost = 5
+		prerequisite = {
+			focus = RIO_join_the_civil_war
+		}
+		available = {
+			NOT = {
+				country_exists = MEX
+				country_exists = RMX
+				country_exists = YUC
+				country_exists = ZAP
+				country_exists = WMX
+			}
+		}
+		completion_reward = {
+			army_experience = 100
+			add_manpower = 50000
+		}
+	}
+	focus = {
+		id = RIO_declare_a_new_mexico
+		icon = GFX_goal_focus_new_mexico
+		x = 2
+		y = 1
+		relative_position_id = RIO_join_the_civil_war
+		cost = 5
+		prerequisite = {
+			focus = RIO_join_the_civil_war
+		}
+		prerequisite = {
+			focus = RIO_fortify_the_north
+		}
+		available = {
+			NOT = {
+				country_exists = MEX
+				country_exists = RMX
+				country_exists = YUC
+				country_exists = ZAP
+				country_exists = WMX
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = MEX }
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_displace_americans
+		icon = GFX_goal_focus_deport_americans
+		x = -2
+		y = 1
+		relative_position_id = RIO_join_the_civil_war
+		cost = 5
+		prerequisite = {
+			focus = RIO_join_the_civil_war
+		}
+		prerequisite = {
+			focus = RIO_reclaim_stolen_land
+		}
+		completion_reward = {
+			643 = { add_manpower = -10000 }
+			385 = { add_manpower = -10000 }
+			642 = { add_manpower = -10000 }
+			550  = { add_manpower = -10000 }
+			385  = { add_manpower = -10000 }
+			384 = { add_manpower = -10000 }
+			387 = { add_manpower = -10000 }
+			148 = { add_manpower = -10000 }
+			638 = { add_manpower = -10000 }
+			660 = { add_manpower = -10000 }
+			314 = { add_manpower = -10000 }
+			301  = { add_manpower = -10000 }
+			310  = { add_manpower = -10000 }
+			50  = { add_manpower = -10000 }
+			43 = { add_manpower = -10000 }
+			57 = { add_manpower = -10000 }
+			53 = { add_manpower = -10000 }
+		}
+	}
+	focus = {
+		id = RIO_conquer_central_america
+		icon = GFX_goal_focus_green_central_america
+		x = 0
+		y = 1
+		relative_position_id = RIO_declare_a_new_mexico
+		cost = 5
+		prerequisite = {
+			focus = RIO_declare_a_new_mexico
+		}
+		will_lead_to_war_with = GUA
+		will_lead_to_war_with =  BLZ
+		will_lead_to_war_with =  HON
+		will_lead_to_war_with =  ELS
+		will_lead_to_war_with = NIC
+		will_lead_to_war_with = COS
+		will_lead_to_war_with = PAN
+		will_lead_to_war_with = CHI
+		available = {
+			NOT = {
+				country_exists = MEX
+				country_exists = RMX
+				country_exists = YUC
+				country_exists = ZAP
+				country_exists = WMX
+			}
+		}
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = GUA
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BLZ
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HON
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ELS
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NIC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = COS
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CHI
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAN
+				}
+		}
+	}
+	focus = {
+		id = RIO_pan_hispanic_nationalism
+		icon = GFX_goal_focus_pan_hispanism
+		x = -2
+		y = 1
+		relative_position_id = RIO_declare_a_new_mexico
+		cost = 5
+		prerequisite = {
+			focus = RIO_declare_a_new_mexico
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = GUA }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = HON }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = ELS }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = NIC }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = COS }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = CHI }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = PAN }
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_funds_from_the_motherland
+		icon = GFX_goal_focusfundsfromthemotherland
+		x = -1
+		y = 1
+		relative_position_id = RIO_pan_hispanic_nationalism
+		cost = 5
+		prerequisite = {
+			focus = RIO_pan_hispanic_nationalism
+		}
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 3 }
+			add_offsite_building = { type = arms_factory level = 3 }
+		}
+	}
+	focus = {
+		id = RIO_deport_anglo_belizeans
+		icon = GFX_goal_focus_deport_anglos
+		x = 1
+		y = 1
+		relative_position_id = RIO_pan_hispanic_nationalism
+		cost = 5
+		prerequisite = {
+			focus = RIO_pan_hispanic_nationalism
+		}
+		prerequisite = {
+			focus = RIO_conquer_central_america
+		}
+		available = { NOT = { country_exists = BLZ } }
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = BLZ }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = BLZ }
+				add_manpower = -50000
+			}
+		}
+	}
+	focus = {
+		id = RIO_fortify_the_north
+		icon = GFX_goal_focus_fortify
+		x = 1
+		y = 1
+		relative_position_id = RIO_mexico
+		cost = 5
+		prerequisite = {
+			focus = RIO_mexico
+		}
+		completion_reward = {
+			79 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 5232
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 617
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 11125
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 2876
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 1572
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 10962
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 2832
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 10928
+				}
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 2145
+				}
+			}
+			641 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 714
+				}
+			}
+			659 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 3988
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_pan_hispanic_state_achieved
+		icon = GFX_goal_focus_panhispanic_state
+		x = 0
+		y = 4
+		relative_position_id = RIO_displace_americans
+		cost = 0
+		prerequisite = {
+			focus = RIO_deport_anglo_belizeans
+		}
+		prerequisite = {
+			focus = RIO_displace_americans
+		}
+		prerequisite = {
+			focus = RIO_protect_floridian_hispanics
+		}
+		will_lead_to_war_with = COL
+		will_lead_to_war_with = VEN
+		will_lead_to_war_with = CUB
+		will_lead_to_war_with = CUC
+		will_lead_to_war_with = DOM
+		will_lead_to_war_with = GTB
+		completion_reward = {
+			set_cosmetic_tag = RIO_hispanic
+			create_wargoal = {
+				type = annex_everything
+				target = COL
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = VEN
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = CUB
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = DOM
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = GTB
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = CUC
+			}
+			every_state = {
+				limit = { is_core_of = COL }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = VEN }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = CUB }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = CUC }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = DOM }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = GTB }
+				add_core_of = RIO
+			}
+			news_event = {
+				id = national_guard.16
+				days = 2
+			}
+		}
+	}
+	
+	
+	# Settlers #
+	
+	
+	focus = {
+		id = RIO_settlers_association_control
+		icon = GFX_goal_focus_rio_settler_victory
+		x = -10
+		y = 1
+		relative_position_id = RIO_the_rift_forms
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_rift_forms
+		}
+		mutually_exclusive = {
+			focus = RIO_national_guard_on_top
+			focus = RIO_migrants_topple_the_guard
+		}
+		completion_reward = {
+			hidden_effect = {
+				set_politics = {
+					ruling_party = republican
+				}
+				set_cosmetic_tag = RIO_Trumpist_Mexico
+				79 = { 
+					remove_core_of = RIO
+					start_resistance = yes
+					set_compliance = 70
+					set_garrison_strength = 0.9
+				}
+				641 = {
+					remove_core_of = RIO
+					start_resistance = yes
+					set_compliance = 70
+					set_garrison_strength = 0.75
+				}
+				659 = {
+					remove_core_of = RIO
+					start_resistance = yes
+					set_compliance = 70
+					set_garrison_strength = 0.9
+				}
+				delete_unit = {
+					division_template = "Migrant Volunteers"
+				}
+				delete_unit = {
+					division_template = "National Guard"
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_deal_with_the_devil
+		icon = GFX_goal_focus_rio_oil_baron
+		x = -4
+		y = 1
+		relative_position_id = RIO_settlers_association_control
+		cost = 5
+		prerequisite = {
+			focus = RIO_settlers_association_control
+		}
+		available = { NOT = { has_completed_focus = RIO_american_gov_structure } }
+		completion_reward = {
+			add_ideas = RIO_devils
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_shifty_funds
+		icon = GFX_goal_focus_shady_funding
+		x = 0
+		y = 1
+		relative_position_id = RIO_deal_with_the_devil
+		cost = 5
+		prerequisite = {
+			focus = RIO_deal_with_the_devil
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_devils
+				add_idea = RIO_devils2
+			}
+		}
+	}
+	focus = {
+		id = RIO_increase_oil_production
+		icon = GFX_goal_focus_increase_oil_production
+		x = 0
+		y = 1
+		relative_position_id = RIO_shifty_funds
+		cost = 5
+		prerequisite = {
+			focus = RIO_shifty_funds
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_devils2
+				add_idea = RIO_devils3
+			}
+		}
+	}
+	focus = {
+		id = RIO_the_civilizing_mission
+		icon = GFX_goal_focus_civilizing_mission
+		x = 0
+		y = 1
+		relative_position_id = RIO_settlers_association_control
+		cost = 5
+		prerequisite = {
+			focus = RIO_settlers_association_control
+		}
+		completion_reward = {
+			add_ideas = RIO_racism
+		}
+	}
+	focus = {
+		id = RIO_embrace_scientific_racism
+		icon = GFX_goal_focus_scientific_racism
+		x = 0
+		y = 1
+		relative_position_id = RIO_the_civilizing_mission
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_civilizing_mission
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_racism
+				add_idea = RIO_racism2
+			}
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = RIO_social_darwanism
+		icon = GFX_goal_focus_social_darwanism
+		x = 0
+		y = 1
+		relative_position_id = RIO_embrace_scientific_racism
+		cost = 5
+		prerequisite = {
+			focus = RIO_embrace_scientific_racism
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_racism2
+				add_idea = RIO_racism3
+			}
+		}
+	}
+	focus = {
+		id = RIO_remove_local_autonomy
+		icon = GFX_goal_focus_remove_equal_rights
+		x = 2
+		y = 1
+		relative_position_id = RIO_the_civilizing_mission
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_civilizing_mission
+		}
+		completion_reward = {
+			remove_ideas = RIO_migrant_crisis
+			add_ideas = RIO_oppression
+		}
+	}
+	focus = {
+		id = RIO_force_migrants_to_work
+		icon = GFX_goal_focus_unban_slavery
+		x = 0
+		y = 1
+		relative_position_id = RIO_remove_local_autonomy
+		cost = 5
+		prerequisite = {
+			focus = RIO_remove_local_autonomy
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_oppression
+				add_idea = RIO_oppression2
+			}
+		}
+	}
+	focus = {
+		id = RIO_incorporate_guard_remnants
+		icon = GFX_goal_focus_integrate_natguard_remnants
+		x = -2
+		y = 1
+		relative_position_id = RIO_the_civilizing_mission
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_civilizing_mission
+		}
+		completion_reward = {
+			add_ideas = RIO_militias
+		}
+	}
+	focus = {
+		id = RIO_utilize_militias
+		icon = GFX_goal_focus_pay_bounty_hunters
+		x = 0
+		y = 1
+		relative_position_id = RIO_incorporate_guard_remnants
+		cost = 5
+		prerequisite = {
+			focus = RIO_incorporate_guard_remnants
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_militias
+				add_idea = RIO_militias2
+			}
+		}
+	}
+	
+	focus = {
+		id = RIO_declare_an_organic_state
+		icon = GFX_goal_focus_rio_organic_state
+		x = 0
+		y = 1
+		relative_position_id = RIO_social_darwanism
+		cost = 5
+		prerequisite = {
+			focus = RIO_social_darwanism
+		}
+		prerequisite = {
+			focus = RIO_utilize_militias
+		}
+		prerequisite = {
+			focus = RIO_force_migrants_to_work
+		}
+		completion_reward = {
+			add_ideas = RIO_organic_republic
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = RIO_announce_the_occupation_zone
+		icon = GFX_goal_RIO_Proclaim_the_Occupation_Zone
+		x = 0
+		y = 1
+		relative_position_id = RIO_declare_an_organic_state
+		cost = 5
+		prerequisite = {
+			focus = RIO_declare_an_organic_state
+		}
+		completion_reward = {
+			79 = { 
+				add_core_of = RIO
+				add_manpower = -200000
+			}
+			659 = { 
+				add_core_of = RIO
+				add_manpower = -200000
+			}
+			641 = { 
+				add_manpower = -200000
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_Get_Camels_And_Bikes
+		icon = GFX_goal_RIO_Camel_Corps
+		x = -6
+		y = 1
+		relative_position_id = RIO_announce_the_occupation_zone
+		cost = 5
+		prerequisite = {
+			focus = RIO_announce_the_occupation_zone
+		}
+		completion_reward = {
+			set_technology = { bicycle_infantry = 1 }
+			set_technology = { camelry = 1 } 
+			
+		}
+	}
+	
+	
+	
+	
+	focus = {
+		id = RIO_New_Highways
+		icon = GFX_goal_RIO_More_Lanes_More_America
+		x = 2
+		y = 4
+		relative_position_id = RIO_announce_the_occupation_zone
+		cost = 5
+		prerequisite = {
+			focus = RIO_announce_the_occupation_zone
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Call_The_Mercenaries
+		icon = GFX_goal_RIO_Mercenary_Contracts
+		x = -8
+		y = 1
+		relative_position_id = RIO_announce_the_occupation_zone
+		cost = 5
+		prerequisite = {
+			focus = RIO_announce_the_occupation_zone
+		}
+		bypass = { NRA = { has_completed_focus = NRA_The_Appalachian_Revolution } }
+		completion_reward = {
+			add_ideas = RIO_Mercs_From_West_Virginia 
+			
+			NRA = {	
+				
+				add_political_power = 75
+				add_stability = 0.01
+				add_war_support = 0.02
+				
+				add_offsite_building = {
+				type = industrial_complex 
+				level = 1 
+			
+				}
+			
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Train_The_Settlers_For_War
+		icon = GFX_goal_RIO_Train_the_Settlers
+		x = -3
+		y = 1
+		relative_position_id = RIO_Call_The_Mercenaries
+		cost = 5
+		prerequisite = {
+			focus = RIO_Call_The_Mercenaries
+		}
+		completion_reward = {
+			army_experience = 50
+			navy_experience = 50
+			air_experience = 50
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Buy_Indian_Blueprints
+		icon = GFX_goal_RIO_Purchase_Indian_Weapon_Blueprints
+		x = 1
+		y = 1
+		relative_position_id = RIO_Call_The_Mercenaries
+		cost = 5
+		prerequisite = {
+			focus = RIO_Call_The_Mercenaries
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 2
+				category = infantry_weapons
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Get_Turkish_Drones
+		icon = GFX_goal_RIO_Turkish_Drone_Expertise
+		x = -1
+		y = 1
+		relative_position_id = RIO_Call_The_Mercenaries
+		cost = 5
+		prerequisite = {
+			focus = RIO_Call_The_Mercenaries
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 2
+				category = drones
+			}
+			
+		}
+	}
+	focus = {
+		id = RIO_bayraktar
+		icon = GFX_goal_RIO_Stupid_Turkish_Saying
+		x = 0
+		y = 1
+		relative_position_id = RIO_Get_Turkish_Drones
+		cost = 5
+		prerequisite = {
+			focus = RIO_Get_Turkish_Drones
+		}
+		completion_reward = {
+			add_ideas = RIO_turk_bayraktar
+			
+		}
+	}
+	
+	focus = {
+		id = RIO_Fight_Against_The_Resistance
+		icon = GFX_goal_RIO_End_Resistance
+		x = 0
+		y = 1
+		relative_position_id = RIO_announce_the_occupation_zone
+		cost = 5
+		prerequisite = {
+			focus = RIO_announce_the_occupation_zone
+		}
+		completion_reward = {
+			add_ideas = RIO_Destroy_Resistance
+		}
+	}
+	focus = {
+		id = RIO_New_Industries_For_Migrants
+		icon = GFX_goal_RIO_New_Sweatshops
+		x = 1
+		y = 1
+		relative_position_id = RIO_Fight_Against_The_Resistance
+		cost = 5
+		prerequisite = {
+			focus = RIO_Fight_Against_The_Resistance
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+			
+		}
+	}
+	
+	
+	
+	focus = {
+		id = RIO_the_occupier
+		icon = GFX_goal_RIO_The_Occupier
+		x = -3
+		y = 1
+		relative_position_id = RIO_announce_the_occupation_zone
+		cost = 5
+		prerequisite = {
+			focus = RIO_announce_the_occupation_zone
+		}
+		completion_reward = {
+			add_ideas = RIO_reclaim_america
+		}
+	}
+	focus = {
+		id = RIO_california
+		icon = GFX_goal_RIO_Annex_California
+		x = -2
+		y = 1
+		relative_position_id = RIO_the_occupier
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_occupier
+		}
+		will_lead_to_war_with = JFR
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = CST
+		will_lead_to_war_with = HLY
+		will_lead_to_war_with = FIR
+		completion_reward = {
+			create_wargoal = {
+			    target = PRA
+			    type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = JFR }
+				create_wargoal = {
+					target = JFR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PRC }
+				create_wargoal = {
+					target = PRC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = HLY }
+				create_wargoal = {
+					target = HLY
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CST }
+				create_wargoal = {
+					target = CST
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ACF }
+				create_wargoal = {
+					target = ACF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SAC }
+				create_wargoal = {
+					target = SAC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ABG }
+				create_wargoal = {
+					target = ABG
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = NVD }
+				create_wargoal = {
+					target = NVD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SIL }
+				create_wargoal = {
+					target = SIL
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FIR }
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ORO }
+				create_wargoal = {
+					target = ORO
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FIR }
+				create_wargoal = {
+					target = FIR
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = { is_core_of = PRA }
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_49_and_50
+		icon = GFX_goal_RIO_Go_After_Alaska_and_Hawaii
+		x = -2
+		y = 1
+		relative_position_id = RIO_california
+		cost = 5
+		prerequisite = {
+			focus = RIO_california
+		}
+		will_lead_to_war_with = ALA
+		will_lead_to_war_with = PAC
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = ALA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = PAC
+			}
+			every_state = {
+				limit = { is_core_of = ALA }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = PAC }
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_cascadia
+		icon = GFX_goal_RIO_Annex_Cascadia
+		x = 0
+		y = 1
+		relative_position_id = RIO_california
+		cost = 5
+		prerequisite = {
+			focus = RIO_california
+		}
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = LIB
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = CAS
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = LIB
+			}
+			every_state = {
+				limit = { is_core_of = CAS }
+				add_core_of = RIO
+			}
+			every_state = {
+				limit = { is_core_of = LIB }
+				add_core_of = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_the_badlands
+		icon = GFX_goal_RIO_Annex_the_Badlands
+		x = -0
+		y = 1
+		relative_position_id = RIO_the_occupier
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_occupier
+		}
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = LAS
+		completion_reward = {
+			create_wargoal = {
+				target = LAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = HOP
+			}
+			every_state = {
+				limit = { is_core_of = HOP }
+				add_core_of = RIO 
+			}
+		}
+	}
+	focus = {
+		id = RIO_continue_to_the_rockies
+		icon = GFX_goal_RIO_Clmb_the_Rockies
+		x = -0
+		y = 1
+		relative_position_id = RIO_the_badlands
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_badlands
+		}
+		will_lead_to_war_with = HAM		
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = IDA
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = SIN
+		completion_reward = {
+				every_state = {
+					limit = { is_core_of = UTA }
+					add_core_of = RIO 
+				}
+				every_state = {
+					limit = { is_core_of = AFO }
+					add_core_of = RIO 
+				}
+				every_state = {
+					limit = { is_core_of = LAS }
+					add_core_of = RIO 
+				}
+				every_state = {
+					limit = { is_core_of = MOL }
+					add_core_of = RIO 
+				}
+				every_state = {
+					limit = { is_core_of = SIN }
+					add_core_of = RIO
+				}
+				every_state = {
+					limit = { is_core_of = MON }
+					add_core_of = RIO
+				}
+				every_state = {
+					limit = { is_core_of = IDA }
+					add_core_of = RIO
+				}
+				create_wargoal = {
+					target = UTA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = SIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MOL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MON
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = IDA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = HAM
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = RIO_texas
+		icon = GFX_goal_RIO_Where_We_Came_From
+		x = 2
+		y = 1
+		relative_position_id = RIO_the_occupier
+		cost = 5
+		will_lead_to_war_with = TEX
+		prerequisite = {
+			focus = RIO_the_occupier
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = TEX
+				type = annex_everything
+			}
+			if = {
+				limit = { country_exists = LOU }
+				create_wargoal = {
+					target = LOU
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = NMX }
+				create_wargoal = {
+					target = NMX
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = OKL }
+				create_wargoal = {
+					target = OKL
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = { country_exists = BSH }
+				create_wargoal = {
+					target = BSH
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { has_global_flag = texan_collapse }
+				create_wargoal = {
+					target = CRN	
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CRU
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = BET
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = SAN 
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = FAL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = RED
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = FTA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = BLA
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = { is_core_of = TEX }
+				add_core_of = RIO
+			}	
+		}
+	}
+	focus = {
+		id = RIO_dixie
+		icon = GFX_goal_RIO_Eastern_Blitz
+		x = 2
+		y = 1
+		relative_position_id = RIO_texas
+		cost = 5
+		prerequisite = {
+			focus = RIO_texas
+		}
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = KKK
+		will_lead_to_war_with = APA
+		will_lead_to_war_with = LGB 
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = ARK 
+		will_lead_to_war_with = SCA 
+		will_lead_to_war_with = AFR 
+		will_lead_to_war_with = CSB 
+		will_lead_to_war_with = FLO
+		will_lead_to_war_with = GKJ
+		will_lead_to_war_with = SEM
+		will_lead_to_war_with = FLD
+		will_lead_to_war_with = FLA
+		will_lead_to_war_with = NSA
+		completion_reward = {
+				create_wargoal = {
+					target = FLO
+					type = annex_everything
+				}
+				if = { 
+					limit = { country_exists = NSA }
+					create_wargoal = {
+						target = NSA
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = GKJ }
+					create_wargoal = {
+						target = GKJ
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FLD }
+					create_wargoal = {
+						target = FLD
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = FLA }
+					create_wargoal = {
+						target = FLA
+						type = annex_everything
+					}
+				}
+				if = { 
+					limit = { country_exists = SEM }
+					create_wargoal = {
+						target = SEM
+						type = annex_everything
+					}
+				}
+				create_wargoal = {
+					target = CSA
+					type = annex_everything
+				}
+				if = { 
+					limit = {
+						country_exists = KKK
+					}
+					declare_war_on = {
+					  target = KKK
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = AFR
+					}
+					declare_war_on = {
+					  target = AFR
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = CSB
+					}
+					declare_war_on = {
+					  target = CSB
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = ZIO
+					}
+					declare_war_on = {
+					  target = ZIO
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = LGB
+					}
+					declare_war_on = {
+					  target = LGB
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = SCA
+					}
+					declare_war_on = {
+					  target = SCA
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = ARK
+					}
+					declare_war_on = {
+					  target = ARK
+					  type = annex_everything
+					}
+				}
+				if = { 
+					limit = {
+						country_exists = APA
+					}
+					declare_war_on = {
+					  target = APA
+					  type = annex_everything
+					}
+				}
+			every_state = {
+				limit = { is_core_of = CSA }
+				add_core_of = RIO
+			}	
+			every_state = {
+				limit = { is_core_of = FLO }
+				add_core_of = RIO
+			}	
+		}
+	}
+	focus = {
+		id = RIO_midwest
+		icon = GFX_goal_RIO_Bastion_of_Americanism
+		x = 0
+		y = 1
+		relative_position_id = RIO_texas
+		cost = 5
+		prerequisite = {
+			focus = RIO_texas
+		}
+		will_lead_to_war_with = USA
+		will_lead_to_war_with = NPA
+		completion_reward = {
+			create_wargoal = {
+				target = USA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NPA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = RIO_great_lakes
+		icon = GFX_goal_RIO_Conquer_the_Great_Lakes
+		x = -1
+		y = 1
+		relative_position_id = RIO_continue_to_the_rockies
+		cost = 5
+		prerequisite = {
+			focus = RIO_continue_to_the_rockies
+		}
+		prerequisite = {
+			focus = RIO_dixie
+		}
+		prerequisite = {
+			focus = RIO_midwest
+		}
+		prerequisite = {
+			focus = RIO_cascadia
+		}
+		prerequisite = {
+			focus = RIO_49_and_50
+		}
+		will_lead_to_war_with = GLA
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = MIL
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = ISA
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = AFS
+		completion_reward = {
+				create_wargoal = {
+					target = GLA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KMT
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIL
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MNS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MIN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ISA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = DET
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFS
+					type = annex_everything
+				}
+		}
+	}
+	focus = {
+		id = RIO_appalachia
+		icon = GFX_goal_RIO_Storm_Appalachia
+		x = 1
+		y = 1
+		relative_position_id = RIO_continue_to_the_rockies
+		cost = 5
+		prerequisite = {
+			focus = RIO_continue_to_the_rockies
+		}
+		prerequisite = {
+			focus = RIO_dixie
+		}
+		prerequisite = {
+			focus = RIO_midwest
+		}
+		prerequisite = {
+			focus = RIO_cascadia
+		}
+		prerequisite = {
+			focus = RIO_49_and_50
+		}
+		will_lead_to_war_with = KFC
+		will_lead_to_war_with = NRA
+		completion_reward = {
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KFC
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = RIO_north_east
+		icon = GFX_goal_RIO_The_Original_Americans
+		x = -1
+		y = 1
+		relative_position_id = RIO_appalachia
+		cost = 5
+		prerequisite = {
+			focus = RIO_appalachia
+		}
+		prerequisite = {
+			focus = RIO_great_lakes
+		}
+		will_lead_to_war_with = FRA
+		will_lead_to_war_with = WBK
+		will_lead_to_war_with = NAB
+		will_lead_to_war_with = NEW
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		will_lead_to_war_with = OBX
+		completion_reward = {
+			create_wargoal = {
+				target = FRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = WBK
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = VIR
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = RVR
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = RIO_the_occupied
+		icon = GFX_goal_RIO_The_Occupied
+		x = 3
+		y = 1
+		relative_position_id = RIO_announce_the_occupation_zone
+		cost = 5
+		prerequisite = {
+			focus = RIO_announce_the_occupation_zone
+		}
+		completion_reward = {
+			add_manpower = 100000
+		}
+	}
+	focus = {
+		id = RIO_march_our_boots_south
+		icon = GFX_goal_RIO_Expand_the_Occupation
+		x = 0
+		y = 1
+		relative_position_id = RIO_the_occupied
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_occupied
+		}
+		will_lead_to_war_with = MEX
+		will_lead_to_war_with = ADF
+		will_lead_to_war_with = YUC
+		will_lead_to_war_with = ZAP
+		will_lead_to_war_with = WMX
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = CAR
+		will_lead_to_war_with = ZAP
+		completion_reward = {
+			if = { 
+				limit = { country_exists = MEX } 
+				declare_war_on = {
+					target = MEX
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ADF } 
+				declare_war_on = {
+					target = ADF
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = PVB } 
+				declare_war_on = {
+					target = PVB
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = YUC } 
+				declare_war_on = {
+					target = YUC
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = ZAP } 
+				declare_war_on = {
+					target = ZAP
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = WMX } 
+				declare_war_on = {
+					target = WMX
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = CAR } 
+				declare_war_on = {
+					target = CAR
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = RMX } 
+				declare_war_on = {
+					target = RMX
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_end_billionare_playground
+		icon = GFX_goal_RIO_End_the_Billionnaire_Playground
+		x = 2
+		y = 1
+		relative_position_id = RIO_the_occupied
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_occupied
+		}
+		will_lead_to_war_with = BJC
+		bypass = { NOT = { country_exists = BJC } }
+		completion_reward = {
+			if = { 
+				limit = { country_exists = BJC } 
+				declare_war_on = {
+					target = BJC
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_new_banana_republics
+		icon = GFX_goal_RIO_New_Banana_Republics
+		x = -1
+		y = 1
+		relative_position_id = RIO_end_billionare_playground
+		cost = 5
+		prerequisite = {
+			focus = RIO_end_billionare_playground
+		}
+		prerequisite = {
+			focus = RIO_march_our_boots_south
+		}
+		will_lead_to_war_with = GUA
+		will_lead_to_war_with =  BLZ
+		will_lead_to_war_with =  HON
+		will_lead_to_war_with =  ELS
+		will_lead_to_war_with = NIC
+		will_lead_to_war_with = COS
+		will_lead_to_war_with = PAN
+		will_lead_to_war_with = CHI
+		available = {
+			NOT = {
+				country_exists = MEX
+				country_exists = RMX
+				country_exists = YUC
+				country_exists = ZAP
+				country_exists = WMX
+			}
+		}
+		completion_reward = {
+				create_wargoal = {
+					type = annex_everything
+					target = GUA
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BLZ
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HON
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ELS
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NIC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = COS
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CHI
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAN
+				}
+		}
+	}
+	focus = {
+		id = RIO_elevate_belizeans
+		icon = GFX_goal_RIO_Elevate_the_Belizeans
+		x = 0
+		y = 1
+		relative_position_id = RIO_new_banana_republics
+		cost = 5
+		prerequisite = {
+			focus = RIO_new_banana_republics
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = BLZ }
+				add_core_of = RIO 
+			}
+			321 = {
+				add_core_of = RIO
+				add_manpower = -100000
+			}
+			318 = {
+				add_core_of = RIO
+				add_manpower = -100000
+			}
+		}
+	}
+	focus = {
+		id = RIO_spirit_of_1800s
+		icon = GFX_goal_focusmanifestdestiny
+		x = 3
+		y = 1
+		relative_position_id = RIO_north_east
+		cost = 5
+		prerequisite = {
+			focus = RIO_north_east
+		}
+		prerequisite = {
+			focus = RIO_elevate_belizeans
+		}
+		will_lead_to_war_with = ALT
+		will_lead_to_war_with = ARY 
+		will_lead_to_war_with = WPC
+		will_lead_to_war_with = BRC 
+		will_lead_to_war_with = TEM
+		will_lead_to_war_with = ANA
+		will_lead_to_war_with = CAN
+		will_lead_to_war_with = QUE 
+		will_lead_to_war_with = ONT
+		will_lead_to_war_with = NUN
+		will_lead_to_war_with = PTR
+		will_lead_to_war_with = MRT
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_reclaim_america
+				add_idea = RIO_manifest_destiny
+			}
+				create_wargoal = {
+					type = annex_everything
+					target = ALT
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ARY
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = WPC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BRC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = TEM
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ANA
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = MRT
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PTR
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NUN
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ONT
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = QUE
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CAN
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = COL
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = VEN
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HAI
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HBI
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = DOM
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CUB
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = JAM
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BAH
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CUC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = GTB
+				}
+		}
+	}
+	focus = {
+		id = RIO_declare_the_american_empire
+		icon = GFX_goal_focusamericanempire
+		x = 0
+		y = 1
+		relative_position_id = RIO_spirit_of_1800s
+		cost = 5
+		prerequisite = {
+			focus = RIO_spirit_of_1800s
+		}
+		completion_reward = {
+			every_state = { 
+				limit = { is_core_of = CAN }
+				add_core_of = RIO
+			}
+			set_cosmetic_tag = RIO_american_empire
+			news_event = {
+				id = national_guard.17
+				days = 2
+			}
+		}
+	}
+	focus = {
+		id = RIO_set_up_the_reservations
+		icon = GFX_goal_focussetupthereserveations
+		x = 0
+		y = 1
+		relative_position_id = RIO_declare_the_american_empire
+		cost = 5
+		prerequisite = {
+			focus = RIO_declare_the_american_empire
+		}
+		available = {
+			NOT = {
+				country_exists = COL
+				country_exists = VEN
+				country_exists = CUB
+				country_exists = HAI
+				country_exists = CAN
+				country_exists = QUE
+				country_exists = PAC
+				country_exists = ALA
+				country_exists = ONT
+				country_exists = DOM
+				country_exists = VAN
+			}
+		}
+		completion_reward = {
+			643 = { add_core_of = RIO  add_manpower = -100000  }
+			385 = { add_core_of = RIO  add_manpower = -100000  }
+			642 = { add_core_of = RIO  add_manpower = -100000  }
+			550 = { add_core_of = RIO  add_manpower = -100000  }
+			385 = { add_core_of = RIO  add_manpower = -100000  } 
+			384 = { add_core_of = RIO  add_manpower = -1000000  }
+			387 = { add_core_of = RIO  add_manpower = -100000  }
+			148 = { add_core_of = RIO  add_manpower = -500000  }
+			638 = { add_core_of = RIO  add_manpower = -500000  }
+			337 = { add_core_of = RIO  add_manpower = -100000  }
+			137 = { add_core_of = RIO  add_manpower = -100000  }
+			38 = { add_core_of = RIO  add_manpower = -100000  }
+			22 = { add_core_of = RIO  add_manpower = -1000000  }
+			660 = { add_core_of = RIO  add_manpower = -500000  }
+			15 = { add_core_of = RIO  add_manpower = -100000  }
+			311 = { add_core_of = RIO  add_manpower = -100000  }
+			653 = { add_core_of = RIO  add_manpower = -100000  }
+			338 = { add_core_of = RIO  add_manpower = -100000  }
+			636 = { add_core_of = RIO  add_manpower = -100000  }
+			630 = { add_core_of = RIO  add_manpower = -100000  }
+			355 = { add_core_of = RIO  add_manpower = -100000  }
+			637 = { add_core_of = RIO  add_manpower = -100000  }
+			658 = { add_core_of = RIO  add_manpower = -100000  }
+			341 = { add_core_of = RIO  add_manpower = -500000  }
+			639 = { add_core_of = RIO  add_manpower = -100000  }
+			644 = { add_core_of = RIO  add_manpower = -100000  }
+			389 = { add_core_of = RIO  add_manpower = -100000  }
+			147 = { add_core_of = RIO  add_manpower = -100000  }
+			645 = { add_core_of = RIO  add_manpower = -100000  }
+			139 = { add_core_of = RIO  add_manpower = -100000  }
+			90 = { add_core_of = RIO  add_manpower = -100000  }
+			93 = { add_core_of = RIO  add_manpower = -100000  }
+			92 = { add_core_of = RIO  add_manpower = -100000  }
+			665 = { add_core_of = RIO  add_manpower = -100000  }
+			482 = { add_core_of = RIO  add_manpower = -100000  }
+			every_state = { 
+				limit = { is_core_of = RIO }
+				remove_core_of = MEX
+			}
+			release_puppet = MEX
+			MEX = { set_cosmetic_tag = RIO_mex_occupation }
+			139 = { transfer_state_to = MEX }
+			645 = { transfer_state_to = MEX }
+		}
+	}
+	
+	# Navy #
+	focus = {
+		id = RIO_transform_the_river_fleet
+		icon = GFX_goal_focusriograndefleet
+		x = -20
+		y = 1
+		relative_position_id = RIO_the_rift_forms
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_rift_forms
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			navy_experience = 50
+			add_ideas = RIO_new_navy
+		}
+	}
+	focus = {
+		id = RIO_research_subs
+		icon = GFX_goal_focusgetblueprints
+		x = 1
+		y = 1
+		relative_position_id = RIO_transform_the_river_fleet
+		cost = 5
+		prerequisite = {
+			focus = RIO_transform_the_river_fleet
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 2
+				category = ss_tech
+			}
+		}
+	}
+	focus = {
+		id = RIO_research_destroyers
+		icon = GFX_goal_focusredesignpatrolships
+		x = -1
+		y = 1
+		relative_position_id = RIO_transform_the_river_fleet
+		cost = 5
+		prerequisite = {
+			focus = RIO_transform_the_river_fleet
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 2
+				category = dd_tech
+			}
+		}
+	}
+	focus = {
+		id = RIO_naval_academy
+		icon = GFX_goal_focusnavalbooks
+		x = -1
+		y = 1
+		relative_position_id = RIO_research_subs
+		cost = 5
+		prerequisite = {
+			focus = RIO_research_subs
+		}
+		prerequisite = {
+			focus = RIO_research_destroyers
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RIO_new_navy
+				add_idea = RIO_new_navy2
+			}
+		}
+	}
+	focus = {
+		id = RIO_atttract_merchants
+		icon = GFX_goal_focuscargoshipwithmoney
+		x = -3
+		y = 1
+		relative_position_id = RIO_transform_the_river_fleet
+		cost = 2
+		prerequisite = {
+			focus = RIO_transform_the_river_fleet
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 50
+				producer = RIO
+			}
+		}
+	}
+	focus = {
+		id = RIO_new_ports
+		icon =  GFX_goal_focusopennewports
+		x = 3
+		y = 1
+		relative_position_id = RIO_transform_the_river_fleet
+		cost = 5
+		prerequisite = {
+			focus = RIO_transform_the_river_fleet
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			660 = {
+				add_building_construction = {
+					type = naval_base
+					level = 4
+					instant_build = yes
+					province = 11292
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_new_dockyards
+		icon = GFX_goal_focusbuildmoreports
+		x = 0
+		y = 1
+		relative_position_id = RIO_new_ports
+		cost = 5
+		prerequisite = {
+			focus = RIO_new_ports
+		}
+		available = { controls_state = 660 }
+		completion_reward = {
+			660 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	# Air #
+	focus = {
+		id = RIO_into_the_sky
+		icon = GFX_goal_focusreachtotheskies
+		x = 20
+		y = 1
+		relative_position_id = RIO_the_rift_forms
+		cost = 5
+		prerequisite = {
+			focus = RIO_the_rift_forms
+		}
+		completion_reward = {
+			add_ideas = RIO_sky
+			air_experience = 50
+		}
+	}
+	focus = {
+		id = RIO_open_new_airfields
+		icon = GFX_goal_focusopenairports
+		x = 3
+		y = 1
+		relative_position_id = RIO_into_the_sky
+		cost = 5
+		prerequisite = {
+			focus = RIO_into_the_sky
+		}
+		completion_reward = {
+			every_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RIO_use_texan_blueprints
+		icon = GFX_goal_focususeleftoverblueprints
+		x = 1
+		y = 1
+		relative_position_id = RIO_into_the_sky
+		cost = 5
+		prerequisite = {
+			focus = RIO_into_the_sky
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = light_air
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = medium_air
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = heavy_air
+			}
+		}
+	}
+	focus = {
+		id = RIO_fund_plane_factories
+		icon = GFX_goal_focusairindustry
+		x = 1
+		y = 1
+		relative_position_id = RIO_use_texan_blueprints
+		cost = 5
+		prerequisite = {
+			focus = RIO_use_texan_blueprints
+		}
+		prerequisite = {
+			focus = RIO_open_new_airfields
+		}
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 2 }
+		}
+	}
+	focus = {
+		id = RIO_specialization
+		icon = GFX_goal_focusjetsword
+		x = -1
+		y = 1
+		relative_position_id = RIO_into_the_sky
+		cost = 5
+		prerequisite = {
+			focus = RIO_into_the_sky
+		}
+		mutually_exclusive = { focus = RIO_multirole_aircraft }
+		completion_reward = {
+			add_ideas = RIO_special_air
+		}
+	}
+	focus = {
+		id = RIO_research_stealth_fighters
+		icon = GFX_goal_focusstealthbomberresearch2
+		x = 0
+		y = 1
+		relative_position_id = RIO_specialization
+		cost = 5
+		prerequisite = {
+			focus = RIO_specialization
+			focus = RIO_multirole_aircraft
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = rocketry
+			}
+		}
+	}
+	focus = {
+		id = RIO_multirole_aircraft
+		icon = GFX_goal_focuspromotemultiroles
+		x = -3
+		y = 1
+		relative_position_id = RIO_into_the_sky
+		cost = 5
+		prerequisite = {
+			focus = RIO_into_the_sky
+		}
+		mutually_exclusive = { focus = RIO_specialization }
+		completion_reward = {
+			add_ideas = RIO_many_missions_air
+		}
+	}
+	focus = {
+		id = RIO_heli_research
+		icon = GFX_goal_focusheilcoptorresearch
+		x = 0
+		y = 1
+		relative_position_id = RIO_multirole_aircraft
+		cost = 5
+		prerequisite = {
+			focus = RIO_multirole_aircraft
+			focus = RIO_specialization
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = helicopters
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+}
+	
+	

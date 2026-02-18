@@ -1,0 +1,724 @@
+characters={
+
+	### Country Leaders ###
+	FLO_barron_trump = {
+		name = FLO_barron_trump
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/barron_legacy.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { hyperborean_barron trait_terrifying_presence }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_nick_fuentes = {
+		name = FLO_nick_fuentes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/Untitled-4.dds" #he doesn't even look like Fuentes2.dds lol it's so obviously an edited image. makes him look retarded.
+			}
+			army = {
+				small = "GFX_idea_nick_fuentes_advisor"
+				large = "gfx/leaders/FLO/Untitled-4.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_NICK_FUENTES"
+			ideology = fascism
+			traits = { FLO_america_first }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { politically_connected media_personality brilliant_strategist guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 25062
+			visible = { 
+				NOT = {
+					OR = {
+						has_completed_focus = FLO_the_brutus_to_my_caesar
+						has_completed_focus = FLO_desantis
+					}
+				}
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = nick_fuentes_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				NOT = { has_country_flag = FLO_fuentes_unavailable_flag }
+			}
+			available = {
+				OR = { has_country_leader = { name = "Barron Trump" ruling_only = yes } has_completed_focus = FLO_work_with_fuentes }
+				NOT = { has_country_leader = { name = "Nick Fuentes" ruling_only = yes } }
+			}
+			traits = {
+				FLO_nicholas_fuentes_trait
+			}
+		}
+	}
+	FLO_ron_desantis = {
+		name = FLO_ron_desantis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/Desantis.dds"
+			}
+			army = {
+				small = "GFX_idea_ron_desantis_advisor"
+				large = "gfx/leaders/FLO/Desantis.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_RON_DESANTIS"
+			ideology = trumpist
+			traits = { desantis_trait }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ron_desantis_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = {
+				tag = FLO 
+				NOT = { 
+					USA = { has_country_flag = vice_president_desantis } 
+					FLO_ron_desantis = { is_country_leader = yes }
+					FLO_caesar_desantis = { is_country_leader = yes }
+					NOT = { has_completed_focus = FLO_floridas_future }
+				} 
+			}
+			traits = {
+				FLO_ron_desantis_trait
+			}
+		}
+	}
+	# Alternate Country Leaders #
+	FLO_rick_scott = {
+		name = FLO_rick_scott
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/Scott.dds"
+			}
+		}
+		country_leader = {
+			ideology = rino
+			traits = { progressive_conservative }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_marco_rubio = {
+		name = FLO_marco_rubio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/Rubio.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = { hispanic_american_leader }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_grady_judd = {
+		name = FLO_grady_judd
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/judd.dds"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = { judd_gop_trait }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_judge_judd = {
+		name = FLO_judge_judd
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/judd_auth.dds"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { 
+				judd_auth_trait
+				subversive_radicalizer				
+			}
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_king_rubio = {
+		name = FLO_king_rubio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/king_rubio.dds"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			traits = { 
+				hispanic_american_leader
+				rubio_king_trait
+			}
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_king_desantis = {
+		name = FLO_ron_desantis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/king_desantis.dds"
+			}
+		}
+		country_leader = {
+			ideology = absolute_monarchy
+			traits = { 
+				hispanic_american_leader
+				rubio_king_trait
+			}
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_caesar_desantis = {
+		name = FLO_caesar_desantis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/Caesar_Desantis.dds"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { 
+				FLO_champion_of_the_military
+			}
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	FLO_matt_gaetz = {
+		name = FLO_matt_gaetz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLO/Gaetz.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = { controversial }
+			expire = "2090.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	FLO_patrick_little = {
+		name = FLO_patrick_little
+		portraits= {
+			army = {
+				small = "GFX_idea_patrick_little_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = patrick_little_advisor
+			cost = 25
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = {
+				has_completed_focus = FLO_useful_idiot
+				NOT = { has_country_flag = patrick_little_purged }
+			}
+			traits = {
+				FLO_patrick_little_trait 
+			}
+		}
+	}
+	FLO_kkk_guy_advisor = {
+		name = FLO_kkk_guy_advisor
+		portraits= {
+			army = {
+				small = "GFX_idea_kkk_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = kkk_advisor
+			cost = 150
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				NOT = { has_country_flag = FLO_many_char_unavailable_flag }
+			}
+			available = {
+				OR = { has_completed_focus = FLO_absorb_klan has_completed_focus = FLO_invite_other_radicals } 
+				NOT = { has_completed_focus = FLO_debarronization }
+			}
+			traits = {
+				FLO_kkk_guy_trait 
+			}
+		}
+	}
+	FLO_neo_nazi_guy_advisor = {
+		name = FLO_neo_nazi_guy_advisor
+		portraits= {
+			army = {
+				small = "GFX_idea_neo_nazi_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = neo_nazi_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				NOT = { has_country_flag = FLO_many_char_unavailable_flag }
+			}
+			available = {
+				OR = { has_completed_focus = FLO_absorb_klan has_completed_focus = FLO_invite_other_radicals } 
+				NOT = { has_completed_focus = FLO_debarronization }
+			}
+			traits = {
+				FLO_neo_nazi_guy_trait 
+			}
+		}
+	}
+	FLO_black_panther_guy_advisor = {
+		name = FLO_black_panther_guy_advisor
+		portraits= {
+			army = {
+				small = "GFX_idea_black_panther_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = neo_nazi_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				NOT = { has_country_flag = FLO_many_char_unavailable_flag }
+			}
+			available = {
+				OR = { has_completed_focus = FLO_absorb_klan has_completed_focus = FLO_invite_other_radicals } 
+				NOT = { has_completed_focus = FLO_debarronization }
+			}
+			traits = {
+				FLO_black_panther_guy_trait 
+			}
+		}
+	}
+	FLO_sam_hyde_advisor = {
+		name = FLO_sam_hyde_advisor
+		portraits= {
+			army = {
+				small = "GFX_idea_sam_hyde_advisor"
+				large = "gfx/leaders/FLO/hyde.png"
+			}
+			civilian = {
+				large = "gfx/leaders/FLO/hyde.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = sam_hyde_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				NOT = { has_country_flag = FLO_many_char_unavailable_flag }
+			}
+			available = {
+				OR = {
+					has_country_leader = { name = "Barron Trump" ruling_only = yes } 
+					has_country_leader = { name = "Nick Fuentes" ruling_only = yes } 
+					has_country_leader = { name = "Matt Gaetz" ruling_only = yes }
+				}
+			}
+			traits = {
+				FLO_sam_hyde_trait 
+			}
+			on_add = {
+				FLO = {
+					country_event = florida.22
+				}
+			}
+		}
+	}
+	FLO_joey_diaz_advisor = {
+		name = FLO_joey_diaz_advisor
+		portraits= {
+			army = {
+				small = "GFX_idea_joey_diaz_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = joey_diaz_advisor
+			cost = 100
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				has_completed_focus = FLO_declare_hispanic_america
+			}
+			available = {
+				has_completed_focus = FLO_declare_hispanic_america
+				NOT = {
+					FLO_caesar_desantis = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				FLO_joey_diaz_trait 
+				subversive_radicalizer
+			}
+		}
+	}
+	FLO_ashley_moody_advisor = {
+		name = FLO_ashley_moody_advisor
+		gender = female
+		portraits= {
+			army = {
+				small = "GFX_idea_ashley_moody_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ashley_moody_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				NOT = { has_country_flag = FLO_many_char_unavailable_flag }
+			}
+			available = { 
+			}
+			traits = {
+				FLO_ashley_moody_trait 
+			}
+		}
+	}
+	FLO_michelle_malkin_advisor = {
+		name = FLO_michelle_malkin_advisor
+		gender = female
+		portraits= {
+			army = {
+				small = "GFX_idea_michelle_malkin_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = michelle_malkin_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = { 
+				has_completed_focus = FLO_malkin_money_moves
+			}
+			traits = {
+				FLO_michelle_malkin_trait 
+			}
+		}
+	}
+	FLO_jordan_jereb = {
+		name = FLO_jordan_jereb
+		portraits= {
+			army = {
+				small = "GFX_idea_jordan_jereb_advisor"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = jordan_jereb_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = { 
+			}
+			traits = {
+				army_chief_morale_2 
+			}
+		}
+	}
+	FLO_groyper_advisors = {
+		name = FLO_groyper_advisors
+		portraits= {
+			army = {
+				small = "GFX_idea_FLO_groyper_advisors"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = groyper_advisors
+			cost = 100
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = { 
+				OR = { has_completed_focus = FLO_Ally_Groypers has_completed_focus = FLO_expand_groypers } 
+			}
+			traits = {
+				council_of_theorists				
+			}
+		}
+	}
+	FLO_tom_brady = {
+		name = FLO_tom_brady
+		portraits= {
+			army = {
+				small = "GFX_idea_FLO_tom_brady"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = tom_brady_advisor
+			cost = 100
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				has_completed_focus = FLO_fix_the_split
+			}
+			available = { 
+				has_completed_focus = FLO_fix_the_split 
+			}
+			traits = {
+				tom_brady_trait				
+			}
+		}
+	}
+	FLO_judge_judy = {
+		name = FLO_judge_judy
+		portraits= {
+			army = {
+				small = "GFX_idea_FLO_judge_judy"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = judge_judy_advisor
+			cost = 100
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+				has_completed_focus = FLO_sieze_judicial_power
+			}
+			available = { 
+				has_completed_focus = FLO_sieze_judicial_power 
+			}
+			traits = {
+				silent_workhorse
+			}
+		}
+	}
+	# Military Staff (Some double as military leaders) #
+	# Chief of Navy #
+	FLO_steve_branham = {
+		name = FLO_steve_branham
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/FLO/Steve_Branham_small.dds"
+				large = "gfx/leaders/FLO/Steve_Branham.png"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = steve_branham_advisor
+			cost = 50
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			}
+			available = {
+			}
+			traits = {
+				navy_chief_naval_aviation_2
+			}
+		}
+		navy_leader={
+			traits={ aviation_enthusiast }
+			skill=3
+			attack_skill=2
+			defense_skill=4
+			maneuvering_skill=1
+			coordination_skill=1
+		}
+	}
+	# High Command #
+	FLO_rafael_ribas = {
+		name = FLO_rafael_ribas
+		portraits = {
+			army = {
+				small = "GFX_idea_rafael_ribas_advisor"
+				large = "gfx/leaders/FLO/ribas.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = rafael_ribas_advisor
+			cost = 50
+			ledger = army
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = {
+				NOT = { has_country_flag = sided_with_acosta }
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 25065
+		}
+	}
+	FLO_julio_acosta = {
+		name = FLO_julio_acosta
+		portraits = {
+			army = {
+				small = "GFX_idea_julio_acosta_advisor"
+				large = "gfx/leaders/FLO/acosta.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = julio_acosta_advisor
+			cost = 50
+			ledger = army
+			allowed = {
+				original_tag = FLO
+			}
+			visible = {
+			
+			}
+			available = {
+				NOT = { has_country_flag = sided_with_ribas }
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 25066
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	FLO_richard_clarke = {
+		name = FLO_richard_clarke
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FLO/clarke_small.dds"
+				large = "gfx/leaders/FLO/clarke.dds"
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected old_guard career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 25061
+		}
+	}
+	FLO_james_eifert = {
+		name = FLO_james_eifert
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FLO/eifert_small.dds"
+				large = "gfx/leaders/FLO/eifert.dds"
+			}
+		}
+		field_marshal = {
+			traits = { old_guard career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 25064
+		}
+	}
+	# Navy #
+	FLO_thomas_collins = {
+		name = FLO_thomas_collins
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/FLO/Thomas_Collins_small.dds"
+				large = "gfx/leaders/FLO/Thomas_Collins.png"
+			}
+		}
+		navy_leader={
+			traits={}
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			maneuvering_skill=1
+			coordination_skill=1
+		}
+	}
+}

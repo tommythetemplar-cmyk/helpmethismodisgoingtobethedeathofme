@@ -1,0 +1,160 @@
+capital = 313
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+news_event = { id = News_Events.1 days = 7 }
+#news_event = { id = english_colonies.16 days = 293 }
+set_politics = {
+	ruling_party = democrat
+	last_election = "2019.12.12"
+	election_frequency = 53
+	elections_allowed = yes
+}
+
+every_country = {
+	limit = {
+		NOT = {
+			OR = {
+				is_in_faction_with = ENG
+				original_tag = FFR
+				original_tag = CAY
+				original_tag = TEX
+				original_tag = MCL
+				original_tag = PTR
+				original_tag = PAC
+				original_tag = MRT
+				original_tag = BLZ
+				original_tag = GRL
+				original_tag = HOL
+			}
+		}
+	}
+	add_opinion_modifier = {
+		target = ENG
+		modifier = hostile_status
+	}
+}
+
+set_popularities = {
+	autocratic = 1
+	republican = 4
+	democrat = 56
+	libertarian_left = 30
+	libertarian_right = 1
+	authoritarian_left = 8
+}
+
+
+country_event = { id = english_colonies.5 days = 68 } #G7 summit in Cornwall
+create_faction = Commonwealth_of_Nations
+add_to_faction = ENG
+add_to_faction = GRL
+add_to_faction = CAN
+#add_to_faction = BER
+add_to_faction = BEF
+add_to_faction = FFR
+add_to_faction = HOL
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_autonomy = {
+		target = BEF
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.3
+	}
+	else = {
+		puppet = BEF
+	}
+}
+
+### Country Leaders ###
+recruit_character = ENG_priti_patel
+recruit_character = ENG_kier_starmer
+recruit_character = ENG_nicola_sturgeon
+recruit_character = ENG_richard_tice
+recruit_character = ENG_arlene_foster
+recruit_character = ENG_bambos_charalmabous  
+recruit_character = ENG_matthew_murphy
+
+#advisors
+recruit_character = ENG_francis_urquhart 
+recruit_character = ENG_sandra_mason
+recruit_character = ENG_albert_bryan_jr
+recruit_character = ENG_sir_lewis_hamilton
+#Generals
+recruit_character = ENG_mark_carleton_smith
+
+add_ideas = {
+	#spirits
+	NATO_NATO_idea
+	Queen_Elizabeth_II
+	British_Economy
+	#laws
+}
+
+activate_advisor = ENG_al_bryan
+activate_advisor = ENG_sandra_mason
+
+#spy
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Sir Digby Chicken Caesar"
+		GFX = GFX_portrait_sir_digby_chicken_caesar
+		traits = { operative_escape_artist operative_commando }
+		bypass_recruitment = no
+		available_to_spy_master = no
+		nationalities = { ENG }
+	}
+}

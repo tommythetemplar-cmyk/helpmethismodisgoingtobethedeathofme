@@ -1,0 +1,47 @@
+capital = 516
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_politics = {
+	ruling_party = republican
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 5
+	republican = 55
+	democrat = 15
+	authoritarian_left = 5
+	libertarian_right = 15
+	libertarian_left = 5
+}
+
+set_stability = 0.75
+set_war_support = 0.05
+set_research_slots = 2
+
+add_ideas = {
+	OBX_marsh_masters
+}
+
+### Country Leaders ###
+recruit_character = OBX_nags_head_piratical_council
+recruit_character = OBX_donald_mcree
+recruit_character = OBX_roy_cooper
+recruit_character = OBX_jeff_jackson
+recruit_character = OBX_jim_clyburn
+recruit_character = OBX_nikki_haley
+recruit_character = OBX_tim_scott
+recruit_character = OBX_mark_robinson
+recruit_character = OBX_tod_wolters
+recruit_character = OBX_chrisopher_lyttelton
+recruit_character = OBX_carl_cannon_jr
+recruit_character = OBX_jimmy_buffett
+recruit_character = OBX_dale_earnhardt_jr
+
+
+### Military ###

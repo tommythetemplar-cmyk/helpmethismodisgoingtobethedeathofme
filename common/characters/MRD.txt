@@ -1,0 +1,18 @@
+characters={
+
+	### Country Leaders ###
+	MRD_wes_moore = {
+		name = MRD_wes_moore 
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MRD/wes_moore.tga"
+			}
+		}
+		country_leader = {
+			ideology = neoliberal
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

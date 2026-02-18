@@ -1,0 +1,80 @@
+capital = 486
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+add_manpower = 12000
+
+oob = "SIN_2021"
+
+set_politics = {
+	ruling_party = autocratic
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 89
+	republican = 0
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 11
+	libertarian_left = 0
+}
+
+add_ideas = {
+	
+}
+
+### Country Leaders ###
+# Primitivists #
+recruit_character = SIN_theodore_kaczynski
+recruit_character = SIN_sane_theodore_kaczynski
+recruit_character = SIN_john_zerzan
+# Cartel #
+recruit_character = SIN_joaquin_guzman
+recruit_character = SIN_james_marcello
+# Republicans #
+recruit_character = SIN_mitt_romney
+
+### Political Advisors ###
+recruit_character = SIN_terry_nichols
+recruit_character = SIN_ramzi_ahmed_yousef
+recruit_character = SIN_dzhokhar_a_tsarnaev
+recruit_character = SIN_robert_p_hanssen
+
+if = {
+	limit = { has_dlc = "La Resistance" }
+	create_operative_leader = {
+		name = "Robert P Hanssen"
+		GFX = GFX_portrait_RobertPHanssenSpy
+		traits = { operative_well_groomed }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { SIN USA PRA FRA }
+	}
+}

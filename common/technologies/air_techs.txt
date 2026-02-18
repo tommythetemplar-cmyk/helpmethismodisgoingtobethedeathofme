@@ -1,0 +1,1289 @@
+technologies = {
+
+	army_helicopter_1 = {
+		enable_equipments = {
+			army_attack_helicopter_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = army_helicopter_2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = navy_helicopter_1
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2020
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 2 y = 4 }
+		}
+		
+		categories = {
+			light_air
+			air_equipment
+			helicopters
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2025.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2026.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2027.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2028.1.1"
+			}
+		}
+	}
+
+	army_helicopter_2 = {
+		enable_equipments = {
+			army_attack_helicopter_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = army_helicopter_3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 2 y = 6 }
+		}
+		
+		categories = {
+			light_air
+			air_equipment
+			helicopters
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2027.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2028.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2029.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2030.1.1"
+			}
+		}
+	}
+
+	army_helicopter_3 = {
+		enable_equipments = {
+			army_attack_helicopter_equipment_3
+		}
+		special_project_specialization = { specialization_air }
+		
+		research_cost = 2
+		start_year = 2026
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 2 y = 8 }
+		}
+		
+		categories = {
+			light_air
+			air_equipment
+			helicopters
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2028.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2029.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2030.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2031.1.1"
+			}
+		}
+	}
+
+	navy_helicopter_1 = {
+		enable_equipments = {
+			navy_attack_helicopter_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+		
+		path = {
+			leads_to_tech = navy_helicopter_2
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+
+		folder = {
+			name = air_techs_folder
+			position = { x = -2 y = 6 }
+		}
+		
+		categories = {
+			light_air
+			air_equipment
+			helicopters
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2027.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2028.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2029.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2030.1.1"
+			}
+		}
+	}
+
+	navy_helicopter_2 = {
+		enable_equipments = {
+			navy_attack_helicopter_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+		
+		research_cost = 2
+		start_year = 2026
+
+		folder = {
+			name = air_techs_folder
+			position = { x = -2 y = 8 }
+		}
+		
+		categories = {
+			light_air
+			air_equipment
+			helicopters
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2028.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2029.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2030.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2031.1.1"
+			}
+		}
+	}
+	
+	early_fighter = {
+
+		enable_equipments = {
+			fighter_equipment_0
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = fighter1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = heavy_fighter1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = naval_bomber1
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2010
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	}
+	fighter1 = {
+
+		enable_equipments = {
+			fighter_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = fighter2
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2020
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 4 }
+		}
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2022.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2023.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2024.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2025.1.1"
+			}
+		}
+	}
+	
+	fighter2 = {
+
+		enable_equipments = {
+			fighter_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = fighter3
+			research_cost_coeff = 1
+		}
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_jet_engine	
+			}
+		}
+				
+
+		research_cost = 2
+		start_year = 2023
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 6 }
+		}
+		#folder = {
+		#	name = secret_weapons_folder
+		#	position = { x = 6 y = 8 }
+		#}
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+		}
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 4
+				is_major = yes
+			}
+
+
+			modifier = {
+				factor = 1.2
+				date > "2025.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2026.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2027.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2028.1.1"
+			}
+		}
+	}
+	
+	fighter3 = {
+
+		enable_equipments = {
+			fighter_equipment_3
+		}
+		special_project_specialization = { specialization_air }
+		
+		path = {
+			leads_to_tech = jet_fighter1
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2026
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 8 }
+		}
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 4
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2027.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2028.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2029.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "2030.1.1"
+			}
+		}
+	}
+	
+	
+	
+	heavy_fighter1 = {
+
+		enable_equipments = {
+			heavy_fighter_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = heavy_fighter2
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2020
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 4 }
+		}
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_heavy_fighter
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	heavy_fighter2 = {
+
+		enable_equipments = {
+			heavy_fighter_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = heavy_fighter3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 6 }
+		}
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_heavy_fighter
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	heavy_fighter3 = {
+
+		enable_equipments = {
+			heavy_fighter_equipment_3
+		}
+		special_project_specialization = { specialization_air }
+		
+		path = {
+			leads_to_tech = jet_fighter1
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2026
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 8 }
+		}
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_heavy_fighter
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	
+	jet_fighter1 = {
+
+		enable_equipments = {
+				jet_fighter_equipment_1
+		}
+		is_special_project_tech = yes	
+		special_project_specialization = { specialization_air }
+		allow = { 	 		
+			ROOT = {
+				is_special_project_completed = sp:sp_air_jet_engine
+			} 
+		}
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_axial_jet_engine	
+			}
+		}
+			
+		path = {
+			leads_to_tech = jet_fighter2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = jet_heavy_fighter1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = jet_naval_bomber1
+			research_cost_coeff = 1
+		}
+
+		#dependencies = {
+		#	jet_engines = 1
+		#}
+		
+		research_cost = 2
+		start_year = 2028
+
+		folder = {
+			name = air_techs_folder
+			position = { x = -0 y = 12 }
+		}
+		
+		categories = {
+			light_air
+			jet_technology
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+		}
+	}
+
+	jet_heavy_fighter1 = {
+		
+
+		allow = { 	 		
+			ROOT = {
+				is_special_project_completed = sp:sp_air_axial_jet_engine
+			} 
+		}
+		is_special_project_tech = yes
+		allow = { 	 		
+			ROOT = {
+				is_special_project_completed = sp:sp_air_axial_jet_engine
+			} 
+		}
+		is_special_project_tech = yes	
+
+		enable_equipments = {
+				jet_heavy_fighter_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+
+		#dependencies = {
+		#	jet_engines = 1
+		#}
+		
+		research_cost = 2
+		start_year = 2031
+
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 14 }
+		}
+		
+		categories = {
+			heavy_air
+			jet_technology
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+		}
+	}
+
+	supersonic_fighter1 = {
+		allow_branch = {
+			has_dlc = "Gotterdammerung"		
+		}
+		is_special_project_tech = yes	
+
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_supersonic_jet
+			}
+		}
+		enable_equipments = {
+			supersonic_fighter_equipment_1
+		}
+		
+		research_cost = 2
+		start_year = 2040
+		
+		categories = {
+			light_air
+			jet_technology
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		is_special_project_tech = yes		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	jet_naval_bomber1 = {
+
+		enable_equipments = {
+				jet_nav_bomber_equipment_1
+		}
+		is_special_project_tech = yes	
+		special_project_specialization = { specialization_air }
+
+		#dependencies = {
+		#	jet_engines = 1
+		#}
+		
+		research_cost = 2
+		start_year = 2031
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 4 y = 14 }
+		}
+		
+		categories = {
+			naval_air
+			jet_technology
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+		}
+	}	
+	
+	jet_fighter2 = {
+
+		enable_equipments = {
+			jet_fighter_equipment_2
+		}
+		is_special_project_tech = yes	
+		special_project_specialization = { specialization_air }
+		
+		research_cost = 2
+		start_year = 2031
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		categories = {
+			light_air
+			jet_technology
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	
+	CAS1 = {
+
+		enable_equipments = {
+			CAS_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = CAS2
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2020
+
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 4 }
+		}
+		
+		categories = {
+			light_air
+			cas_bomber
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+
+		}
+	}
+	
+	CAS2 = {
+
+		enable_equipments = {
+			CAS_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = CAS3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 6 }
+		}
+		
+		categories = {
+			light_air
+			cas_bomber
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 400
+					type = cas
+				}
+				factor = 3
+			}
+
+		}
+	}
+	
+	CAS3 = {
+
+		enable_equipments = {
+			CAS_equipment_3
+		}
+		special_project_specialization = { specialization_air }
+		
+		#path = {
+		#	leads_to_tech = jet_fighter1
+		#	research_cost_coeff = 1
+		#}
+		
+		research_cost = 2
+		start_year = 2026
+		folder = {
+			name = air_techs_folder
+			position = { x = -4 y = 8 }
+		}
+		categories = {
+			light_air
+			cas_bomber
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = cas
+				}
+				factor = 3
+			}
+		}
+	}
+
+	naval_bomber1 = {
+
+		enable_equipments = {
+			nav_bomber_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = naval_bomber2
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2020
+		folder = {
+			name = air_techs_folder
+			position = { x = 4 y = 4 }
+		}
+		
+		categories = {
+			naval_air
+			naval_bomber
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	naval_bomber2 = {
+
+		enable_equipments = {
+			nav_bomber_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = naval_bomber3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+		folder = {
+			name = air_techs_folder
+			position = { x = 4 y = 6 }
+		}
+		
+		categories = {
+			naval_air
+			air_equipment
+			naval_bomber
+		}
+		
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = naval_bomber
+				}
+				factor = 1.5
+			}
+		}
+	}
+	
+	naval_bomber3 = {
+
+		enable_equipments = {
+			nav_bomber_equipment_3
+		}
+		special_project_specialization = { specialization_air }
+		
+		path = {
+			leads_to_tech = jet_fighter1
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2026
+		folder = {
+			name = air_techs_folder
+			position = { x = 4 y = 8 }
+		}
+		
+		categories = {
+			naval_air
+			naval_bomber
+			air_equipment
+		}
+		
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = naval_bomber
+				}
+				factor = 1.5
+			}
+		}
+	}
+
+
+	
+
+	scout_plane1 = {
+
+		enable_equipments = {
+			scout_plane_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = scout_plane2
+			research_cost_coeff = 1
+		}
+		allow_branch = { has_dlc = "La Resistance" }
+		research_cost = 2
+		start_year = 2020
+		folder = {
+			name = air_techs_folder
+			position = { x = 12 y = 4 }
+		}
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_scout_plane
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				has_war = yes
+				factor = 1.5
+			}
+			modifier = {
+				has_tech = fighter1
+				#has_tech = tactical_bomber1
+				has_tech = CAS1
+				factor = 3
+			}
+		}
+	}
+	
+	scout_plane2 = {
+
+		enable_equipments = {
+			scout_plane_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+		
+		research_cost = 2
+		start_year = 2025
+		folder = {
+			name = air_techs_folder
+			position = { x = 12 y = 6 }
+		}
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_scout_plane
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				has_war = yes
+				factor = 1.5
+			}
+			modifier = {
+				has_tech = fighter2
+				#has_tech = tactical_bomber2
+				has_tech = CAS2
+				factor = 3
+			}
+		}
+	}
+	
+	
+	strategic_bomber1 = {
+
+		enable_equipments = {
+			strat_bomber_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = strategic_bomber2
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2020
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 4 }
+		}
+		
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+		}
+	}
+	
+	strategic_bomber2 = {
+
+		enable_equipments = {
+			strat_bomber_equipment_2
+		}
+		special_project_specialization = { specialization_air }
+	
+		path = {
+			leads_to_tech = strategic_bomber3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 6 }
+		}
+		
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+		}
+	}
+	
+	strategic_bomber3 = {
+
+		enable_equipments = {
+			strat_bomber_equipment_3
+		}
+		special_project_specialization = { specialization_air }
+		
+		path = {
+			leads_to_tech = jet_strategic_bomber1
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2026
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 8 }
+		}
+		
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+		}
+	}
+	
+	jet_strategic_bomber1 = {
+
+		allow = { 	 		
+			ROOT = {
+				is_special_project_completed = sp:sp_air_axial_jet_engine
+			} 
+		}
+		is_special_project_tech = yes
+
+		enable_equipments = {
+			jet_strat_bomber_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+
+		path = {
+			leads_to_tech = jet_strategic_bomber2
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2028
+
+		#dependencies = {
+		#	jet_engines = 1
+		#}
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		categories = {
+			heavy_air
+			jet_technology
+			cat_strategic_bomber
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = strategic_bomber
+				}
+				factor = 4.5
+			}
+		}
+	}
+
+	jet_strategic_bomber2 = {
+
+		enable_equipments = {
+			jet_strat_bomber_equipment_2
+		}
+		is_special_project_tech = yes	
+		special_project_specialization = { specialization_air }
+		
+		research_cost = 2
+		start_year = 2031
+
+		#dependencies = {
+		#	jet_engines = 1
+		#}
+
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		categories = {
+			heavy_air
+			jet_technology
+			cat_strategic_bomber
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = strategic_bomber
+				}
+				factor = 4.5
+			}
+		}
+	}
+
+	suicide_craft = {
+
+		enable_equipments = {
+			rocket_suicide_equipment_1
+		}
+		special_project_specialization = { specialization_air }
+				
+		research_cost = 1.5 #Carrier Variant
+		start_year = 2029
+
+		# only from focus!!! #####
+		allow = {
+			always = no
+		}
+
+		#folder = {
+		#	name = air_techs_folder
+		#	position = { x = -2 y = 8 }
+		#}
+		
+		ai_will_do = {
+			factor = 0
+		}
+		################
+	}
+}

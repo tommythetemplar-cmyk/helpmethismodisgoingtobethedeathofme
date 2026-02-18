@@ -1,0 +1,265 @@
+ideas = { 
+	country = {
+		KKK_our_time_to_act = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				training_time_factor = -0.25
+				army_attack_factor = 0.05
+				conscription_factor = -0.15
+			}
+		}
+
+		KKK_DC_offensive_focus = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				NOT = { has_war = yes}
+			}
+			modifier = {
+				army_attack_factor = 0.05
+			}
+		}
+
+		KKK_defend_the_new_state = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				NOT = { has_war = yes}
+			}
+			modifier = {
+				production_speed_bunker_factor = 0.75
+			}
+		}
+		#Reconstruct
+
+		KKK_rebuild_1 = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				industry_repair_factor = 0.1
+				industry_free_repair_factor = 0.35
+			}
+		}
+
+		KKK_rebuild_2 = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				industry_repair_factor = 0.4
+				industry_free_repair_factor = 0.35
+			}
+		}
+		KKK_rebuild_infra = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				repair_speed_infrastructure_factor = 0.5 
+			}
+		}
+
+		KKK_slavery = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				industrial_capacity_factory = 0.15
+				line_change_production_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_max_efficiency_factor = -0.1
+			}
+		}
+
+		#Operation purge
+		KKK_purge = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			modifier = {
+				justify_war_goal_time = -0.85
+			}
+		}
+
+		KKK_purge_always_offensive = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			modifier = {
+				army_speed_factor = 0.2
+				army_attack_factor = 0.15
+			}
+		}
+		KKK_purge_fill_the_lines = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			modifier = {
+				minimum_training_level = -0.1
+			}
+		}
+		KKK_purge_klans_conscription = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			modifier = {
+				conscription = 0.05
+				non_core_manpower = 0.15
+				stability_factor = -0.2
+			}
+		}
+		KKK_purge_stream_line_training= {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			modifier = {
+				training_time_factor = -0.2
+			}
+		}
+		KKK_purge_direct_line_of_comunication = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			modifier = {
+				command_power_gain = 0.5
+				max_command_power = 25
+			}
+		}
+
+		KKK_purge_mecha_production = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			equipment_bonus = {
+				mechanized_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+		}
+
+		KKK_purge_motor_production = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			equipment_bonus = {
+				motorized_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+		}
+		KKK_purge_light_tank_production = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			cancel = {
+				has_idea = KKK_failed_purge
+			}
+			equipment_bonus = {
+				light_tank_chassis = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+		}
+		KKK_failed_purge = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				consumer_goods_factor = 0.25
+				army_morale_factor = -0.5
+				army_speed_factor = -0.25
+				army_attack_factor = -0.15
+				army_defence_factor = -0.1
+				supply_consumption_factor = 1.5
+				industrial_capacity_factory = -0.75
+				industrial_capacity_dockyard = -0.25
+				resistance_target = 0.35
+				compliance_gain = -1.5
+				resistance_damage_to_garrison = 0.75
+			}
+		}
+		######First klan path#####
+		KKK_1k_secret_council = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				political_power_gain = 0.23
+			}
+		}	
+		KKK_1k_control_from_the_shadows_1 = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				agency_upgrade_time = -0.25
+				decryption_factor = 0.1
+				intel_network_gain_factor = 0.05
+			}
+		}
+		KKK_1k_control_from_the_shadows_2 = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				agency_upgrade_time = -0.25
+				decryption_factor = 0.15
+				intel_network_gain_factor = 0.10
+				operative_slot = 2
+			}
+		}
+		KKK_1k_closed_borders_1 = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				intelligence_agency_defense = 1
+				encryption_factor = 0.15
+			}
+		}
+		KKK_1k_closed_borders_2 = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				intelligence_agency_defense = 2.5
+				encryption_factor = 0.25
+				enemy_operative_capture_chance_factor = 0.75
+			}
+		}
+		KKK_1k_May_the_klan_spread = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				send_volunteer_divisions_required = -1
+				send_volunteer_size = 4
+				send_volunteers_tension = -1
+			}
+		}	
+		######Duke path########
+		KKK_2k_army_expansion = {
+			#picture = 
+			modifier = {
+				conscription = 0.015
+				training_time_factor = -0.1
+			}
+		}
+		KKK_2k_unite_the_right = {
+			allowed = { original_tag = KKK }
+			#picture = 
+			modifier = {
+				war_support_factor = 0.15
+			}
+			rule = {
+				can_create_factions = yes
+			}
+		}
+	}
+}

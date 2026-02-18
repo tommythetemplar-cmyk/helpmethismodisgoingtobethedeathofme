@@ -1,0 +1,58 @@
+SCA_making_an_army = {
+	icon = generic_propaganda
+	
+	allowed = {
+		OR = {
+			original_tag = SCA
+		}
+	}
+
+}
+SCA_learning = {
+	icon = generic_propaganda
+	
+	allowed = {
+		OR = {
+			original_tag = SCA
+		}
+	}
+
+}
+SCA_march = {
+	icon = generic_propaganda
+	
+	allowed = {
+		OR = {
+			original_tag = SCA
+		}
+	}
+
+}
+SCA_hurricane_proofing_cat = {
+	icon = generic_propaganda
+		priority = 95
+	
+	allowed = {
+		OR = {
+			original_tag = SCA
+		}
+	}
+	visible = {
+		has_country_flag = SCA_unlocked_hurricane_decisions_flag
+	}
+
+}
+SCA_reconstruction_BOP_cat = {
+	icon = generic_propaganda
+		priority = 95
+	
+	allowed = {
+		OR = {
+			original_tag = SCA
+		}
+	}
+	visible = {
+		has_completed_focus = SCA_organizing_reconstruction
+	}
+
+}

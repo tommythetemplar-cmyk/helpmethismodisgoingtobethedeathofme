@@ -1,0 +1,69 @@
+MON_Diplomacy_Russia = {
+
+	icon = hol_war_on_pacifism
+	
+	picture = GFX_decision_cat_russia
+	
+	allowed = {
+		original_tag = MON
+	}
+
+	visible = {
+		has_completed_focus = MON_Military_Deals_With_Russia
+	}
+}
+MON_Nuke_Yellowstone = {
+	icon = hol_war_on_pacifism
+	priority = 9
+	
+	allowed = {
+		original_tag = MON
+	}
+
+	visible = {
+		has_completed_focus = MON_The_Schutzstaffel_Council
+	}
+}
+MON_Cooperation_With_Secessionists = {
+
+	icon = hol_war_on_pacifism
+	
+	picture = GFX_decision_cat_secessionists
+	
+	allowed = {
+		original_tag = MON
+	}
+
+	visible = {
+		is_puppet = no
+		has_completed_focus = MON_Standing_United_With_Secessionists
+		NOT = { has_war_with = USA }
+	}
+}
+
+MON_Unifying_The_Federation = {
+
+	icon = decision_category_generic_monarchism
+	
+	allowed = {
+		original_tag = MON
+	}
+
+	visible = {
+		is_puppet = no
+		has_completed_focus = MON_The_Northern_Federation_Concept
+	}
+}
+
+MON_Forest_Privatization_Program = {
+
+	icon = decision_category_generic_monarchism
+	
+	allowed = {
+		original_tag = MON
+	}
+
+	visible = {
+		has_completed_focus = MON_Sell_Forests_To_Farmers
+	}
+}

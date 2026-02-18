@@ -1,0 +1,325 @@
+add_namespace = kkk
+
+country_event = {
+	id = kkk.1 #The political and military leaders of the klan have a meeting were they decide what the future of the klan should be
+	title = kkk.1.t
+	desc = kkk.1.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.1.a #stablish a state with limited freedoms
+		ai_chance = {
+			factor = 3
+		}
+		complete_national_focus = KKK_slow_and_stedy
+			country_event = {
+    				id = kkk.5
+    				days = 3
+			}
+	}
+	option = {
+		name = kkk.1.b #Operation purge, attemp conuqering the USA as fast as posible, proposed by Spenser.
+		ai_chance = {
+			factor = 1
+		}
+		complete_national_focus = KKK_prepare_for_total_war
+		country_event = {
+    			id = kkk.8
+    			days = 50
+		}
+		create_country_leader = {
+			name = "Richard Spencer"
+			picture = "gfx/leaders/CSA/Untitled-9.dds"
+			expire = "2060.1.1"
+			ideology = neonazism
+		}
+	}
+}
+
+country_event = {
+	id = kkk.2 #describes the begning of operation purge, the klan will put their resources to the limit in an attemp to conquer the usa as fast as posible
+	title = kkk.2.t
+	desc = kkk.2.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.2.a 
+		ai_chance = {
+			factor = 3
+		}
+
+	}
+}
+
+country_event = {
+	id = kkk.8 #Talks about the preparations the klan are doing for operation purge (happens before the event above)
+	title = kkk.8.t
+	desc = kkk.8.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.8.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+country_event = {
+	id = kkk.3 #Operation purge fails.
+	title = kkk.3.t
+	desc = kkk.3.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.3.a 
+		ai_chance = {
+			factor = 3
+		}
+
+	}
+}
+
+country_event = {
+	id = kkk.4 #Choosing what to  invest in, lihgt tanks or mechanized
+	title = kkk.4.t
+	desc = kkk.4.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.4.a #mecha
+		ai_chance = {
+			factor = 3
+		}
+		add_ideas = KKK_purge_mecha_production
+	}
+
+	option = {
+		name = kkk.4.a #tanks
+		ai_chance = {
+			factor = 3
+		}
+		add_ideas = KKK_purge_light_tank_production
+	}
+}
+
+###########
+
+country_event = {
+	id = kkk.5 #It is reveal that David Duke is ill, but not terminaly, should he stay in power?
+	title = kkk.5.t
+	desc = kkk.5.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.5.a #Keep him in
+		ai_chance = {
+			factor = 3
+		}
+		complete_national_focus = KKK_keep_old_leadership
+	}
+	option = {
+		name = kkk.5.b #Give the power to the army that got us in power
+		ai_chance = {
+			factor = 1
+		}
+		complete_national_focus = KKK_military_control
+		KKK_Gene_Andrews = {
+  			promote_character = {
+    				Ideology = military_dictatorship
+  			}
+		}
+	}
+}
+
+#######Military path
+
+country_event = {
+	id = kkk.6 #The army decides it that the best course of action for the future is to control the flow of information, both internaly and in the border. For this they will employ secret police and their inteligence agency
+	title = kkk.6.t
+	desc = kkk.6.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.6.a 
+		ai_chance = {
+			factor = 3
+		}
+		set_cosmetic_tag = KKK_shadow
+	}
+
+}
+
+country_event = {
+	id = kkk.7 #The leadership of the klan talks about their plan to infiltrate neighbouring states and create loyal terrorist cells that will help in taking over their neighbours in the future.
+	title = kkk.7.t
+	desc = kkk.7.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.7.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+country_event = {
+	id = kkk.14 #Event about the Klan prepering to activate their "fifth" columb and going to war with FRA
+	title = kkk.14.t
+	desc = kkk.14.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.14.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+country_event = {
+	id = kkk.9 #Event about the Klan prepering to activate their "fifth" columb and going to war with USA
+	title = kkk.9.t
+	desc = kkk.9.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.9.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+################################
+#David Duke path
+###############################
+country_event = {
+	id = kkk.10 #David discusses his plan to unite all the alt right factions in the USA into one alliance
+	title = kkk.10.t
+	desc = kkk.10.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.10.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+country_event = {
+	id = kkk.11 #David prepares the mobilisation plans to conquer the rest of the USA
+	title = kkk.11.t
+	desc = kkk.11.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.11.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+country_event = {
+	id = kkk.12 #David and his staff prepare the plans to invade the parts of the states that aren't align to him
+	title = kkk.12.t
+	desc = kkk.12.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.11.a 
+		ai_chance = {
+			factor = 3
+		}
+		
+	}
+
+}
+
+country_event = {
+	id = kkk.13 #The klan invites a country to their faction (will be fired for everyone they invite, POV of the invited)
+	title = kkk.13.t
+	desc = kkk.13.d
+	#picture = 
+	is_triggered_only = yes
+	option = {
+		name = kkk.13.a #Join
+		ai_chance = {
+			factor = 2
+		}
+		KKK = {add_to_faction = ROOT}
+	}
+	option = {
+		name = kkk.13.b #Don't join
+		ai_chance = {
+			factor = 1
+		}
+
+	}
+
+}
+
+#David Duke takes over the KKK from Thom Robb (fires 28 days into Dixie Crisis)
+country_event = {
+	id = kkk.14
+	title = kkk.14.t
+	desc = kkk.14.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = kkk.14.a
+		add_country_leader_role = {
+		    character = KKK_david_duke
+		    promote_leader = yes
+		    country_leader = {
+		        ideology = theocracy
+		        traits = { Grand_Wizard }
+		    }
+		}
+		hidden_effect = {
+			KKK_thom_robb = {
+				unit_leader_event = {
+					id = kkk.15
+					days = 390
+				}
+			}
+		}
+	}
+}
+#Thom Robb fucking dies
+unit_leader_event = {
+	id = kkk.15
+	title = kkk.15.t
+	desc = kkk.15.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	#good riddance
+	option = {
+		name = kkk.15.a
+		add_stability = 0.01
+		retire_character = KKK_thom_robb
+	}
+	#he will be rememred
+	option = {
+		name = kkk.15.b
+		add_war_support = 0.01
+		retire_character = KKK_thom_robb
+	}
+}
+

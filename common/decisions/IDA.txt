@@ -1,0 +1,5764 @@
+IDA_war_plan_brown_decision = { 
+	
+	IDA_MON_sow_dissent = { #Cost political power, Reduce stability and war support
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				MON = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance to reduce 5% stability, 30% chance to reduce 10% stability, 10% chance to reduce 10% stability and 5% war support
+			random_list = {
+				60 = { #Small protests
+					MON = {
+						country_event = idaho_rework.6
+					}
+				}
+				30 = { #Medium protests
+					MON = {
+						country_event = idaho_rework.7
+					}
+				}
+				10 = { #Large protests
+					MON = {
+						country_event = idaho_rework.8
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_MON_organize_strikes = { #Cost political power, Decrease production and construction speed
+
+		icon = GFX_decision_generic_construction
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				MON = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance for -5% construction and production, 30% chance for -10%, 10% chance for -15%
+			random_list = {
+				60 = { #Small strikes
+					MON = {
+						country_event = idaho_rework.9
+					}
+				}
+				30 = { #Medium strikes
+					MON = {
+						country_event = idaho_rework.10
+					}
+				}
+				10 = { #Large strikes
+					MON = {
+						country_event = idaho_rework.11
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_MON_raid_weapons_shipments = { #Costs equipment and political power, Gain equipment, Montana loses equipment and manpower
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+		
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 49 }
+		}
+		
+		custom_cost_text = wcz_raid_equipment_cost
+
+		
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				MON = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 15
+		
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			random_list = {
+				60 = { #Normal Success
+					IDA = {
+						country_event = idaho_rework.14
+					}
+					hidden_effect = {
+						MON = {
+							country_event = idaho_rework.17
+						}
+					}
+				}
+				30 = { #Great Success
+					IDA = {
+						country_event = idaho_rework.15
+					}
+					hidden_effect = {
+						MON = {
+							country_event = idaho_rework.18
+						}
+					}
+				}
+				10 = { #Failure
+					IDA = {
+						country_event = idaho_rework.16
+					}
+					hidden_effect = {
+						MON = {
+							country_event = idaho_rework.19
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -50
+				}
+			}
+		}
+	}
+
+	IDA_MON_blow_up_roadways = { #Cost political power and equipment, Reduce division organization, recovery rate, and morale
+
+		icon = GFX_decision_oppression
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+			MON = {
+				has_war_with = IDA
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 249 }
+		}
+		
+		custom_cost_text = wcz_blow_roadways_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				MON = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			MON = {
+				country_event = idaho_rework.20
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_MON_sabotage_communications = { #Cost political power and command power, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+			MON = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_sabotage_communications_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				MON = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			MON = {
+				country_event = idaho_rework.80
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_command_power = -30
+			}
+		}
+	}
+	
+	# Uprising Decisions - As of writing this, the A.I. will take one decision max before starting an uprising #
+	IDA_MON_organize_militia_resistance = { #Helps with uprising strength, costs political power and command power
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+			NOT = {
+				MON = {
+					has_government = republican
+				}
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_organize_uprising_cost
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_2
+					}   
+					clr_country_flag = wcz_MON_uprising_2
+					set_country_flag = wcz_MON_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_1
+					}
+					clr_country_flag = wcz_MON_uprising_1
+					set_country_flag = wcz_MON_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_MON_uprising_1
+					MON = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_command_power = -30
+			}
+		}
+	}
+
+	IDA_MON_smuggle_equipment_to_resistance_groups = { #Helps with uprising strength, costs equipment
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+			NOT = {
+				MON = {
+					has_government = republican
+				}
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_equipment = { infantry_equipment > 999 }
+		}
+		
+		custom_cost_text = wcz_smuggle_equipment_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_2
+					}   
+					clr_country_flag = wcz_MON_uprising_2
+					set_country_flag = wcz_MON_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_1
+					}
+					clr_country_flag = wcz_MON_uprising_1
+					set_country_flag = wcz_MON_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_MON_uprising_1
+					MON = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -1000
+				}
+			}
+		}
+	}
+	
+	IDA_MON_provide_advisors_for_resistance_groups = { #Helps with uprising, costs manpower
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+			NOT = {
+				MON = {
+					has_government = republican
+				}
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_manpower > 249
+		}
+		
+		custom_cost_text = wcz_provide_advisors_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_2
+					}   
+					clr_country_flag = wcz_MON_uprising_2
+					set_country_flag = wcz_MON_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_1
+					}
+					clr_country_flag = wcz_MON_uprising_1
+					set_country_flag = wcz_MON_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_MON_uprising_1
+					MON = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_manpower = -250
+			}
+		}
+	}
+	
+	IDA_MON_launch_uprising = { #Starts uprising in Montana, strength depends on decisions taken (10% at start, War only)
+
+		icon = GFX_decision_revolt
+
+		available = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+			MON = {
+				has_war_with = IDA
+			}
+			NOT = {
+				MON = {
+					has_government = republican
+				}
+			}
+		}
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Brown_Spirit
+			has_government = republican
+		}
+		
+		complete_effect = { #No prep = 10% strength, 1 prep = 20%, 2 preps = 35%, 3 preps = 50%
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_3
+					}
+					MON = {
+						country_event = idaho_rework.22
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_2
+					}
+					MON = {
+						country_event = idaho_rework.23
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_MON_uprising_1
+					}
+					MON = {
+						country_event = idaho_rework.24
+					}
+				}
+				else = {
+					MON = {
+						country_event = idaho_rework.25
+					}
+				}
+			}
+		}
+	}
+}
+
+IDA_war_plan_yellow_decision = { 
+	
+	IDA_UTA_sow_dissent = { #Cost political power, Reduce stability and war support
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					UTA = { 
+						is_in_faction_with = IDA
+					}
+					SIN = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance to reduce 5% stability, 30% chance to reduce 10% stability, 10% chance to reduce 10% stability and 5% war support
+			random_list = {
+				60 = { #Small protests
+					if = {
+						limit = {
+							country_exists = UTA
+						}
+						UTA = {
+							country_event = idaho_rework.6
+						}
+					}
+					else_if = {
+						limit = {
+							country_exists = SIN
+						}
+						SIN = {
+							country_event = idaho_rework.6
+						}
+					}
+				}
+				30 = { #Medium protests
+					if = {
+						limit = {
+							country_exists = UTA
+						}
+						UTA = {
+							country_event = idaho_rework.7
+						}
+					}
+					else_if = {
+						limit = {
+							country_exists = SIN
+						}
+						SIN = {
+							country_event = idaho_rework.7
+						}
+					}
+				}
+				10 = { #Large protests
+					if = {
+						limit = {
+							country_exists = UTA
+						}
+						UTA = {
+							country_event = idaho_rework.8
+						}
+					}
+					else_if = {
+						limit = {
+							country_exists = SIN
+						}
+						SIN = {
+							country_event = idaho_rework.8
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_UTA_organize_strikes = { #Cost political power, Decrease production and construction speed
+
+		icon = GFX_decision_generic_construction
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					UTA = { 
+						is_in_faction_with = IDA
+					}
+					SIN = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance for -5% construction and production, 30% chance for -10%, 10% chance for -15%
+			random_list = {
+				60 = { #Small strikes
+					if = {
+						limit = {
+							country_exists = UTA
+						}
+						UTA = {
+							country_event = idaho_rework.9
+						}
+					}
+					else_if = {
+						limit = {
+							country_exists = SIN
+						}
+						SIN = {
+							country_event = idaho_rework.9
+						}
+					}
+				}
+				30 = { #Medium strikes
+					if = {
+						limit = {
+							country_exists = UTA
+						}
+						UTA = {
+							country_event = idaho_rework.10
+						}
+					}
+					else_if = {
+						limit = {
+							country_exists = SIN
+						}
+						SIN = {
+							country_event = idaho_rework.10
+						}
+					}
+				}
+				10 = { #Large strikes
+					if = {
+						limit = {
+							country_exists = UTA
+						}
+						UTA = {
+							country_event = idaho_rework.11
+						}
+					}
+					else_if = {
+						limit = {
+							country_exists = SIN
+						}
+						SIN = {
+							country_event = idaho_rework.11
+						}
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_UTA_raid_weapons_shipments = { #Costs equipment and political power, Gain equipment, Utah/Primivitia loses equipment and manpower
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+		
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 49 }
+		}
+		
+		custom_cost_text = wcz_raid_equipment_cost
+		
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					UTA = { 
+						is_in_faction_with = IDA
+					}
+					SIN = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 15
+		
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			random_list = {
+				50 = { #Normal Success
+					IDA = {
+						country_event = idaho_rework.14
+					}
+					hidden_effect = {
+						if = {
+							limit = {
+								country_exists = UTA
+							}
+							UTA = {
+								country_event = idaho_rework.17
+							}
+						}
+						else_if = {
+							limit = {
+								country_exists = SIN
+							}
+							SIN = {
+								country_event = idaho_rework.17
+							}
+						}
+					}
+				}
+				30 = { #Great Success
+					IDA = {
+						country_event = idaho_rework.15
+					}
+					hidden_effect = {
+						if = {
+							limit = {
+								country_exists = UTA
+							}
+							UTA = {
+								country_event = idaho_rework.18
+							}
+						}
+						else_if = {
+							limit = {
+								country_exists = SIN
+							}
+							SIN = {
+								country_event = idaho_rework.18
+							}
+						}
+					}
+				}
+				20 = { #Failure
+					IDA = {
+						country_event = idaho_rework.16
+					}
+					hidden_effect = {
+						if = {
+							limit = {
+								country_exists = UTA
+							}
+							UTA = {
+								country_event = idaho_rework.19
+							}
+						}
+						else_if = {
+							limit = {
+								country_exists = SIN
+							}
+							SIN = {
+								country_event = idaho_rework.19
+							}
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -50
+				}
+			}
+		}
+	}
+
+	IDA_UTA_blow_up_roadways = { #Cost political power and equipment, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_oppression
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			OR = {
+				UTA = {
+					has_war_with = IDA
+				}
+				SIN = {
+					has_war_with = IDA
+				}
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 249 }
+		}
+		
+		custom_cost_text = wcz_blow_roadways_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					UTA = { 
+						is_in_faction_with = IDA
+					}
+					SIN = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			if = {
+				limit = {
+					country_exists = UTA
+				}
+				UTA = {
+					country_event = idaho_rework.20
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = SIN
+				}
+				SIN = {
+					country_event = idaho_rework.20
+				}
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_UTA_sabotage_communications = { #Cost political power and command power, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			UTA = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_sabotage_communications_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				MON = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			UTA = {
+				country_event = idaho_rework.80
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_command_power = -30
+			}
+		}
+	}
+	
+	# Uprising Decisions - As of writing this, the A.I. will take one decision max before starting an uprising #
+	IDA_UTA_organize_militia_resistance = { #Helps with uprising strength, costs political power and command power
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_organize_uprising_cost
+
+		ai_will_do = {
+			factor = 10
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			country_exists = UTA
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_2
+					}   
+					clr_country_flag = wcz_UTA_uprising_2
+					set_country_flag = wcz_UTA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_1
+					}
+					clr_country_flag = wcz_UTA_uprising_1
+					set_country_flag = wcz_UTA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_UTA_uprising_1
+					UTA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_command_power = -30
+			}
+		}
+	}
+
+	IDA_UTA_smuggle_equipment_to_resistance_groups = { #Helps with uprising strength, costs equipment
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_equipment = { infantry_equipment > 999 }
+		}
+		
+		custom_cost_text = wcz_smuggle_equipment_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			country_exists = UTA
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_2
+					}   
+					clr_country_flag = wcz_UTA_uprising_2
+					set_country_flag = wcz_UTA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_1
+					}
+					clr_country_flag = wcz_UTA_uprising_1
+					set_country_flag = wcz_UTA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_UTA_uprising_1
+					UTA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -1000
+				}
+			}
+		}
+	}
+	
+	IDA_UTA_provide_advisors_for_resistance_groups = { #Helps with uprising, costs manpower
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_manpower > 249
+		}
+		
+		custom_cost_text = wcz_provide_advisors_uprising_cost
+
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			country_exists = UTA
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_2
+					}   
+					clr_country_flag = wcz_UTA_uprising_2
+					set_country_flag = wcz_UTA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_1
+					}
+					clr_country_flag = wcz_UTA_uprising_1
+					set_country_flag = wcz_MON_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_UTA_uprising_1
+					UTA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_manpower = -250
+			}
+		}
+	}
+	
+	IDA_UTA_launch_uprising = { #Starts uprising in Utah, strength depends on decisions taken (10% at start, War only)
+
+		icon = GFX_decision_revolt
+
+		available = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			UTA = {
+				has_war_with = IDA
+			}
+		}
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 10
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Yellow_Spirit
+			has_government = republican
+			country_exists = UTA
+		}
+		
+		complete_effect = { #No prep = 10% strength, 1 prep = 20%, 2 preps = 35%, 3 preps = 50%
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_3
+					}
+					UTA = {
+						country_event = idaho_rework.42
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_2
+					}
+					UTA = {
+						country_event = idaho_rework.43
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_UTA_uprising_1
+					}
+					UTA = {
+						country_event = idaho_rework.44
+					}
+				}
+				else = {
+					UTA = {
+						country_event = idaho_rework.45
+					}
+				}
+			}
+		}
+	}
+}
+
+IDA_support_utah_decision = { 
+	
+	IDA_send_UTA_equipment = { #Cost political power and equipment, Utah gains equipment
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Mormons
+			UTA = {
+				has_war_with = SIN
+				has_war_with = MOL
+				has_war_with = LAS
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_equipment = { infantry_equipment > 499 }
+		}
+		
+		custom_cost_text = wcz_sent_equipment_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Mormons
+			UTA = {
+				has_war_with = SIN
+				has_war_with = MOL
+				has_war_with = LAS
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 500 equipment, Utah gains 500 equipment
+			UTA = {
+				country_event = idaho_rework.47
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+				}
+			}
+		}
+	}
+	
+	IDA_send_UTA_manpower = { #Cost political power and manpower, Utah gains manpower
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Mormons
+			UTA = {
+				has_war_with = SIN
+				has_war_with = MOL
+				has_war_with = LAS
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_manpower > 249
+		}
+		
+		custom_cost_text = wcz_sent_manpower_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Mormons
+			UTA = {
+				has_war_with = SIN
+				has_war_with = MOL
+				has_war_with = LAS
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 250 manpower, Utah gains 250 manpower
+			UTA = {
+				country_event = idaho_rework.48
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_manpower = -250
+			}
+		}
+	}
+}
+
+IDA_support_primivitia_decision = { 
+	
+	IDA_send_SIN_equipment = { #Cost political power and equipment, Primivitia gains equipment
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			SIN = {
+				has_war_with = UTA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_equipment = { infantry_equipment > 499 }
+		}
+		
+		custom_cost_text = wcz_sent_equipment_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			SIN = {
+				has_war_with = UTA
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 500 equipment, Primivitia gains 500 equipment
+			SIN = {
+				country_event = idaho_rework.47
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+				}
+			}
+		}
+	}
+	
+	IDA_send_SIN_manpower = { #Cost political power and manpower, Primivitia gains manpower
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			SIN = {
+				has_war_with = UTA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_manpower > 249
+		}
+		
+		custom_cost_text = wcz_sent_manpower_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			SIN = {
+				has_war_with = UTA
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 250 manpower, Primivitia gains 250 manpower
+			SIN = {
+				country_event = idaho_rework.48
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_manpower = -250
+			}
+		}
+	}
+	
+	IDA_send_LAS_equipment = { #Cost political power and equipment, Las Vegas gains equipment
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			LAS = {
+				has_war_with = UTA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_equipment = { infantry_equipment > 499 }
+		}
+		
+		custom_cost_text = wcz_sent_equipment_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			LAS = {
+				has_war_with = UTA
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 500 equipment, Las Vegas gains 500 equipment
+			LAS = {
+				country_event = idaho_rework.47
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+				}
+			}
+		}
+	}
+	
+	IDA_send_LAS_manpower = { #Cost political power and manpower, Las Vegas gains manpower
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			LAS = {
+				has_war_with = UTA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_manpower > 249
+		}
+		
+		custom_cost_text = wcz_sent_manpower_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			LAS = {
+				has_war_with = UTA
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 250 manpower, Las Vegas gains 250 manpower
+			LAS = {
+				country_event = idaho_rework.48
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_manpower = -250
+			}
+		}
+	}
+	
+	IDA_send_MOL_equipment = { #Cost political power and equipment, Molossia gains equipment
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			MOL = {
+				has_war_with = UTA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_equipment = { infantry_equipment > 499 }
+		}
+		
+		custom_cost_text = wcz_sent_equipment_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			MOL = {
+				has_war_with = UTA
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 500 equipment, Molossia gains 500 equipment
+			MOL = {
+				country_event = idaho_rework.47
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+				}
+			}
+		}
+	}
+	
+	IDA_send_MOL_manpower = { #Cost political power and manpower, Molossia gains manpower
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			MOL = {
+				has_war_with = UTA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 24
+			has_manpower > 249
+		}
+		
+		custom_cost_text = wcz_sent_manpower_cost
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		visible = {
+			has_completed_focus = IDA_Support_The_Freedom_Coalition
+			MOL = {
+				has_war_with = UTA
+			}
+		}
+		
+		days_re_enable = 10
+		
+		fixed_random_seed = no
+		complete_effect = { #Lose 250 manpower, Molossia gains 250 manpower
+			MOL = {
+				country_event = idaho_rework.48
+			}
+			hidden_effect = {
+				add_political_power = -25
+				add_manpower = -250
+			}
+		}
+	}
+}
+
+IDA_war_plan_orange_decision = { 
+	
+	IDA_CAS_sow_dissent = { #Cost political power, Reduce stability and war support
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				CAS = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance to reduce 5% stability, 30% chance to reduce 10% stability, 10% chance to reduce 10% stability and 5% war support
+			random_list = {
+				60 = { #Small protests
+					CAS = {
+						country_event = idaho_rework.6
+					}
+				}
+				30 = { #Medium protests
+					CAS = {
+						country_event = idaho_rework.7
+					}
+				}
+				10 = { #Large protests
+					CAS = {
+						country_event = idaho_rework.8
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_CAS_organize_strikes = { #Cost political power, Decrease production and construction speed
+
+		icon = GFX_decision_generic_construction
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				CAS = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance for -5% construction and production, 30% chance for -10%, 10% chance for -15%
+			random_list = {
+				60 = { #Small strikes
+					CAS = {
+						country_event = idaho_rework.9
+					}
+				}
+				30 = { #Medium strikes
+					CAS = {
+						country_event = idaho_rework.10
+					}
+				}
+				10 = { #Large strikes
+					CAS = {
+						country_event = idaho_rework.11
+					}
+				}
+			}
+		}
+	}
+
+	IDA_CAS_blow_up_roadways = { #Cost political power and equipment, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_oppression
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+			CAS = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 249 }
+		}
+		
+		custom_cost_text = wcz_blow_roadways_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				CAS = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			CAS = {
+				country_event = idaho_rework.20
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_CAS_sabotage_communications = { #Cost political power and command power, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+			CAS = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_sabotage_communications_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				CAS = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			CAS = {
+				country_event = idaho_rework.80
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_command_power = -30
+			}
+		}
+	}
+	
+	# Uprising Decisions - As of writing this, the A.I. will take one decision max before starting an uprising #
+	IDA_CAS_organize_militia_resistance = { #Helps with uprising strength, costs political power and command power
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+			LIB = {
+				exists = no
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			command_power > 59
+		}
+		
+		custom_cost_text = wcz_organize_CAS_PRA_uprising_cost
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_2
+					}   
+					clr_country_flag = wcz_CAS_uprising_2
+					set_country_flag = wcz_CAS_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_1
+					}
+					clr_country_flag = wcz_CAS_uprising_1
+					set_country_flag = wcz_CAS_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_CAS_uprising_1
+					CAS = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_command_power = -60
+			}
+		}
+	}
+
+	IDA_CAS_smuggle_equipment_to_resistance_groups = { #Helps with uprising strength, costs equipment
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+			LIB = {
+				exists = no
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_equipment = { infantry_equipment > 4999 }
+		}
+		
+		custom_cost_text = wcz_smuggle_equipment_CAS_PRA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_2
+					}   
+					clr_country_flag = wcz_CAS_uprising_2
+					set_country_flag = wcz_CAS_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_1
+					}
+					clr_country_flag = wcz_CAS_uprising_1
+					set_country_flag = wcz_CAS_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_CAS_uprising_1
+					CAS = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -5000
+				}
+			}
+		}
+	}
+	
+	IDA_CAS_provide_advisors_for_resistance_groups = { #Helps with uprising, costs manpower
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+			LIB = {
+				exists = no
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_manpower > 1999
+		}
+		
+		custom_cost_text = wcz_provide_advisors_CAS_PRA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_2
+					}   
+					clr_country_flag = wcz_CAS_uprising_2
+					set_country_flag = wcz_CAS_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_1
+					}
+					clr_country_flag = wcz_CAS_uprising_1
+					set_country_flag = wcz_CAS_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_CAS_uprising_1
+					CAS = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_manpower = -2000
+			}
+		}
+	}
+	
+	IDA_CAS_launch_uprising = { #Starts uprising in Cascadia, strength depends on decisions taken (10% at start, War only)
+
+		icon = GFX_decision_revolt
+
+		available = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+			LIB = {
+				exists = no
+			}
+			CAS = {
+				has_war_with = IDA
+			}
+		}
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Orange_Spirit
+			has_government = republican
+		}
+		
+		complete_effect = { #No prep = 10% strength, 1 prep = 20%, 2 preps = 35%, 3 preps = 50%
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_3
+					}
+					CAS = {
+						country_event = idaho_rework.200
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_2
+					}
+					CAS = {
+						country_event = idaho_rework.201
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_CAS_uprising_1
+					}
+					CAS = {
+						country_event = idaho_rework.202
+					}
+				}
+				else = {
+					CAS = {
+						country_event = idaho_rework.203
+					}
+				}
+			}
+		}
+	}
+}
+IDA_war_plan_white_decision = { 
+	
+	IDA_PRA_sow_dissent = { #Cost political power, Reduce stability and war support
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					PRA = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+			PRA = {
+				exists = yes
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance to reduce 5% stability, 30% chance to reduce 10% stability, 10% chance to reduce 10% stability and 5% war support
+			random_list = {
+				60 = { #Small protests
+					PRA = {
+						country_event = idaho_rework.6
+					}
+				}
+				30 = { #Medium protests
+					PRA = {
+						country_event = idaho_rework.7
+					}
+				}
+				10 = { #Large protests
+					PRA = {
+						country_event = idaho_rework.8
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_PRA_organize_strikes = { #Cost political power, Decrease production and construction speed
+
+		icon = GFX_decision_generic_construction
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					PRA = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+			PRA = {
+				exists = yes
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance for -5% construction and production, 30% chance for -10%, 10% chance for -15%
+			random_list = {
+				60 = { #Small strikes
+					PRA = {
+						country_event = idaho_rework.9
+					}
+				}
+				30 = { #Medium strikes
+					PRA = {
+						country_event = idaho_rework.10
+					}
+				}
+				10 = { #Large strikes
+					PRA = {
+						country_event = idaho_rework.11
+					}
+				}
+			}
+		}
+	}
+
+	IDA_PRA_blow_up_roadways = { #Cost political power and equipment, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_oppression
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+			PRA = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 249 }
+		}
+		
+		custom_cost_text = wcz_blow_roadways_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				PRA = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+			PRA = {
+				exists = yes
+			}
+		}
+
+		complete_effect = { #Only one event this time 
+			PRA = {
+				country_event = idaho_rework.20
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_PRA_sabotage_communications = { #Cost political power and command power, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+			PRA = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_sabotage_communications_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				PRA = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			PRA = {
+				country_event = idaho_rework.80
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_command_power = -30
+			}
+		}
+	}
+	
+	# Uprising Decisions - As of writing this, the A.I. will take one decision max before starting an uprising #
+	IDA_PRA_organize_militia_resistance = { #Helps with uprising strength, costs political power and command power
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			command_power > 59
+		}
+		
+		custom_cost_text = wcz_organize_CAS_PRA_uprising_cost
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_2
+					}   
+					clr_country_flag = wcz_PRA_uprising_2
+					set_country_flag = wcz_PRA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_1
+					}
+					clr_country_flag = wcz_PRA_uprising_1
+					set_country_flag = wcz_PRA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_PRA_uprising_1
+					PRA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_command_power = -60
+			}
+		}
+	}
+
+	IDA_PRA_smuggle_equipment_to_resistance_groups = { #Helps with uprising strength, costs equipment
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_equipment = { infantry_equipment > 4999 }
+		}
+		
+		custom_cost_text = wcz_smuggle_equipment_CAS_PRA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_2
+					}   
+					clr_country_flag = wcz_PRA_uprising_2
+					set_country_flag = wcz_PRA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_1
+					}
+					clr_country_flag = wcz_PRA_uprising_1
+					set_country_flag = wcz_PRA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_PRA_uprising_1
+					PRA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -5000
+				}
+			}
+		}
+	}
+	
+	IDA_PRA_provide_advisors_for_resistance_groups = { #Helps with uprising, costs manpower
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_manpower > 1999
+		}
+		
+		custom_cost_text = wcz_provide_advisors_CAS_PRA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican  
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_2
+					}   
+					clr_country_flag = wcz_PRA_uprising_2
+					set_country_flag = wcz_PRA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_1
+					}
+					clr_country_flag = wcz_PRA_uprising_1
+					set_country_flag = wcz_PRA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_PRA_uprising_1
+					PRA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_manpower = -2000
+			}
+		}
+	}
+	
+	IDA_PRA_launch_uprising = { #Starts uprising in California, strength depends on decisions taken (10% at start, War only)
+
+		icon = GFX_decision_revolt
+
+		available = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+			PRA = {
+				has_war_with = IDA
+			}
+		}
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_White_Spirit
+			has_government = republican
+		}
+		
+		complete_effect = { #No prep = 10% strength, 1 prep = 20%, 2 preps = 35%, 3 preps = 50%
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_3
+					}
+					PRA = {
+						country_event = idaho_rework.205
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_2
+					}
+					PRA = {
+						country_event = idaho_rework.206
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PRA_uprising_1
+					}
+					PRA = {
+						country_event = idaho_rework.207
+					}
+				}
+				else = {
+					PRA = {
+						country_event = idaho_rework.208
+					}
+				}
+			}
+		}
+	}
+}
+
+IDA_pacific_fleet_decision = { 
+	
+	IDA_PAC_sow_dissent = { #Cost political power, Reduce stability and war support
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					PAC = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			PAC = {
+				exists = yes
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance to reduce 5% stability, 30% chance to reduce 10% stability, 10% chance to reduce 10% stability and 5% war support
+			random_list = {
+				60 = { #Small protests
+					PAC = {
+						country_event = idaho_rework.6
+					}
+				}
+				30 = { #Medium protests
+					PAC = {
+						country_event = idaho_rework.7
+					}
+				}
+				10 = { #Large protests
+					PAC = {
+						country_event = idaho_rework.8
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_PAC_organize_strikes = { #Cost political power, Decrease production and construction speed
+
+		icon = GFX_decision_generic_construction
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					PAC = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			PAC = {
+				exists = yes
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance for -5% construction and production, 30% chance for -10%, 10% chance for -15%
+			random_list = {
+				60 = { #Small strikes
+					PAC = {
+						country_event = idaho_rework.9
+					}
+				}
+				30 = { #Medium strikes
+					PAC = {
+						country_event = idaho_rework.10
+					}
+				}
+				10 = { #Large strikes
+					PAC = {
+						country_event = idaho_rework.11
+					}
+				}
+			}
+		}
+	}
+
+	IDA_PAC_blow_up_roadways = { #Cost political power and equipment, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_oppression
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			PAC = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 249 }
+		}
+		
+		custom_cost_text = wcz_blow_roadways_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				PAC = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			PAC = {
+				exists = yes
+			}
+		}
+
+		complete_effect = { #Only one event this time 
+			PAC = {
+				country_event = idaho_rework.20
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_PAC_sabotage_communications = { #Cost political power and command power, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			PAC = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_sabotage_communications_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				PAC = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			PAC = {
+				country_event = idaho_rework.80
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_command_power = -30
+			}
+		}
+	}
+	
+	# Uprising Decisions - As of writing this, the A.I. will take one decision max before starting an uprising #
+	IDA_PAC_organize_militia_resistance = { #Helps with uprising strength, costs political power and command power
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 99
+			command_power > 109
+		}
+		
+		custom_cost_text = wcz_organize_PAC_ALA_uprising_cost
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_2
+					}   
+					clr_country_flag = wcz_PAC_uprising_2
+					set_country_flag = wcz_PAC_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_1
+					}
+					clr_country_flag = wcz_PAC_uprising_1
+					set_country_flag = wcz_PAC_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_PAC_uprising_1
+					PAC = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -100
+				add_command_power = -110
+			}
+		}
+	}
+
+	IDA_PAC_smuggle_equipment_to_resistance_groups = { #Helps with uprising strength, costs equipment
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_equipment = { infantry_equipment > 9999 }
+			has_equipment = {
+				convoy > 99
+			}
+		}
+		
+		custom_cost_text = wcz_smuggle_equipment_PAC_ALA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_2
+					}   
+					clr_country_flag = wcz_PAC_uprising_2
+					set_country_flag = wcz_PAC_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_1
+					}
+					clr_country_flag = wcz_PAC_uprising_1
+					set_country_flag = wcz_PAC_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_PAC_uprising_1
+					PAC = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -5000
+				}
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -100
+				}
+			}
+		}
+	}
+	
+	IDA_PAC_provide_advisors_for_resistance_groups = { #Helps with uprising, costs manpower
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_manpower > 4999
+			has_equipment = {
+				convoy > 99
+			}
+		}
+		
+		custom_cost_text = wcz_provide_advisors_PAC_ALA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_2
+					}   
+					clr_country_flag = wcz_PAC_uprising_2
+					set_country_flag = wcz_PAC_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_1
+					}
+					clr_country_flag = wcz_PAC_uprising_1
+					set_country_flag = wcz_PAC_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_PAC_uprising_1
+					PAC = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_manpower = -5000
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -100
+				}
+			}
+		}
+	}
+	
+	IDA_PAC_launch_uprising = { #Starts uprising in the Pacific Fleet/Hawaii, strength depends on decisions taken (10% at start, War only)
+
+		icon = GFX_decision_revolt
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			PAC = {
+				has_war_with = IDA
+			}
+		}
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+		
+		complete_effect = { #No prep = 10% strength, 1 prep = 20%, 2 preps = 35%, 3 preps = 50%
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_3
+					}
+					PAC = {
+						country_event = idaho_rework.210
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_2
+					}
+					PAC = {
+						country_event = idaho_rework.211
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_1
+					}
+					PAC = {
+						country_event = idaho_rework.212
+					}
+				}
+				else = {
+					PAC = {
+						country_event = idaho_rework.213
+					}
+				}
+			}
+		}
+	}
+}
+
+IDA_alaska_decision = { 
+	
+	IDA_ALA_sow_dissent = { #Cost political power, Reduce stability and war support
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					ALA = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			ALA = {
+				exists = yes
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance to reduce 5% stability, 30% chance to reduce 10% stability, 10% chance to reduce 10% stability and 5% war support
+			random_list = {
+				60 = { #Small protests
+					ALA = {
+						country_event = idaho_rework.6
+					}
+				}
+				30 = { #Medium protests
+					ALA = {
+						country_event = idaho_rework.7
+					}
+				}
+				10 = { #Large protests
+					ALA = {
+						country_event = idaho_rework.8
+					}
+				}
+			}
+		}
+	}
+	
+	IDA_ALA_organize_strikes = { #Cost political power, Decrease production and construction speed
+
+		icon = GFX_decision_generic_construction
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		cost = 30
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				OR = {
+					ALA = { 
+						is_in_faction_with = IDA
+					}
+				}
+			}
+		}
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			ALA = {
+				exists = yes
+			}
+		}
+		
+		days_remove = 5
+		days_re_enable = 30
+		
+		fixed_random_seed = no
+		complete_effect = { #60% chance for -5% construction and production, 30% chance for -10%, 10% chance for -15%
+			random_list = {
+				60 = { #Small strikes
+					ALA = {
+						country_event = idaho_rework.9
+					}
+				}
+				30 = { #Medium strikes
+					ALA = {
+						country_event = idaho_rework.10
+					}
+				}
+				10 = { #Large strikes
+					ALA = {
+						country_event = idaho_rework.11
+					}
+				}
+			}
+		}
+	}
+
+	IDA_ALA_blow_up_roadways = { #Cost political power and equipment, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_oppression
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			ALA = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			has_equipment = { infantry_equipment > 249 }
+		}
+		
+		custom_cost_text = wcz_blow_roadways_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				ALA = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			ALA = {
+				exists = yes
+			}
+		}
+
+		complete_effect = { #Only one event this time 
+			ALA = {
+				country_event = idaho_rework.20
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+		}
+	}
+	
+	IDA_ALA_sabotage_communications = { #Cost political power and command power, Reduce division speed and supply (war only)/ Maybe add railway damage after later
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			ALA = {
+				has_war_with = IDA
+			}
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 29
+			command_power > 29
+		}
+		
+		custom_cost_text = wcz_sabotage_communications_cost
+
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				ALA = { 
+					is_in_faction_with = IDA
+				}
+			}
+		}
+		
+		days_remove = 10
+		days_re_enable = 30
+
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = { #Only one event this time 
+			ALA = {
+				country_event = idaho_rework.80
+			}
+			hidden_effect = {
+				add_political_power = -30
+				add_command_power = -30
+			}
+		}
+	}
+	
+	# Uprising Decisions - As of writing this, the A.I. will take one decision max before starting an uprising #
+	IDA_ALA_organize_militia_resistance = { #Helps with uprising strength, costs political power and command power
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 99
+			command_power > 109
+		}
+		
+		custom_cost_text = wcz_organize_PAC_ALA_uprising_cost
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_2
+					}   
+					clr_country_flag = wcz_ALA_uprising_2
+					set_country_flag = wcz_ALA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_1
+					}
+					clr_country_flag = wcz_ALA_uprising_1
+					set_country_flag = wcz_ALA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_ALA_uprising_1
+					ALA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -100
+				add_command_power = -110
+			}
+		}
+	}
+
+	IDA_ALA_smuggle_equipment_to_resistance_groups = { #Helps with uprising strength, costs equipment
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_equipment = { infantry_equipment > 9999 }
+			has_equipment = {
+				convoy > 99
+			}
+		}
+		
+		custom_cost_text = wcz_smuggle_equipment_PAC_ALA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_2
+					}   
+					clr_country_flag = wcz_ALA_uprising_2
+					set_country_flag = wcz_ALA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_PAC_uprising_1
+					}
+					clr_country_flag = wcz_ALA_uprising_1
+					set_country_flag = wcz_ALA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_ALA_uprising_1
+					ALA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -5000
+				}
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -100
+				}
+			}
+		}
+	}
+	
+	IDA_ALA_provide_advisors_for_resistance_groups = { #Helps with uprising, costs manpower
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		custom_cost_trigger = {
+			has_political_power > 49
+			has_manpower > 4999
+			has_equipment = {
+				convoy > 99
+			}
+		}
+		
+		custom_cost_text = wcz_provide_advisors_PAC_ALA_uprising_cost
+
+		ai_will_do = {
+			factor = 0
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_2
+					}   
+					clr_country_flag = wcz_ALA_uprising_2
+					set_country_flag = wcz_ALA_uprising_3
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_1
+					}
+					clr_country_flag = wcz_ALA_uprising_1
+					set_country_flag = wcz_ALA_uprising_2
+				}
+				else = {
+					set_country_flag = wcz_ALA_uprising_1
+					ALA = {
+						country_event = idaho_rework.21
+					}
+				}
+			}
+			hidden_effect = {
+				add_political_power = -50
+				add_manpower = -5000
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -100
+				}
+			}
+		}
+	}
+	
+	IDA_ALA_launch_uprising = { #Starts uprising in Alaska, strength depends on decisions taken (10% at start, War only)
+
+		icon = GFX_decision_revolt
+
+		available = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+			ALA = {
+				has_war_with = IDA
+			}
+		}
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 20
+		}
+		
+		fire_only_once = yes
+		
+		visible = {
+			has_idea = IDA_War_Plan_Indigo_Spirit
+			has_government = republican
+		}
+		
+		complete_effect = { #No prep = 10% strength, 1 prep = 20%, 2 preps = 35%, 3 preps = 50%
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_3
+					}
+					ALA = {
+						country_event = idaho_rework.215
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_2
+					}
+					ALA = {
+						country_event = idaho_rework.216
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = wcz_ALA_uprising_1
+					}
+					ALA = {
+						country_event = idaho_rework.217
+					}
+				}
+				else = {
+					ALA = {
+						country_event = idaho_rework.218
+					}
+				}
+			}
+		}
+	}
+}
+
+IDA_annex_decision = { 
+	
+	IDA_trump_annex_the_wcz = { #Trump's decision to annex the WCZ
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		available = {
+			tag = USA
+			has_country_flag = wcz_annex_decision_unlock
+			IDA = {
+				exists = yes
+			}
+		}
+
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = USA
+			has_country_flag = wcz_annex_decision_unlock
+			IDA = {
+				exists = yes
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { 
+			IDA = {
+				every_unit_leader = {
+					set_nationality = USA
+				}
+				every_navy_leader = {
+					set_nationality = USA
+				}
+			}
+			USA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+					}
+					add_core_of = USA
+				}
+			}
+			USA = {
+				annex_country = {
+					target = IDA
+					transfer_troops = yes
+				}
+			}
+		}
+	}
+	
+	IDA_annex_the_wcz = { #WCZ's decision to annex itself into Trump
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		available = {
+			tag = IDA
+			has_country_flag = wcz_annex_decision_unlock
+			USA = {
+				exists = yes
+			}
+		}
+
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			has_country_flag = wcz_annex_decision_unlock
+			USA = {
+				exists = yes
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { 
+			IDA = {
+				every_unit_leader = {
+					set_nationality = USA
+				}
+				every_navy_leader = {
+					set_nationality = USA
+				}
+			}
+			USA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+					}
+					add_core_of = USA
+				}
+			}
+			USA = {
+				annex_country = {
+					target = IDA
+					transfer_troops = yes
+				}
+			}
+		}
+	}
+}
+
+IDA_establish_american_puppets = { 
+	
+	IDA_establish_the_canadian_command_zone = { #WCZ will release Trumpist Alberta as a puppet on any Canadian territory they may own
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			ALT = {
+				exists = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = wcz_own_canadian_territory
+				OR = {
+					IDA = {
+						OR = {
+							# Vancouver #
+							controls_state = 27
+							controls_state = 54
+							controls_state = 68
+							controls_state = 105
+							controls_state = 78
+							controls_state = 75
+							controls_state = 58
+							controls_state = 81
+							controls_state = 103
+							controls_state = 98
+							controls_state = 82
+							controls_state = 59
+							controls_state = 4
+							# Alberta #
+							controls_state = 32
+							controls_state = 6
+							controls_state = 5
+							controls_state = 30
+							controls_state = 69
+							controls_state = 76
+							# Saskatchewan #
+							controls_state = 31
+							controls_state = 36
+							controls_state = 8
+							controls_state = 149
+							controls_state = 1
+							# Manitoba #
+							controls_state = 120
+							controls_state = 71
+							controls_state = 56
+							controls_state = 26
+							controls_state = 9
+							# Ontario #
+							controls_state = 47
+							controls_state = 24
+							controls_state = 12
+							controls_state = 485
+							controls_state = 42
+							controls_state = 102
+							controls_state = 100
+							controls_state = 134
+							controls_state = 110
+							controls_state = 158
+							controls_state = 177
+							controls_state = 140
+							controls_state = 167
+							# Nunavut #
+							controls_state = 13
+							# Quebec #
+							controls_state = 377
+							controls_state = 48
+							controls_state = 21
+							controls_state = 7
+							controls_state = 133
+							controls_state = 129
+							controls_state = 91
+							controls_state = 128
+							controls_state = 72
+							controls_state = 163
+							controls_state = 18
+							controls_state = 135
+							# Newfoundland and Labrador #
+							controls_state = 10
+							controls_state = 20
+							controls_state = 17
+							controls_state = 164
+							controls_state = 156
+							controls_state = 49
+							# New Brunswick #
+							controls_state = 175
+							controls_state = 154
+							# Nova Scotia #
+							controls_state = 176
+							controls_state = 146
+							controls_state = 127
+							controls_state = 173
+							# Prince Edward Island #
+							controls_state = 145
+						}
+					}
+					any_allied_country = {
+						OR = {
+							# Vancouver #
+							controls_state = 27
+							controls_state = 54
+							controls_state = 68
+							controls_state = 105
+							controls_state = 78
+							controls_state = 75
+							controls_state = 58
+							controls_state = 81
+							controls_state = 103
+							controls_state = 98
+							controls_state = 82
+							controls_state = 59
+							controls_state = 4
+							# Alberta #
+							controls_state = 32
+							controls_state = 6
+							controls_state = 5
+							controls_state = 30
+							controls_state = 69
+							controls_state = 76
+							# Saskatchewan #
+							controls_state = 31
+							controls_state = 36
+							controls_state = 8
+							controls_state = 149
+							controls_state = 1
+							# Manitoba #
+							controls_state = 120
+							controls_state = 71
+							controls_state = 56
+							controls_state = 26
+							controls_state = 9
+							# Ontario #
+							controls_state = 47
+							controls_state = 24
+							controls_state = 12
+							controls_state = 485
+							controls_state = 42
+							controls_state = 102
+							controls_state = 100
+							controls_state = 134
+							controls_state = 110
+							controls_state = 158
+							controls_state = 177
+							controls_state = 140
+							controls_state = 167
+							# Nunavut #
+							controls_state = 13
+							# Quebec #
+							controls_state = 377
+							controls_state = 48
+							controls_state = 21
+							controls_state = 7
+							controls_state = 133
+							controls_state = 129
+							controls_state = 91
+							controls_state = 128
+							controls_state = 72
+							controls_state = 163
+							controls_state = 18
+							controls_state = 135
+							# Newfoundland and Labrador #
+							controls_state = 10
+							controls_state = 20
+							controls_state = 17
+							controls_state = 164
+							controls_state = 156
+							controls_state = 49
+							# New Brunswick #
+							controls_state = 175
+							controls_state = 154
+							# Nova Scotia #
+							controls_state = 176
+							controls_state = 146
+							controls_state = 127
+							controls_state = 173
+							# Prince Edward Island #
+							controls_state = 145
+						}
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			ALT = {
+				exists = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Release Trumpist Alberta as a puppet, set a cosmetic tag, give Trumpist Alberta cores on all of Canada (Quebec can be established later)
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = CAN
+						is_core_of = PTR
+						is_core_of = QUE
+						is_core_of = MRT
+						is_core_of = ONT
+						is_core_of = NUN
+						is_core_of = ALT
+						is_core_of = ARY
+						is_core_of = WPC
+						is_core_of = VAN
+						is_core_of = BRC
+						is_core_of = TEM
+						is_core_of = ANA
+					}
+				}
+				add_core_of = ALT
+			}
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = ALT
+					}
+					transfer_state_to = ALT
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = ALT
+					}
+					transfer_state_to = ALT
+				}
+			}
+			IDA = {
+				if = {
+					limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                        }
+                    }
+					set_autonomy = {
+                        target = ALT
+                        autonomous_state = autonomy_puppet
+                        freedom_level = 0.1
+                    }
+				}
+				else = {
+					puppet = ALT
+				}
+			}
+			ALT = {
+				set_cosmetic_tag = IDA_Canada
+				load_focus_tree = generic_focus
+			}
+		}
+	}
+	
+	IDA_return_canadian_territories = { #Return territories to Canadian Command
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			ALT = {
+				is_puppet_of = IDA
+			}
+			custom_trigger_tooltip = {
+				tooltip = wcz_own_canadian_territory
+				OR = {
+					IDA = {
+						OR = {
+							# Vancouver #
+							controls_state = 27
+							controls_state = 54
+							controls_state = 68
+							controls_state = 105
+							controls_state = 78
+							controls_state = 75
+							controls_state = 58
+							controls_state = 81
+							controls_state = 103
+							controls_state = 98
+							controls_state = 82
+							controls_state = 59
+							controls_state = 4
+							# Alberta #
+							controls_state = 32
+							controls_state = 6
+							controls_state = 5
+							controls_state = 30
+							controls_state = 69
+							controls_state = 76
+							# Saskatchewan #
+							controls_state = 31
+							controls_state = 36
+							controls_state = 8
+							controls_state = 149
+							controls_state = 1
+							# Manitoba #
+							controls_state = 120
+							controls_state = 71
+							controls_state = 56
+							controls_state = 26
+							controls_state = 9
+							# Ontario #
+							controls_state = 47
+							controls_state = 24
+							controls_state = 12
+							controls_state = 485
+							controls_state = 42
+							controls_state = 102
+							controls_state = 100
+							controls_state = 134
+							controls_state = 110
+							controls_state = 158
+							controls_state = 177
+							controls_state = 140
+							controls_state = 167
+							# Nunavut #
+							controls_state = 13
+							# Quebec #
+							controls_state = 377
+							controls_state = 48
+							controls_state = 21
+							controls_state = 7
+							controls_state = 133
+							controls_state = 129
+							controls_state = 91
+							controls_state = 128
+							controls_state = 72
+							controls_state = 163
+							controls_state = 18
+							controls_state = 135
+							# Newfoundland and Labrador #
+							controls_state = 10
+							controls_state = 20
+							controls_state = 17
+							controls_state = 164
+							controls_state = 156
+							controls_state = 49
+							# New Brunswick #
+							controls_state = 175
+							controls_state = 154
+							# Nova Scotia #
+							controls_state = 176
+							controls_state = 146
+							controls_state = 127
+							controls_state = 173
+							# Prince Edward Island #
+							controls_state = 145
+						}
+					}
+					any_allied_country = {
+						OR = {
+							# Vancouver #
+							controls_state = 27
+							controls_state = 54
+							controls_state = 68
+							controls_state = 105
+							controls_state = 78
+							controls_state = 75
+							controls_state = 58
+							controls_state = 81
+							controls_state = 103
+							controls_state = 98
+							controls_state = 82
+							controls_state = 59
+							controls_state = 4
+							# Alberta #
+							controls_state = 32
+							controls_state = 6
+							controls_state = 5
+							controls_state = 30
+							controls_state = 69
+							controls_state = 76
+							# Saskatchewan #
+							controls_state = 31
+							controls_state = 36
+							controls_state = 8
+							controls_state = 149
+							controls_state = 1
+							# Manitoba #
+							controls_state = 120
+							controls_state = 71
+							controls_state = 56
+							controls_state = 26
+							controls_state = 9
+							# Ontario #
+							controls_state = 47
+							controls_state = 24
+							controls_state = 12
+							controls_state = 485
+							controls_state = 42
+							controls_state = 102
+							controls_state = 100
+							controls_state = 134
+							controls_state = 110
+							controls_state = 158
+							controls_state = 177
+							controls_state = 140
+							controls_state = 167
+							# Nunavut #
+							controls_state = 13
+							# Quebec #
+							controls_state = 377
+							controls_state = 48
+							controls_state = 21
+							controls_state = 7
+							controls_state = 133
+							controls_state = 129
+							controls_state = 91
+							controls_state = 128
+							controls_state = 72
+							controls_state = 163
+							controls_state = 18
+							controls_state = 135
+							# Newfoundland and Labrador #
+							controls_state = 10
+							controls_state = 20
+							controls_state = 17
+							controls_state = 164
+							controls_state = 156
+							controls_state = 49
+							# New Brunswick #
+							controls_state = 175
+							controls_state = 154
+							# Nova Scotia #
+							controls_state = 176
+							controls_state = 146
+							controls_state = 127
+							controls_state = 173
+							# Prince Edward Island #
+							controls_state = 145
+						}
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			ALT = {
+				is_puppet_of = IDA
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Return territories to Canadian Command Zone
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = ALT
+					}
+					transfer_state_to = ALT
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = ALT
+					}
+					transfer_state_to = ALT
+				}
+			}
+		}
+	}
+	
+	IDA_establish_the_quebecois_command_zone = { #WCZ will release Quebec as a puppet on any Québécois territory they may own
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			QUE = {
+				exists = no
+			}
+			ALT = {
+				is_puppet_of = IDA
+			}
+			OR = {
+				IDA = {
+					OR = {
+						# Quebec #
+						controls_state = 377
+						controls_state = 48
+						controls_state = 21
+						controls_state = 7
+						controls_state = 133
+						controls_state = 129
+						controls_state = 91
+						controls_state = 128
+						controls_state = 72
+						controls_state = 163
+						controls_state = 18
+						controls_state = 135
+					}
+				}
+				any_allied_country = {
+					OR = {
+						# Quebec #
+						controls_state = 377
+						controls_state = 48
+						controls_state = 21
+						controls_state = 7
+						controls_state = 133
+						controls_state = 129
+						controls_state = 91
+						controls_state = 128
+						controls_state = 72
+						controls_state = 163
+						controls_state = 18
+						controls_state = 135
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			QUE = {
+				exists = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Release Quebec as a puppet, set a cosmetic tag
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = QUE
+					}
+					transfer_state_to = QUE
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = QUE
+					}
+					transfer_state_to = QUE
+				}
+			}
+			IDA = {
+				if = {
+					limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                        }
+                    }
+					set_autonomy = {
+                        target = QUE
+                        autonomous_state = autonomy_puppet
+                        freedom_level = 0.1
+                    }
+				}
+				else = {
+					puppet = QUE
+				}
+			}
+			QUE = {
+				set_cosmetic_tag = IDA_Quebec
+				load_focus_tree = generic_focus
+			}
+		}
+	}
+	
+	IDA_establish_the_mexican_command_zone = { #WCZ will release Mexico as a puppet on any Mexican territory they may own
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			RKM = {
+				exists = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = wcz_own_mexican_territory
+				OR = {
+					IDA = {
+						OR = {
+							# Aguascalientes #
+							controls_state = 631
+							# Baja California #
+							controls_state = 15
+							controls_state = 22
+							# Baja California Sur #
+							controls_state = 311
+							# Campeche #
+							controls_state = 630
+							# Chiapas #
+							controls_state = 351
+							# Chihuahua #
+							controls_state = 148
+							controls_state = 387
+							controls_state = 636
+							controls_state = 637
+							controls_state = 638
+							# Coahuila #
+							controls_state = 79
+							controls_state = 147
+							controls_state = 384
+							controls_state = 643
+							controls_state = 639
+							# Colima #
+							controls_state = 632
+							# Durango #
+							controls_state = 90
+							controls_state = 640
+							controls_state = 646
+							# Guanajuato #
+							controls_state = 633
+							# Guerrero #
+							controls_state = 395
+							# Hidalgo #
+							controls_state = 479
+							# Jalisco #
+							controls_state = 481
+							# State of Mexico and Mexico City #
+							controls_state = 478
+							# Michoacán #
+							controls_state = 126
+							controls_state = 374
+							# Morelos #
+							controls_state = 629
+							# Nayarit #
+							controls_state = 92
+							# Nuevo León #
+							controls_state = 385
+							controls_state = 641
+							controls_state = 644
+							# Oaxaca #
+							controls_state = 319
+							controls_state = 326
+							# Puebla and Tlaxcala #
+							controls_state = 480
+							# Querétaro #
+							controls_state = 634
+							# Quintana Roo #
+							controls_state = 318
+							# San Luis Potosí #
+							controls_state = 151
+							# Sinaloa #
+							controls_state = 93
+							controls_state = 334
+							controls_state = 341
+							controls_state = 645
+							# Sonora #
+							controls_state = 38
+							controls_state = 137
+							controls_state = 337
+							controls_state = 338
+							# Tabasco #
+							controls_state = 482
+							# Tamaulipas #
+							controls_state = 389
+							controls_state = 392
+							controls_state = 642
+							# Veracruz #
+							controls_state = 379
+							controls_state = 382
+							# Yucatán #
+							controls_state = 355
+							# Zacatecas #
+							controls_state = 139
+						}
+					}
+					any_allied_country = {
+						OR = {
+							# Aguascalientes #
+							controls_state = 631
+							# Baja California #
+							controls_state = 15
+							controls_state = 22
+							# Baja California Sur #
+							controls_state = 311
+							# Campeche #
+							controls_state = 630
+							# Chiapas #
+							controls_state = 351
+							# Chihuahua #
+							controls_state = 148
+							controls_state = 387
+							controls_state = 636
+							controls_state = 637
+							controls_state = 638
+							# Coahuila #
+							controls_state = 79
+							controls_state = 147
+							controls_state = 384
+							controls_state = 643
+							controls_state = 639
+							# Colima #
+							controls_state = 632
+							# Durango #
+							controls_state = 90
+							controls_state = 640
+							controls_state = 646
+							# Guanajuato #
+							controls_state = 633
+							# Guerrero #
+							controls_state = 395
+							# Hidalgo #
+							controls_state = 479
+							# Jalisco #
+							controls_state = 481
+							# State of Mexico and Mexico City #
+							controls_state = 478
+							# Michoacán #
+							controls_state = 126
+							controls_state = 374
+							# Morelos #
+							controls_state = 629
+							# Nayarit #
+							controls_state = 92
+							# Nuevo León #
+							controls_state = 385
+							controls_state = 641
+							controls_state = 644
+							# Oaxaca #
+							controls_state = 319
+							controls_state = 326
+							# Puebla and Tlaxcala #
+							controls_state = 480
+							# Querétaro #
+							controls_state = 634
+							# Quintana Roo #
+							controls_state = 318
+							# San Luis Potosí #
+							controls_state = 151
+							# Sinaloa #
+							controls_state = 93
+							controls_state = 334
+							controls_state = 341
+							controls_state = 645
+							# Sonora #
+							controls_state = 38
+							controls_state = 137
+							controls_state = 337
+							controls_state = 338
+							# Tabasco #
+							controls_state = 482
+							# Tamaulipas #
+							controls_state = 389
+							controls_state = 392
+							controls_state = 642
+							# Veracruz #
+							controls_state = 379
+							controls_state = 382
+							# Yucatán #
+							controls_state = 355
+							# Zacatecas #
+							controls_state = 139
+						}
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			RKM = {
+				exists = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Release Mexico as a puppet, set a cosmetic tag, give Mexico cores on all of Mexico
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = MEX
+						is_core_of = BJC
+						is_core_of = ZAP
+						is_core_of = RMX
+						is_core_of = WMX
+						is_core_of = CAR
+						is_core_of = YUC
+						is_core_of = ADF
+						is_core_of = RIO
+						is_core_of = PVB
+					}
+				}
+				add_core_of = RKM
+			}
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = RKM
+					}
+					transfer_state_to = RKM
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = RKM
+					}
+					transfer_state_to = RKM
+				}
+			}
+			IDA = {
+				if = {
+					limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                        }
+                    }
+					set_autonomy = {
+                        target = RKM
+                        autonomous_state = autonomy_puppet
+                        freedom_level = 0.1
+                    }
+				}
+				else = {
+					puppet = RKM
+				}
+			}
+			RKM = {
+				set_cosmetic_tag = IDA_Mexico
+				load_focus_tree = generic_focus
+			}
+		}
+	}
+	
+	IDA_return_mexican_territories = { #Return territories to Mexican Command
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			RKM = {
+				is_puppet_of = IDA
+			}
+			custom_trigger_tooltip = {
+				tooltip = wcz_own_mexican_territory
+				OR = {
+					IDA = {
+						OR = {
+							# Aguascalientes #
+							controls_state = 631
+							# Baja California #
+							controls_state = 15
+							controls_state = 22
+							# Baja California Sur #
+							controls_state = 311
+							# Campeche #
+							controls_state = 630
+							# Chiapas #
+							controls_state = 351
+							# Chihuahua #
+							controls_state = 148
+							controls_state = 387
+							controls_state = 636
+							controls_state = 637
+							controls_state = 638
+							# Coahuila #
+							controls_state = 79
+							controls_state = 147
+							controls_state = 384
+							controls_state = 643
+							controls_state = 639
+							# Colima #
+							controls_state = 632
+							# Durango #
+							controls_state = 90
+							controls_state = 640
+							controls_state = 646
+							# Guanajuato #
+							controls_state = 633
+							# Guerrero #
+							controls_state = 395
+							# Hidalgo #
+							controls_state = 479
+							# Jalisco #
+							controls_state = 481
+							# State of Mexico and Mexico City #
+							controls_state = 478
+							# Michoacán #
+							controls_state = 126
+							controls_state = 374
+							# Morelos #
+							controls_state = 629
+							# Nayarit #
+							controls_state = 92
+							# Nuevo León #
+							controls_state = 385
+							controls_state = 641
+							controls_state = 644
+							# Oaxaca #
+							controls_state = 319
+							controls_state = 326
+							# Puebla and Tlaxcala #
+							controls_state = 480
+							# Querétaro #
+							controls_state = 634
+							# Quintana Roo #
+							controls_state = 318
+							# San Luis Potosí #
+							controls_state = 151
+							# Sinaloa #
+							controls_state = 93
+							controls_state = 334
+							controls_state = 341
+							controls_state = 645
+							# Sonora #
+							controls_state = 38
+							controls_state = 137
+							controls_state = 337
+							controls_state = 338
+							# Tabasco #
+							controls_state = 482
+							# Tamaulipas #
+							controls_state = 389
+							controls_state = 392
+							controls_state = 642
+							# Veracruz #
+							controls_state = 379
+							controls_state = 382
+							# Yucatán #
+							controls_state = 355
+							# Zacatecas #
+							controls_state = 139
+						}
+					}
+					any_allied_country = {
+						OR = {
+							# Aguascalientes #
+							controls_state = 631
+							# Baja California #
+							controls_state = 15
+							controls_state = 22
+							# Baja California Sur #
+							controls_state = 311
+							# Campeche #
+							controls_state = 630
+							# Chiapas #
+							controls_state = 351
+							# Chihuahua #
+							controls_state = 148
+							controls_state = 387
+							controls_state = 636
+							controls_state = 637
+							controls_state = 638
+							# Coahuila #
+							controls_state = 79
+							controls_state = 147
+							controls_state = 384
+							controls_state = 643
+							controls_state = 639
+							# Colima #
+							controls_state = 632
+							# Durango #
+							controls_state = 90
+							controls_state = 640
+							controls_state = 646
+							# Guanajuato #
+							controls_state = 633
+							# Guerrero #
+							controls_state = 395
+							# Hidalgo #
+							controls_state = 479
+							# Jalisco #
+							controls_state = 481
+							# State of Mexico and Mexico City #
+							controls_state = 478
+							# Michoacán #
+							controls_state = 126
+							controls_state = 374
+							# Morelos #
+							controls_state = 629
+							# Nayarit #
+							controls_state = 92
+							# Nuevo León #
+							controls_state = 385
+							controls_state = 641
+							controls_state = 644
+							# Oaxaca #
+							controls_state = 319
+							controls_state = 326
+							# Puebla and Tlaxcala #
+							controls_state = 480
+							# Querétaro #
+							controls_state = 634
+							# Quintana Roo #
+							controls_state = 318
+							# San Luis Potosí #
+							controls_state = 151
+							# Sinaloa #
+							controls_state = 93
+							controls_state = 334
+							controls_state = 341
+							controls_state = 645
+							# Sonora #
+							controls_state = 38
+							controls_state = 137
+							controls_state = 337
+							controls_state = 338
+							# Tabasco #
+							controls_state = 482
+							# Tamaulipas #
+							controls_state = 389
+							controls_state = 392
+							controls_state = 642
+							# Veracruz #
+							controls_state = 379
+							controls_state = 382
+							# Yucatán #
+							controls_state = 355
+							# Zacatecas #
+							controls_state = 139
+						}
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			RKM = {
+				is_puppet_of = IDA
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Return territories to Mexican Command Zone
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = RKM
+					}
+					transfer_state_to = RKM
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = RKM
+					}
+					transfer_state_to = RKM
+				}
+			}
+		}
+	}
+	
+	IDA_establish_the_central_american_command_zone = { #WCZ will release Guatemala as a puppet on any Central American territory they may own
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			GUA = {
+				exists = no
+			}
+			OR = {
+				IDA = {
+					OR = {
+						### Guatemala ###
+						controls_state = 321
+						controls_state = 367
+						### Honduras ###
+						controls_state = 52
+						controls_state = 370
+						controls_state = 548
+						### El Salvador ###
+						controls_state = 373
+						### Nicaragua ###
+						controls_state = 448
+						controls_state = 462
+						controls_state = 464
+						### Costa Rica ###
+						controls_state = 454
+						controls_state = 457
+						### Panama ###
+						controls_state = 336
+						controls_state = 463
+					}
+				}
+				any_allied_country = {
+					OR = {
+						### Guatemala ###
+						controls_state = 321
+						controls_state = 367
+						### Honduras ###
+						controls_state = 52
+						controls_state = 370
+						controls_state = 548
+						### El Salvador ###
+						controls_state = 373
+						### Nicaragua ###
+						controls_state = 448
+						controls_state = 462
+						controls_state = 464
+						### Costa Rica ###
+						controls_state = 454
+						controls_state = 457
+						### Panama ###
+						controls_state = 336
+						controls_state = 463
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			GUA = {
+				exists = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Release Guatemala as a puppet, set a cosmetic tag, give Guatemala cores on all of Central America
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = GUA
+						is_core_of = HON
+						is_core_of = ELS
+						is_core_of = NIC
+						is_core_of = COS
+						is_core_of = PAN
+					}
+				}
+				add_core_of = GUA
+			}
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = GUA
+					}
+					transfer_state_to = GUA
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = GUA
+					}
+					transfer_state_to = GUA
+				}
+			}
+			IDA = {
+				if = {
+					limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                        }
+                    }
+					set_autonomy = {
+                        target = GUA
+                        autonomous_state = autonomy_puppet
+                        freedom_level = 0.1
+                    }
+				}
+				else = {
+					puppet = GUA
+				}
+			}
+			GUA = {
+				set_cosmetic_tag = IDA_Central_America
+				load_focus_tree = generic_focus
+			}
+		}
+	}
+	
+	IDA_return_central_american_territories = { #Return territories to Central American Command
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			GUA = {
+				is_puppet_of = IDA
+			}
+			OR = {
+				IDA = {
+					OR = {
+						### Guatemala ###
+						controls_state = 321
+						controls_state = 367
+						### Honduras ###
+						controls_state = 52
+						controls_state = 370
+						controls_state = 548
+						### El Salvador ###
+						controls_state = 373
+						### Nicaragua ###
+						controls_state = 448
+						controls_state = 462
+						controls_state = 464
+						### Costa Rica ###
+						controls_state = 454
+						controls_state = 457
+						### Panama ###
+						controls_state = 336
+						controls_state = 463
+					}
+				}
+				any_allied_country = {
+					OR = {
+						### Guatemala ###
+						controls_state = 321
+						controls_state = 367
+						### Honduras ###
+						controls_state = 52
+						controls_state = 370
+						controls_state = 548
+						### El Salvador ###
+						controls_state = 373
+						### Nicaragua ###
+						controls_state = 448
+						controls_state = 462
+						controls_state = 464
+						### Costa Rica ###
+						controls_state = 454
+						controls_state = 457
+						### Panama ###
+						controls_state = 336
+						controls_state = 463
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			GUA = {
+				is_puppet_of = IDA
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Return territories to Central American Command Zone
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = GUA
+					}
+					transfer_state_to = GUA
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = GUA
+					}
+					transfer_state_to = GUA
+				}
+			}
+		}
+	}
+	
+	IDA_establish_the_south_american_command_zone = { #WCZ will release Colombia as a puppet on any South American territory they may own
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			COL = {
+				exists = no
+			}
+			OR = {
+				IDA = {
+					OR = {
+						### Colombia ###
+						controls_state = 445
+						### Venezuela ###
+						controls_state = 383
+						controls_state = 450
+						controls_state = 461
+					}
+				}
+				any_allied_country = {
+					OR = {
+						### Colombia ###
+						controls_state = 445
+						### Venezuela ###
+						controls_state = 383
+						controls_state = 450
+						controls_state = 461
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			COL = {
+				exists = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Release Colombia as a puppet, set a cosmetic tag, give Colombia cores on all of South America
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = COL
+						is_core_of = VEN
+					}
+				}
+				add_core_of = COL
+			}
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = COL
+					}
+					transfer_state_to = COL
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = COL
+					}
+					transfer_state_to = COL
+				}
+			}
+			IDA = {
+				if = {
+					limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                        }
+                    }
+					set_autonomy = {
+                        target = COL
+                        autonomous_state = autonomy_puppet
+                        freedom_level = 0.1
+                    }
+				}
+				else = {
+					puppet = COL
+				}
+			}
+			COL = {
+				set_cosmetic_tag = IDA_South_America
+				load_focus_tree = generic_focus
+			}
+		}
+	}
+	
+	IDA_return_south_american_territories = { #Return territories to South American Command
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			COL = {
+				is_puppet_of = IDA
+			}
+			OR = {
+				IDA = {
+					OR = {
+						### Colombia ###
+						controls_state = 445
+						### Venezuela ###
+						controls_state = 383
+						controls_state = 450
+						controls_state = 461
+					}
+				}
+				any_allied_country = {
+					OR = {
+						### Colombia ###
+						controls_state = 445
+						### Venezuela ###
+						controls_state = 383
+						controls_state = 450
+						controls_state = 461
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			COL = {
+				is_puppet_of = IDA
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Return territories to South American Command Zone
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = COL
+					}
+					transfer_state_to = COL
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = COL
+					}
+					transfer_state_to = COL
+				}
+			}
+		}
+	}
+	
+	IDA_establish_the_caribbean_command_zone = { #WCZ will release Guantanamo Bay as a puppet on any Caribbean territory they may own
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			GTB = {
+				exists = no
+			}
+			OR = {
+				IDA = {
+					OR = {
+						### Cayman Islands ###
+						controls_state = 159
+						### Cuba ###
+						controls_state = 349
+						controls_state = 362
+						controls_state = 378
+						controls_state = 391
+						# Guantanamo Bay #
+						controls_state = 490
+						### Haiti ###
+						controls_state = 405
+						controls_state = 498
+						controls_state = 499
+						### Dominican Republic ###
+						controls_state = 401
+					}
+				}
+				any_allied_country = {
+					OR = {
+						### Cayman Islands ###
+						controls_state = 159
+						### Cuba ###
+						controls_state = 349
+						controls_state = 362
+						controls_state = 378
+						controls_state = 391
+						# Guantanamo Bay #
+						controls_state = 490
+						### Haiti ###
+						controls_state = 405
+						controls_state = 498
+						controls_state = 499
+						### Dominican Republic ###
+						controls_state = 401
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			GTB = {
+				exists = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Release Guantanamo Bay as a puppet, set a cosmetic tag, give Guantanamo cores on all applicable Caribbean nations
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = CAY
+						is_core_of = CUB
+						is_core_of = GTB
+						is_core_of = HAI
+						is_core_of = DOM
+					}
+				}
+				add_core_of = GTB
+			}
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = GTB
+					}
+					transfer_state_to = GTB
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = GTB
+					}
+					transfer_state_to = GTB
+				}
+			}
+			IDA = {
+				if = {
+					limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                        }
+                    }
+					set_autonomy = {
+                        target = GTB
+                        autonomous_state = autonomy_puppet
+                        freedom_level = 0.1
+                    }
+				}
+				else = {
+					puppet = GTB
+				}
+			}
+			GTB = {
+				set_cosmetic_tag = IDA_Caribbean
+				load_focus_tree = generic_focus
+			}
+		}
+	}
+	
+	IDA_return_caribbean_territories = { #Return territories to Caribbean Command
+
+		icon = GFX_decision_generic_decision
+
+		available = {
+			tag = IDA
+			GTB = {
+				is_puppet_of = IDA
+			}
+			OR = {
+				IDA = {
+					OR = {
+						### Cayman Islands ###
+						controls_state = 159
+						### Cuba ###
+						controls_state = 349
+						controls_state = 362
+						controls_state = 378
+						controls_state = 391
+						# Guantanamo Bay #
+						controls_state = 490
+						### Haiti ###
+						controls_state = 405
+						controls_state = 498
+						controls_state = 499
+						### Dominican Republic ###
+						controls_state = 401
+					}
+				}
+				any_allied_country = {
+					OR = {
+						### Cayman Islands ###
+						controls_state = 159
+						### Cuba ###
+						controls_state = 349
+						controls_state = 362
+						controls_state = 378
+						controls_state = 391
+						# Guantanamo Bay #
+						controls_state = 490
+						### Haiti ###
+						controls_state = 405
+						controls_state = 498
+						controls_state = 499
+						### Dominican Republic ###
+						controls_state = 401
+					}
+				}
+			}
+		}
+
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			tag = IDA
+			GTB = {
+				is_puppet_of = IDA
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = { #Return territories to South American Command Zone
+			IDA = {
+				every_state = {
+					limit = {
+						is_owned_by = IDA
+						is_core_of = GTB
+					}
+					transfer_state_to = GTB
+				}
+			}
+			every_country = {
+				limit = {
+					is_puppet_of = IDA
+				}
+				every_state = {
+					limit = {
+						is_owned_by = PREV
+						is_core_of = GTB
+					}
+					transfer_state_to = GTB
+				}
+			}
+		}
+	}
+}
+
+IDA_set_capital = {
+
+	IDA_set_capital_idaho_falls = { #Idaho Falls, Idaho (Starting Capital)
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			568 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			568 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 568 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_boise = { #Boise, Idaho
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			65 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			65 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 65 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_cheyenne = { #Cheyenne, Wyoming
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			483 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			483 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 483 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_missoula = { #Missoula, Montana
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			86 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			86 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 86 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_salt_lake_city = { #Salt Lake City, Utah (Definitely no bias here...)
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			411 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			411 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 411 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_reno = { #Reno, Nevada
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			394 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			394 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 394 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_las_vegas = { #Las Vegas, Nevada
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			46 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			46 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 46 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_phoenix = { #Phoenix, Arizona
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			495 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			495 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 495 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_denver = { #Denver, Colorado
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			416 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			416 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 416 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_albuquerque = { #Albuquerque, New Mexico
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			310 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			310 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 310 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_seattle = { #Seattle, Washington
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			125 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			125 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 125 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_portland = { #Portland, Oregon
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			496 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			496 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 496 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_san_francisco = { #San Francisco, California
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			304 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			304 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 304 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_los_angeles = { #Los Angeles, California
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			302 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			302 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 302 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_anchorage = { #Anchorage, Alaska
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			2 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			2 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 2 
+				remember_old_capital = no
+			}
+		}
+	}
+	
+	IDA_set_capital_honolulu = { #Honolulu, Hawaii
+
+		icon = GFX_decision_eng_trade_unions_demand
+
+		available = {
+			433 = {
+				is_owned_by = IDA
+				is_core_of = IDA
+				is_capital = no
+			}
+		}
+
+		cost = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+
+		visible = {
+			433 = {
+				is_capital = no
+			}
+		}
+		
+		fixed_random_seed = no
+		complete_effect = {
+			set_capital = {
+				state = 433 
+				remember_old_capital = no
+			}
+		}
+	}
+}

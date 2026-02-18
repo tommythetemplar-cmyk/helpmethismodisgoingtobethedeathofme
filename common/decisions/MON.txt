@@ -1,0 +1,343 @@
+MON_Diplomacy_Russia = {
+
+	MON_Russia = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			always = no
+		}
+		available = {
+			has_completed_focus = MON_Military_Deals_With_Russia
+		}
+		visible = {
+			has_completed_focus = MON_Military_Deals_With_Russia
+		}
+
+
+		is_good = no
+
+		days_mission_timeout = 600
+
+		timeout_effect = {
+			country_event = { id = montana.1 hours = 2 }
+		}
+
+		complete_effect = {
+			####
+		}
+
+
+	}
+
+}
+MON_Nuke_Yellowstone = {
+	MON_Yellowstone = {
+
+		icon = GFX_decision_icon_default
+
+        cost = 250
+
+		available = {
+			has_completed_focus = MON_The_Schutzstaffel_Council
+            has_government = autocratic
+            has_war = yes
+            surrender_progress > 0.75             
+		}
+
+        fire_only_once = yes
+		#days_re_enable = 25
+
+		visible = {
+			has_completed_focus = MON_The_Schutzstaffel_Council
+		}
+
+        cost = 50
+
+		complete_effect = {
+		 news_event = { id = montana.62 hours = 1 }
+		}
+		
+		ai_will_do = {	
+			factor = 1
+		}
+	}
+
+}
+MON_Cooperation_With_Secessionists = {
+
+	MON_Demand_The_Idaho_Independence = {
+
+		icon = GFX_decision_IDA_uprising
+		
+		cost = 75
+		
+		days_remove = 80
+		
+		visible = {
+		NOT = {	has_country_flag = MON_Helped_Idaho }
+		}
+
+		available = {
+			country_exists = IDA
+			IDA = { is_puppet = yes }
+			NOT = { ROOT = { has_war_with = IDA } }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			USA = { country_event = { id = montana.35 hours = 1 } }
+		}
+
+
+	}
+
+	MON_Organize_Referendum_In_Dakota = {
+
+		icon = GFX_decision_DAK_uprising
+		
+		cost = 100
+		
+		days_remove = 100
+
+		available = {
+			NOT = { country_exists = DAK }
+			DAK = { is_puppet = no }
+			NOT = { ROOT = { has_war_with = DAK } }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			USA = { country_event = { id = montana.38 hours = 1 } }
+		}
+
+
+	}
+	MON_Help_Nebraska_Secede = {
+
+		icon = GFX_decision_NBR_uprising
+		
+		cost = 120
+		
+		days_remove = 30
+
+		available = {
+			NOT = { country_exists = NBR }
+			NBR = { is_puppet = no }
+			NOT = { ROOT = { has_war_with = NBR } }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			USA = { country_event = { id = montana.44 hours = 1 } }
+		}
+
+
+	}
+	MON_Supply_Iowa_Separatists = {
+
+		icon = GFX_decision_IOW_uprising
+		
+		cost = 120
+		
+		days_remove = 15
+
+		available = {
+			NOT = { country_exists = IOW }
+			IOW = { is_puppet = no }
+			NOT = { ROOT = { has_war_with = IOW } }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			USA = { country_event = { id = montana.47 hours = 1 } }
+		}
+
+
+	}
+}
+
+MON_Unifying_The_Federation = {
+	
+	MON_Integrate_Idaho = {
+
+		icon = decision_generic_nationalism
+		
+		cost = 100
+		
+		days_remove = 100
+
+		available = {
+			IDA = { is_in_faction_with = MON }
+			NOT = { has_global_flag = MON_Idaho_No }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			annex_country = { target = IDA transfer_troops = yes }
+		}
+	}
+	MON_Integrate_Dakota = {
+
+		icon = decision_generic_nationalism
+		
+		cost = 100
+		
+		days_remove = 100
+
+		available = {
+			DAK = { is_in_faction_with = MON }
+			NOT = { has_global_flag = MON_Dakota_No }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			annex_country = { target = DAK transfer_troops = yes }
+		}
+	}
+	MON_Integrate_Nebraska = {
+
+		icon = decision_generic_nationalism
+		
+		cost = 100
+		
+		days_remove = 100
+
+		available = {
+			NBR = { is_in_faction_with = MON }
+			NOT = { has_global_flag = MON_Nebraska_No }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			annex_country = { target = NBR transfer_troops = yes }
+		}
+	}
+	MON_Integrate_Iowa = {
+
+		icon = decision_generic_nationalism
+		
+		cost = 100
+		
+		days_remove = 100
+
+		available = {
+			IOW = { is_in_faction_with = MON }
+			NOT = { has_global_flag = MON_Iowa_No }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			annex_country = { target = IOW transfer_troops = yes }
+		}
+	}
+	MON_Integrate_Kansas = {
+
+		icon = decision_generic_nationalism
+		
+		cost = 100
+		
+		days_remove = 100
+
+		available = {
+			KAN = { is_in_faction_with = MON }
+			NOT = { has_global_flag = MON_Kansas_No }
+		}
+
+		is_good = yes
+
+		remove_effect = {
+			annex_country = { target = KAN transfer_troops = yes }
+		}
+	}
+}
+
+MON_Forest_Privatization_Program = {
+
+	MON_Sell_State_Forest = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = MON
+		}
+
+		available = {
+			FROM = {
+				is_owned_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 2
+					include_locked = yes
+				}
+			}
+		}
+
+		state_target = yes
+
+		targets = { 86 118 99 66 65 63 430 425 67 70 35 }
+
+		target_trigger = {
+			has_completed_focus = MON_Sell_Forests_To_Farmers
+			FROM = {
+				is_owned_by = ROOT
+				is_core_of = ROOT
+			}
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		days_remove = 70
+
+		ai_will_do = {
+			base = 200
+		}
+
+		modifier = {
+			stability_weekly = -0.001
+		}
+
+		visible = {
+			has_completed_focus = MON_Sell_Forests_To_Farmers
+		}
+
+		complete_effect = {
+
+		}
+
+		remove_effect = {
+			FROM = {
+				if = {
+					limit = {
+						AND = {
+							free_building_slots = {
+								building = industrial_complex
+								size > 1
+								include_locked = yes
+							}
+							is_core_of = ROOT
+						}
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = -2
+				}
+			}
+		}
+	}
+
+}
+	

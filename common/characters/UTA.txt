@@ -1,0 +1,1125 @@
+characters={
+
+	### Country Leaders ###
+	
+	# GOP
+	UTA_spencer_cox = {
+		name = UTA_spencer_cox
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/cox.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_mitt_romney = {
+		name = UTA_mitt_romney
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/romney.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = rino
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_mike_lee = {
+		name = UTA_mike_lee
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/lee.dds"
+			}
+			army = {
+				small = "GFX_idea_UTA_Lee_Advisor"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_mike_lee_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				captain_of_industry 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+	}
+	
+	# 
+	UTA_unitary_govt = {
+		name = "Utahan Unitary Government"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/unitarygov.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	# Dems
+	UTA_gay_lynn_bennion = {
+		name = UTA_gay_lynn_bennion
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/bennion.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_brian_king = { #set_cosmetic_tag = UTA_UTO
+		name = UTA_brian_king
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/king.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = christian_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_allen_glines = {
+		name = UTA_allen_glines
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/glines.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	# Mormons
+	UTA_russell_nelson = {
+		name = UTA_russell_nelson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/nelson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = christian_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_dallin_h_oaks = { #succeeds Nelson on 28/09/25
+		name = "Dallin Oaks"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/dallin_oaks.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = theocracy
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = christian_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_quorum_of_the_12_apostles = {
+		name = "Quorum of the 12 Apostles"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/council.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = christian_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_john_curtis = { #conservative successor
+		name = "John Curtis"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/curtis.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_blake_moore = { #conservative successor
+		name = "Blake Moore"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/moore.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_burgess_owens = { #conservative successor
+		name = UTA_burgess_owens
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Owens_Advisor"
+			}
+			civilian = {
+				large = "gfx/leaders/UTA/owens.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_burgess_owens_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				Trumps_Bitch 
+			}
+			ai_will_do = {
+				factor = 4
+			}
+		}
+	}
+	
+	
+	UTA_military_junta = {
+		name = UTA_military_junta
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/junta.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	UTA_jefferson_s_burton = {
+		name = UTA_jefferson_s_burton
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/burton.dds"
+			}
+			army = {
+				small = "GFX_idea_UTA_Burton_advisor"
+			}
+		}
+		country_leader = {
+			traits = { military_general }
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { old_guard infantry_officer trickster desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = UTA_jeff_burton_Chief
+			cost = 150
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				army_infantry_3 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	UTA_charlene_dalto = {
+		name = UTA_charlene_dalto
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/dalto.dds"
+			}
+			army = {
+				small = "GFX_idea_UTA_Dalto_advisor"
+			}
+		}
+		country_leader = {
+			traits = { butcher }
+			ideology = fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { old_guard career_officer desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_charlene_dalto_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				army_artillery_2 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+	}
+	UTA_eric_moutsos = { #Moutsos is used in a WCZ backed uprising
+		name = UTA_eric_moutsos
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Eric_Moutsos.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_GENERAL_ERIC_MOUTSOS"
+			traits = { Law_Experience }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_GENERAL_ERIC_MOUTSOS"
+			traits = { Law_Experience }
+			ideology = populist_conservatism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	UTA_deidre_henderson = {
+		name = UTA_deidre_henderson
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Henderson_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_deidre_henderson_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				economic_organizer 
+			}
+			ai_will_do = {
+				factor = 7
+			}
+		}
+	}
+	UTA_gary_herbert = {
+		name = UTA_gary_herbert
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Herbert_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_gary_herbert_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				economist 
+			}
+			ai_will_do = {
+				factor = 8
+			}
+		}
+	}
+	UTA_joel_ferry = {
+		name = UTA_joel_ferry
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Ferry_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_joel_ferry_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				financial_expert 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	UTA_mark_amodei = {
+		name = UTA_mark_amodei
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Amodei_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_mark_amodei_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				education_reformer 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	UTA_darrell_castle = {
+		name = UTA_darrell_castle
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Castle_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_darrell_castle_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				war_industrialist 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	UTA_chris_stewart = {
+		name = UTA_chris_stewart
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Stewart_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UTA_chris_stewart_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = UTA	
+			}
+			available = {
+				
+			}
+			traits = {
+				fortification_engineer 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	# Military Staff (Some double as military leaders) #
+	UTA_troy_drennan = { 
+		name = UTA_troy_drennan
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Drennan_advisor"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = UTA_troy_drennan_Chief
+			cost = 150
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_old_guard 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+	}
+	UTA_andrea_vanleeuwen = { 
+		name = UTA_andrea_vanleeuwen
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Drennan_advisor"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = UTA_andrea_vanleeuwen_Chief
+			cost = 150
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_ground_support_3 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	UTA_daniel_boyack = { 
+		name = UTA_daniel_boyack
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Boyack_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_daniel_boyack_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_artillery_3 
+			}
+			ai_will_do = {
+				factor = 7
+			}
+		}
+	}
+	UTA_thomas_c_fisher = { 
+		name = UTA_thomas_c_fisher
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Fisher_advisor"
+				large = "gfx/leaders/UTA/fisher.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_thomas_fisher_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_armored_3 
+			}
+			ai_will_do = {
+				factor = 7
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	UTA_tyler_smith = { 
+		name = UTA_tyler_smith
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Smith_advisor"
+				large = "gfx/leaders/UTA/smith.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_tyler_smith_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_entrenchment_2 
+			}
+			ai_will_do = {
+				factor = 7
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	UTA_eric_w_anderson = { 
+		name = UTA_eric_w_anderson
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Anderson_advisor"
+				large = "gfx/leaders/UTA/anderson.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_eric_anderson_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_drill_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { career_officer } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	UTA_darwin_craig = { 
+		name = UTA_darwin_craig
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Craig_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_darwin_craig_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_morale_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	UTA_robert_taylor = { 
+		name = UTA_robert_taylor
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Taylor_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_robert_taylor_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_infantry_2 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+	}
+	UTA_doug_foster = { 
+		name = UTA_doug_foster
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Foster_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_doug_foster_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_maneuver_1 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+	}
+	UTA_brian_searcy = { 
+		name = UTA_brian_searcy
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Searcy_advisor"
+				large = "gfx/leaders/UTA/searcy.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_brian_searcy_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_planning_2 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer harsh_leader career_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	UTA_spencer_nielsen = { 
+		name = UTA_spencer_nielsen
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Nielsen_advisor"
+				large = "gfx/leaders/UTA/nielsen.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_spencer_nielsen_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_reform_1 
+			}
+			ai_will_do = {
+				factor = 9
+			}
+		}
+		corps_commander = {
+			traits = { bearer_of_artillery career_officer } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+	UTA_michael_turley = { 
+		name = UTA_michael_turley
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Turley_advisor"
+				large = "gfx/leaders/UTA/turley.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = UTA_michael_turley_Theorist
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				military_theorist 
+			}
+			ai_will_do = {
+				factor = 7
+			}
+		}
+		field_marshal = {
+			traits = { old_guard } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 2
+		}
+	}
+	UTA_kurt_davis = { 
+		name = UTA_kurt_davis
+		portraits = {
+			army = {
+				small = "GFX_idea_UTA_Davis_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = UTA_kurt_davis_Command
+			cost = 150
+			ledger = air
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_safety_3 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = UTA_kurt_davis_Theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				tag = UTA
+			}
+			available = {
+				
+			}
+			traits = {
+				air_warfare_theorist 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	UTA_michael_ahmann = {
+		name = UTA_michael_ahmann
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/UTA/Michael_Ahmann_General.dds"
+				large = "gfx/leaders/UTA/Michael_Ahmann.png"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	UTA_brian_l_tarbet = {
+		name = UTA_brian_l_tarbet
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/UTA/Brian_L_Tarbet_General.dds"
+				large = "gfx/leaders/UTA/tarbet.dds"
+			}
+		}
+		corps_commander = {
+			traits = { paratrooper } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	UTA_ammon_bundy = {
+		name = UTA_ammon_bundy
+		portraits = {
+			army = {
+				small = "GFX_idea_Ammon_Bundy_Chief"
+				large = "gfx/leaders/UTA/bundy.dds"
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist } 
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	UTA_tim_foley = {
+		name = UTA_tim_foley
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/UTA/Tim_Foley_General.dds"
+				large = "gfx/leaders/UTA/foley.dds"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	UTA_jaime_thomas = {
+		name = UTA_jaime_thomas
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/UTA/Jaime_Thomas_General.dds"
+				large = "gfx/leaders/UTA/thomas.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected media_personality } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	UTA_andrew_van_leeuwen = {
+		name = "Andrea Van Leeuwen"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/UTA/vanleeuwen.dds"
+			}
+		}
+		corps_commander = {
+			traits={ career_officer trait_cautious } 
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 5
+		}
+	}
+	UTA_john_etheridge = {
+		name = "John Etheridge"
+		portraits = {
+			army = {
+				large = "gfx/leaders/UTA/etheridge.dds"
+			}
+		}
+		corps_commander = {
+			traits={ infantry_officer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	UTA_darwin_craig = {
+		name = "Darwin Craig"
+		portraits = {
+			army = {
+				large = "gfx/leaders/UTA/craig.dds"
+			}
+		}
+		corps_commander = {
+			traits={ harsh_leader career_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+}

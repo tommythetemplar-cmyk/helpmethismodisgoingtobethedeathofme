@@ -1,0 +1,118 @@
+TEX_puppet_regime = {
+	icon = generic_propaganda
+	
+	allowed = {
+		OR = {
+			original_tag = TEX
+		}
+	}
+
+}
+TEX_the_great_frost_cat = {
+	icon = generic_propaganda
+	priority = 100
+	allowed = {
+		OR = {
+			original_tag = TEX
+		}
+	}
+
+}
+TEX_terrorism_stuff_cat = {
+	icon = generic_propaganda
+	priority = 100
+	allowed = {
+		OR = {
+			original_tag = TEX
+		}
+	}
+
+}
+
+TEX_unification = {
+	allowed = { 
+		OR = {
+			is_in_array = {
+				array = global.texas_collapse
+				value = THIS.id
+			}
+			has_country_flag = monarchist_unification
+		}
+	}
+
+	available = {
+		all_country = { OR = { NOT = {
+                is_in_array = {
+                    array = global.texas_collapse
+                    value = THIS.id
+                }}
+                    tag = ROOT
+                }        
+            }
+	}
+
+	visible = {
+		has_global_flag = texan_collapse
+	}
+}
+
+TEX_oil_baron_leadership = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = oil_barons_moderates
+	}
+}
+TEX_secret_experiments_cheney = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = oil_barons_radicals
+		has_completed_focus = TEX_secret_experiments
+	}
+}
+TEX_deal_with_breakaways = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = deal_with_breakaways_later
+	}
+}
+TEX_dixie_war_bush = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = bush_dixie_war
+	}
+}
+TEX_TNM_march = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = TNM_march
+	}
+}
+
+TEX_act_quick = {
+	allowed = { original_tag = TEX }
+	#available = { has_country_flag = act_quick }
+	visible = {
+		has_country_flag = act_quick
+	}
+}
+TEX_Greater_Texas = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = TEX_GREATER_TEXAS
+	}
+}
+
+TEX_the_catastrophic_defeat = {
+	allowed = { original_tag = TEX }
+	visible = {
+		has_country_flag = comrades_in_dixie
+		NOT = { country_exists = CSA }
+	}
+}
+
+TEX_path_guides = {
+	priority = 0
+	allowed = { always = yes }
+	visible = {
+	}
+}

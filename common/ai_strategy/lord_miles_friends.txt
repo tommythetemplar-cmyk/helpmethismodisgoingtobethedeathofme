@@ -1,0 +1,209 @@
+lord_miles_in_kanye_land = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		has_war = no
+	}
+	abort = {
+		has_global_flag = Dixie_Collapse_Global
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "CSA"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "CSA"
+		value = 200
+	}
+}
+lord_mormon_war = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		SIN = { has_government = libertarian_right }
+	}
+	abort = {
+		NOT = { SIN = { has_government = libertarian_right } }
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "SIN"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "SIN"
+		value = 200
+	}
+}
+lord_miles_in_great_lakes = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		GLA = { has_government = autocratic }
+	}
+	abort = {
+		NOT = { 
+			GLA = { has_government = autocratic }
+		}
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "GLA"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "GLA"
+		value = 200
+	}
+}
+lord_miles_taliban_connections = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		GTB = { has_government = autocratic }
+	}
+	abort = {
+		NOT = { 
+			GTB = { has_government = autocratic }
+		}
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "GTB"
+		value = 200
+	}
+}
+lord_miles_drumpf_pilled = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		USA = {
+			NOT = { has_war_with = NPA }
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = { 
+			USA = { has_government = republican }
+		}
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "USA"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "USA"
+		value = 200
+	}
+}
+lord_miles_catholic_bias = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		FLO = { has_war = yes }
+	}
+	abort = {
+		FLO = {
+			OR = {
+				has_government = democrat
+				has_government = libertarian_left
+				has_government = authoritarian_left
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "FLO"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "FLO"
+		value = 200
+	}
+}
+lord_miles_new_england_based_slash_redpilled_question_mark = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		NAB = { has_war = yes }
+		NOT = { country_exists = NPA }
+	}
+	abort = {
+		NOT = { 
+			country_exists = NAB
+		}
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "NAB"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "NAB"
+		value = 200
+	}
+}
+lord_miles_best_friends_with_bukele = {
+	allowed = {
+		original_tag = HCI
+	}
+	enable = {
+		ELS = { has_war = yes }
+	}
+	abort = {
+		OR = {
+			NOT = { country_exists = ELS }
+			ELS = { is_subject = yes }
+		}
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = "ELS"
+		value = 500
+	}
+	ai_strategy = {
+		type = support
+		id = "ELS"
+		value = 200
+	}
+}
+
+#MAKE SURE LORD MILES MAKES NEW DIVISION!
+miles_should_make_army = {
+	allowed = {
+		original_tag = HCI
+	}
+
+	enable = {
+		has_war = no #make sure he doesn't waste equipment on new shit while he's under attack.
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = ai_wanted_divisions_factor
+		value = 300
+	}
+}

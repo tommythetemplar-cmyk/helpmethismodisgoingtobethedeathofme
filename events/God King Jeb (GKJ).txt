@@ -1,0 +1,497 @@
+add_namespace = gkj
+
+#Jeb breaks in
+country_event = {
+	id = gkj.1
+	title = gkj.1.t
+	desc = gkj.1.d
+	picture = Jeb_in_doorway
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.1.a
+		news_event = { id = News_Events.100 hours = 6 }
+	}
+}
+
+country_event = {
+	id = gkj.2
+	title = gkj.2.t
+	desc = gkj.2.d
+	picture = florida_civil_war_event
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = { 
+		hidden_effect = {
+			GKJ_civil_war_effect = yes
+			every_country_division = {
+				destroy_unit = yes
+			}
+		}
+	}
+	option = { 
+		name = gkj.2.a
+		#Tag Switch 
+		NSA = { change_tag_from = GKJ }
+		hidden_effect = {
+			FLA = {
+				transfer_state = 583
+			}
+		}
+		custom_effect_tooltip = unfinished_content_warning_tooltip
+	}
+	option = { 
+		name = gkj.2.b
+		#Tag Switch 
+		SEM = { change_tag_from = GKJ }
+		hidden_effect = {
+			FLA = {
+				transfer_state = 583
+			}
+		}
+		custom_effect_tooltip = unfinished_content_warning_tooltip
+	}
+	option = { 
+		name = gkj.2.c
+		#Tag Switch
+		FLD = { change_tag_from = GKJ }
+		hidden_effect = {
+			FLA = {
+				transfer_state = 583
+			}
+		}
+	}
+	option = { 
+		name = gkj.2.e
+		#Tag Switch
+		FLA = { change_tag_from = GKJ }
+		hidden_effect = {
+			FLA = {
+				transfer_state = 583
+			}
+		}
+		custom_effect_tooltip = unfinished_content_warning_tooltip
+	}
+}
+
+country_event = {
+	id = gkj.3
+	title = gkj.3.t
+	desc = gkj.3.d
+	picture = gkj_farms_event
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.3.a
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = gkj.4
+	title = gkj.4.t
+	desc = gkj.4.d
+	picture = gkj_scalps_event
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.4.a
+		add_stability = -0.05
+		add_manpower = -15
+	}
+}
+
+country_event = {
+	id = gkj.5
+	title = gkj.5.t
+	desc = gkj.5.d
+	picture = gkj_ana_event
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.5.a
+		add_stability = -0.05
+		add_manpower = -3
+	}
+}
+
+country_event = {
+	id = gkj.6
+	title = gkj.6.t
+	desc = gkj.6.d
+	picture = gkj_nasa_event
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.6.a
+		add_stability = -0.05
+		add_manpower = -5
+	}
+}
+
+country_event = {
+	id = gkj.7
+	title = gkj.7.t
+	desc = gkj.7.d
+	picture = gkj_new_jew_speech
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.7.a
+		complete_national_focus = GKJ_my_time_has_just_begun
+	}
+	option = {
+		name = gkj.7.b
+		complete_national_focus = GKJ_my_time_is_done
+	}
+}
+
+country_event = {
+	id = gkj.8
+	title = gkj.8.t
+	desc = gkj.8.d
+	picture = gkj_jeb_thonk
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.8.a
+	}
+}
+
+country_event = {
+	id = gkj.9
+	title = gkj.9.t
+	desc = gkj.9.d
+	picture = greg_locke_event_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.9.a
+		custom_effect_tooltip = 4_GKJ_tt
+	}
+}
+
+country_event = {
+	id = gkj.10
+	title = gkj.10.t
+	desc = gkj.10.d
+	picture = vatican_event_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.10.a
+		trigger = {
+			NOT = {
+				has_completed_focus = GKJ_operation_sodom_and_gomorrah
+			}
+		}
+		complete_national_focus = GKJ_ally_with_the_vatican
+	}
+	option = {
+		name = gkj.10.b
+		complete_national_focus = GKJ_the_grey_area
+	}
+	option = {
+		name = gkj.10.c
+		trigger = {
+			NOT = {
+				has_completed_focus = GKJ_pre_reformation_plan
+				has_completed_focus = GKJ_conversion
+				has_completed_focus = GKJ_christians_only
+			}
+		}
+		complete_national_focus = GKJ_condemn_the_pope
+	}
+}
+
+country_event = {
+	id = gkj.11
+	title = gkj.11.t
+	desc = gkj.11.d
+	picture = GKJ_mexico_event_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.11.a
+		add_stability = 0.10
+		GKJ = {
+			diplomatic_relation = {
+				country = MEX
+				relation = non_aggression_pact
+				active = no
+			}
+		}
+	}
+	option = {
+		name = gkj.11.b
+		add_stability = - 0.10
+		declare_war_on = {
+			target = MEX
+			type = annex_everything
+		}
+	}
+}
+
+country_event = {
+	id = gkj.12
+	title = gkj.12.t
+	desc = gkj.12.d
+	picture = waco_event_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.12.a
+		add_stability = 0.10
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.10
+		}
+	}
+}
+
+country_event = {
+	id = gkj.13
+	title = gkj.13.t
+	desc = gkj.13.d
+	picture = spokane_valley_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.13.a
+		custom_effect_tooltip = 1_GKJ_tt
+		annex_country = {
+			target = LIB
+			transfer_troops = yes
+		}
+	}
+}
+
+country_event = {
+	id = gkj.14
+	title = gkj.14.t
+	desc = gkj.14.d
+	picture = jeb_and_george_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.14.a
+		add_political_power = -150
+		GKJ = {
+			puppet = TEX
+		}
+	}
+}
+
+country_event = {
+	id = gkj.15
+	title = gkj.15.t
+	desc = gkj.15.d
+	#picture = jeb_and_george_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.15.a
+	}
+	option = {
+		name = gkj.15.b
+		annex_country = {
+			target = TEX
+			transfer_troops = yes
+			every_state = {
+				limit = {
+					is_core_of = TEX
+					is_owned_by = TEX
+				}
+				add_core_of = GKJ
+			}
+		}
+	}
+}
+
+country_event = {
+	id = gkj.16
+	title = gkj.16.t
+	desc = gkj.16.d
+	picture = light
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.16.a
+		add_manpower = -1
+	}
+}
+
+country_event = {
+	id = gkj.17
+	title = gkj.17.t
+	desc = gkj.17.d
+	picture = wbb_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.17.a
+		custom_effect_tooltip = 2_GKJ_tt
+	}
+}
+
+country_event = {
+	id = gkj.18
+	title = gkj.18.t
+	desc = gkj.18.d
+	picture = pope_at_pulpit
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.18.a
+		add_ideas = {
+			GKJ_american_crusade
+		}
+		580 = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				
+				create_unit = {
+					division = "name = \"21st ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+					owner = GKJ
+				}
+				create_unit = {
+					division = "name = \"22nd ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+					owner = GKJ
+				}
+				create_unit = {
+					division = "name = \"23rd ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+					owner = GKJ
+				}
+				create_unit = {
+					division = "name = \"24th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+					owner = GKJ
+				}
+			}
+	}
+}
+
+country_event = {
+	id = gkj.19
+	title = gkj.19.t
+	desc = gkj.19.d
+	picture = vatican_burning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.19.a
+		news_event = { id = News_Events.106 days = 3 }
+	}
+}
+
+country_event = {
+	id = gkj.20
+	title = gkj.20.t
+	desc = gkj.20.d
+	picture = vatican_burning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.20.a
+		trigger = {
+			has_completed_focus = GKJ_recruit_southern_preachers
+		}
+		GKJ_greg_locke = {
+			add_trait = {
+				slot = political_advisor
+				trait = pope_greg_locke_gkj_trait
+			}
+			set_can_be_fired_in_advisor_role = {
+				slot = political_advisor
+				value = no
+			}
+		}
+	}
+	option = {
+		name = gkj.20.b
+		trigger = {
+			has_completed_focus = GKJ_temple
+		}
+		GKJ_steven_anderson = {
+			add_trait = {
+				slot = political_advisor
+				trait = pope_steven_anderson_gkj_trait
+			}
+			set_can_be_fired_in_advisor_role = {
+				slot = political_advisor
+				value = no
+			}
+		}
+	}
+	option = {
+		name = gkj.20.c
+		trigger = {
+			has_completed_focus = GKJ_wbb
+		}
+		GKJ_timothy_phelps = {
+			add_trait = {
+				slot = political_advisor
+				trait = pope_timothy_phelps_gkj_trait
+			}
+			set_can_be_fired_in_advisor_role = {
+				slot = political_advisor
+				value = no
+			}
+		}
+	}
+	option = {
+		name = gkj.20.e
+		trigger = {
+			has_completed_focus = GKJ_guide_shea
+		}
+		GKJ_matt_shea = {
+			add_trait = {
+				slot = political_advisor
+				trait = pope_matt_shea_gkj_trait
+			}
+			set_can_be_fired_in_advisor_role = {
+				slot = political_advisor
+				value = no
+			}
+		}
+	}
+}
+
+# ALL HAIL GKJ - GKJ SUPER
+news_event = {
+	id = gkj.21
+	title = gkj.21.t
+	desc = gkj.21.d
+	picture = event_news_jeb_returns
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = {
+		name = gkj.21.a
+		if = {
+			limit = { is_ai = no }
+			set_country_flag = {
+    				flag = super_event
+    				value = 48
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { 
+					limit = { NOT= { any_other_country = { has_country_flag = super_event } } }
+					sound_effect = "god_king_jeb_unification_track"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = gkj.22
+	title = gkj.22.t
+	desc = gkj.22.d
+	#picture = vatican_burning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = gkj.22.a
+		custom_effect_tooltip = 7_GKJ_tt
+	}
+}

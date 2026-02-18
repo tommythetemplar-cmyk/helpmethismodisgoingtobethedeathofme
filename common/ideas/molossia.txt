@@ -1,0 +1,376 @@
+ideas = {
+  country = { #national spirits
+
+    MOL_initial_chaos = { #Starting Idea Representing the Chaos Molossia is in
+		allowed = { original_tag = MOL }
+		picture = MOL_starting_chaos
+		modifier = {
+			political_power_cost = 0.25
+			stability_weekly_factor = -0.02
+			stability_factor = -0.25
+			consumer_goods_factor = 0.40
+			libertarian_right_drift = -0.05
+		}
+    }
+
+    MOL_initial_chaos_1 = { #Starting Idea Representing the Chaos Molossia is in
+		allowed = { original_tag = MOL }
+		picture = MOL_starting_chaos
+		modifier = {
+			political_power_cost = 0.2
+			stability_weekly_factor = -0.016
+			stability_factor = -0.2
+			consumer_goods_factor = 0.32
+			libertarian_right_drift = -0.04
+		}
+	}
+
+    MOL_initial_chaos_2 = { #Starting Idea Representing the Chaos Molossia is in
+		allowed = { original_tag = MOL }
+		picture = MOL_starting_chaos
+		modifier = {
+			political_power_cost = 0.15
+			stability_weekly_factor = -0.012
+			stability_factor = -0.15
+			consumer_goods_factor = 0.24
+			libertarian_right_drift = -0.03
+		}
+    }
+
+    MOL_initial_chaos_3 = { #Starting Idea Representing the Chaos Molossia is in
+		allowed = { original_tag = MOL }
+		picture = MOL_starting_chaos
+		modifier = {
+			political_power_cost = 0.10
+			stability_weekly_factor = -0.008
+			stability_factor = -0.10
+			consumer_goods_factor = 0.16
+			libertarian_right_drift = -0.02
+		}
+    }
+
+    MOL_initial_chaos_4 = { #Starting Idea Representing the Chaos Molossia is in
+		allowed = { original_tag = MOL }
+		picture = MOL_starting_chaos
+		modifier = {
+			political_power_cost = 0.05
+			stability_weekly_factor = -0.004
+			stability_factor = -0.05
+			consumer_goods_factor = 0.8
+			libertarian_right_drift = -0.01
+		}
+    }
+
+    MOL_chaos_under_control = {
+		allowed = { original_tag = MOL }
+		picture = MOL_starting_chaos
+		modifier = {
+			political_power_gain = 0.10
+			stability_weekly_factor = 0.02
+		}
+    }
+
+    MOL_birth_of_a_nation_0 = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+		
+		}
+    }
+
+    MOL_refugees = { #weekly manpower, minus stab
+		allowed = { original_tag = MOL }
+		modifier = {
+			consumer_goods_factor = 0.1
+			monthly_population = 0.50
+			weekly_manpower = 250
+			stability_weekly_factor = -0.005
+			libertarian_right_drift = 0.01
+			democrat_drift = 0.02
+			republican_drift = 0.02
+		}
+    }
+
+    MOL_chain_fence = { #weekly manpower, minus stab
+		allowed = { original_tag = MOL }
+		modifier = {
+			consumer_goods_factor = 0.05
+			monthly_population = 0.40
+			weekly_manpower = 200
+			democrat_drift = 0.01
+			republican_drift = 0.01
+		}
+    }
+
+    MOL_iron_curtain = { #weekly manpower, minus stab
+		allowed = { original_tag = MOL }
+		modifier = {
+			stability_factor = -0.05
+			monthly_population = 0.20
+			weekly_manpower = 50
+		}
+    }
+
+    MOL_accountable_government = {
+		picture = GFX_idea_MON_Transparent_And_Just_Law
+		allowed = { original_tag = MOL }
+		modifier = {
+			stability_weekly_factor = 0.03
+			army_defence_factor = 0.05
+		}
+    }
+
+    MOL_baugh_doing_more = {
+		picture = GFX_idea_MON_Transparent_And_Just_Law
+		allowed = { original_tag = MOL }
+		modifier = {
+			political_power_gain = 0.1
+		}
+    }
+
+    MOL_hawthorne_military_policy_0 = {
+		allowed = {
+			AND = {
+				owns_state = 487
+				original_tag = MOL
+			}
+		}
+		modifier = {
+			conscription = 0.02
+			weekly_manpower = 50
+			stability_factor = -0.05
+		}
+    }
+
+    MOL_hawthorne_army_depot = {
+		picture = MOL_hawthorne_depot
+		allowed = {
+			AND = {
+				owns_state = 487
+				original_tag = MOL
+			}
+		}
+		modifier = {
+			industrial_capacity_factory = 0.10
+			army_defence_factor = 0.05
+		}
+    }
+
+    MOL_hawthorne_army_depot_1 = {
+		allowed = {
+			AND = {
+				owns_state = 487
+				original_tag = MOL
+			}
+		}
+		modifier = {
+			industrial_capacity_factory = 0.20
+			army_defence_factor = -0.10
+		}
+    }
+
+    MOL_hawthorne_army_depot_2 = {
+		allowed = {
+			AND = {
+				owns_state = 487
+				original_tag = MOL
+			}
+		}
+		modifier = {
+			industrial_capacity_factory = 0.25
+			army_attack_factor = 0.05
+		}
+    }
+
+    MOL_depot_control_0 = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor = -0.40
+			political_power_cost = 0.40
+			consumer_goods_factor = 0.20
+		}
+    }
+
+    MOL_depot_control_1 = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor = -0.20
+			political_power_cost = 0.40
+			consumer_goods_factor = 0.20
+		}
+    }
+
+    MOL_depot_control_2 = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor = -0.20
+			political_power_cost = 0.10
+		}
+    }
+
+    MOL_0_recognition = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor = -0.15
+			political_power_cost = 0.2
+			trade_opinion_factor = -0.75
+			min_export = 0.00
+		}
+    }
+    MOL_1_recognition = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor = -0.10
+			political_power_cost = 0.15
+			trade_opinion_factor = -0.50
+			min_export = 0.10
+		}
+    }
+    MOL_2_recognition = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor = -0.05
+			political_power_cost = 0.1
+			trade_opinion_factor = -0.25
+			min_export = 0.20
+		}
+    }
+    MOL_3_recognition = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			political_power_cost = 0.05
+			trade_opinion_factor = -0.10
+		}
+    }
+
+    MOL_hawthorne_apparations = {
+		allowed = {
+			original_tag = MOL
+		}
+		modifier = {
+			stability_factor  = -0.10
+			war_support_factor = -0.10
+		}
+    }
+	
+	########################################################New Age
+	
+	MOL_freedom_coalition = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		cancel = {
+			NOT = { has_war = yes}
+		}
+		modifier = {
+			war_support_factor = 0.2
+			political_power_gain = 0.05
+			army_attack_factor = 0.1
+			army_defence_factor = 0.1
+		}
+    }
+	
+	MOL_allied_planning = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		cancel = {
+			NOT = { has_war = yes}
+		}
+		modifier = {
+			coordination_bonus = 0.1
+			max_planning_factor = 0.05
+			command_power_gain = 0.05
+			experience_gain_army_factor = 0.01
+			planning_speed = 0.2
+		}
+    }
+	
+	MOL_pillaging = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		cancel = {
+			NOT = { has_war = yes}
+		}
+		modifier = {
+			coordination_bonus = 0.1
+			max_planning_factor = 0.05
+			planning_speed = 0.2
+		}
+    }
+	
+	MOL_desert_readiness = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		modifier = {
+			experience_gain_army_factor = 0.05
+			acclimatization_hot_climate_gain_factor = 0.1
+		}
+    }
+	
+	MOL_supply_lines = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		cancel = {
+			NOT = { has_war = yes}
+		}
+		modifier = {
+			local_supplies = 0.15
+			local_resources = 0.1
+			local_org_regain = 0.1
+		}
+    }
+	
+	MOL_propaganda_uta = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		cancel = {
+			NOT = { has_war = yes}
+		}
+		modifier = {
+			stability_factor = -0.2
+			war_support_factor = -0.2
+			political_power_gain = -0.05
+		}
+    }
+	
+	MOL_propaganda = {
+		allowed = {
+			original_tag = MOL
+		}
+		#picture =
+		cancel = {
+			NOT = { has_war = yes}
+		}
+		modifier = {
+			political_power_factor = 0.15
+			war_support_factor = 0.15
+		}
+    }
+	
+}

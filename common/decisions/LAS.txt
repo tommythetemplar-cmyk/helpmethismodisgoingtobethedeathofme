@@ -1,0 +1,1079 @@
+LAS_balance_of_power_category = {
+
+	LAS_appease_people_DEBUG = { #DEBUG
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			is_debug = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 1
+		
+		cost = 0
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = 0.1
+				tooltip_side = people_favored
+			}
+		}
+	}
+
+	LAS_appease_casino_DEBUG = { #DEBUG
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			is_debug = yes
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 1
+		
+		cost = 0
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = -0.1
+				tooltip_side = casino_favored
+			}
+		}
+	}
+
+	#actual BOP decs, not debug
+	LAS_public_works_bop = {
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 71
+		
+		cost = 15
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = 0.1
+				tooltip_side = people_favored
+			}
+			add_timed_idea = {
+				idea = LAS_bop_works
+				days = 70
+			}
+		}
+	}
+	LAS_speech_bop = {
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 14
+		
+		cost = 5
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = 0.15
+				tooltip_side = people_favored
+			}
+		}
+	}
+	LAS_military_parade_bop = {
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 21
+		
+		cost = 10
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = 0.05
+				tooltip_side = people_favored
+			}
+			army_experience = 15
+		}
+	}
+
+	LAS_tax_breaks_bop = {
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 71
+		
+		cost = 15
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = -0.1
+				tooltip_side = casino_favored
+			}
+			add_timed_idea = {
+				idea = LAS_bop_taxes
+				days = 70
+			}
+		}
+	}
+	LAS_lobbying_bop = {
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 14
+		
+		cost = 5
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = -0.15
+				tooltip_side = casino_favored
+			}
+		}
+	}
+	LAS_host_convention_bop = {
+		#priority = 100
+		icon = GFX_decision_eng_trade_unions_demand
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+		}
+
+		available = {
+		}
+		
+		fire_only_once = no
+		
+		days_re_enable = 21
+		
+		cost = 10
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = LAS_casinos_vs_people_bop
+				value = -0.05
+				tooltip_side = casino_favored
+			}
+			air_experience = 7
+			army_experience = 5
+			navy_experience = 3
+		}
+	}
+}
+
+
+LAS_orange_boys_on_patrol_cat = {
+
+	LAS_orange_invade_salt_lake_city = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			NOT = {
+				owns_state = 411
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 10
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					owns_state = 411
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 411
+			every_country = {
+				limit = {
+					owns_state = 411
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 411 }
+        				}
+				}
+			}
+		}
+
+	}
+	LAS_orange_road_to_salt_lake_city = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+			NOT = {
+				any_neighbor_country = { owns_state = 411 }
+			}
+		}
+
+		available = {
+			NOT = {
+				owns_state = 411
+			}
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 5
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					OR = {
+						owns_state = 419
+						owns_state = 410
+						owns_state = 514
+					}
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 419
+			add_state_claim = 410
+			add_state_claim = 514
+			every_country = {
+				limit = {
+					owns_state = 419
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 419 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 410
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 410 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 419
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 514 }
+        				}
+				}
+			}
+		}
+
+	}
+
+	LAS_orange_core_all_of_utah_and_nevada = {
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			owns_state = 411
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 100
+
+		days_remove = 30
+
+		remove_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 393
+						state = 488
+						state = 394
+						state = 487
+						state = 452
+						state = 419
+						state = 410
+						state = 117
+						state = 411
+						state = 514
+						state = 513
+						state = 406
+						state = 414
+					}
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					OR = {
+						state = 518
+						state = 519
+					}
+				}
+				add_claim_by = ROOT
+			}
+		}
+		
+	}
+
+	LAS_orange_pacify_rockies = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			NOT = {
+				owns_state = 348
+			}
+			any_neighbor_country = { owns_state = 348 }
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 15
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					OR = { owns_state = 348 }
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 348
+			add_state_claim = 486
+			every_country = {
+				limit = {
+					owns_state = 348
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 348 }
+        				}
+				}
+			}
+		}
+
+	}
+	LAS_orange_core_kazcynski_land = {
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			owns_state = 348
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 90
+
+		days_remove = 30
+
+		remove_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 348
+						state = 486
+						state = 518
+						state = 45
+						state = 510
+						state = 519
+					}
+				}
+				add_core_of = ROOT
+			}
+		}
+		
+	}
+
+	LAS_orange_to_area_51 = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			NOT = {
+				owns_state = 491
+			}
+			any_neighbor_country = { owns_state = 491 }
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 5
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					owns_state = 491
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 491
+			every_country = {
+				limit = {
+					owns_state = 491
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 491 }
+        				}
+				}
+			}
+		}
+
+	}
+
+	LAS_orange_core_area_51 = {
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			owns_state = 491
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 15
+
+		days_remove = 30
+
+		remove_effect = {
+			491 = {
+				add_core_of = ROOT
+			}
+		}
+		
+	}
+
+	LAS_orange_its_time_to_kill_communists = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			NOT = {
+				owns_state = 304
+			}
+			has_war = no
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 25
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					owns_state = 304
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 304
+			every_country = {
+				limit = {
+					owns_state = 304
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 304 }
+        				}
+				}
+			}
+		}
+
+	}
+
+	LAS_orange_road_to_san_fran = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+			NOT = {
+				any_neighbor_country = { owns_state = 304 }
+			}
+		}
+
+		available = {
+			NOT = {
+				owns_state = 304
+			}
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 15
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					OR = {
+						owns_state = 427
+						owns_state = 456
+						owns_state = 342
+						owns_state = 444
+						owns_state = 460
+						owns_state = 459
+					}
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 427
+			add_state_claim = 456
+			add_state_claim = 429
+			add_state_claim = 342
+			add_state_claim = 444
+			add_state_claim = 460
+			add_state_claim = 459
+			add_state_claim = 33
+			add_state_claim = 3
+			add_state_claim = 495
+			every_country = {
+				limit = {
+					owns_state = 427
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 427 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 456
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 456 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 342
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 342 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 444
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 444 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 460
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 460 }
+        				}
+				}
+			}
+			every_country = {
+				limit = {
+					owns_state = 459
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 459 }
+        				}
+				}
+			}
+		}
+
+	}
+
+	LAS_orange_core_california = {
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			owns_state = 304
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 250
+
+		days_remove = 50
+
+		remove_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 304
+						state = 427
+						state = 456
+						state = 449
+						state = 302
+						state = 493
+						state = 494
+						state = 297
+						state = 459
+						state = 460
+						state = 451
+						state = 444
+						state = 342
+						state = 429
+						state = 366
+						state = 298
+						state = 296
+						state = 635
+						state = 364
+						state = 51
+						state = 295
+						state = 199
+					}
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = {
+					NOT = {
+						is_owned_by = ROOT
+					}
+					OR = {
+						state = 518
+						state = 519
+					}
+				}
+				add_claim_by = ROOT
+			}
+		}
+		
+	}
+
+	LAS_orange_its_time_to_kill_nazis = {
+
+		icon = revolt
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			NOT = {
+				owns_state = 40
+			}
+			has_war = no
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 25
+
+		days_remove = 15
+
+		complete_effect = {
+			every_country = {
+				limit = {
+					owns_state = 40
+				}
+				country_event = viva_las_vegas.16
+			}
+		}
+
+		remove_effect = {
+			add_state_claim = 40
+			every_country = {
+				limit = {
+					owns_state = 40
+				}
+				ROOT = {
+					create_wargoal = {
+            					target = PREV
+            					type = take_state_focus
+            					generator = { 40 }
+        				}
+				}
+			}
+		}
+
+	}
+
+	LAS_orange_core_the_desert = {
+		icon = generic_civil_support
+
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_completed_focus = LAS_2_fight_for_the_faith
+		}
+
+		available = {
+			owns_state = 40
+		}
+		
+		fire_only_once = yes
+		
+		
+		cost = 50
+
+		days_remove = 30
+
+		remove_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 40
+						state = 515
+						state = 61
+						state = 512
+						state = 519
+						state = 45
+						state = 511
+						state = 489
+						state = 365
+						state = 352
+						state = 495
+						state = 3
+						state = 33
+					}
+				}
+				add_core_of = ROOT
+			}
+		}
+		
+	}
+
+}
+
+
+LAS_orange_young_guard_coup = {
+
+	LAS_kill_tristan_morrow = {
+
+		icon = generic_civil_support
+	
+		allowed = {
+			original_tag = LAS
+		}
+
+		visible = {
+			has_country_flag = uda_controls_vegas
+		}
+
+		available = {
+
+		}
+
+		cost = 115 #note to self- should this also cost command power? ask testers what they think.
+
+		days_remove = 14
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_country_flag = morrows_resistance_quelled
+			custom_effect_tooltip = my_good_friend_tristan_morrow_is_dead_sadface
+		}
+		remove_effect = {
+			add_manpower = -750
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+	LAS_tristan_morrow_world_conquest = {
+
+		icon = military_operation
+
+		allowed = {
+			always = no
+		}
+		available = {
+			OR = {
+				has_country_flag = morrows_resistance_quelled
+				NOT = {
+					has_government = autocratic
+				}
+			}
+		}
+
+
+		is_good = no
+
+		days_mission_timeout = 120
+
+		timeout_effect = {
+			add_stability = -0.20
+			hidden_effect = {
+			if = {
+				limit = {
+					has_completed_focus = LAS_2_protector_of_the_realm
+				}
+				add_country_leader_role = {
+				    character = LAS_tristan_morrow
+				    promote_leader = yes
+				    country_leader = {
+				        ideology = Agrarian_Socialism
+				        traits = { LAS_foreign_left_libertarian  LAS_protector_of_the_realm }
+				    }
+				}
+				else = {
+					add_country_leader_role = {
+					    character = LAS_tristan_morrow
+					    promote_leader = yes
+					    country_leader = {
+					        ideology = Agrarian_Socialism
+					        traits = { LAS_foreign_left_libertarian }
+					    }
+					}
+				}
+			}
+			set_party_name = {
+			    ideology = libertarian_left
+			    long_name = LAS_ni_people_long
+			    name = LAS_ni_people
+			}
+			}
+			country_event = viva_las_vegas.19
+		}
+
+		complete_effect = {
+			add_stability = 0.10
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.05
+			}
+		}
+
+
+	}
+
+}

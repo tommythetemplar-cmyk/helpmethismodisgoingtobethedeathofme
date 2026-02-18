@@ -1,0 +1,352 @@
+characters={
+
+	### Country Leaders ###
+	AFR_chokwe_antar_lamumbar = {
+		name = AFR_chokwe_antar_lamumbar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFR/chokwe_antar_lamumba.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_CHOKWE_ANTAR_LAMUMBA_DESC"
+			ideology = progressive
+			traits = { mayor_in_exile heir_to_new_afrika }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFR_shaka_zulu = {
+		name = AFR_shaka_zulu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFR/shaka_zulu.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_SHAKA_ZULU_DESC"
+			ideology = nazbol
+			traits = { afro-maoist legacy_of_shaka_zulu illegitimate_heir_to_the_black_panther_party }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFR_daryl_davis = { #Amerikareich Puppet Leader
+		name = AFR_daryl_davis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KKK/Daryl_Davis.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { Blackkklansman HOP_demurring_director }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	AFR_steve_harvey = {
+		name = AFR_steve_harvey
+		portraits = {
+			army = {
+				small = "GFX_idea_AFR_Steve_Harvey_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_Steve_Harvey_Advisor
+			cost = 150
+			allowed = {
+				tag = AFR
+			}
+			visible = {
+				tag = AFR
+			}
+			available = {
+				
+			}
+			traits = {
+				AFR_Philanthropist_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	AFR_michael_jordan = {
+		name = AFR_michael_jordan
+		portraits = {
+			army = {
+				small = "GFX_idea_AFR_Michael_Jordan_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_Michael_Jordan_Advisor
+			cost = 150
+			allowed = {
+				tag = AFR
+			}
+			visible = {
+				tag = AFR
+			}
+			available = {
+				
+			}
+			traits = {
+				AFR_Gambler_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	AFR_don_lemon = {
+		name = AFR_don_lemon
+		portraits = {
+			army = {
+				small = "GFX_idea_AFR_Don_Lemon_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_Don_Lemon_Advisor
+			cost = 150
+			allowed = {
+				tag = AFR
+			}
+			visible = {
+				tag = AFR
+			}
+			available = {
+				
+			}
+			traits = {
+				AFR_Propaganda_Anchor_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	AFR_whoopi_goldberg = {
+		name = AFR_whoopi_goldberg
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_AFR_Whoopi_Goldberg_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFR_Whoopi_Goldberg_Advisor
+			cost = 150
+			allowed = {
+				tag = AFR
+			}
+			visible = {
+				tag = AFR
+			}
+			available = {
+				
+			}
+			traits = {
+				AFR_Loud_And_In_Charge 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	AFR_reginald_neal = {
+		name = AFR_reginald_neal
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFR/Reginald_Neal_General.dds"
+				large = "gfx/leaders/AFR/neal.dds"
+			}
+		}
+		field_marshal = {
+			traits = { war_hero infantry_leader brilliant_strategist }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 3
+		}
+	}
+	AFR_groot_vuurbringer = {
+		name = AFR_groot_vuurbringer
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large = "gfx/leaders/AFR/militant6.dds"
+			}
+		}
+		field_marshal = {
+			traits = { aggressive_assaulter }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	AFR_konata_crumbly = {
+		name = AFR_konata_crumbly
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFR/Konata_Crumbly_General.dds"
+				large= "gfx/leaders/AFR/crumbly.dds"
+			}
+		}
+		corps_commander = {
+			traits = { air_force_ties trait_cautious }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 1
+		}
+	}
+	AFR_shawn_harris = {
+		name = AFR_shawn_harris
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFR/Shawn_Harris_General.dds"
+				large= "gfx/leaders/AFR/harris.dds"
+			}
+		}
+		corps_commander = {
+			traits = { organizer air_force_ties }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 4
+		}
+	}
+	AFR_shako_amara = {
+		name = AFR_shako_amara
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/AFR/militant1.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality substance_abuser }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	AFR_nzinga_ubaka = {
+		name = AFR_nzinga_ubaka
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/AFR/militant2.dds"
+			}
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	AFR_jayden_namaba = {
+		name = AFR_jayden_namaba
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/AFR/militant3.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious urban_assault_specialist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	AFR_martin_umburter = {
+		name = AFR_martin_umburter
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/AFR/militant4.dds"
+			}
+		}
+		corps_commander = {
+			traits = { organizer trait_engineer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	AFR_kheri_jomo_gbomo = {
+		name = AFR_kheri_jomo_gbomo
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/AFR/militant5.dds"
+			}
+		}
+		corps_commander = {
+			traits = { substance_addict trait_reckless }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	AFR_nelson_vredemaker = {
+		name = AFR_nelson_vredemaker
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/AFR/militant7.dds"
+			}
+		}
+		corps_commander = {
+			traits = { unyielding_defender hill_fighter media_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	AFR_telley_savalas_otieno = {
+		name = "Telley Otieno"
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFR/telley_otieno_general.dds"
+				large= "gfx/leaders/AFR/telley_otieno.tga"
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+}

@@ -1,0 +1,20 @@
+capital = 451 #Bakersfield
+
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democrat = 5
+	authoritarian_left = 5
+	libertarian_left = 90
+}
+
+### Country Leaders ###
+recruit_character = BKR_gary_jeffreys

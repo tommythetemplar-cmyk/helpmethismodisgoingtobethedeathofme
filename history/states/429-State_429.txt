@@ -1,0 +1,84 @@
+
+state={
+	id=429
+	name="STATE_429"
+	provinces={
+		684 2345 2504 2634 3475 3539 3570 3892 4302 4391 4517 4522 4662 5006 5463 5540 5819 6105 6342 9322 9341 9357 9377 9398 9420 9425 9454 9459 9477 9481 9516 9548 9570 9596 9603 9609 9612 9640 9641 9660 9679 9691 9709 
+	}
+
+	resources={
+		rubber = 16
+	}
+
+		history={
+			buildings = {
+				infrastructure = 7
+				industrial_complex = 4
+				air_base = 1
+				synthetic_refinery = 1
+			}
+		owner = PRA
+		add_core_of = PRA
+		victory_points = {
+			9459 15 #Stockton
+		}
+		victory_points = {
+			4662 10 #Modesto
+		}
+		victory_points = {
+			9691 20 #Fresno
+		}
+		victory_points = {
+			9425 10 #Antioch
+		}
+		victory_points = {
+			2504 3 #Turlock
+		}
+		victory_points = {
+			684 3 #Merced
+		}
+		victory_points = {
+			3892 2 #Madera
+		}
+		victory_points = {
+			9477 4 #Tracy
+		}
+		victory_points = {
+			2634 1 #Livingston
+		}
+		victory_points = {
+			9612 2 #Los Banos
+		}
+		victory_points = {
+			4517 1 #Patterson
+		}
+		victory_points = {
+			9596 1 #Chowchilla
+		}
+		victory_points = {
+			6105 5 #Clovis
+		}
+		victory_points = {
+			9709 2 #Sanger
+		}
+		victory_points = {
+			3570 1 #Kerman
+		}
+		victory_points = {
+			9420 1 #Manteca
+		}
+		victory_points = {
+			9377 7 #Elk Grove
+		}
+		victory_points = {
+			9288 3 #Lodi
+		}
+		victory_points = {
+			9640 1 #Mendota
+		}
+	}
+ 
+ state_category=city 
+ manpower=2103549
+	buildings_max_level_factor=1.000
+}

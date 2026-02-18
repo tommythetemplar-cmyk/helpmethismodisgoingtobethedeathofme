@@ -1,0 +1,765 @@
+
+# MAIN THEME
+music = {
+	name = "maintheme"
+	file = "energy.ogg"
+	volume = 0.65
+}
+
+#Generic Civil War Music
+music = {
+	name = "donald_vs_joe"
+	file = "donald_vs_joe.ogg"
+	volume = 0.65
+}
+music = {
+	name = "when_johnny_comes_marching_home"
+	file = "when_johnny_comes_marching_home.ogg"
+	volume = 0.65
+}
+music = {
+	name = "are_you_ready_for_ze_new_vorld_order"
+	file = "are_you_ready_for_ze_new_vorld_order.ogg"
+	volume = 0.65
+}
+music = {
+	name = "two_plus_two_equals_five"
+	file = "Two_Plus_Two_Equals_Five.ogg"
+	volume = 0.65
+}
+music = {
+	name = "end_of_the_world"
+	file = "End of the World.ogg"
+	volume = 0.65
+}
+music = {
+	name = "knights_of_cydonia"
+	file = "Knights of Cydonia.ogg"
+	volume = 0.65
+}
+music = {
+	name = "map_of_the_problematique"
+	file = "Map of the Problematique.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_globalist"
+	file = "The Globalist.ogg"
+	volume = 0.65
+}
+music = {
+	name = "battle_cry_of_freedom"
+	file = "battle_cry_of_freedom.ogg"
+	volume = 0.65
+}
+music = {
+	name = "all_within_my_hands"
+	file = "all_within_my_hands.ogg"
+	volume = 0.65
+}
+music = {
+	name = "trump_2020"
+	file = "trump_rap.ogg"
+	volume = 0.65
+}
+music = {
+	name = "never_come_down"
+	file = "never_come_down.ogg"
+	volume = 0.65
+}
+music = {
+	name = "army_strong"
+	file = "army_strong.ogg"
+	volume = 0.65
+}
+music = {
+	name = "fortunate_son"
+	file = "fortunate_son.ogg"
+	volume = 0.65
+}
+music = {
+	name = "battle_hymn_of_the_republic"
+	file = "battle_hymn_of_the_republic.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_internationale"
+	file = "the_internationale.ogg"
+	volume = 0.65
+}
+music = {
+	name = "stars_and_stripes_forever"
+	file = "stars_and_stripes_forever.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hail_to_the_chief"
+	file = "hail_to_the_chief.ogg"
+	volume = 0.65
+}
+music = {
+	name = "two_tribes"
+	file = "two_tribes.ogg"
+	volume = 0.65
+}
+music = {
+	name = "synth_try"
+	file = "synth_try.ogg"
+	volume = 0.65
+}
+music = {
+	name = "shadilay"
+	file = "shadilay.ogg"
+	volume = 0.65
+}
+music = {
+	name = "i_need_a_pinochet"
+	file = "pinochet.ogg"
+	volume = 0.65
+}
+music = {
+	name = "mother_anarchy"
+	file = "mother_anarchy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "southern_wagon"
+	file = "southern_wagon.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_establishment"
+	file = "the_establishment.ogg"
+	volume = 0.65
+}
+music = {
+	name = "break_the_rules"
+	file = "break_the_rules.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hyperborea"
+	file = "hyperborea.ogg"
+	volume = 0.65
+}
+music = {
+	name = "dixie"
+	file = "dixie.ogg"
+	volume = 0.65
+}
+music = {
+	name = "in_the_house_in_a_heartbeat"
+	file = "in_the_house_in_a_heartbeat.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kickstart_heart"
+	file = "kickstart_heart.ogg"
+	volume = 0.65
+}
+music = {
+	name = "run_baby_run"
+	file = "run_baby_run.ogg"
+	volume = 0.65
+}
+music = {
+	name = "two_minutes_to_midnight"
+	file = "minutes_to_midnight.ogg"
+	volume = 0.65
+}
+music = {
+	name = "when_they_dropped_the_atomic_bomb"
+	file = "when_they_dropped_the_atomic_bomb.ogg"
+	volume = 0.65
+}
+music = {
+	name = "mother_anarchy_rock"
+	file = "mother_anarchy_rock.ogg"
+	volume = 0.65
+}
+music = {
+	name = "underground_lockdown"
+	file = "underground_lockdown.ogg"
+	volume = 0.65
+}
+music = {
+	name = "left_in_the_cold"
+	file = "left_in_the_cold.ogg"
+	volume = 0.65
+}
+music = {
+	name = "brothers_in_arms"
+	file = "brothers_in_arms.ogg"
+	volume = 0.65
+}
+music = {
+	name = "rock_and_roll_part_two"
+	file = "rock_and_roll_part_two.ogg"
+	volume = 0.65
+}
+music = {
+	name = "paranoid"
+	file = "paranoid.ogg"
+	volume = 0.65
+}
+music = {
+	name = "myr"
+	file = "myr.ogg"
+	volume = 0.65
+}
+music = {
+	name = "Sabotage"
+	file = "Sabotage.ogg"
+	volume = 0.65
+}
+music = {
+	name = "immigrant_song"
+	file = "immigrant_song.ogg"
+	volume = 0.65
+}
+music = {
+	name = "well_have_our_home"
+	file = "well_have_our_home.ogg"
+	volume = 0.65
+}
+music = {
+	name = "little_dark_age"
+	file = "little_dark_age.ogg"
+	volume = 0.65
+}
+music = {
+	name = "why_so_serious"
+	file = "why_so_serious.ogg"
+	volume = 0.65
+}
+music = {
+	name = "nuclear_song"
+	file = "nuclear_song.ogg"
+	volume = 0.65
+}
+music = {
+	name = "lacrimosa"
+	file = "lacrimosa.ogg"
+	volume = 0.65
+}
+music = {
+	name = "everybody_wants_to_rule_the_world"
+	file = "everybody_wants_to_rule_the_world.ogg"
+	volume = 0.65
+}
+music = {
+	name = "keraunos"
+	file = "keraunos.ogg"
+	volume = 0.65
+}
+music = {
+	name = "praise_the_lord"
+	file = "praise_the_lord.ogg"
+	volume = 0.65
+}
+music = {
+	name = "marching_through_georgia"
+	file = "marching_through_georgia.ogg"
+	volume = 0.65
+}
+music = {
+	name = "house_of_cards"
+	file = "house_of_cards.ogg"
+	volume = 0.65
+}
+music = {
+	name = "cant_escape_fight"
+	file = "cant_escape_fight.ogg"
+	volume = 0.65
+}
+music = {
+	name = "headliners_appear"
+	file = "headliners_appear.ogg"
+	volume = 0.65
+}
+music = {
+	name = "on_the_road"
+	file = "on_the_road.ogg"
+	volume = 0.65
+}
+music = {
+	name = "paradise_city"
+	file = "paradise_city.ogg"
+	volume = 0.65
+}
+music = {
+	name = "crime_scene_express"
+	file = "crime_scene_express.ogg"
+	volume = 0.65
+}
+music = {
+	name = "five_floor_goodbye"
+	file = "five_floor_goodbye.ogg"
+	volume = 0.65
+}
+music = {
+	name = "megalovania"
+	file = "megalovania.ogg"
+	volume = 0.65
+}
+music = {
+	name = "dig"
+	file = "dig.ogg"
+	volume = 0.65
+}
+music = {
+	name = "paint_it_black"
+	file = "paint_it_black.ogg"
+	volume = 0.65
+}
+music = {
+	name = "breaking_the_boom_metre"
+	file = "breaking_the_boom_metre.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_kids_need_guns"
+	file = "the_kids_need_guns.ogg"
+	volume = 0.65
+}
+music = {
+	name = "tears_of_autumn"
+	file = "tears_of_autumn.ogg"
+	volume = 0.65
+}
+music = {
+	name = "red_spy_is_in_the_bass"
+	file = "red_spy_is_in_the_bass.ogg"
+	volume = 0.65
+}
+music = {
+	name = "airshot_bride"
+	file = "airshot_bride.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bulletcore"
+	file = "bulletcore.ogg"
+	volume = 0.65
+}
+music = {
+	name = "lock_in"
+	file = "lock_in.ogg"
+	volume = 0.65
+}
+music = {
+	name = "blood_harvester"
+	file = "blood_harvester.ogg"
+	volume = 0.65
+}
+music = {
+	name = "d_day"
+	file = "d-day.ogg"
+	volume = 0.65
+}
+music = {
+	name = "california_uber_alles"
+	file = "california_uber_alles.ogg"
+	volume = 0.65
+}
+music = {
+	name = "blksmiith"
+	file = "blksmiith.ogg"
+	volume = 0.65
+}
+music = {
+	name = "code_red"
+	file = "code_red.ogg"
+	volume = 0.65
+}
+music = {
+	name = "obsession"
+	file = "obsession.ogg"
+	volume = 0.65
+}
+music = {
+	name = "orange_skies_day_after_day"
+	file = "orange_skies_day_after_day.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hardcore_american_cowboy"
+	file = "hardcore_american_cowboy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "gladiator"
+	file = "gladiator.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_only_thing_they_fear"
+	file = "the_only_thing_they_fear.ogg"
+	volume = 0.65
+}
+music = {
+	name = "ghosts_of_razgriz"
+	file = "ghosts_of_razgriz.ogg"
+	volume = 0.65
+}
+music = {
+	name = "flushstyle"
+	file = "flushstyle.ogg"
+	volume = 0.65
+}
+music = {
+	name = "live_and_learn_movie_ver"
+	file = "live_and_learn_movie_ver.ogg"
+	volume = 0.65
+}
+music = {
+	name = "red_dawn_ost"
+	file = "red_dawn.ogg"
+	volume = 0.65
+}
+music = {
+	name = "surf_punks"
+	file = "surf_punks.ogg"
+	volume = 0.65
+}
+music = {
+	name = "eggman"
+	file = "eggman.ogg"
+	volume = 0.65
+}
+music = {
+	name = "south_island"
+	file = "south_island.ogg"
+	volume = 0.65
+}
+music = {
+	name = "freezeflame_galaxy_ice"
+	file = "freezeflame_galaxy_ice.ogg"
+	volume = 0.65
+}
+music = {
+	name = "melty_molten_galaxy"
+	file = "melty_molten_galaxy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "buoy_base_galaxy"
+	file = "buoy_base_galaxy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bowser_jr"
+	file = "bowser_jr.ogg"
+	volume = 0.65
+}
+music = {
+	name = "and_if_you_see_dr_breen"
+	file = "and_if_you_see_dr_breen.ogg"
+	volume = 0.65
+}
+music = {
+	name = "tension_mg"
+	file = "tension_mg.ogg"
+	volume = 0.65
+}
+music = {
+	name = "king_kaliente"
+	file = "king_kaliente.ogg"
+	volume = 0.65
+}
+music = {
+	name = "battlerock_galaxy"
+	file = "battlerock_galaxy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "in_the_archives_on_the_gadget_clone"
+	file = "in_the_archives_on_the_gadget_clone.ogg"
+	volume = 0.65
+}
+music = {
+	name = "strm_int_maxp"
+	file = "strm_int_maxp.ogg"
+	volume = 0.65
+}
+music = {
+	name = "strm_int_paint"
+	file = "strm_int_paint.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hate_speech"
+	file = "hate_speech.ogg"
+	volume = 0.65
+}
+music = {
+	name = "lazystep"
+	file = "lazystep.ogg"
+	volume = 0.65
+}
+music = {
+	name = "automation"
+	file = "automation.ogg"
+	volume = 0.65
+}
+music = {
+	name = "rotten_to_the_core"
+	file = "rotten_to_the_core.ogg"
+	volume = 0.65
+}
+music = {
+	name = "a_new_america"
+	file = "a_new_america.ogg"
+	volume = 0.65
+}
+music = {
+	name = "back_to_the_iron_lung"
+	file = "back_to_the_iron_lung.ogg"
+	volume = 0.65
+}
+music = {
+	name = "briefing_1"
+	file = "briefing_1.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_liberation_of_gracemeria"
+	file = "the_liberation_of_gracemeria.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_joker_is_me"
+	file = "the_joker_is_me.ogg"
+	volume = 0.65
+}
+music = {
+	name = "uuuuus"
+	file = "uuuuus.ogg"
+	volume = 0.65
+}
+music = {
+	name = "motion"
+	file = "motion.ogg"
+	volume = 0.65
+}
+music = {
+	name = "escape_from_la"
+	file = "escape_from_la.ogg"
+	volume = 0.65
+}
+music = {
+	name = "grand_theft_auto_v"
+	file = "grand_theft_auto_v.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_perfect_corner"
+	file = "the_perfect_corner.ogg"
+	volume = 0.65
+}
+music = {
+	name = "wheel_of_fortune"
+	file = "wheel_of_fortune.ogg"
+	volume = 0.65
+}
+
+#KANYE MUSIC
+
+music = {
+	name = "kanye_1"
+	file = "runaway.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kanye_2"
+	file = "power.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kanye_3"
+	file = "all_of_the_lights.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kanye_4"
+	file = "ave_maria.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kanye_5"
+	file = "count_your_blessings.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kanye_6"
+	file = "our_god_is_an_awesome_god.ogg"
+	volume = 0.65
+}
+music = {
+	name = "jail"
+	file = "jail.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kanye_7"
+	file = "WW3.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_catalyst"
+	file = "the_catalyst.ogg"
+	volume = 0.65
+}
+music = {
+	name = "rebellion"
+	file = "rebellion.ogg"
+	volume = 0.65
+}
+music = {
+	name = "american_idiot"
+	file = "American_Idiot.ogg"
+	volume = 0.65
+}
+music = {
+	name = "chop_suey"
+	file = "Chop_Suey.ogg"
+	volume = 0.65
+}
+music = {
+	name = "fuck_the_system"
+	file = "Fuck_The_System.ogg"
+	volume = 0.65
+}
+music = {
+	name = "MASTER"
+	file = "Master_of_Puppets.ogg"
+	volume = 0.65
+}
+music = {
+	name = "pnuema"
+	file = "Pneuma.ogg"
+	volume = 0.65
+}
+music = {
+	name = "eye_of_the_tiger"
+	file = "eye_of_the_tiger.ogg"
+	volume = 0.65
+}
+music = {
+	name = "we_didnt_start_the_fire"
+	file = "we_didnt_start_the_fire.ogg"
+	volume = 0.65
+}
+music = {
+	name = "highway_to_hell"
+	file = "highway_to_hell.ogg"
+	volume = 0.65
+}
+music = {
+	name = "welcome_to_the_jungle"
+	file = "welcome_to_the_jungle.ogg"
+	volume = 0.65
+}
+music = {
+	name = "sweet_child_o_mine"
+	file = "sweet_child_o_mine.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_american_dream_is_killing_me"
+	file = "The_American_Dream_Is_Killing_Me.ogg"
+	volume = 0.65
+}
+music = {
+	name = "the_call_of_ktulu"
+	file = "The_Call_Of_Ktulu.ogg"
+	volume = 0.65
+}
+music = {
+	name = "uprising"
+	file = "Uprising.ogg"
+	volume = 0.65
+}
+#Trump on_actions music
+music = {
+	name = "reagan_speech"
+	file = "reagan.ogg"
+	volume = 0.65
+}
+music = {
+	name = "tanks_went_out_today"
+	file = "tanks_went_out_today.ogg"
+	volume = 0.65
+}
+music = {
+	name = "vote_for_trump"
+	file = "vote_for_trump.ogg"
+	volume = 0.65
+}
+#Florida on_actions music
+music = {
+	name = "fuentes_speech"
+	file = "fuentes_speech.ogg"
+	volume = 0.65
+}
+#Canada
+music = {
+	name = "out_for_a_rip"
+	file = "out_for_a_rip.ogg"
+	volume = 0.65
+}
+#AFS
+music = {
+	name = "ohio"
+	file = "ohio.ogg"
+	volume = 0.65
+}
+#PRA
+music = {
+	name = "cali_dreamin"
+	file = "cali_dreamin.ogg"
+	volume = 0.65
+}
+#LIB
+music = {
+	name = "keep_your_rifle_by_your_side"
+	file = "keep_your_rifle_by_your_side.ogg"
+	volume = 0.65
+}
+#NAB
+music = {
+	name = "kiss_me_again"
+	file = "kiss_me_again.ogg"
+	volume = 0.65
+}
+#Native Americans
+music = {
+	name = "epwd"
+	file = "epwd.ogg"
+	volume = 0.65
+}
+#Bahamas easter egg track
+music = {
+	name = "we_go"
+	file = "we_go.ogg"
+	volume = 0.70 #this one a bit quiet
+}
+#ENG on_startup
+music = {
+	name = "over_the_hills_and_far_away_sharpe"
+	file = "over_the_hills_and_far_away_sharpe.ogg"
+	volume = 0.65
+}
+#SUPER EVENT SILENCE
+music = {
+	name = "one_minute_of_silence"
+	file = "one_minute_of_silence.ogg"
+	volume = 0.0
+}
+
+#FLA super
+music = {
+	name = "Diving_Station" 
+	file = "Diving Station.ogg"
+	volume = 1.3 #It is kinda soft
+}

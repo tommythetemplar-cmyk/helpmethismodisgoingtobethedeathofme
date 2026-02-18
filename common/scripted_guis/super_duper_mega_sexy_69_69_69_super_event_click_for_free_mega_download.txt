@@ -1,0 +1,470 @@
+scripted_gui = {
+
+	super_event = {
+		context_type = player_context
+		window_name = "super_event"
+		visible = {
+			has_country_flag = super_event
+		}
+		effects = {
+			close_click = {
+				clr_country_flag = super_event
+			}	
+		}
+		triggers = {
+			1_mormon_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 1
+				}
+			}
+			2_jeb_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 2
+				}
+			}
+			3_bush_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 3
+				}
+			}
+			4_canada_cw_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 4
+				}
+			}
+			5_mexico_cw_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 5
+				}
+			}
+			6_DCW_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 6
+				}
+			}
+			7_Yellowstone_Explosion_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 7
+				}
+			}
+			8_1_american_clique_image_visible = {
+				PAC = {
+					has_country_flag = winner_of_the_2ACW
+					has_country_flag = army_state
+				}
+			}
+			8_2_American_Reich_image_visible = {
+				HOP = {
+					has_country_flag = winner_of_the_2ACW
+					has_completed_focus = HOP_The_Jester
+				}
+			}
+			8_3_Heavenly_kingdom_image_visible = {
+				CSA = {
+					has_country_flag = winner_of_the_2ACW
+					has_focus_tree = csa_jesus
+				}
+			}
+			8_4_Confederacy_image_visible = {
+				CSA = {
+					has_country_flag = winner_of_the_2ACW
+					NOT = {has_focus_tree = csa_jesus}
+				}
+			}
+			8_5_Generic_American_Reunification_image_visible = {
+				ROOT = {
+					has_country_flag = winner_of_the_2ACW
+					has_country_flag = generic_american_unifier
+				}
+			}
+			8_6_Bundy_Reunification_image_visible = {
+				IDA = {
+					has_country_flag = winner_of_the_2ACW
+					has_cosmetic_tag = IDA_Nauvoo
+				}
+			}
+			8_7_McInnes_Reunification_image_visible = {
+				IDA = {
+					has_country_flag = winner_of_the_2ACW
+					has_cosmetic_tag = IDA_Occidencia
+				}
+			}
+			8_8_Trump_Jr_Reunification_image_visible = {
+				OR = {
+					IDA = {
+						has_country_flag = winner_of_the_2ACW
+						has_cosmetic_tag = IDA_Pax_Americana
+					}
+					TEX = {
+						has_completed_focus = TEX_not_perma_defeat
+					}
+					GRL = {
+						has_completed_focus = GRL_father_would_be_finally_proud
+					}
+				}
+			}
+			8_13_cruz_unification_image_visible = {
+				OR = {
+					TEX = {
+						has_completed_focus = TEX_Im_Actually_America
+					}
+					CRU = {
+						has_completed_focus = CRU_Im_Actually_America
+					}
+				}
+			}
+			9_florida_civil_war_image_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 9
+				}
+			}
+			10_Trump_war_image_visible = {
+				has_country_flag = {
+    				flag = super_event
+    				value = 10
+				}
+			}
+			11_red_sun_image_visible = {
+				has_country_flag = {
+    				flag = super_event
+    				value = 11
+				}
+			}
+			12_golden_circle_image_visible = {
+				has_country_flag = {
+    				flag = super_event
+    				value = 12
+				}
+			}
+			13_hispanic_usa_visible = {
+				has_country_flag = {
+    				flag = super_event
+    				value = 13
+				}
+			}
+			14_judd_super_event_visible = {
+				has_country_flag = {
+    				flag = super_event
+    				value = 14
+				}
+			}
+			15_fuentes_new_america_visible = {
+				has_country_flag = {
+    				flag = super_event
+    				value = 15
+				}
+			}
+			16_caesar_desantis_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 16
+				}
+			}
+			17_texas_collapse_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 17
+				}
+			}
+			18_national_guard_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 18
+				}
+			}
+			19_hispanic_superstate_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 19
+				}
+			}
+			20_settler_manifest_destiny_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 20
+				}
+			}
+			21_KKK_unification_visible = {
+				has_country_flag = {
+    					flag = super_event
+    					value = 21
+				}
+			}
+			22_Tucker_unification_visible = {
+					has_country_flag = {
+						flag = super_event
+						value = 22
+					}
+					#has_government = authoritarian_left
+
+			}
+			23_Ancap_unification_visible = {
+
+					has_country_flag = {
+						flag = super_event
+						value = 23
+					}
+					#has_government = libertarian_right
+
+			}
+			24_NRA_unification_visible = {
+
+					has_country_flag = {
+						flag = super_event
+						value = 24
+					}
+					#has_government = republican
+
+			}
+			25_Merc_unification_visible = {
+
+					has_country_flag = {
+						flag = super_event
+						value = 25
+					}
+					#has_government = autocratic
+
+			}
+
+			26_trump_unification_visible = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 26
+				}
+
+
+			}
+
+			27_red_war_unification_visible = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 27
+				}
+
+
+			}
+
+			
+			28_Trump_collapse_visible = {
+				has_country_flag = {
+					flag = super_event
+					value = 28
+				}
+			}
+			
+			29_george_bush_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 29
+				}
+			}
+			
+			30_british_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 30
+				}
+			}
+			
+			31_lolbertarians_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 31
+				}
+			}
+			
+			32_beto_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 32
+				}
+			}
+			
+			33_two_state_solution_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 33
+				}
+			}
+			
+			34_beta_1984_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 34
+				}
+			}
+			
+			35_german_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 35
+				}
+			}
+			
+			36_NPA_good_ending_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 36
+				}
+			}
+			
+			37_trad_con_ending_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 37
+				}
+			}
+			
+			38_bidone_collapse_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 38
+				}
+			}
+			
+			39_police_state_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 39
+				}
+			}
+			
+			40_Roman_Pence_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 40
+				}
+			}
+			
+			41_total_FRA_victory_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 41
+				}
+			}
+
+			42_ancapp_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 42
+				}
+			}
+
+			43_boogaboogaloo_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 45
+				}
+			}
+
+            44_moderate_libertarian_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 43
+				}
+			}
+
+			45_yarvin_nrx_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 44
+				}
+			}
+
+			46_whitebird_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 46
+				}
+			}
+
+			47_helter_skelter_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 47
+				}
+			}
+
+			48_ALL_HAIL_GOD_KING_JEB_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 48
+				}
+			}
+
+			49_miku_coup_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 49
+				}
+			}
+
+			50_american_troubles_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 50
+				}
+			}
+
+			51_orange_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 51
+				}
+			}
+
+			52_morrows_america_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 52
+				}
+			}
+
+			52_vermin_reunification_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 521
+				}
+			}
+
+			53_hawkins_reunification_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 53
+				}
+			}
+
+			54_green_death_cult_reunification_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 54
+				}
+			}
+			55_mattis_reunification_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 55
+				}
+			}
+
+			56_dark_vance_reunification_visible  = {
+				has_country_flag = {
+					flag = super_event
+					value = 56
+				}
+			}
+		}
+	}
+	
+}
+

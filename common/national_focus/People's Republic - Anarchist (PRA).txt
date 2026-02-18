@@ -1,0 +1,1743 @@
+focus_tree = {
+	id = Tree_Anarchist_California
+	country = {
+	factor = 0
+    }
+    default = no
+    focus = {
+		id = Implement_Social_Anarchy
+		icon = GFX_goal_Anarchism_Society
+		cost = 8
+		x = 15
+		y = 0
+		completion_reward = {
+			add_ideas = Anarchism_Yay
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 0.1
+			}
+			hidden_effect = {
+				remove_ideas = Workers_Congress
+				remove_ideas = PRA_left_wing_secret_police
+				remove_ideas = AngeredChinese
+				remove_ideas = Class_Conflict_Cali
+			}
+		}
+	}
+	focus = {
+		id = Reject_Private_Property
+		icon = GFX_focus_eng_crush_the_dream
+		cost = 8
+		x = 14
+		y = 1
+		prerequisite = {
+			focus = Implement_Social_Anarchy
+		}
+		completion_reward = {
+			add_ideas = Destroying_Business
+		}
+	}
+	focus = {
+		id = Mutual_aid
+		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		cost = 8
+		x = 16
+		y = 1
+		prerequisite = {
+			focus = Implement_Social_Anarchy
+		}
+		completion_reward = {
+			add_ideas = A_Helping_Hand
+		}
+	}
+	focus = {
+		id = Establish_Autonomous_Zones
+		icon = GFX_focus_spr_masters_of_our_own_fate
+		cost = 8
+		x = 18
+		y = 1
+		prerequisite = {
+			focus = Implement_Social_Anarchy
+		}
+		completion_reward = {
+			add_ideas = Autonomous_Zones
+		}
+	}
+	focus = {
+		id = Self_Governance
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		cost = 8
+		x = 12
+		y = 1
+		prerequisite = {
+			focus = Implement_Social_Anarchy
+		}
+		completion_reward = {
+			add_ideas = No_Gods_or_Masters
+		}
+	}
+	focus = {
+		id = Follow_the_Makhnovite_Legacy
+		icon = GFX_goal_Black_Army
+		cost = 8
+		x = 15
+		y = 2
+		prerequisite = {
+			focus = Self_Governance
+		}
+		prerequisite = {
+			focus = Establish_Autonomous_Zones
+		}
+		prerequisite = {
+			focus = Mutual_aid
+		}
+		prerequisite = {
+			focus = Reject_Private_Property
+		}
+		completion_reward = {
+			add_ideas = Black_Army_Legacy
+		}
+	}
+	focus = {
+		id = A_United_Anarchist_State
+		icon = GFX_goal_United_Anarchist_States
+		cost = 8
+		x = 10
+		y = 3
+		prerequisite = {
+			focus = Follow_the_Makhnovite_Legacy
+		}
+		mutually_exclusive = {
+			focus = Greater_Autonomy
+		}
+		ai_will_do = { 
+			factor = 10
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_anarchist_path
+             			option = PRA_AN_PATH_AUTO 
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			add_ideas = All_for_one
+		}
+	}
+	focus = {
+		id = All_People_are_equal
+		icon = GFX_goal_Interior
+		cost = 8
+		x = 7
+		y = 4
+		prerequisite = {
+			focus = A_United_Anarchist_State
+		}
+		completion_reward = {
+			add_ideas = Equality_Secured
+		}
+	}
+	focus = {
+		id = No_special_treatment
+		icon = GFX_focus_generic_treaty
+		cost = 8
+		x = 8
+		y = 5
+		prerequisite = {
+			focus = All_People_are_equal
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = Radical_Equality
+		icon = GFX_focus_generic_treaty
+		cost = 8
+		x = 8
+		y = 6
+		prerequisite = {
+			focus = No_special_treatment
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = Pardon_Libertarians
+		icon = GFX_goal_Try_Harder
+		cost = 8
+		x = 6
+		y = 5
+		prerequisite = {
+			focus = All_People_are_equal
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = Promise_Constitutional_rights
+		icon = GFX_goal_Work_with_Libertarians
+		cost = 8
+		x = 6
+		y = 6
+		prerequisite = {
+			focus = Pardon_Libertarians
+		}
+		completion_reward = {
+			add_ideas = United_Front
+		}
+	}
+	focus = {
+		id = Pardon_Centrists
+		icon = GFX_goal_Work_with_Democrats_Grey
+		cost = 8
+		x = 4
+		y = 5
+		prerequisite = {
+			focus = All_People_are_equal
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.1
+			}
+		}
+	}
+	focus = {
+		id = Try_and_convince_them
+		icon = GFX_goal_SLANDER_DNC
+		cost = 8
+		x = 4
+		y = 6
+		prerequisite = {
+			focus = Pardon_Centrists
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 0.15
+			}
+		}
+	}
+	focus = {
+		id = A_Bright_future
+		icon = GFX_goal_Try_A_Different_Route
+		cost = 8
+		x = 6
+		y = 7
+		prerequisite = {
+			focus = Try_and_convince_them
+		}
+		prerequisite = {
+			focus = Promise_Constitutional_rights
+		}
+		prerequisite = {
+			focus = Radical_Equality
+		}
+		completion_reward = {
+			add_stability = 0.5
+		}
+	}
+	focus = {
+		id = Dismantle_the_state
+		icon = GFX_goal_dismantlestate
+		cost = 8
+		x = 15
+		y = 4
+		prerequisite = {
+			focus = Follow_the_Makhnovite_Legacy
+		}
+		completion_reward = {
+			add_stability = -0.3
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = Free_labour
+		icon = GFX_goal_Military_IC
+		cost = 8
+		x = 13
+		y = 5
+		prerequisite = {
+			focus = Dismantle_the_state
+		}
+		completion_reward = {
+			add_ideas = Money_is_fake
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = Peoples_Army
+		icon = GFX_goal_Military_Unity
+		cost = 8
+		x = 15
+		y = 5
+		prerequisite = {
+			focus = Dismantle_the_state
+		}
+		completion_reward = {
+			army_experience = 50
+			add_tech_bonus = {
+				category = land_doctrine
+				uses = 3
+				bonus = 1
+			}
+		}
+	}
+	focus = {
+		id = Collective_ownership
+		icon = GFX_goal_ReopenMills
+		cost = 8
+		x = 17
+		y = 5
+		prerequisite = {
+			focus = Dismantle_the_state
+		}
+		completion_reward = {
+			add_ideas = SPR_collectivized_society
+		}
+	}
+	focus = {
+		id = Greater_Autonomy
+		icon = GFX_goal_Greater_Autonomy
+		cost = 8
+		x = 20
+		y = 3
+		prerequisite = {
+			focus = Follow_the_Makhnovite_Legacy
+		}
+		mutually_exclusive = {
+			focus = A_United_Anarchist_State
+		}
+		ai_will_do = { 
+			factor = 10
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_anarchist_path
+             			option = PRA_AN_PATH_STATE 
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Autonomous_Zones
+			    add_idea = Autonomous_Zones_better
+			}
+		}
+	}
+	focus = {
+		id = San_Fran_Autonomous_Zone
+		icon = GFX_goal_Bay_Area_AZ
+		cost = 8
+		x = 20
+		y = 4
+		prerequisite = {
+			focus = Greater_Autonomy
+		}
+		completion_reward = {
+			add_political_power = -50
+		}
+	}
+	focus = {
+		id = Hands_off_Silicon_Valley
+		icon = GFX_goal_Anarchist_Research
+		cost = 8
+		x = 20
+		y = 5
+		prerequisite = {
+			focus = San_Fran_Autonomous_Zone
+		}
+		completion_reward = {
+			add_research_slot = -1
+			add_political_power = 250
+		}
+	}
+	focus = {
+		id = Allow_Inter_zone_Treaties
+		icon = GFX_goal_Interzone_Treaties
+		cost = 8
+		x = 22
+		y = 5
+		prerequisite = {
+			focus = San_Fran_Autonomous_Zone
+		}
+		prerequisite = {
+			focus = Sacramento_Autonomous_Zone
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = Sacramento_Autonomous_Zone
+		icon = GFX_goal_Sacramento_AZ
+		cost = 8
+		x = 24
+		y = 4
+		prerequisite = {
+			focus = Greater_Autonomy
+		}
+		completion_reward = {
+			add_political_power = -50
+			hidden_effect = {
+				SAC = {
+					add_state_core = 366
+				}
+			}
+		}
+	}
+	focus = {
+		id = Empower_Clanton
+		icon = GFX_goal_Empower_Clanton
+		cost = 8
+		x = 24
+		y = 5
+		prerequisite = {
+			focus = Sacramento_Autonomous_Zone
+		}
+		completion_reward = {
+			release_puppet = SAC
+			hidden_effect = {
+				SAC = {
+					load_focus_tree = generic_focus
+				}
+			}
+		}
+	}
+	focus = {
+		id = Los_Angeles_Autonomous_Zone
+		icon = GFX_goal_Hollywood_AZ
+		cost = 8
+		x = 28
+		y = 4
+		prerequisite = {
+			focus = Greater_Autonomy
+		}
+		completion_reward = {
+			add_political_power = -50
+			hidden_effect = {
+				HLY = {
+					add_state_core = 302
+				}
+			}
+		}
+	}
+	focus = {
+		id = Empower_Anarchist_entertainment
+		icon = GFX_goal_Anarchist_TV
+		cost = 8
+		x = 28
+		y = 5
+		prerequisite = {
+			focus = Los_Angeles_Autonomous_Zone
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 0.2
+			}
+			add_political_power = 45
+			release_puppet = HLY
+			hidden_effect = {
+				HLY = {
+					set_cosmetic_tag = LA_Autonomous_Zone
+					load_focus_tree = generic_focus
+					remove_unit_leader = 1888
+					remove_unit_leader = 1889
+					remove_unit_leader = 1890
+					remove_unit_leader = 1891
+					HLY_carson_nonce = {
+						promote_character = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Connect_Seperated_Zones
+		icon = GFX_goal_Anarchist_Trade
+		cost = 8
+		x = 26
+		y = 5
+		prerequisite = {
+			focus = Sacramento_Autonomous_Zone
+		}
+		prerequisite = {
+			focus = Los_Angeles_Autonomous_Zone
+		}
+		completion_reward = {
+			add_ideas = Anarchist_Infrastructure_Projects
+		}
+	}
+	focus = {
+		id = Hakim_Bey_Fufilled
+		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		cost = 8
+		x = 25
+		y = 6
+		prerequisite = {
+			focus = Connect_Seperated_Zones
+		}
+		prerequisite = {
+			focus = Empower_Anarchist_entertainment
+		}
+		prerequisite = {
+			focus = Empower_Clanton
+		}
+		prerequisite = {
+			focus = Allow_Inter_zone_Treaties
+		}
+		prerequisite = {
+			focus = Hands_off_Silicon_Valley
+		}
+		completion_reward = {
+			add_country_leader_trait = Father_of_Anarchism
+		}
+	}
+	focus = {
+		id = Celebration_of_Anarchism
+		icon = GFX_goal_Celebration_of_Anarchism
+		cost = 8
+		x = 15
+		y = 8
+		prerequisite = {
+			focus = A_Bright_future
+			focus = Hakim_Bey_Fufilled
+		}
+		prerequisite = {
+			focus = Collective_ownership
+		}
+		prerequisite = {
+			focus = Peoples_Army
+		}
+		prerequisite = {
+			focus = Free_labour
+		}
+		completion_reward = {
+			hidden_effect = {
+				country_event = { id = AnarchistCalifornia.1 days = 5 } 
+			}
+		}
+	}
+	# Anarchist California Expansion #
+	focus = {
+		id = APRA_Picking_Up_The_Pieces
+		icon = GFX_goal_anti_comintern_pact
+		cost = 8
+		x = 15
+		y = 9
+		prerequisite = {
+			focus = Celebration_of_Anarchism
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = APRA_Electing_A_New_Leader
+		icon = GFX_goal_MOL_census
+		cost = 10
+		x = 15
+		y = 10
+		prerequisite = {
+			focus = APRA_Picking_Up_The_Pieces
+		}
+		completion_reward = {
+			country_event = {
+				id = AnarchistCalifornia.3 
+			}
+		}
+	}
+	focus = {
+		id = APRA_Let_Sleeping_Dogs_Lie
+		icon = GFX_goal_Make_Peace
+		cost = 8
+		x = 15
+		y = 11
+		prerequisite = {
+			focus = APRA_Electing_A_New_Leader
+		}
+		mutually_exclusive = {
+			focus = APRA_Reunify_California_By_Force
+			focus = APRA_Propose_Communalism_As_A_Solution
+		}
+		ai_will_do = { 
+			factor = 80
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_anarchist_path
+             			option = PRA_AN_PATH_STATE 
+          			}
+					has_game_rule = {
+              			rule = PRA_anarchist_path
+             			option = PRA_AN_PATH_AUTO 
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = APRA_Reunify_California_By_Force
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		cost = 2
+		x = 12
+		y = 11
+		available = {
+			has_completed_focus = A_United_Anarchist_State
+		}
+		prerequisite = {
+			focus = APRA_Electing_A_New_Leader
+		}
+		mutually_exclusive = {
+			focus = APRA_Let_Sleeping_Dogs_Lie
+			focus = APRA_Propose_Communalism_As_A_Solution
+		}
+		ai_will_do = { 
+			factor = 10
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_anarchist_path
+             			option = PRA_AN_PATH_QUO 
+          			}
+      			}
+   			}
+		}
+		
+		will_lead_to_war_with = NVD
+		will_lead_to_war_with = THO
+		will_lead_to_war_with = ABG
+		will_lead_to_war_with = CST
+		will_lead_to_war_with = SBB
+		will_lead_to_war_with = FSN
+		will_lead_to_war_with = BKR
+		will_lead_to_war_with = MOJ
+		will_lead_to_war_with = JFR
+		will_lead_to_war_with = MNT
+		will_lead_to_war_with = RWD
+		will_lead_to_war_with = SAC
+		will_lead_to_war_with = HLY
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = NVD
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = THO
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = ABG
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = CST
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = SBB
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FSN
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = BKR
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = MOJ
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = JFR
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = MNT
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = RWD
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = SAC
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = HLY
+			}
+			set_cosmetic_tag = Driver_California
+			create_faction = "American Anarchist Front"
+		}
+	}
+	focus = {
+		id = APRA_Propose_Communalism_As_A_Solution
+		icon = GFX_focus_generic_treaty
+		cost = 12
+		x = 18
+		y = 11
+		available = {
+			has_completed_focus = Greater_Autonomy
+		}
+		prerequisite = {
+			focus = APRA_Electing_A_New_Leader
+		}
+		mutually_exclusive = {
+			focus = APRA_Let_Sleeping_Dogs_Lie
+			focus = APRA_Reunify_California_By_Force
+		}
+		ai_will_do = { 
+			factor = 10
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_anarchist_path
+             			option = PRA_AN_PATH_QUO 
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			NVD = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			THO = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			ABG = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			CST = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			SBB = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			FSN = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			BKR = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			MOJ = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			JFR = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			MNT = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			RWD = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			SAC = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			HLY = {	
+				country_event = { id = AnarchistCalifornia.4 hours = 2 } 
+			}
+			set_cosmetic_tag = Bookchin_California
+			create_faction = "United Communes of America"
+		}
+	}
+	focus = {
+		id = APRA_Memories_of_Berkley
+		icon = GFX_focus_por_workers_of_iberia
+		cost = 8
+		x = 12
+		y = 12
+		available = { 
+			NOT = { 
+				country_exists = NVD 
+				country_exists = THO
+				country_exists = ABG
+				country_exists = CST
+				country_exists = SBB
+				country_exists = FSN
+				country_exists = BKR
+				country_exists = MOJ
+				country_exists = JFR
+				country_exists = MNT
+				country_exists = RWD
+				country_exists = SAC
+				country_exists = HLY
+			}
+		}
+		prerequisite = {
+			focus = APRA_Reunify_California_By_Force
+		}
+		completion_reward = {
+			every_state = {
+				LIMIT = {
+					is_owned_by = PRA
+				}
+				add_core_of = PRA
+			}
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = APRA_Learn_From_The_Rojava 
+		icon = GFX_goal_PRA_Learn_from_the_Rojava
+		cost = 10
+		x = 18
+		y = 12
+		available = { 
+			NOT = { 
+				country_exists = NVD 
+				country_exists = THO
+				country_exists = ABG
+				country_exists = CST
+				country_exists = SBB
+				country_exists = FSN
+				country_exists = BKR
+				country_exists = MOJ
+				country_exists = JFR
+				country_exists = MNT
+				country_exists = RWD
+				country_exists = SAC
+				country_exists = HLY
+			}
+		}
+		prerequisite = {
+			focus = APRA_Propose_Communalism_As_A_Solution
+		}
+		completion_reward = {
+			every_state = {
+				LIMIT = {
+					is_owned_by = PRA
+				}
+				add_core_of = PRA
+			}
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = APRA_By_Any_Means_Necessary
+		icon = GFX_focus_spr_masters_of_our_own_fate
+		cost = 8
+		x = 12
+		y = 13
+		prerequisite = {
+			focus = APRA_Memories_of_Berkley
+		}
+		completion_reward = {
+			add_ideas = APRA_By_Any_Means_Necessary
+			custom_effect_tooltip = PRA_Convincing_The_Populace_tt
+			unlock_decision_tooltip = PRA_Integrate_The_Pacific
+			unlock_decision_tooltip = PRA_Integrate_Cascadia
+			unlock_decision_tooltip = PRA_Integrate_The_Northern_Rockies
+			unlock_decision_tooltip = PRA_Integrate_The_Southwest
+			unlock_decision_tooltip = PRA_Integrate_The_Great_Plains
+			unlock_decision_tooltip = PRA_Integrate_Texas 
+			unlock_decision_tooltip = PRA_Integrate_The_Rust_Belt
+			unlock_decision_tooltip = PRA_Integrate_The_South
+			unlock_decision_tooltip = PRA_Integrate_The_Northeast
+		}
+	}
+	focus = {
+		id = APRA_Democratic_Communalism
+		icon = GFX_focus_prc_agrarian_socialism
+		cost = 8
+		x = 18
+		y = 13
+		prerequisite = {
+			focus = APRA_Learn_From_The_Rojava
+		}
+		completion_reward = {
+			add_ideas = APRA_Democratic_Communalism_Trait
+			custom_effect_tooltip = PRA_Establish_Autonomous_Communes_tt
+			unlock_decision_tooltip = PRA_Integrate_The_Pacific_Commune
+			unlock_decision_tooltip = PRA_Integrate_Cascadian_Commune
+			unlock_decision_tooltip = PRA_Establish_The_Mountain_Commune
+			unlock_decision_tooltip = PRA_Establish_The_Midwest_Commune
+			unlock_decision_tooltip = PRA_Establish_The_Southern_Commune
+			unlock_decision_tooltip = PRA_Establish_The_Northeast_Commune
+		}
+	}
+	focus = {
+		id = APRA_Exporting_The_Revolution
+		icon = GFX_focus_spr_anarchism_knows_no_borders
+		cost = 3
+		x = 15
+		y = 14
+		prerequisite = {
+			focus = APRA_By_Any_Means_Necessary
+			focus = APRA_Democratic_Communalism
+		}
+		completion_reward = {
+		
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_Pacific
+		icon = GFX_goal_focus_battlefleet
+		cost = 5
+		x = 7
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			ALA = {
+				exists = no
+			}
+			PAC = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = ALA
+		will_lead_to_war_with = PAC
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = ALA 
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = PAC
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_Cascadia
+		icon = GFX_focus_MON_Intervene_In_Cascadia
+		cost = 5
+		x = 9
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			CAS = {
+				exists = no
+			}
+			LIB = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = LIB
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = CAS 
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = LIB
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_Northern_Rockies
+		icon = GFX_focus_GRE_a_land_of_mountains
+		cost = 5
+		x = 11
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			MON = {
+				exists = no
+			}
+			LYM = {
+				exists = no
+			}
+			BKF = {
+				exists = no
+			}
+			IDA = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = LYM
+		will_lead_to_war_with = BKF
+		will_lead_to_war_with = IDA
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = MON
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = LYM
+			}
+		
+			create_wargoal = {
+				type = annex_everything 
+				target = BKF
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = IDA
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_Soutwest
+		icon = GFX_goal_Invade_Arizona
+		cost = 5
+		x = 13
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			MOL = {
+				exists = no
+			}
+			UNV = {
+				exists = no
+			}
+			AFO = {
+				exists = no
+			}
+			LAS = {
+				exists = no
+			}
+			UAA = {
+				exists = no
+			}
+			HOP = {
+				exists = no
+			}
+			NAV = {
+				exists = no
+			}
+			TOH = {
+				exists = no
+			}
+			UTA = {
+				exists = no
+			}
+			SIN = {
+				exists = no
+			}
+			UCL = {
+				exists = no
+			}
+			HAM = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = UNV
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = LAS
+		will_lead_to_war_with = UAA
+		will_lead_to_war_with = HOP
+		will_lead_to_war_with = NAV
+		will_lead_to_war_with = TOH
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = UCL
+		will_lead_to_war_with = HAM
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = MOL
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = UNV
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = AFO
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = LAS
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = UAA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = HOP
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = NAV
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = TOH
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = UTA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = SIN
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = UCL
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = HAM
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_Great_Plains
+		icon = GFX_goal_Anti_Trump_Flag
+		cost = 5
+		x = 15
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			USA = {
+				exists = no
+			}
+			MIN = {
+				exists = no
+			}
+			MIL = {
+				exists = no
+			}
+			MNS = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = USA
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = MIL
+		will_lead_to_war_with = MNS
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = USA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = MIN
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = MIL
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = MNS
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_Texas
+		icon = GFX_goal_Texan_Coup
+		cost = 5
+		x = 17
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			TEX = {
+				exists = no
+			}
+			FTA = {
+				exists = no
+			}
+			OKL = {
+				exists = no
+			}
+			LOU = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = TEX
+		will_lead_to_war_with = FTA
+		will_lead_to_war_with = OKL
+		will_lead_to_war_with = LOU
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = TEX
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = FTA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = OKL
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = LOU
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_Rust_Belt
+		icon = GFX_goal_MOL_work_for
+		cost = 5
+		x = 19
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			GLA = {
+				exists = no
+			}
+			KMT = {
+				exists = no
+			}
+			NPA = {
+				exists = no
+			}
+			ISA = {
+				exists = no
+			}
+			DET = {
+				exists = no
+			}
+			AFS = {
+				exists = no
+			}
+			KFC = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = GLA
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = NPA
+		will_lead_to_war_with = ISA
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = AFS
+		will_lead_to_war_with = KFC
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = GLA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = KMT
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = NPA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = ISA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = DET
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = AFS
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = KFC
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_South
+		icon = GFX_goal_attack_csa
+		cost = 5
+		x = 21
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			CSA = {
+				exists = no
+			}
+			KKK = {
+				exists = no
+			}
+			ZIO = {
+				exists = no
+			}
+			LGB = {
+				exists = no
+			}
+			AFR = {
+				exists = no
+			}
+			CSB = {
+				exists = no
+			}
+			APA = {
+				exists = no
+			}
+			FLO = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = KKK
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = LGB
+		will_lead_to_war_with = AFR
+		will_lead_to_war_with = CSB
+		will_lead_to_war_with = APA
+		will_lead_to_war_with = FLO
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = CSA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = KKK
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = ZIO
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = LGB
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = AFR
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = CSB
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = APA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = FLO
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_The_Northeast
+		icon = GFX_goal_Drain_the_Swamp
+		cost = 5
+		x = 23
+		y = 15
+		prerequisite = {
+			focus = APRA_Exporting_The_Revolution
+		}
+		bypass = {
+			NRA = {
+				exists = no
+			}
+			VIR = {
+				exists = no
+			}
+			TIM = {
+				exists = no
+			}
+			FRA = {
+				exists = no
+			}
+			NEW = {
+				exists = no
+			}
+		}
+		
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = TIM
+		will_lead_to_war_with = FRA
+		will_lead_to_war_with = NEW
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = NRA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = VIR
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = TIM
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = FRA
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = NEW
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_Canada
+		icon = GFX_goal_The_Canadian_Gamble
+		cost = 5
+		x = 12
+		y = 17
+		available = {
+			NOT = {
+				country_exists = ANA
+			}
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Pacific
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Cascadia
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northern_Rockies
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Soutwest
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Great_Plains
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Texas
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Rust_Belt
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_South
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northeast
+		}
+		mutually_exclusive = {
+			focus = APRA_Bring_Kanata_Into_The_Fold
+		}
+		
+		will_lead_to_war_with = CAN
+		will_lead_to_war_with = QUE
+		will_lead_to_war_with = MRT
+		will_lead_to_war_with = ONT
+		will_lead_to_war_with = NUN
+		will_lead_to_war_with = ALT
+		will_lead_to_war_with = ARY
+		will_lead_to_war_with = WPC
+		will_lead_to_war_with = VAN
+		will_lead_to_war_with = BRC
+		will_lead_to_war_with = TEM
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = CAN
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = QUE
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = MRT
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = ONT
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = NUN
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = ALT
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = ARY
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = WPC
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = VAN
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = BRC
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = TEM
+			}
+			unlock_decision_tooltip = PRA_Free_Canada
+		}
+	}
+	focus = {
+		id = APRA_Bring_Kanata_Into_The_Fold
+		icon = GFX_goal_generic_alliance
+		cost = 5
+		x = 14
+		y = 17
+		available = {
+			country_exists = ANA
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Pacific
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Cascadia
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northern_Rockies
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Soutwest
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Great_Plains
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Texas
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Rust_Belt
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_South
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northeast
+		}
+		mutually_exclusive = {
+			focus = APRA_Liberate_Canada
+		}
+		completion_reward = {
+			ANA = {	
+				country_event = { id = AnarchistCalifornia.5 hours = 2 } 
+			}
+		}
+	}
+	focus = {
+		id = APRA_Liberate_Mexico
+		icon = GFX_goal_ENG_Mexico_Policy
+		cost = 5
+		x = 16
+		y = 17
+		available = {
+			NOT = {
+				country_exists = ZAP
+				country_exists = YUC
+			}
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Pacific
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Cascadia
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northern_Rockies
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Soutwest
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Great_Plains
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Texas
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Rust_Belt
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_South
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northeast
+		}
+		mutually_exclusive = {
+			focus = APRA_Propose_An_Alliance_With_The_Zapatistas
+		}
+		
+		will_lead_to_war_with = BJC
+		will_lead_to_war_with = RMX
+		will_lead_to_war_with = WMX
+		will_lead_to_war_with = CAR
+		will_lead_to_war_with = ADF
+		will_lead_to_war_with = RIO
+		will_lead_to_war_with = PVB
+		
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything 
+				target = BJC
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = RMX
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = WMX
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = CAR
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = ADF
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = RIO
+			}
+			create_wargoal = {
+				type = annex_everything 
+				target = PVB
+			}
+			unlock_decision_tooltip = PRA_Free_Mexico
+		}
+	}
+	focus = {
+		id = APRA_Propose_An_Alliance_With_The_Zapatistas
+		icon = GFX_goal_generic_alliance
+		cost = 5
+		x = 18
+		y = 17
+		available = {
+				country_exists = ZAP
+				country_exists = YUC
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Pacific
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Cascadia
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northern_Rockies
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Soutwest
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Great_Plains
+		}
+		prerequisite = {
+			focus = APRA_Liberate_Texas
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Rust_Belt
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_South
+		}
+		prerequisite = {
+			focus = APRA_Liberate_The_Northeast
+		}
+		mutually_exclusive = {
+			focus = APRA_Liberate_Mexico
+		}
+		completion_reward = {
+			ZAP = {	
+				country_event = { id = AnarchistCalifornia.5 hours = 2 } 
+			}
+			YUC = {	
+				country_event = { id = AnarchistCalifornia.5 hours = 2 } 
+			}
+		}
+	}
+}

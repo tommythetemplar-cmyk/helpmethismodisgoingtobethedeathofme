@@ -1,0 +1,1038 @@
+characters={
+
+	### Country Leaders ###
+	HOP_herman_honaie = {
+		name = HOP_herman_honaie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/hopi.dds"
+				small = "gfx/interface/ideas/HOP/herman_honai_advisor.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/HOP/herman_honai_advisor.dds"
+			}
+		}
+		#country_leader = { #Herman actually hasn't been leader since 2018!!!
+		#	ideology = anarcho_capitalism
+		#	traits = {}
+		#	expire = "2060.1.1.1"
+		#	id = -1
+		#}
+		country_leader = {
+			ideology = liberal
+			traits = {}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_herman_honaie_advisor
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				
+			}
+			traits = {
+				HOP_reluctant_collaborator #Herman fucking HATES Timothy
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	HOP_timothy_nuvangyaoma = {
+		name = "Timothy Nuvangyaoma"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/timothy_nuvangyaoma.tga"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_capitalism
+			traits = {
+				Alcoholic
+			}
+		}
+	}
+	HOP_james_mason = {
+		name = HOP_james_mason
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAS/siege.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/HOP/James_Mason_General.dds"
+				large = "gfx/leaders/CAS/siege.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JAMES_MASON"
+			ideology = neonazism
+			traits = { read_siege }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits={ politically_connected trait_reckless harsh_leader guerilla_fighter } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1488
+			visible = { has_country_flag = hop_nazis_are_here }
+		}
+	}
+	HOP_augustus_sol_invictus = {
+		name = HOP_augustus_sol_invictus
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/InvictusEmperor.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/HOP/Augustus_Sol_Invictus_General.dds"
+				large = "gfx/leaders/HOP/Invictus.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_AUGUSTUS_SOL_INVICTUS_LEADER"
+			ideology = neonazism
+			traits = { neo_nazi_caesar }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { politically_connected media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1489
+			visible = { 
+				OR = {
+					has_country_flag = hop_nazis_are_here
+					has_completed_focus = BRA_pagan_alliance
+				}
+			}
+		}
+	}
+	HOP_paul_miller = {
+		name = HOP_paul_miller
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/miller.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/HOP/Paul_Miller_General.dds"
+				large = "gfx/leaders/HOP/miller.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_PAUL_MILLER"
+			ideology = neonazism
+			traits = { Gypsy_Crusader }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { media_personality harsh_leader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1491
+			visible = { 
+				OR = { 
+					has_country_flag = hop_nazis_are_here 
+					original_tag = NAV 
+				}
+			}
+		}
+	}
+	HOP_brandon_russell = {
+		name = HOP_brandon_russell
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/russell.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/HOP/Brandon_Russell_General.dds"
+				large = "gfx/leaders/HOP/russell.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_BRANDON_RUSSELL"
+			ideology = neonazism
+			traits = { HOP_godfather_of_new_american_nazism }
+			expire = "2060.1.1.1"
+		}
+		corps_commander = {
+			traits = { war_hero trait_cautious infantry_leader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { 
+				OR = {
+					has_country_flag = hop_nazis_are_here
+					original_tag = LAS
+				}
+			}
+		}
+	}
+	HOP_daniel_larson = { #SECRET LEADER - DON'T LET ANYONE IN PUBLIC CHATS KNOW ABOUT THIS
+		name = HOP_daniel_larson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/daniel_larson.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_DANIEL_LARSON"
+			ideology = despotism
+			traits = { 
+				HOP_daniel_larson_mr_president
+				cripple_trait
+				trait_terrifying_presence
+			}
+		}
+	}
+
+	HOP_cailen_cambeul = {
+		name = "Cailen Cambeul"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/cailen_cambeul.dds"
+			}
+		}
+	}
+	
+	### Military Leaders ###
+	HOP_kevin_strom = {
+		name = HOP_kevin_strom
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Kevin_Strom_General.dds"
+				large = "gfx/leaders/HOP/strom.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1492
+			visible = { 
+				OR = {
+					has_country_flag = hop_nazis_are_here
+					AND = {
+						original_tag = RVR
+						has_government = autocratic
+					}
+				}
+			}
+		}
+		#advisor = {
+		#	slot = political_advisor
+		#	idea_token = HOP_kevin_strom
+		#	cost = 150
+		#	allowed = {
+		#		tag = HOP
+		#	}
+		#	available = {
+		#		has_government = autocratic
+		#	}
+		#	traits = {
+		#		nationalist_journalist
+		#	}
+		#	ai_will_do = {
+		#		factor = 5
+		#	}
+		#}
+	}
+	HOP_mark_collett = {
+		name = HOP_mark_collett
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Mark_Collett_General.dds"
+				large = "gfx/leaders/HOP/collett.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected winter_specialist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1493
+			visible = { 
+				OR = { 
+					has_country_flag = hop_british_nazis 
+					has_completed_focus = NAB_Open_Up_Our_Political_Sphere
+				}
+			}
+		}
+	}
+	HOP_davis_jefferson = {
+		name = HOP_davis_jefferson
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/HOP/Davis_Jefferson.tga"
+			}
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = HOP_raise_the_militias }
+		}
+	}
+	HOP_christopher_sherman = {
+		name = HOP_christopher_sherman
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/HOP/Christopher_Sherman.tga"
+			}
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = HOP_raise_the_militias }
+		}
+	}
+	HOP_daniel_burnside = {
+		name = HOP_daniel_burnside
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Daniel_Burnside_General.dds"
+				large = "gfx/leaders/HOP/Daniel_Burnside.tga"
+			}
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { 
+				OR = {
+					has_completed_focus = HOP_lebensraum_rising 
+					original_tag = NAV
+				}
+			}
+		}
+	}
+	HOP_denys_prokopenko = {
+		name = HOP_denys_prokopenko
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Denys_Prokopenko_General.dds"
+				large = "gfx/leaders/HOP/denys_prokopenko.png"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero brilliant_strategist infantry_leader } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			visible = { has_completed_focus = HOP_azov_in_exile }
+		}
+	}
+	HOP_mykyta_nadtochiy = {
+		name = HOP_mykyta_nadtochiy
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Mykyta_Nadtochiy_General.dds"
+				large = "gfx/leaders/HOP/mykyta_nadtochiy.png"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero guerilla_fighter } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { 
+				AND = {
+					has_completed_focus = HOP_azov_in_exile 
+					has_completed_focus = HOP_ukrainian_war_veterans
+				}
+			}
+		}
+	}
+	HOP_denis_valliullovich_gariyev = {
+		name = HOP_denis_valliullovich_gariyev
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Denis_Gariyev_General.dds"
+				large = "gfx/leaders/HOP/denis_valliullovich_gariyev.png"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero guerilla_fighter } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { 
+				AND = {
+					has_completed_focus = HOP_the_imperial_legion
+					has_completed_focus = HOP_ukrainian_war_veterans
+				}
+			}
+		}
+	}
+	HOP_don_black = {
+		name = HOP_don_black
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Don_Black_Advisor.dds"
+				large = "gfx/leaders/HOP/don_black.png"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/HOP/Don_Black_Advisor.dds"
+				large = "gfx/leaders/HOP/don_black.png"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality harsh_leader } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				OR = { 
+					has_completed_focus = HOP_host_stormfront
+					original_tag = KKK
+				}
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_don_black
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_completed_focus = HOP_host_stormfront
+			}
+			traits = {
+				national_propagandist
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HOP_michail_chkhikvishvili = {
+		name = "Michail Chkhikvishvili" #'Commander Butcher'
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Michail_Chkhikvishvili_General.dds"
+				large = "gfx/leaders/HOP/commander_butcher.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_michail_chkhikvishvili
+			cost = 95
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_completed_focus = HOP_crisis_in_kiev
+			}
+			traits = {
+				GER_reich_minister_foreign_affairs_ribbentrop
+			}
+			on_add = {
+				hidden_effect = {
+					HOP_michail_chkhikvishvili = { unit_leader_event = { id = tribal.29 days = 182 } }
+				}
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	HOP_joshua_caleb_sutter = {
+		name = "Joshua Sutter"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/josh_sutter.tga"
+				small = "gfx/interface/ideas/HOP/Josh_Sutter_General.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/HOP/Josh_Sutter_General.dds"
+				large = "gfx/leaders/HOP/josh_sutter.tga"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected inflexible_strategist organizer hidden_sympathies }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+			visible = { 
+				OR = {
+					has_country_flag = hop_nazis_are_here
+					has_completed_focus = USA_PB_path
+				}
+			}
+		}
+	}
+	HOP_kenneth_leland_morgan = {
+		name = "Kenneth Morgan"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Kenneth_Morgan_General.dds"
+				large = "gfx/leaders/HOP/kenneth_morgan.tga"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer media_personality trait_reckless }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { 
+				#has_completed_focus = HOP_For_Aryans #this will make him disappear when new tree is loaded
+				OR = { has_country_flag = HOP_kenneth_morgan_recruited original_tag = KKK }
+			}
+		}
+	}
+	
+	#ADVISORS
+	HOP_erich_gliebe = {
+		name = HOP_erich_gliebe
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Erich_Gliebe_Advisor.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOP/erich_gliebe.png" #can become a leader in NAV
+				small = "gfx/interface/ideas/HOP/Erich_Gliebe_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_erich_gliebe
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				prince_of_terror
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	#HOP_nick_land = {	#USED IN NAB!!!
+	#	name = HOP_nick_land
+	#	portraits = {
+	#		army = {
+	#			#small = "gfx/interface/ideas/HOP/"
+	#		}
+	#		civilian = {
+	#			#small
+	#		}
+	#	}
+	#	advisor = {
+	#		slot = political_advisor
+	#		idea_token = HOP_nick_land
+	#		cost = 150
+	#		allowed = {
+	#			tag = HOP
+	#		}
+	#		available = {
+	#			has_country_flag = hop_british_nazis 
+	#		}
+	#		traits = {
+	#			technocrat
+	#		}
+	#		ai_will_do = {
+	#			factor = 5
+	#		}
+	#	}
+	#}
+	HOP_burt_colucci = {
+		name = "Burt Colucci"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Burt_Colucci_Advisor.dds"
+				large = "gfx/leaders/HOP/fat_bastard.tga"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/HOP/Burt_Colucci_Advisor.dds"
+				large = "gfx/leaders/HOP/fat_bastard.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_burt_colucci
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				national_socialist_paramilitarist
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	HOP_jeff_schoep = {
+		name = "Jeff Schoep"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Jeff_Schoep_Advisor.dds"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/HOP/Jeff_Schoep_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_jeff_schoep
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				appeaser
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	HOP_harry_hughes = {
+		name = "Harry Hughes"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Harry_Hughes_Advisor.dds"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/HOP/Harry_Hughes_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_harry_hughes
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				tenacious_negotiator
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	HOP_joel_patterson = {
+		name = "Joel Patterson"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Joel_Patterson_Advisor.dds"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/HOP/Joel_Patterson_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_joel_patterson
+			cost = 150
+			allowed = {
+				tag = HOP
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				war_industrialist
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	HOP_rocky_joe_suhayda = {
+		name = "Rocky Suhayda"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Rocky_Suhayda_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_rocky_suhayda_advisor
+			cost = 150
+			available  = {
+				has_government = autocratic
+				has_intelligence_agency  = yes 
+			}
+			allowed  = {
+				has_dlc = "La Resistance"
+			}
+			traits = {
+				 head_of_intelligence
+			}
+		}
+	}
+	HOP_chris_polhaus = {
+		name = "Christopher Pohlhaus"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Chris_Polhaus_Advisor.dds"
+				large = "gfx/leaders/HOP/christopher_pohlhaus.tga"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/HOP/Chris_Polhaus_Advisor.dds"
+				large = "gfx/leaders/HOP/christopher_pohlhaus.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_chris_polhaus_advisor
+			cost = 150
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 quartermaster_general
+			}
+		}
+	}
+	HOP_jon_minadeo = {
+		name = "Jon Minadeo Jr."
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Jon_Minadeo_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_john_minadeo_advisor
+			cost = 150
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 JUNO_fascist_educator JUNO_unpopular #this jabrony is actually a fucking LOSER lol
+			}
+		}
+	}
+	HOP_matt_hale = {
+		name = "Matt Hale"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Matt_Hale_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HOP_matt_hale_advisor
+			cost = 150
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 JUNO_fascist_theologian
+			}
+		}
+	}
+	#army advisors
+	HOP_william_white_williams = {
+		name = "William W. Williams"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/william_williams_Advisor.dds"
+				large = "gfx/leaders/HOP/william_w_williams.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = HOP_william_williams_advisor
+			cost = 120
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_chief_offensive_3
+			}
+		}
+		field_marshal = {
+			traits={ old_guard politically_connected commando skilled_staffer expert_delegator } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				OR = {
+					has_country_flag = hop_nazis_are_here
+					AND = {
+						original_tag = RVR
+						has_government = autocratic
+					}
+				}
+			}
+		}
+	}
+	HOP_sidney_horton = {
+		name = "Sidney Horton"
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Sidney_Horton_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HOP_sidney_horton_advisor
+			cost = 100
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_regrouping_2
+			}
+		}
+	}
+	HOP_michael_birdsong = {
+		name = "Viper Birdsong"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/michael_birdsong_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HOP_michael_birdsong_advisor
+			cost = 50
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_CombinedArms_1
+			}
+		}
+	}
+	HOP_tyler_wentzel = {
+		name = "Tyler Wentzel"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/tyler_wentzel_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HOP_tyler_wentzel_advisor
+			cost = 50
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_entrenchment_1
+			}
+		}
+	}
+	HOP_parker_anthony_wilson = {
+		name = "Parker A. Wilson"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/parker_anthony_wilson_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HOP_parker_wilson_advisor
+			cost = 50
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_armored_1
+			}
+		}
+	}
+	HOP_benjamin_drake_daley = {
+		name = "Benjamin Daley"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/ben_daley_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HOP_ben_daley_advisor
+			cost = 150
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_regrouping_3
+			}
+		}
+	}
+	HOP_eric_the_butcher_fairburn = {
+		name = "Eric Fairburn" #the butcher
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/eric_fairburn_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HOP_eric_fairburn_advisor
+			cost = 100
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 army_logistics_2
+			}
+		}
+	}
+	HOP_william_johnson = {
+		name = "William D. Johnson"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/william_johnson_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief #honestly just needed an air chief. if anyone finds a better candidate tell me asap!
+			idea_token = HOP_william_johnson_advisor
+			cost = 50
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 air_chief_reform_1
+			}
+		}
+	}
+	#theorist
+	HOP_jamie_kelson = {
+		name = "Jamie Kelso"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/jamie_kelso_Advisor.dds" #yes this is the  best photo of him I can find lol
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = HOP_jamie_kelso_advisor
+			cost = 100
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 military_theorist
+			}
+		}
+	}
+	HOP_billy_roper = {
+		name = "Billy Roper"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/billy_roper_Advisor.dds"
+			}
+		}
+		advisor = {
+			slot = navy_chief #honestly just needed an navy chief. if anyone finds a better candidate tell me asap!
+			idea_token = HOP_billy_roper_advisor
+			cost = 50
+			available  = {
+				has_government = autocratic
+			}
+			allowed  = {
+				tag = HOP
+			}
+			traits = {
+				 navy_chief_old_guard
+			}
+		}
+	}
+}

@@ -1,0 +1,29 @@
+
+state={
+	id=20
+	name="STATE_20"
+	provinces={
+		535 979 2190 2486 2574 4151 5086 5437 6485 6508 6513 6514 12021 12024 12025
+	}
+		history={
+		owner = CAN
+		add_core_of = CAN
+		add_core_of = MRT
+
+		buildings = {
+			infrastructure = 2
+			air_base = 4
+		}
+		victory_points = {
+		 	6485 1
+		}
+		victory_points = {
+		 	5437 1
+		}
+	}
+ 
+ 
+ state_category=wasteland
+ manpower=2429
+	buildings_max_level_factor=1.000
+}

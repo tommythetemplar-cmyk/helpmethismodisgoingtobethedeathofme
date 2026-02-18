@@ -1,0 +1,719 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_possible_country = {
+				add_dynamic_modifier = { modifier = resource_import_cost }
+				set_variable = { resource_import_political_power_cost = 0 }
+				set_variable = { resource_import_consumer_goods_factor = 0 }
+				additional_brigade_column_size = 1
+				add_dynamic_modifier = { modifier = fuel_mechanic}
+				set_variable = {
+					var = expense_mil
+					value = 0
+				} 
+				set_variable = {
+					var = expense_civs
+					value = 0
+				} 
+				set_variable = {
+					var = fuel_rationing
+					value = 0
+				} 
+				set_variable = {
+					var = fuel_lost
+					value = 0
+				}
+				if = {
+					limit = {
+						has_game_rule = { rule = Join_faction option = BLOCKED}
+					}
+					set_rule = {
+    						desc = RULE_OPTION_BLOCKED
+    						can_join_factions = no
+					}
+				}
+			}
+			every_possible_country = {
+				limit = {
+					OR = {
+						tag = CHI
+						tag = PAN
+						tag = COS
+						tag = ELS
+						tag = GUA
+						tag = BLZ
+						tag = HON
+						tag = NIC
+					}
+				}
+				add_to_array = {
+					array = global.central_american_countries
+					value = THIS.id
+				}
+			}
+			every_possible_country = {
+				limit = {
+					OR = {
+						tag = SKN
+						tag = AGB
+						tag = DMC
+						tag = SLC
+						tag = BBS
+						tag = SVG
+						tag = GDA
+						tag = CUC
+						tag = HBI
+						tag = HCI
+						tag = BAH
+						tag = DOM
+						tag = HAI
+						tag = CUB
+						tag = CAY
+						tag = GTB
+						tag = JAM
+						tag = BER
+						tag = TAT
+						tag = VII
+					}
+				}
+				add_to_array = {
+					array = global.caribbean_countries
+					value = THIS.id
+				}
+			}
+			USA = {
+				random_list = {
+					1 ={
+						news_event = {
+    						id = News_events.16
+    						days = 365 #will be 365
+    						random_days = 730 #will be 730
+						}
+					}
+					19 = {
+
+					}
+				}
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "reagan_speech"
+				}
+			}
+			FLO = {
+				if = {
+					limit = {
+						is_ai = no
+						USA = { is_ai = yes }
+					}
+					play_song = "fuentes_speech"
+				}
+				add_ideas = {
+					FLO_tourism
+				}
+			}
+			
+			CAN = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "out_for_a_rip"
+				}
+			}
+			
+			AFS = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "ohio"
+				}
+			}
+			
+			LIB = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "keep_your_rifle_by_your_side"
+				}
+			}
+			
+			NEW = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "well_have_our_home"
+				}
+			}
+			
+			NAV = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "epwd"
+				}
+			}
+			
+			TOH = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "epwd"
+					country_event = {
+						id = hoya_heya.3
+					}
+				}
+			}
+			
+			PRA = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "cali_dreamin"
+				}
+			}
+			
+			CSA = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "kanye_2"
+				}
+			}
+
+			ENG = {
+				if = {
+					limit = {
+						is_ai = no
+					}
+					play_song = "over_the_hills_and_far_away_sharpe"
+				}
+			}
+			
+			#FRA = {
+				#country_event = {
+				#	id = generic.27
+				#	days = 60
+				#}
+				#country_event = bidone_pathguides.0
+			#}
+			#GRL = {
+				#country_event = bidone_pathguides.0
+			#}
+			
+			#TEX = {
+				#country_event = {
+				#	id = texas_path_guides.7
+				#	days = 10
+				#}
+				#country_event = bidone_pathguides.0
+			#}
+
+			ENG = {
+				news_event = {
+					id = News_events.36
+					days = 82
+				}
+				news_event = {
+					id = News_events.37
+					days = 625
+				}
+				news_event = {
+					id = News_Events_Trigger.38
+					days = 1480
+				}
+				news_event = {
+					id = News_events.39
+					days = 2757
+				}
+				news_event = {
+					id = News_events.40
+					days = 1320
+				}
+				news_event = {
+					id = News_events.41
+					days = 3511
+				}
+			}
+			COL = {
+				news_event = {
+					id = News_events.42
+					days = 6280
+				}
+			}
+			
+			GKJ = {
+				add_ideas = {
+					GKJ_unstable_gov
+					GKJ_disorganized_military
+					GKJ_crippled_industrial_sector
+				}
+			}
+
+			LAS = {
+				inherit_technology = UTA #just incase we change UTA's tech around at all. Keeps it dynamic!
+			}
+			
+			every_country = {
+				if = {
+					limit = {
+						NOT = {
+							tag = CAN
+							tag = MEX
+							tag = BAH
+							tag = CUB
+							tag = BER
+							tag = GUA
+							tag = BLZ
+							tag = ELS
+							tag = HON
+							tag = JAM
+							tag = HAI
+							tag = DOM
+							tag = PUE
+							tag = ENG
+							tag = FFR
+							tag = TAT
+							tag = VEN
+							tag = HOL
+							tag = COL
+							tag = PAN
+							tag = COS
+							tag = NIC
+							tag = BEF
+							tag = PAC
+							tag = GTB
+							tag = CAY
+							tag = GRL
+						}
+					}
+					every_owned_state = {
+						set_state_flag = part_of_america
+						add_to_array = {
+    							array = global.part_of_USA
+    							value = THIS
+						}
+					}
+				}			
+			}
+			every_state = { #Give each country 2 trains per owned state
+				owner = {
+					add_equipment_to_stockpile = {
+    					type = train_equipment
+    					amount = 2
+    					producer = ROOT
+					}
+				}
+			}
+			every_country = {
+				if = {
+					limit = { is_ai = no }
+					country_event = {
+						id = super_event_sound.1
+						days = 1
+					}
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				set_variable = {
+					MAA_opener_show = 0
+				}
+				set_variable = {
+					tech_show = 0
+				}
+				set_variable = {
+					mechanic_show = 0
+				}
+				set_variable = {
+					changelog_show = 0
+				}
+				set_variable = {
+					credit_show = 0
+				}
+				set_variable = {
+					lore_show = 0
+				}
+				set_variable = {
+					country_info_show = 1
+				}
+			}
+			every_possible_country = {
+				limit = {
+					is_ai = yes
+				}
+				set_variable = {
+					MAA_opener_show = 1
+				}
+				set_variable = {
+					tech_show = 0
+				}
+				set_variable = {
+					mechanic_show = 0
+				}
+				set_variable = {
+					changelog_show = 0
+				}
+				set_variable = {
+					credit_show = 0
+				}
+				set_variable = {
+					lore_show = 0
+				}
+				set_variable = {
+					country_info_show = 1
+				}
+			}
+
+		}
+	}
+	on_peaceconference_ended = {
+		effect = {
+			if = {
+				limit = {
+					#победитель
+					FROM = { original_tag = ISA } #проигравший
+				}
+				every_state = {
+					limit = {
+						is_core_of = ISA
+					}
+					remove_core_of = ISA
+				}
+				GTB = { country_event = { id = cub.1 days = 1 } }
+			}
+			#else_if = {
+			#	limit = {
+			#		original_tag = USA #победитель
+			#		FROM = { original_tag = NPA } #проигравший
+			#	}
+			#	USA = {
+			#		country_event = { id = maga.7 days = 6 } #this event now fires by focus.
+			#	}
+			#}
+			else_if = {
+				limit = {
+					has_country_flag = temp_alliance
+					NOT = {has_war = yes}
+				}
+				leave_faction = yes
+				clr_country_flag = temp_alliance
+			}
+			else_if = {
+				limit = {
+					original_tag = HOP #победитель
+					FROM = { original_tag = NAV } #проигравший
+				}
+				NAV = {
+					NAV_michael_hopp = {
+						set_nationality = KMT
+					}
+				}
+				KMT = {
+					add_country_leader_role = {
+					    character = NAV_michael_hopp
+					    promote_leader = yes
+					    country_leader = {
+					        ideology = communism
+					        traits = { labor_defense_organizer }
+					    }
+					}
+				}
+			}
+		}
+	}
+	on_civil_war_end = { 
+		effect = {
+			if = {
+				limit = { #Legacy code is commented out
+					original_tag = KFC
+					has_government = autocratic
+					#SKY = {
+					#exists = no
+					#}
+				}
+				CSA = {
+					#puppet = ROOT
+					country_event = {
+    						id = kentucky.14
+    						days = 2
+					}
+					
+					#declare_war_on = {
+    					#	target = SKY
+    					#	type = annex_everything
+					#}
+				}
+			}
+		}
+	}
+	on_monthly_CSA = { 
+		effect = {
+			if = {
+				limit = {tag = CSA has_completed_focus = CSA_ch_return_god_his_favour}
+				set_temp_variable = { div = Preach_con}
+				subtract_from_temp_variable = { div = 0.5 }
+				divide_temp_variable = { div = 10 }
+				add_to_variable = {
+					var = mil_loyal
+					value = div
+				}
+				add_to_variable = {
+					var = pop_faith
+					value = div
+				}
+				CSA_dynamic_faith = yes
+				if = {
+					limit = {
+						check_variable = {
+							var = mil_loyal
+							value = 0.1
+							compare = less_than
+						}
+					}
+					country_event = {
+    						id = south.58
+						days = 2
+					} 
+				}
+			}
+		}
+	}
+	# PRA invades the WCZ first #
+	on_declare_war = { 
+		effect = {
+			if = {
+				limit = {
+					FROM = {tag = IDA}
+					ROOT = {tag = PRA}
+				}
+				IDA = {
+					country_event = idaho_rework.287
+				}
+			}
+		}
+	}
+
+	#Exiled gobs
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = exilable
+				}
+				if = {
+					limit = {tag = IDA}
+					become_exiled_in = {
+						target = USA
+						legitimacy = 5
+					}
+				}
+			}
+			if = {
+				limit = {
+					original_tag = HAI
+					is_in_faction_with = CUB
+				}
+				add_popularity = {
+				    ideology = republican
+				    popularity = -0.5
+				}
+				set_politics = {
+				    ruling_party = authoritarian_left
+				    elections_allowed = no
+				}
+			}
+			if = {
+				limit = {
+					original_tag = ELS
+					has_cosmetic_tag = ELS_centro_america_ct
+				}
+				drop_cosmetic_tag = yes
+				ELS_nayib_bukele = {
+					set_nationality = USA
+				}
+				add_country_leader_role = {
+				    character = ELS_xavier_bukele
+				    promote_leader = yes
+				    country_leader = {
+				        ideology = despotism
+				        traits = { permanent_revolutionary cornered_fox }
+				    }
+				}
+				set_party_name = {
+				    ideology = autocratic
+				    long_name = ELS_nueves_ideas_radicals_long
+				    name = ELS_neuves_ideas_radicals
+				}
+				USA = {
+					add_advisor_role = {
+					    character = ELS_nayib_bukele
+					    advisor = {
+					        slot = political_advisor
+					        cost = 100
+					        idea_token = USA_nayib_bukele_idea
+					        traits = {
+					            ELS_central_american_president_in_exile
+					        }
+					    }
+					}
+					country_event = { id = carribean.22 hours = 12 }
+				}
+			}
+			#Nazi Exiles Scatter
+			if = {
+				limit = {
+					original_tag = HOP
+				}
+				HOP_mark_collett = {
+					set_nationality = NAB
+				}
+				NAB = {
+					HOP_mark_collett = { unit_leader_event = { id = tribal.25 } }
+				}
+				HOP_kevin_strom = {
+					set_nationality = RVR
+				}
+				HOP_william_white_williams = {
+					set_nationality = RVR
+				}
+				RVR = {
+					HOP_william_white_williams = { unit_leader_event = { id = tribal.25 } }
+				}
+				HOP_don_black = {
+					set_nationality = KKK
+					add_advisor_role = {
+					    advisor = {
+					        slot = political_advisor
+        					cost = 150
+        					idea_token = KKK_don_black_advisor
+        					traits = {
+        					    national_propagandist
+        					}
+    					    }
+					}
+				}
+				HOP_jamie_kelson = {
+					set_nationality = KKK
+					add_advisor_role = {
+					    advisor = {
+					        slot = political_advisor
+        					cost = 150
+        					idea_token = KKK_jamie_kelso_advisor
+        					traits = {
+        					    RAJ_GOE_anti_socialist
+        					}
+    					    }
+					}
+				}
+				if = {
+					limit = {
+						country_exists = KKK
+					}
+					KKK = {
+						HOP_don_black = { unit_leader_event = { id = tribal.25 } }
+					}
+				}
+				HOP_chris_polhaus = {
+					set_nationality = NAB
+					add_advisor_role = {
+					    advisor = {
+					        slot = political_advisor
+        					cost = 150
+        					idea_token = NAB_chris_polhaus_advisor
+        					traits = {
+        					    JUNO_national_socialist_occultist
+        					}
+						available = { has_completed_focus = NAB_Open_Up_Our_Political_Sphere }
+    					    }
+					}
+				}
+				HOP_matt_hale  = {
+					set_nationality = NPA
+					add_advisor_role = {
+					    advisor = {
+					        slot = political_advisor
+        					cost = 125
+        					idea_token = NPA_matt_hale_advisor
+        					traits = {
+        					    JUNO_fascist_theologian
+        					}
+						available = { has_government = autocratic }
+    					    }
+					}
+				}
+				if = {
+					limit = {
+						country_exists = NPA
+					}
+					NPA = { country_event = tribal.26 }
+				}
+				if = {
+					limit = {
+						has_character = TEX_patrick_crusius
+					}
+					TEX_patrick_crusius = {
+						set_nationality = FAL
+					}
+					if = {
+						limit = {
+							country_exists = FAL
+						}
+						FAL = {
+							TEX_patrick_crusius = {
+								unit_leader_event = { id = tribal.25 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	#Drumpf vs the Feds super event
+	on_declare_war = { 
+		effect = {
+			if = {
+				limit = {
+					FROM = {OR = {tag =USA tag  = FRA}}
+					ROOT = {OR = {tag =USA tag  = FRA}}
+				}
+				news_event = {
+    					id = News_events.83
+    					days = 1
+				}
+			}
+		}
+	}
+
+	#fired when two countries end up at war with each other (on_war is fired when a country goes to war against anyone and is not fired again when it enters war against another country unless it went to peace first)
+#	on_war_relation_added = {
+#		effect = {
+#			if = {
+#				limit = {
+#					OR = { tag = USA tag = FRA }
+#					FROM = { 
+#						OR = {
+#							tag = FRA
+#							tag = USA
+#						}
+#					}
+#				}
+#				news_event = {
+#   					id = News_events.83
+#    					days = 1
+#				}
+#			}
+#		}
+#	}
+}

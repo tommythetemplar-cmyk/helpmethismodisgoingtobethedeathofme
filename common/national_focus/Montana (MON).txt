@@ -1,0 +1,1845 @@
+focus_tree = {
+	id = montana
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = MON
+			
+		}
+	}
+	
+	continuous_focus_position = { x = 50 y = 5000 }
+	
+	default = no
+	
+	### Montana Will Be Independent ###
+	
+	focus = {
+		id = MON_Self_Sufficiency_Plan
+		icon = GFX_focus_MON_Self_Sufficiency_Plan
+		cost = 8
+		x = 40
+		y = 0
+		
+		available = {
+			has_country_flag = MON_Will_Be_Independent
+			is_puppet = no
+		}
+		
+		mutually_exclusive = { focus = MON_Revision_Of_The_Import_Plans }
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Negotiate_with_Canada
+		icon = GFX_focus_MON_Negotiate_with_Canada
+		cost = 5
+		x = 0
+		y = 1
+		
+		relative_position_id = MON_Self_Sufficiency_Plan
+		prerequisite = { 
+			focus = MON_Self_Sufficiency_Plan
+		}
+		
+		completion_reward = {
+			CAN = {	country_event = { id = montana.10 hours = 2 } }
+		}
+	}
+	
+	focus = {
+		id = MON_Military_Deals_With_Canada
+		icon = GFX_goal_The_Canadian_Gamble
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Negotiate_with_Canada
+		prerequisite = { 
+			focus = MON_Negotiate_with_Canada
+		}
+		mutually_exclusive = { 
+			focus = MON_Military_Deals_With_China 
+			focus = MON_Military_Deals_With_Russia 
+		}
+		available = { always = no } #Need to wait for update before proper montana work starts
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = MON_Purchase_Canadian_Equipment
+		icon = GFX_goal_GRL_Bring_the_Second_Amendment_to_Canada
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Military_Deals_With_Canada
+		prerequisite = { 
+			focus = MON_Military_Deals_With_Canada
+		}
+		
+		completion_reward = {
+			add_political_power = -300
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 10000
+    			producer = CAN
+			}
+			add_equipment_to_stockpile = {
+    			type = artillery_equipment
+    			amount = 5000
+    			producer = CAN
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 2500
+    			producer = CAN
+			}
+		}
+	}
+	focus = {
+		id = MON_fate_of_the_canadian_army_in_montana
+		icon = GFX_goal_GRL_Canada_Crisis
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Purchase_Canadian_Equipment
+		prerequisite = { 
+			focus = MON_Purchase_Canadian_Equipment
+		}
+		#allow_branch = {}
+		
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = MON_Military_Deals_With_Russia
+		icon = GFX_focus_MON_Russia
+		cost = 5
+		x = -2
+		y = 1
+		relative_position_id = MON_Negotiate_with_Canada
+		prerequisite = { 
+			focus = MON_Negotiate_with_Canada
+		}
+		mutually_exclusive = { 
+			focus = MON_Military_Deals_With_China 
+			focus = MON_Military_Deals_With_Canada 
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = INS_NegotiateRUM_effect_tooltip
+			hidden_effect = {
+				country_event = ins.1
+			}
+		}
+	}
+	focus = {
+		id = MON_Examine_Russian_Weaponry
+		icon = GFX_focus_generic_combined_arms
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Military_Deals_With_Russia
+		prerequisite = { 
+			focus = MON_Military_Deals_With_Russia
+		}
+		
+		completion_reward = {
+			army_experience = 5
+		  	add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.05
+				uses = 2
+				category = armor
+	        }
+			add_tech_bonus = {
+				name = artillery_bonus
+				bonus = 1.05
+				uses = 2
+				category = artillery
+	        }
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1.05
+				uses = 2
+				category = infantry_weapons
+	       	}
+		}
+	}
+	focus = {
+		id = MON_Military_Deals_With_China
+		icon = GFX_focus_MON_China
+		cost = 5
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = MON_Negotiate_with_Canada
+		}
+		relative_position_id = MON_Negotiate_with_Canada
+		mutually_exclusive = { 
+			focus = MON_Military_Deals_With_Russia 
+			focus = MON_Military_Deals_With_Canada 
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = INS_NegotiateCHM_effect_tooltip
+		}
+	}
+	focus = {
+		id = MON_Study_the_Chinese_Doctrine
+		icon = GFX_goal_generic_army_doctrines
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Military_Deals_With_China
+		prerequisite = { 
+			focus = MON_Military_Deals_With_China
+		}
+		
+		completion_reward = {
+			army_experience = 15
+		    	add_tech_bonus = {
+				name = land_doc_bonus
+				bonus = 1.0
+				uses = 3
+				category = cat_superior_firepower
+	        }
+		}
+	}
+	
+	focus = {
+		id = MON_Suspend_Minerals_Export
+		icon = GFX_focus_MON_Suspend_Minerals_Export
+		cost = 5
+		x = -5
+		y = 1
+		relative_position_id = MON_Self_Sufficiency_Plan
+		prerequisite = { 
+			focus = MON_Self_Sufficiency_Plan
+		}
+		
+		completion_reward = {
+			add_political_power = 25
+			add_ideas = closed_economy
+			set_country_flag = MON_Export_Closed
+		}
+	}
+	focus = {
+		id = MON_Copper_Valley
+		icon = GFX_focus_MON_Copper_Valley
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = MON_Suspend_Minerals_Export
+		prerequisite = { 
+			focus = MON_Suspend_Minerals_Export
+		}
+		
+		available = {
+			has_idea = closed_economy
+			has_country_flag = MON_Export_Closed
+		}
+		completion_reward = {
+			66 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			add_resource = {
+				type = steel
+				amount = 8
+				state = 66
+			}	
+			add_resource = {
+				type = tungsten
+				amount = 5
+				state = 86
+			}	
+		}
+	}
+	focus = {
+		id = MON_Increase_Talc_Production
+		icon = GFX_focus_generic_aluminum
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Copper_Valley
+		prerequisite = { 
+			focus = MON_Copper_Valley
+		}
+		
+		completion_reward = {
+			67 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}	
+			add_resource = {
+				type = rubber
+				amount = 16
+				state = 430
+			}
+		}
+	}
+	focus = {
+		id = MON_Expand_Gold_Mines
+		icon = GFX_focus_MON_Expand_Gold_Mines
+		cost = 5
+		x = 1
+		y = 1
+		relative_position_id = MON_Suspend_Minerals_Export
+		prerequisite = { 
+			focus = MON_Suspend_Minerals_Export
+		}
+		
+		available = {
+			has_idea = closed_economy
+			has_country_flag = MON_Export_Closed
+		}
+		completion_reward = {
+			add_ideas = MON_Improved_Gold_Mining
+		}
+	}
+	focus = {
+		id = MON_Expand_Petroleum_Refineries
+		icon = GFX_goal_generic_oil_refinery
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Expand_Gold_Mines
+		prerequisite = { 
+			focus = MON_Expand_Gold_Mines
+		}
+		
+		completion_reward = {
+			86 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = synthetic_refinery
+							size > 3
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = synthetic_refinery
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+            99 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = fuel_silo
+							size > 2
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = fuel_silo
+						level = 2
+						instant_build = yes
+					}
+				}
+			}			
+			add_resource = {
+				type = oil
+				amount = 20
+				state = 86
+			}
+		}
+	}
+	focus = {
+		id = MON_Improved_Resource_Extraction_Tools
+		icon = GFX_goal_Build_Bridges
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = MON_Expand_Petroleum_Refineries
+		prerequisite = { 
+			focus = MON_Expand_Petroleum_Refineries
+		}
+		prerequisite = { 
+			focus = MON_Increase_Talc_Production
+		}
+		
+		completion_reward = {
+			add_ideas = MON_Extraction_Tools
+		}
+	}
+	
+	
+	focus = {
+		id = MON_Redirect_Budget_To_Agriculture
+		icon = GFX_focus_MON_Redirect_Budget_To_Agriculture
+		cost = 5
+		x = 5
+		y = 1
+		relative_position_id = MON_Self_Sufficiency_Plan
+		prerequisite = { 
+			focus = MON_Self_Sufficiency_Plan
+		}
+		
+		completion_reward = {
+			add_ideas = MON_Agricultural_Focus
+		}
+	}
+	focus = {
+		id = MON_Montana_Commercial_Kitchens
+		icon = GFX_focus_MON_Montana_Commercial_Kitchens
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = MON_Redirect_Budget_To_Agriculture
+		prerequisite = { 
+			focus = MON_Redirect_Budget_To_Agriculture
+		}
+		
+		completion_reward = {
+			swap_ideas = { 
+				remove_idea = MON_Agricultural_Focus
+				add_idea = MON_MCK
+			}
+		}
+	}
+	focus = {
+		id = MON_Increase_Fertilizer_Production
+		icon = GFX_focus_generic_industry_1
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Montana_Commercial_Kitchens
+		prerequisite = { 
+			focus = MON_Montana_Commercial_Kitchens
+		}
+		
+		completion_reward = {
+			add_ideas = MON_Fertilizer
+		}
+	}
+	focus = {
+		id = MON_Sell_Forests_To_Farmers
+		icon = GFX_focus_MON_Sell_Forests_To_Farmers
+		cost = 5
+		x = 1
+		y = 1
+		relative_position_id = MON_Redirect_Budget_To_Agriculture
+		prerequisite = { 
+			focus = MON_Redirect_Budget_To_Agriculture
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MON_Forests_tooltip
+		}
+	}
+	focus = {
+		id = MON_Improved_Farming_Equipment
+		icon = GFX_goal_generic_construction2
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Sell_Forests_To_Farmers
+		prerequisite = { 
+			focus = MON_Sell_Forests_To_Farmers
+		}
+		
+		completion_reward = {
+			add_ideas = MON_Farming_Tools
+		}
+	}
+	focus = {
+		id = MON_Idahoan_Potato_Farms
+		icon = GFX_focus_generic_industry_3
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = MON_Improved_Farming_Equipment
+		prerequisite = { 
+			focus = MON_Improved_Farming_Equipment
+		}
+		prerequisite = { 
+			focus = MON_Increase_Fertilizer_Production
+		}
+		
+		completion_reward = {
+			add_ideas = MON_Potato_Farms
+		}
+	}
+	focus = {
+		id = MON_Industry_Of_The_Future
+		icon = GFX_focus_MON_Industry_Of_The_Future
+		cost = 5
+		x = -5
+		y = 1
+		relative_position_id = MON_Idahoan_Potato_Farms
+		prerequisite = { 
+			focus = MON_Idahoan_Potato_Farms
+		}
+		prerequisite = { 
+			focus = MON_Improved_Resource_Extraction_Tools
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	
+	
+	
+	### Montana decides to take a side ###
+	
+	focus = {
+		id = MON_Revision_Of_The_Import_Plans
+		icon = GFX_focus_MON_Revision_Of_The_Import_Plans
+		cost = 13
+		x = 61
+		y = 0
+		
+		mutually_exclusive = { focus = MON_Self_Sufficiency_Plan }
+		available = {
+			NOT = { has_country_flag = MON_Will_Be_Independent }
+			has_country_flag = MON_Will_Align
+		}
+		
+		
+		completion_reward = {
+			add_political_power = 25
+			add_ideas = free_trade
+		}
+	}
+	focus = {
+		id = MON_Side_With_Trump
+		icon = GFX_focus_MON_Meeting_With_The_Trump
+		cost = 5
+		x = -2
+		y = 2
+		relative_position_id = MON_Revision_Of_The_Import_Plans
+		prerequisite = { 
+			focus = MON_Revision_Of_The_Import_Plans
+		}
+		mutually_exclusive = { focus = MON_Stick_To_Biden }
+		
+		completion_reward = {
+			USA = { 
+		         if = {
+                    limit = {
+                        OR = {
+                            has_dlc = "Together for Victory"
+                            has_dlc = "Man the Guns"
+                        }
+                    }
+                    set_autonomy = {
+                        target = MON
+                        autonomous_state = autonomy_integrated_puppet
+                        freedom_level = 0.2
+                    }
+                    else = {
+                        puppet = MON
+                    }
+                }
+			}
+		}
+	}
+	focus = {
+		id = MON_Military_Industry
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 5
+		x = -2
+		y = 1
+		relative_position_id = MON_Side_With_Trump
+		prerequisite = { 
+			focus = MON_Side_With_Trump
+		}
+		
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 6 }
+		}
+		
+	}
+	focus = {
+		id = MON_Weapons_Development
+		icon = GFX_goal_generic_army_artillery2
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Military_Industry
+		prerequisite = { 
+			focus = MON_Military_Industry
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = MON_Weapons_Development
+				bonus = 0.25
+				uses = 5
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = artillery_bonus
+				bonus = 0.25
+				uses = 5
+				category = artillery
+	        }
+			add_tech_bonus = {
+				name = support_tech_bonus
+				bonus = 0.25
+				uses = 5
+				category = support_tech
+	        }
+		}
+	}
+	focus = {
+		id = MON_Socialist_Menaces
+		icon = GFX_goal_MON_Fight_Bernie
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Weapons_Development
+		prerequisite = { 
+			focus = MON_Weapons_Development
+		}
+		
+		completion_reward = {
+			army_experience = 20
+			add_ideas = MON_Operation_Shining_Eagle
+			create_wargoal = {
+				type = annex_everything
+				target = PRA
+			}
+		}
+			
+	}
+	focus = {
+		id = MON_USA_Arms_Deal
+		icon = GFX_goal_MON_USA_Arms_deal
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Side_With_Trump
+		prerequisite = { 
+			focus = MON_Side_With_Trump
+		}
+		
+		completion_reward = {
+			MON = {	country_event = { id = montana.55 hours = 2 } }
+	    }
+	}
+	focus = {
+		id = MON_Stick_To_Biden
+		icon = GFX_goal_Biden_Handshake
+		cost = 5
+		x = 2
+		y = 2
+		relative_position_id = MON_Revision_Of_The_Import_Plans
+		prerequisite = { 
+			focus = MON_Revision_Of_The_Import_Plans
+		}
+		mutually_exclusive = { focus = MON_Side_With_Trump }
+		
+		completion_reward = {
+			every_unit_leader = {
+				limit = {
+					has_id = 42063 
+				}
+				set_nationality = NEW
+			}
+			IF = {
+				LIMIT = {
+					PRA = {
+						has_completed_focus = Amazing_Grace
+					}
+				}
+				PRA = { 
+				   if = {
+						limit = {
+							OR = {
+								has_dlc = "Together for Victory"
+								has_dlc = "Man the Guns"
+							}
+						}
+						PRA = {
+							set_autonomy = {
+								target = MON
+								autonomous_state = autonomy_integrated_puppet
+								freedom_level = 0.2
+							}
+						}
+					}
+					else = {
+						PRA = { puppet = MON }
+					}				
+				}
+			}
+			else = {
+				FRA = {
+					if = {
+						limit = {
+							OR = {
+								has_dlc = "Together for Victory"
+								has_dlc = "Man the Guns"
+							}
+						}
+						set_autonomy = {
+							target = MON
+							autonomous_state = autonomy_integrated_puppet
+							freedom_level = 0.2
+						}
+						else = {
+							puppet = MON
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				set_cosmetic_tag = MON_democrat_puppet
+				set_party_name = { 
+					ideology = democrat
+					long_name = MON_democratpuppet_party_long
+					name = MON_democratpuppet_party
+				}
+				MON = {
+					country_event = { id = montana.30 days = 9 }
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Absaroka_High_Ground_Defense_Line
+		icon = GFX_goal_generic_construct_military
+		cost = 5
+		x = 2
+		y = 1
+		relative_position_id = MON_Stick_To_Biden
+		prerequisite = { 
+			focus = MON_Stick_To_Biden
+		}
+		completion_reward = {
+			army_experience = 5
+			custom_effect_tooltip = MON_Bunkers_tooltip
+			hidden_effect = {
+				425 = {
+					add_building_construction = { type = bunker province = 5598 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 8311 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 8214 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 670 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 7942 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 7809 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 647 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 7618 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 80 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 7386 level = 5 instant_build = yes }
+				}
+				67 = {
+					add_building_construction = { type = bunker province = 3210 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 167 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 1352 level = 3 instant_build = yes }
+				}
+				35 = {
+					add_building_construction = { type = bunker province = 3743 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 1379 level = 3 instant_build = yes }
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Yellowstone_High_Ground_Defense_Line
+		icon = GFX_goal_generic_construct_military
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Absaroka_High_Ground_Defense_Line
+		prerequisite = { 
+			focus = MON_Absaroka_High_Ground_Defense_Line
+		}
+		
+		completion_reward = {
+			army_experience = 5
+			custom_effect_tooltip = MON_Bunkers_2_tooltip
+			hidden_effect = {
+				65 = {
+					add_building_construction = { type = bunker province = 8239 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 8276 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 2040 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 1092 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 8416 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 5726 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 1590 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 808 level = 5 instant_build = yes }
+				}
+				63 = {
+					add_building_construction = { type = bunker province = 8146 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 8213 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 3822 level = 3 instant_build = yes }
+				}
+				430 = {
+					add_building_construction = { type = bunker province = 8258 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 803 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 8395 level = 3 instant_build = yes }
+				}
+				425 = {
+					add_building_construction = { type = bunker province = 8449 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 5598 level = 3 instant_build = yes }
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Idaho_High_Ground_Defense_Line
+		icon = GFX_goal_generic_construct_military
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Yellowstone_High_Ground_Defense_Line
+		prerequisite = { 
+			focus = MON_Yellowstone_High_Ground_Defense_Line
+		}
+		
+		completion_reward = {
+			army_experience = 5
+			custom_effect_tooltip = MON_Bunkers3_tooltip
+			hidden_effect = {
+				99 = {
+					add_building_construction = { type = bunker province = 7338 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 1446 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 2074 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 7371 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 5800 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 3082 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 1643 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 2790 level = 5 instant_build = yes }
+					add_building_construction = { type = bunker province = 2022 level = 5 instant_build = yes }
+				}
+				66 = {
+					add_building_construction = { type = bunker province = 7463 level = 3 instant_build = yes }
+				}
+				65 = {
+					add_building_construction = { type = bunker province = 3439 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 4676 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 6 level = 3 instant_build = yes }
+					add_building_construction = { type = bunker province = 7752 level = 3 instant_build = yes }
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Biden_Aid
+		icon = GFX_focus_generic_concessions
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Stick_To_Biden
+		prerequisite = { 
+			focus = MON_Stick_To_Biden
+		}
+		
+		completion_reward = {
+			add_ideas = MON_Biden_Care
+	    }
+	}
+	focus = {
+		id = MON_Big_Sky_Industrial_Haven
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 5
+		x = -2
+		y = 1
+		relative_position_id = MON_Stick_To_Biden
+		prerequisite = { 
+			focus = MON_Stick_To_Biden
+			focus = MON_Side_With_Trump
+		}
+		
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 4 }
+			add_offsite_building = { type = arms_factory level = 2 }
+		}
+	}
+	focus = {
+		id = MON_Montana_In_The_Spotlight
+		icon = GFX_focus_research
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Big_Sky_Industrial_Haven
+		prerequisite = { 
+			focus = MON_Big_Sky_Industrial_Haven
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = MON_Operation_Mountain_Meadows
+		icon = GFX_goal_generic_more_territorial_claims
+		cost = 15
+		x = -2
+		y = 1
+		relative_position_id = MON_Big_Sky_Industrial_Haven
+		prerequisite = { 
+			focus = MON_Big_Sky_Industrial_Haven
+		}
+		prerequisite = {
+			focus = MON_USA_Arms_Deal
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				date < 2024.11.31
+			}
+		}
+		completion_reward = {
+			army_experience = 20
+			add_ideas = MON_Operation_Mountain_Meadows
+		}
+	}
+	focus = {
+		id = MON_Suggest_Preemptive_Strike
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		cost = 15
+		x = 2
+		y = 1
+		relative_position_id = MON_Big_Sky_Industrial_Haven
+		prerequisite = { 
+			focus = MON_Big_Sky_Industrial_Haven
+		}
+		prerequisite = { 
+			focus = MON_Biden_Aid
+		}
+		prerequisite = {
+			focus = MON_Stick_To_Biden
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				date < 2024.11.31
+			}
+		}
+		
+		will_lead_to_war_with = USA
+		
+		completion_reward = {
+			army_experience = 20
+			add_ideas = MON_Pre-Emptive_Strike
+		}
+	}
+	focus = {
+		id = MON_Earn_The_Independence
+		icon = GFX_goal_generic_major_alliance
+		cost = 5
+		x = -1
+		y = 2
+		relative_position_id = MON_Big_Sky_Industrial_Haven
+		prerequisite = { 
+			focus = MON_Operation_Mountain_Meadows
+			focus = MON_Suggest_Preemptive_Strike
+		}
+		mutually_exclusive = { focus = MON_Finish_The_Mission_Of_Montana }
+		
+		completion_reward = {
+			IF = {
+				limit = { is_subject = yes }
+				OVERLORD = {
+					end_puppet = MON
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Finish_The_Mission_Of_Montana
+		icon = GFX_goal_generic_CAS
+		cost = 5
+		x = 1
+		y = 2
+		relative_position_id = MON_Big_Sky_Industrial_Haven
+		prerequisite = { 
+			focus = MON_Operation_Mountain_Meadows
+			focus = MON_Suggest_Preemptive_Strike
+		}
+		mutually_exclusive = { focus = MON_Earn_The_Independence }
+		
+		completion_reward = {
+			IF = {
+				limit = { is_subject = yes }
+				OVERLORD = {
+					annex_country = {
+						target = MON
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Total_Establishment
+		icon = GFX_goal_Interior
+		cost = 5
+		x = 6
+		y = 0
+		
+		
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = MON_State_Computerization
+		icon = GFX_goal_KFCAds
+		cost = 5
+		x = 8
+		y = 0
+		
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = MON_Computerization_Focus
+				bonus = 1.0
+				uses = 2
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = MON_Gun_Factories_Mobilization
+		icon = GFX_goal_Military_IC
+		cost = 5
+		x = 10
+		y = 0
+		
+		
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 1 }
+		}
+	}
+
+	focus = {
+		id = MON_Take_Over_National_Guard
+		icon = GFX_focus_MON_Take_Over_The_National_Guard
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_State_Computerization
+		prerequisite = { 
+			focus = MON_Total_Establishment
+		}
+		prerequisite = { 
+			focus = MON_State_Computerization
+		}
+		prerequisite = { 
+			focus = MON_Gun_Factories_Mobilization
+		}
+		
+		completion_reward = {
+			army_experience = 25
+			hidden_effect = {
+				MON = {
+					country_event = { id = montana.3 days = 9 }
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Establishment_of_the_Interim_Staff
+		icon = GFX_focus_MON_Establisment_Of_The_Interim_Staff
+		cost = 5
+		x = 1
+		y = 1
+		relative_position_id = MON_Take_Over_National_Guard
+		prerequisite = { 
+			focus = MON_Take_Over_National_Guard
+		}
+		mutually_exclusive = { focus = MON_Montanian_Sovereign_Army }
+		
+		
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = MON_Interim_Staff
+				bonus = 1.0
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = MON_Montanian_Sovereign_Army
+		icon = GFX_focus_MON_Montanian_Sovereign_Army
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = MON_Take_Over_National_Guard
+		prerequisite = { 
+			focus = MON_Take_Over_National_Guard
+		}
+		mutually_exclusive = { focus = MON_Establishment_of_the_Interim_Staff }
+		
+		available = {
+			has_country_flag = MON_Will_Be_Independent
+			is_puppet = no
+		}
+		
+		
+		completion_reward = {
+			custom_effect_tooltip = MON_Elites_Spawn_effect_tooltip
+			
+			hidden_effect = {
+				ROOT = { country_event = { id = montana.23 hours = 1 } }
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 86 }
+					create_unit = {
+						division = "name = \"1st MA Elite Division\" division_template = \"Regional Army of Montana\" start_experience_factor = 1.0" 
+						owner = MON
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 63 }
+					create_unit = {
+						division = "name = \"2nd MA Elite Division\" division_template = \"Regional Army of Montana\" start_experience_factor = 1.0" 
+						owner = MON
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = MON_Father_Of_The_State
+		icon = GFX_focus_MON_Father_Of_The_State
+		cost = 5
+		x = -4
+		y = 2
+		relative_position_id = MON_Take_Over_National_Guard
+		prerequisite = { 
+			focus = MON_Montanian_Sovereign_Army
+		}
+		mutually_exclusive = { focus = MON_Permanent_Curfew }
+		
+
+		available = {
+			is_puppet = no
+			has_government = autocratic
+		}
+		
+		
+		completion_reward = {
+			custom_effect_tooltip = MON_ComCivilwar_tooltip
+			add_country_leader_trait = father_of_the_state
+			remove_ideas = MON_Confused_State
+			add_named_threat = { threat = 2 name = monthreat.2.t }
+		}
+	}
+	focus = {
+		id = MON_Free_Beer
+		icon = GFX_focus_MON_Free_Beer
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Father_Of_The_State
+		prerequisite = { 
+			focus = MON_Father_Of_The_State
+		}
+		
+		available = {
+			has_government = autocratic
+		}
+		
+
+		
+		
+		completion_reward = {
+			add_ideas = MON_Free_Beer
+			hidden_effect = {
+				country_event = { id = montana.54 days = 120 }
+			}
+		}
+	}
+	focus = {
+		id = MON_Standing_United_With_Secessionists
+		icon = GFX_MON_Standing_United_With_Secessionists
+		cost = 5
+		x = 2
+		y = 1
+		relative_position_id = MON_Father_Of_The_State
+		prerequisite = { 
+			focus = MON_Father_Of_The_State
+		}
+		
+		available = {
+			has_government = autocratic
+		}
+		completion_reward = {
+			create_faction = MON_Alliance
+			custom_effect_tooltip = MON_Separatists_tooltip
+		}
+	}
+	focus = {
+		id = MON_New_State_Healthcare
+		icon = GFX_focus_MON_New_State_Healthcare
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Free_Beer
+		prerequisite = { 
+			focus = MON_Free_Beer
+		}
+		
+		available = {
+			has_government = autocratic
+		}
+		
+		
+		completion_reward = {
+			country_event = { id = montana.25 hours = 2 }
+		}
+	}
+	focus = {
+		id = MON_Permanent_Curfew
+		icon = GFX_focus_MON_Permanent_Curfew
+		cost = 5
+		x = -6
+		y = 2
+		relative_position_id = MON_Take_Over_National_Guard
+		prerequisite = { 
+			focus = MON_Montanian_Sovereign_Army
+		}
+		mutually_exclusive = { focus = MON_Father_Of_The_State }
+		
+		available = {
+			is_puppet = no
+			has_government = autocratic
+		}
+		
+		
+		completion_reward = {
+			custom_effect_tooltip = MON_LibCivilwar_tooltip
+			remove_ideas = MON_Confused_State
+			add_named_threat = { threat = 5 name = monthreat.2.t }
+		}
+	}
+	focus = {
+		id = MON_Prohibition
+		icon = GFX_focus_MON_Prohibition
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Permanent_Curfew
+		prerequisite = { 
+			focus = MON_Permanent_Curfew
+		}
+		
+		available = {
+			has_government = autocratic
+		}		
+		
+		completion_reward = {
+			add_ideas = MON_Prohibition
+			hidden_effect = {
+				MON = {
+					country_event = { id = montana.53 days = 120 }
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Meeting_With_The_Trump
+		icon = GFX_focus_MON_Meeting_With_The_Trump
+		cost = 5
+		x = -2
+		y = 1
+		relative_position_id = MON_Permanent_Curfew
+		prerequisite = { 
+			focus = MON_Permanent_Curfew
+		}
+		
+		
+		available = {
+			OR = {
+				has_government = autocratic
+				has_government = republican
+			}
+		}
+		
+		
+		completion_reward = {
+			USA = {	country_event = { id = montana.26 hours = 2 } }
+		}
+	}
+	focus = {
+		id = MON_State_Approved_Education
+		icon = GFX_focus_MON_State_Approved_Education
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Prohibition
+		prerequisite = { 
+			focus = MON_Prohibition
+		}
+		
+		available = {
+			has_government = autocratic
+		}
+		
+		
+		completion_reward = {
+			country_event = { id = montana.24 hours = 2 }
+		}
+	}
+	focus = {
+		id = MON_America_Needed_No_More
+		icon = GFX_focus_MON_America_Needed_No_More
+		cost = 5
+		x = 1
+		y = 1
+		relative_position_id = MON_State_Approved_Education
+		prerequisite = { 
+			focus = MON_State_Approved_Education
+			focus = MON_New_State_Healthcare
+		}
+		
+		available = {
+			is_puppet = no
+		}
+		
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = MON_Shield_and_Sword_Policy
+		icon = GFX_goal_generic_defence
+		cost = 5
+		x = 0
+		y = 2
+		relative_position_id = MON_Take_Over_National_Guard
+		prerequisite = { 
+			focus = MON_Establishment_of_the_Interim_Staff
+			focus = MON_Montanian_Sovereign_Army
+		}
+		
+		
+		completion_reward = {
+			swap_ideas = { 
+				remove_idea = MON_Rifleland
+				add_idea = MON_Shield_And_Sword
+			}
+		}
+	}
+	focus = {
+		id = MON_Intervene_In_Cascadia
+		icon = GFX_focus_MON_Intervene_In_Cascadia
+		cost = 5
+		x = 0
+		y = 2
+		relative_position_id = MON_Shield_and_Sword_Policy
+		prerequisite = { 
+			focus = MON_Shield_and_Sword_Policy
+		}
+		
+		available = {
+			CAS = {
+				has_war_with = PRA
+			}
+			PRA = {
+				has_war_with = CAS
+			}
+		}
+		
+		bypass = {
+			PRA = {
+				NOT = {
+					has_war_with = CAS
+				}
+			}
+		}
+		
+		completion_reward = {
+		country_event = { id = montana.13 hours = 2 } 
+		}
+	}
+	focus = {
+		id = MON_Small_Arms_Deliveries
+		icon = GFX_focus_MON_Small_Arms_Deliveries
+		cost = 5
+		x = 2
+		y = 2
+		relative_position_id = MON_Take_Over_National_Guard
+		prerequisite = { 
+			focus = MON_Establishment_of_the_Interim_Staff
+		}
+		
+		
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = MON_Small_Arms_Deliveries
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	focus = {
+		id = MON_Mobilize_Militia
+		icon = GFX_focus_MON_Mobilize_Militia
+		cost = 5
+		x = 0
+		y = 1
+		relative_position_id = MON_Small_Arms_Deliveries
+		prerequisite = { 
+			focus = MON_Small_Arms_Deliveries
+		}
+		
+		
+		
+		completion_reward = {
+			custom_effect_tooltip = MON_Militia_Spawn_effect_tooltip
+			
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 66 }
+					create_unit = {
+						division = "name = \"Reservists Militia Div.1\" division_template = \"Militia of Montana\" start_experience_factor = 0" 
+						owner = MON
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 86 }
+					create_unit = {
+						division = "name = \"Reservists Militia Div.2\" division_template = \"Militia of Montana\" start_experience_factor = 0" 
+						owner = MON
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 65 }
+					create_unit = {
+						division = "name = \"Reservists Militia Div.3\" division_template = \"Militia of Montana\" start_experience_factor = 0" 
+						owner = MON
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 425 }
+					create_unit = {
+						division = "name = \"Reservists Militia Div.4\" division_template = \"Militia of Montana\" start_experience_factor = 0" 
+						owner = MON
+					}
+				}
+				random_owned_controlled_state = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					prioritize = { 70 }
+					create_unit = {
+						division = "name = \"Reservists Militia Div.5\" division_template = \"Militia of Montana\" start_experience_factor = 0" 
+						owner = MON
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = MON_Question_Western_Command_Zone
+		icon = GFX_focus_MON_Question_Western_Command_Zone
+		cost = 5
+		x = 0
+		y = 2
+		relative_position_id = MON_Mobilize_Militia
+		prerequisite = { 
+			focus = MON_Mobilize_Militia
+		}
+		prerequisite = {
+			focus = MON_Intervene_In_Cascadia
+		}
+		
+		available = {
+			NOT = {
+				is_in_faction_with = IDA
+				IDA = {
+					is_faction_leader = yes
+				}
+			}
+		}
+		
+		
+		completion_reward = {
+			IDA = {	country_event = { id = montana.31 hours = 2 } }
+		}
+	}
+	focus = {
+		id = MON_The_Northern_Federation_Concept
+		icon = GFX_focus_MON_The_Northern_Federation_Concept
+		cost = 5
+		x = 0
+		y = 2
+		relative_position_id = MON_Standing_United_With_Secessionists
+		prerequisite = { 
+			focus = MON_Standing_United_With_Secessionists
+		}
+		prerequisite = { 
+			focus = MON_Intervene_In_Cascadia
+		}
+		
+		
+		
+		completion_reward = {
+			set_cosmetic_tag = MON_federation
+			custom_effect_tooltip = MON_Federation_Cores
+			custom_effect_tooltip = MON_Federation_Bonus
+			hidden_effect = {
+				add_state_core = 73
+				add_state_core = 74
+				add_state_core = 150
+				add_state_core = 88
+				add_state_core = 85
+				add_state_core = 95
+				add_state_core = 94
+				add_state_core = 95
+				add_state_core = 89
+				add_state_core = 109
+				add_state_core = 121
+				add_state_core = 113
+				add_state_core = 101
+				add_state_core = 116
+				add_state_core = 115
+				add_state_core = 60
+				add_state_core = 114
+				add_state_core = 125
+				add_state_core = 29
+				add_state_core = 107
+				add_state_core = 123
+				add_state_core = 97
+				add_state_core = 141
+				add_state_core = 62
+				add_state_core = 122
+				add_state_core = 112
+				add_state_core = 415
+				add_state_core = 354
+				add_state_core = 417
+				add_state_core = 412
+				add_state_core = 400
+				add_state_core = 117
+				add_state_core = 411
+				add_state_core = 414
+				add_state_core = 452
+				add_state_core = 51
+				add_state_core = 199
+				add_state_core = 295
+				add_state_core = 348
+			}
+		}
+	}
+	focus = {
+		id = MON_Northwest_Front_Initiative
+		icon = GFX_focus_MON_Northwest_Front_Initiative
+		cost = 5
+		x = -0
+		y = 1
+		relative_position_id = MON_Meeting_With_The_Trump
+		prerequisite = { 
+			focus = MON_Meeting_With_The_Trump
+		}
+
+		
+		available = {
+			has_government = autocratic
+		}
+		
+		
+		completion_reward = {
+			set_cosmetic_tag = MON_imperative
+			custom_effect_tooltip = MON_Federation_Cores
+			custom_effect_tooltip = MON_Imperative_Aggression
+			hidden_effect = {
+				add_state_core = 73
+				add_state_core = 492
+				add_state_core = 74
+				add_state_core = 150
+				add_state_core = 88
+				add_state_core = 85
+				add_state_core = 95
+				add_state_core = 94
+				add_state_core = 95
+				add_state_core = 89
+				add_state_core = 109
+				add_state_core = 121
+				add_state_core = 113
+				add_state_core = 101
+				add_state_core = 116
+				add_state_core = 115
+				add_state_core = 60
+				add_state_core = 114
+				add_state_core = 125
+				add_state_core = 29
+				add_state_core = 107
+				add_state_core = 123
+				add_state_core = 97
+				add_state_core = 141
+				add_state_core = 62
+				add_state_core = 122
+				add_state_core = 112
+				add_state_core = 415
+				add_state_core = 354
+				add_state_core = 417
+				add_state_core = 412
+				add_state_core = 400
+				add_state_core = 117
+				add_state_core = 411
+				add_state_core = 414
+				add_state_core = 452
+				add_state_core = 51
+				add_state_core = 199
+				add_state_core = 295
+				add_state_core = 348
+				add_named_threat = { threat = 25 name = monthreat.1.t }
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = MON_the_kemalist_marine
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = 20
+		y = 0
+		available = {
+			always = no
+		}
+		allow_branch = {
+			always = no
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = autocratic
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.5
+			}
+			promote_character = MON_Edward_Erickson
+			set_cosmetic_tag = MON_kemalist
+			set_party_name = {
+				ideology = autocratic
+				long_name = MON_kemalist_party_long
+				name = MON_kemalist_party
+			}
+		}
+	}
+	focus = {
+		id = MON_empower_the_ataturk_society_of_america
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = 1
+		y = 1
+		relative_position_id = MON_the_kemalist_marine
+		prerequisite = {
+			focus = MON_the_kemalist_marine
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_use_the_center_for_eurasian_studies
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = -1
+		y = 1
+		relative_position_id = MON_the_kemalist_marine
+		prerequisite = {
+			focus = MON_the_kemalist_marine
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_kemalism_with_american_characteristics
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = -1
+		y = 1
+		relative_position_id = MON_empower_the_ataturk_society_of_america
+		prerequisite = {
+			focus = MON_use_the_center_for_eurasian_studies
+		}
+		prerequisite = {
+			focus = MON_empower_the_ataturk_society_of_america
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_nationalism
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = -5
+		y = 1
+		relative_position_id = MON_kemalism_with_american_characteristics
+		prerequisite = {
+			focus = MON_kemalism_with_american_characteristics
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_populism
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = -3
+		y = 1
+		relative_position_id = MON_kemalism_with_american_characteristics
+		prerequisite = {
+			focus = MON_kemalism_with_american_characteristics
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_reformism
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = -1
+		y = 1
+		relative_position_id = MON_kemalism_with_american_characteristics
+		prerequisite = {
+			focus = MON_kemalism_with_american_characteristics
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_secularism
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = 1
+		y = 1
+		relative_position_id = MON_kemalism_with_american_characteristics
+		prerequisite = {
+			focus = MON_kemalism_with_american_characteristics
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_statism
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = 3
+		y = 1
+		relative_position_id = MON_kemalism_with_american_characteristics
+		prerequisite = {
+			focus = MON_kemalism_with_american_characteristics
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = MON_republicanism
+		icon = GFX_focus_TUR_ratify_the_six_arrows
+		cost = 8
+		x = 5
+		y = 1
+		relative_position_id = MON_kemalism_with_american_characteristics
+		prerequisite = {
+			focus = MON_kemalism_with_american_characteristics
+		}
+		
+		
+		completion_reward = {
+		}
+	}
+}

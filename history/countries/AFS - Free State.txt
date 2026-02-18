@@ -1,0 +1,300 @@
+capital = 396
+
+oob = "AFS_2021"
+set_research_slots = 3
+
+# Starting tech
+set_technology = {
+	#Infantry Weapons:
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	#Mobile Infantry
+	motorised_infantry = 1
+	infantry_AT_equipment_1 = 1
+	#Special Forces
+	marines = 1
+	#Support:
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	tech_maintenance_company = 1
+	tech_field_hospital = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	basic_train = 1
+	#Artillery
+	gw_artillery = 1
+	interwar_antiair = 1
+	#Air:
+	early_fighter = 1
+	fighter1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	#Industry
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+if = {
+	limit = {
+		not = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		early_submarine = 1
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		early_heavy_cruiser = 1
+		early_battleship = 1
+		early_battlecruiser = 1
+		early_carrier = 1
+		transport = 1
+	}
+	set_naval_oob = "AFS_navy"
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_secondary_battery = 1
+		basic_fire_control_system = 1
+		ship_hull_coast_1 = 1
+	}
+	set_naval_oob = "AFS_navy_mtg"
+}
+
+set_convoys = 20
+
+
+add_opinion_modifier = {
+    target = CSA
+    modifier = illegitimate_successor_opinion
+}
+add_opinion_modifier = {
+    target = USA
+    modifier = illegitimate_successor_opinion
+}
+
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 33
+	republican = 0
+	democrat = 0
+	authoritarian_left = 33
+	libertarian_right = 0
+	libertarian_left = 34
+}
+
+
+### Country Leaders ###
+recruit_character = AFS_vermin_supreme
+recruit_character = AFS_howie_hawkins
+recruit_character = AFS_james_mattis
+recruit_character = AFS_mike_dewine
+recruit_character = AFS_jd_vance
+recruit_character = AFS_environmental_salvation_council
+recruit_character = AFS_charlie_earl
+recruit_character = AFS_nickie_antonio
+recruit_character = AFS_alex_triantafilou
+
+### Vermin Advisors and Generals ###
+recruit_character = AFS_barry_croft
+recruit_character = AFS_margaret_killjoy
+recruit_character = AFS_laura_jane_grace
+recruit_character = AFS_andrea_ritchie
+
+### Hawkins Advisors and Generals ###
+recruit_character = AFS_angela_walker
+recruit_character = AFS_margaret_flowers
+recruit_character = AFS_ted_berry
+
+recruit_character = AFS_gail_bradbrook
+recruit_character = AFS_roger_hallam
+recruit_character = AFS_dennis_lambert
+recruit_character = AFS_venn
+
+### Mattis Advisors and Generals ###
+recruit_character = AFS_david_goldfein
+
+recruit_character = AFS_stanley_mcchrystal
+recruit_character = AFS_michael_akey
+recruit_character = AFS_tommy_ray_franks
+recruit_character = AFS_charles_a_flynn
+
+### Vance Advisors and Generals ###
+recruit_character = AFS_jim_tressel
+recruit_character = AFS_dave_yost
+recruit_character = AFS_frank_larose
+recruit_character = AFS_keith_faber
+recruit_character = AFS_robert_sprague
+
+recruit_character = AFS_charles_cornish_dale
+
+recruit_character = AFS_jonathan_m_stewart
+recruit_character = AFS_richard_w_kerwood
+recruit_character = AFS_william_a_workley
+recruit_character = AFS_deborah_ashenhurst
+
+add_ideas = {
+	triumvirate_idea
+	Ruins_of_the_Rust_Belt
+	International_Vaccines
+	#Laws
+	low_economic_mobilisation
+	#Advisors
+	AFS_howie_advisor
+	AFS_mattis_advisor
+}
+
+
+set_variable = {
+	var = AFS.var_pp_level
+	value = 0.05
+}
+set_variable = {
+	var = AFS.var_research_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_compliance_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_drift_defence_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_stability_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_war_support_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_libertarian_left_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_authoritarian_left_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_autocratic_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_defense_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_attack_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_morale_level
+	value = 0.05
+}
+set_variable = {
+	var = AFS.var_conscription_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_equipment_capture_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_monthly_population_level
+	value = 0.00
+}
+set_variable = {
+	var = AFS.var_resistance_growth_level
+	value = 0.00
+}
+
+
+if = {
+	limit = { 
+		NOT = {
+			has_dlc = "Man the Guns" 
+		}
+	}
+	create_equipment_variant = {
+		name = "Lake protection"
+		type = battle_cruiser_1
+		parent_version = 0
+		upgrades = {
+			ship_reliability_upgrade = 3
+			ship_engine_upgrade = 2
+			ship_armor_upgrade = 3
+			ship_gun_upgrade = 2
+		}
+	}
+}
+
+if = {
+	limit = { 
+		has_dlc = "Man the Guns" 
+	}
+	create_equipment_variant = {
+		name = "Lake protection"				
+		type = ship_hull_coast_1
+		parent_version = 0
+		modules = {
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = coast_ship_engine_1
+			mid_1_custom_slot = ship_light_battery_1
+		}
+	}
+}

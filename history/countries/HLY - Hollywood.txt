@@ -1,0 +1,97 @@
+capital = 302
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+
+add_ideas = {
+	LA_Riots_Uncontrolled
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+set_politics = {
+	ruling_party = democrat
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democrat = 75
+	authoritarian_left = 10
+	libertarian_left = 15
+}
+
+### Country Leaders ###
+recruit_character = HLY_dwayne_johnson
+recruit_character = HLY_alex_villanueva
+recruit_character = HYL_leonardo_dicaprio
+recruit_character = HYL_drew_barrymore
+recruit_character = HYL_walter_elias_disney_miller
+recruit_character = HYL_walt_disney
+recruit_character = HLY_james_gorman
+recruit_character = HLY_anarchy
+recruit_character = HLY_dwayne_carter_jr
+recruit_character = HLY_snoop_dogg
+recruit_character = HLY_kendrick_lamar
+recruit_character = HLY_lana_del_rey
+recruit_character = HLY_david_joo
+recruit_character = HLY_cinderella
+recruit_character = HLY_elsa
+recruit_character = HLY_belle
+recruit_character = HLY_quentin_tarantino
+recruit_character = HLY_christopher_nolan
+recruit_character = HLY_stephen_spielberg
+recruit_character = HLY_carson_nonce #PRA Anarchist Collapse Leader (This character should always be recruited last!)
+
+### Political Advisors ###
+recruit_character = HLY_bob_iger
+
+### Generals ###
+recruit_character = HYL_brad_pitt
+recruit_character = HYL_laurence_fishburne
+recruit_character = HYL_wyatt_russell
+recruit_character = HYL_operator_m
+recruit_character = HYL_operator_d
+recruit_character = HYL_operator_g

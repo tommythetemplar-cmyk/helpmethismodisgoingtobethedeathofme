@@ -1,0 +1,122 @@
+capital = 221 #Boston
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+add_ideas = {
+	BRA_unstable_city_state
+
+	#laws
+	limited_exports
+	low_economic_mobilisation
+	
+}
+
+### Country Leaders ###
+recruit_character = BRA_ken_casey
+recruit_character = BRA_matthew_colligan
+recruit_character = BRA_salvation_council
+recruit_character = BRA_gabriel_megahey
+recruit_character = BRA_marty_walsh
+recruit_character = BRA_boston_republican_army
+recruit_character = BRA_shiva_ayyadurai
+recruit_character = BRA_lex_fridman
+recruit_character = BRA_KALI
+recruit_character = BRA_ira_biden
+recruit_character = BRA_balthazar_napoleon_iv_de_bourbon_bhopal
+#generals
+recruit_character = BRA_dennis_white
+recruit_character = BRA_robert_ciccolo_jr
+recruit_character = BRA_paul_mclaughlin
+#the indians
+recruit_character = BRA_dalbir_singh_suhag
+recruit_character = BRA_manjinder_singh
+recruit_character = BRA_vikas_lakhera
+#palestinian
+recruit_character = BRA_izz_al_haddad
+#freaky irish neonazi
+recruit_character = BRA_justin_barrett
+#admirals
+recruit_character = BRA_jamie_c_frederick 
+recruit_character = BRA_james_j_schlock 
+#military staff
+recruit_character = BRA_joshua_p_williams 
+recruit_character = BRA_jorge_jimenez 
+recruit_character = BRA_steve_collela 
+recruit_character = BRA_michael_wabrek 
+recruit_character = BRA_ron_barnes 
+recruit_character = BRA_john_woodward
+#advisors
+recruit_character = BRA_henry_santana
+recruit_character = BRA_ben_j_weber
+recruit_character = BRA_brian_j_worrell
+recruit_character = BRA_frank_baker
+recruit_character = BRA_matt_omalley
+recruit_character = BRA_gabriela_coletta_zapata
+recruit_character = BRA_edward_m_flynn
+recruit_character = BRA_john_fitzgerald
+#scientists
+recruit_character = BRA_rajagopala_chidambaram
+recruit_character = BRA_scott_c_hardiman
+recruit_character = BRA_marc_raibert
+
+set_politics = {
+	ruling_party = authoritarian_left
+	last_election = "2020.11.3"
+	election_frequency = 12
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 5
+	republican = 3
+	democrat = 25
+	authoritarian_left = 43
+	libertarian_right = 1
+	libertarian_left = 23
+}
+

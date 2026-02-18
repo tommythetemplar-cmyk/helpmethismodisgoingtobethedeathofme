@@ -1,0 +1,226 @@
+capital = 568 #Idaho Falls
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	infantry_AA_equipment_1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+#super event
+set_variable = {
+    var = super_event
+    value = token:IDA_super_event
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+add_opinion_modifier = {
+    target = USA
+    modifier = aligned_administration
+}
+
+oob = "IDA_2021"
+
+give_military_access = USA
+
+set_stability = 0.33
+set_war_support = 0.48
+
+set_politics = {
+	ruling_party = republican
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 12
+	republican = 73
+	democrat = 2
+	authoritarian_left = 0
+	libertarian_right = 12
+	libertarian_left = 1
+}
+
+add_ideas = {
+	IDA_Lawlessness
+	IDA_American_Redoubt
+	IDA_Militia_State_1
+	IDA_Economic_Dependence_1
+
+	#laws
+	partial_economic_mobilisation 
+	free_trade
+}
+
+### Country Leaders (some double as advisors/generals) ###
+recruit_character = IDA_jeff_stankiewicz
+recruit_character = IDA_gary_l_sayler
+recruit_character = IDA_susan_gore  
+recruit_character = IDA_melissa_sue_robinson
+recruit_character = IDA_nate_martin
+recruit_character = IDA_john_earle_sullivan
+
+# Alternate Leaders (some double as advisors) #
+# Republicans #
+recruit_character = IDA_brad_little
+recruit_character = IDA_mark_gordon
+recruit_character = IDA_evan_mcmullin
+recruit_character = IDA_brian_boquist
+# Trumpists #
+recruit_character = IDA_janice_mcgeachin
+recruit_character = IDA_harriet_hageman
+recruit_character = IDA_joe_arpaio
+recruit_character = IDA_larry_elder
+# Democrats #
+recruit_character = IDA_paulette_jordan
+recruit_character = IDA_chris_rothfuss
+recruit_character = IDA_steve_schmidt
+recruit_character = IDA_jay_inslee
+# Libertarians #
+recruit_character = IDA_marshall_burt
+recruit_character = IDA_ammon_bundy
+recruit_character = IDA_daniel_cottam
+# Autocrats (Just the Constitution Party) #
+recruit_character = IDA_pro_life
+recruit_character = IDA_rex_rammell
+recruit_character = IDA_scott_bradley
+recruit_character = IDA_chuck_baldwin
+# Rocky Mountain Revolution #
+recruit_character = IDA_fallen_government
+recruit_character = IDA_john_tiegen
+recruit_character = IDA_eric_parker
+recruit_character = IDA_boone_tidwell
+recruit_character = IDA_sam_brown
+recruit_character = IDA_john_earle_sullivan_trumpist
+recruit_character = IDA_rocky_mountain_soviet
+# Trumpist Exiles #
+recruit_character = IDA_donald_trump_jr
+recruit_character = IDA_gavin_mcinnes
+recruit_character = IDA_brett_kavanaugh
+
+### Political Advisors ###
+# Advisors
+recruit_character = IDA_james_wesley_rawles
+recruit_character = IDA_mike_adams
+recruit_character = IDA_radio_free_redoubt
+# Theorists
+recruit_character = IDA_alpine_services_llc
+
+# Gained Advisors #
+# Advisors
+recruit_character = IDA_greg_gianforte
+recruit_character = IDA_spencer_cox
+recruit_character = IDA_morgan_philpot
+# Theorists
+recruit_character = IDA_dugway_proving_ground
+recruit_character = IDA_blue_air_training
+recruit_character = IDA_international_flight_training_school
+recruit_character = IDA_airborne_tactical_advantage_company
+recruit_character = IDA_top_aces
+
+### Military Staff ###
+recruit_character = IDA_corey_coon
+
+# Gained Military Staff #
+# Military Staff - National Guard
+recruit_character = IDA_michael_garshak
+recruit_character = IDA_gregory_porter
+recruit_character = IDA_timothy_donnellan
+recruit_character = IDA_barry_deibert
+recruit_character = IDA_farin_schwartz 
+recruit_character = IDA_brian_nesvik
+recruit_character = IDA_kyle_e_carpenter
+recruit_character = IDA_kelly_bongiovi
+recruit_character = IDA_michelle_mulberry
+recruit_character = IDA_darren_nogle
+# Military Staff - Militia
+recruit_character = IDA_ryan_payne
+recruit_character = IDA_john_trochmann
+recruit_character = IDA_eric_moutsos
+recruit_character = IDA_ryan_bundy
+recruit_character = IDA_james_arroyo
+# Military Staff - Coast Guard
+recruit_character = IDA_michael_f_mcallister
+recruit_character = IDA_peter_gautier
+recruit_character = IDA_brian_penoyer
+recruit_character = IDA_melvin_bouboulis
+recruit_character = IDA_matthew_w_sibley
+recruit_character = IDA_nathan_a_moore
+
+### Generals (some double as advisors) ###
+recruit_character = IDA_brandon_curtiss
+recruit_character = IDA_joshua_wheeler
+
+# Gained Generals (Available if certain conditions have been met) #
+recruit_character = IDA_casey_robertson
+recruit_character = IDA_thad_cisneros
+recruit_character = IDA_dylan_wade_anderson
+recruit_character = IDA_william_keebler
+recruit_character = IDA_corey_lequieu
+recruit_character = IDA_brian_cavalier
+recruit_character = IDA_joseph_donald_oshaughnessy
+recruit_character = IDA_jon_ritzheimer
+recruit_character = IDA_jospeh_rice
+recruit_character = IDA_joey_gibson
+recruit_character = IDA_matt_marshall
+
+if = {
+	limit = { 
+		has_dlc = "La Resistance" 
+	}
+	create_operative_leader = {
+		name = "Sofia LaRocca"
+		GFX = GFX_portrait_Sofia_LaRocca
+		traits = { operative_infiltrator  }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		female = yes
+		nationalities = { FRA USA IDA }
+	}
+	create_operative_leader = {
+		name = "Beau Maier"
+		GFX = GFX_portrait_Beau_Maier
+		traits = { operative_infiltrator  }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		female = no
+		nationalities = { FRA USA IDA }
+	}
+}

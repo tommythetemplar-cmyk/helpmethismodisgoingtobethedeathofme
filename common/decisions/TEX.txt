@@ -1,0 +1,679 @@
+TEX_unification = {
+
+	TEX_core_states = {
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 1
+		}
+		complete_effect = {
+			add_state_core = 50
+			add_state_core = 43
+			add_state_core = 53
+			add_state_core = 44
+			add_state_core = 77
+			add_state_core = 34
+			add_state_core = 143
+			add_state_core = 55
+			add_state_core = 28
+			add_state_core = 87
+			add_state_core = 80
+			add_state_core = 306
+			add_state_core = 84
+			add_state_core = 270
+			add_state_core = 274
+			add_state_core = 286
+			add_state_core = 301
+			add_state_core = 314
+			add_state_core = 57
+			add_state_core = 37
+			add_state_core = 359
+			add_state_core = 340
+			hidden_effect = {
+				remove_ideas = TEX_reclaim_texas
+			}
+		}
+	}
+}
+
+TEX_puppet_regime = {
+
+	TEX_Establish_the_Rio_Grande = { #localisation in the focus folder (it's a recycled focus)
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+		visible = {
+			controls_state = 79
+		}
+		available = {
+			#OR = {
+				has_completed_focus = TEX_elections
+			#	OR = {
+			#			has_completed_focus = TEX_european_king
+			#			has_completed_focus = TEX_liberal_king
+			#	}
+			#}
+			owns_state = 79
+		}
+		complete_effect = {
+			IF = {
+				LIMIT = {
+					OR = {
+						has_completed_focus = TEX_elections
+						#has_completed_focus = TEX_TNM
+					}
+				}
+				release_puppet = RIO
+				country_event = national_guard.14
+				RIO = {
+					set_cosmetic_tag = RIO_Provisional_Rio_Grande
+					load_focus_tree = rio_grande_national_guard
+					add_popularity = {
+					    ideology = autocratic
+					    popularity = 0.5
+					}
+					set_politics = {
+						ruling_party = autocratic
+					}
+					create_country_leader = {
+						name = "Thomas Suelzer"
+						picture = "gfx/leaders/TEX/Thomas_Suezler.tga"
+						expire = "2060.1.1"
+						ideology = military_dictatorship
+						traits = {
+							RIO_Military_Governor
+							retired_officer
+						}
+					}
+					hidden_effect = {
+						country_event = {
+							id = national_guard.1
+							days = 6
+						}
+					}
+				}
+			}
+			IF = {
+				LIMIT = {
+					OR = {
+						has_completed_focus = TEX_european_king
+					}
+				}
+				release_puppet = RIO
+				RIO = {
+					load_focus_tree = rio_grande_hapsburg
+					set_cosmetic_tag = RIO_Herzogtum_Rio_Grande
+					add_popularity = {
+					    ideology = libertarian_right
+					    popularity = 0.5
+					}
+					set_politics = {
+						ruling_party = libertarian_right
+					}
+					create_country_leader = {
+						name = "Maximiliano von Hapsburg II"
+						picture = "gfx/leaders/TEX/Frederick_Hapsburg.tga"
+						expire = "2060.1.1"
+						ideology = Jeffersonianism
+						traits = {
+							RIO_Hapsburg_Prince
+						}
+					}
+				}
+			}	
+		}
+	}
+}
+
+
+TEX_oil_baron_leadership = {
+	TEX_change_leaders = {
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			base = 1
+		}
+		days_re_enable = 30
+		complete_effect = {
+			country_event = texas.48
+		}
+	}
+}
+
+TEX_secret_experiments_cheney = {
+	TEX_give_meth = {
+		cost = 0
+		fire_only_once = yes
+		available = { NOT = { has_country_flag = the_hunt } }
+		complete_effect = {
+			modify_country_flag = {
+				flag = experiments
+				value = 1
+			}
+			swap_ideas = {
+				remove_idea = TEX_secret_experimentation
+				add_idea = TEX_secret_experimentation2
+			}
+			
+		}
+	}
+	TEX_test_chemicals_and_gas = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_idea = TEX_secret_experimentation2 
+			NOT = { has_country_flag = the_hunt }
+		}
+		complete_effect = {
+			modify_country_flag = {
+				flag = experiments
+				value = 1
+			}
+			swap_ideas = {
+				remove_idea = TEX_secret_experimentation2
+				add_idea = TEX_secret_experimentation3
+			}
+		}
+	}
+	TEX_test_corrosion_of_bones = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_idea = TEX_secret_experimentation3 
+			NOT = { has_country_flag = the_hunt }
+		}
+		complete_effect = {
+			modify_country_flag = {
+				flag = experiments
+				value = 1
+			}
+			swap_ideas = {
+				remove_idea = TEX_secret_experimentation3
+				add_idea = TEX_secret_experimentation4
+			}
+		}
+	}
+	TEX_revive_the_gay_bomb_project = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_idea = TEX_secret_experimentation4 
+			NOT = { has_country_flag = the_hunt }
+		}
+		complete_effect = {
+			modify_country_flag = {
+				flag = experiments
+				value = 1
+			}
+			swap_ideas = {
+				remove_idea = TEX_secret_experimentation4
+				add_idea = TEX_secret_experimentation5
+			}
+		}
+	}
+	TEX_steroidization = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_idea = TEX_secret_experimentation5 
+			NOT = { has_country_flag = the_hunt }
+		}
+
+		complete_effect = {
+			modify_country_flag = {
+				flag = experiments
+				value = 1
+			}
+			swap_ideas = {
+				remove_idea = TEX_secret_experimentation5
+				add_idea = TEX_secret_experimentation6
+			}
+		}
+	}
+	TEX_push_the_limits_of_sleeplessness = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_idea = TEX_secret_experimentation6 
+			NOT = { has_country_flag = the_hunt }
+		}
+		complete_effect = {
+			modify_country_flag = {
+				flag = experiments
+				value = 1
+			}
+			swap_ideas = {
+				remove_idea = TEX_secret_experimentation6
+				add_idea = TEX_secret_experimentation7
+			}
+		}
+	}
+}
+TEX_deal_with_breakaways = {
+	TEX_reclaim_louisiana = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_war = no
+		}
+		complete_effect = {
+			declare_war_on = {
+				target = LOU
+				type = annex_everything
+			}
+		}
+	}
+	TEX_reclaim_oklahoma = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_war = no
+		}
+		complete_effect = {
+			declare_war_on = {
+				target = OKL
+				type = annex_everything
+			}
+		}
+	}
+	TEX_reclaim_nmx = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			has_war = no
+		}
+		complete_effect = {
+			declare_war_on = {
+				target = NMX
+				type = annex_everything
+			}
+		}
+	}
+}
+TEX_dixie_war_bush = {
+	TEX_we_got_what_we_came_for = {
+		cost = 0
+		fire_only_once = yes
+		available = { 
+			TEX = {
+				controls_state = 279
+				controls_state = 604
+				controls_state = 536
+				controls_state = 535
+				controls_state = 505
+				controls_state = 269
+				controls_state = 267
+				controls_state = 307
+				controls_state = 612
+				controls_state = 609
+				controls_state = 611
+				controls_state = 316
+				controls_state = 315
+				controls_state = 317
+			}
+				
+		}
+		complete_effect = {
+			white_peace = KKK
+			white_peace = AFR
+			white_peace = LGB
+			white_peace = ZIO
+			white_peace = CSA
+			white_peace = CSB
+			white_peace = ARK
+			white_peace = SCA
+			OKL = {
+				transfer_state = 536
+				transfer_state = 535
+				transfer_state = 267
+			}
+			LOU = {
+				transfer_state = 307
+				transfer_state = 612
+				transfer_state = 609
+				transfer_state = 611
+				transfer_state = 316
+				transfer_state = 315
+				transfer_state = 317
+				transfer_state = 604
+				transfer_state = 505
+				transfer_state = 269
+				transfer_state = 279
+			}
+			clr_country_flag = bush_dixie_war
+		}
+	}
+}
+
+
+TEX_TNM_march = {
+	TEX_march_in_austin = {
+		cost = 0
+		fire_only_once = yes
+		available = {}
+		complete_effect = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.025
+			}
+		}
+	}
+	TEX_march_in_houston = {
+		cost = 0
+		fire_only_once = yes
+		available = {}
+		complete_effect = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.025
+			}
+		}
+	}
+	TEX_march_in_dallas = {
+		cost = 0
+		fire_only_once = yes
+		available = {}
+		complete_effect = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.025
+			}
+		}
+	}
+	TEX_march_in_san_antonio = {
+		cost = 0
+		fire_only_once = yes
+		available = {}
+		complete_effect = {
+			add_popularity = {
+				ideology = autocratic
+				popularity = 0.025
+			}
+		}
+	}
+}
+TEX_act_quick = {
+	TEX_we_must_act_quick = {
+		activation = {
+			has_country_flag = act_quick
+		}
+		days_mission_timeout = 250
+		fire_only_once = yes
+		available = { NOT = {has_country_flag = act_quick } }
+		is_good = yes
+		cancel_trigger = {
+			has_completed_focus = TEX_our_rule_secured
+		}
+		timeout_effect  = {
+			add_stability = -0.2
+			add_war_support = -0.3
+			add_political_power = -200
+		}
+	}
+}
+
+TEX_Greater_Texas = {
+	TEX_claim_louisiana_and_arkansas = {
+		cost = 0
+		fire_only_once = yes
+		available = {
+		}
+		complete_effect = {
+			create_wargoal = {
+				target = CSA
+				type = annex_everything
+			}
+			IF = {
+				limit = { country_exists = AFR }
+				create_wargoal = {
+					target = AFR
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = KKK }
+				create_wargoal = {
+					target = KKK
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = LGB }
+				create_wargoal = {
+					target = LGB
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = ZIO }
+				create_wargoal = {
+					target = ZIO
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = CSB }
+				create_wargoal = {
+					target = CSB
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = ARK }
+				create_wargoal = {
+					target = ARK
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = SCA }
+				create_wargoal = {
+					target = SCA
+					type = annex_everything
+				}
+			}
+		}
+	}
+	TEX_treaty_of_new_orleans = {
+		cost = 0
+		fire_only_once = yes
+		available = {
+			TEX = {
+				controls_state = 279
+				controls_state = 536
+				controls_state = 535
+				controls_state = 505
+				controls_state = 269
+				controls_state = 267
+				controls_state = 307
+				controls_state = 612
+				controls_state = 609
+				controls_state = 611
+				controls_state = 316
+				controls_state = 315
+				controls_state = 317
+			}
+		}
+		complete_effect = {
+			white_peace = KKK
+			white_peace = AFR
+			white_peace = LGB
+			white_peace = ZIO
+			white_peace = CSA
+			white_peace = CSB
+			white_peace = ARK
+			white_peace = SCA
+			TEX = {
+				transfer_state = 536
+				transfer_state = 535
+				transfer_state = 267
+				transfer_state = 307
+				transfer_state = 612
+				transfer_state = 609
+				transfer_state = 611
+				transfer_state = 316
+				transfer_state = 315
+				transfer_state = 317
+				transfer_state = 505
+				transfer_state = 269
+				transfer_state = 279
+			}
+			
+		}
+	}
+	TEX_claim_nmx = {
+		cost = 0
+		fire_only_once = yes
+		available = {
+		}
+		complete_effect = {
+			create_wargoal = {
+				target = HOP
+				type = annex_everything
+			}
+			IF = {
+				limit = { country_exists = UTA }
+				create_wargoal = {
+					target = UTA
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = SIN }
+				create_wargoal = {
+					target = SIN
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = NAV }
+				create_wargoal = {
+					target = NAV
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { country_exists = TOH }
+				create_wargoal = {
+					target = TOH
+					type = annex_everything
+				}
+			}
+		}
+	}
+	TEX_treaty_of_albuequerque = {
+		cost = 0
+		fire_only_once = yes
+		available = {
+			TEX = {
+				controls_state = 352
+				controls_state = 40
+				controls_state = 511
+				controls_state = 515
+				controls_state = 365
+				controls_state = 61
+			}
+		}
+		complete_effect = {
+			white_peace = HOP
+			white_peace = NAV
+			white_peace = TOH
+			white_peace = SIN
+			white_peace = UTA
+			TEX = {
+				transfer_state = 352
+				transfer_state = 40
+				transfer_state = 511
+				transfer_state = 515
+				transfer_state = 365
+				transfer_state = 61
+			}
+		}
+	}
+}
+TEX_the_catastrophic_defeat = {
+	TEX_invite_the_exiles = {
+		cost = 0
+		fire_only_once = yes
+		available = {
+			#NOT = { has_global_flag = Dixie_Collapse_Global }
+		}
+		complete_effect = {
+			country_event = texas.84
+		}
+	}
+}
+TEX_path_guides = {
+}
+
+TEX_the_great_frost_cat = {
+	TEX_the_great_frost_effects_improving = {
+		activation = {
+			tag = TEX
+			has_country_flag = TEX_has_great_frost_flag
+		}
+		days_mission_timeout = 40
+		fire_only_once = no
+		available = { 
+			NOT = { has_country_flag = TEX_has_great_frost_flag }
+		}
+		is_good = yes
+		cancel_trigger = {
+			
+		}
+		timeout_effect  = {
+			TEX_great_frost_level_up = yes
+			if = {
+				limit = {
+					AND = {
+						has_country_flag = TEX_great_frost_nearing_recovery_flag 
+						NOT = { has_country_flag = TEX_has_attempted_to_improve_great_frost_flag }
+					}
+				}
+				country_event = texas.122
+			}
+		}
+	}
+}
+TEX_terrorism_stuff_cat = {
+	TEX_terrorism_scared_mission = {
+		activation = {
+			tag = TEX
+			NOT= { 
+				OR = {
+					has_country_flag = TEX_failed_terrorism_prevention_measures_flag 
+					has_country_flag = TEX_expand_anti_terrorism_efforts_flag
+				}
+					
+			}
+		}
+		days_mission_timeout = 125
+		fire_only_once = yes
+		available = { 
+			OR = {
+				has_country_flag = TEX_expand_anti_terrorism_efforts_flag
+				has_completed_focus = TEX_expand_anti_terrorism_efforts
+			}
+		}
+		is_good = yes
+		cancel_trigger = {
+			has_completed_focus = TEX_expand_anti_terrorism_efforts
+		}
+		cancel_effect = {
+			set_country_flag = TEX_expand_anti_terrorism_efforts_flag
+		}
+		timeout_effect  = {
+			add_stability = -0.15
+			add_war_support = -0.1
+			set_country_flag = TEX_failed_terrorism_prevention_measures_flag
+			country_event = texas.123
+		}
+	}
+}
+
+
+
+
+

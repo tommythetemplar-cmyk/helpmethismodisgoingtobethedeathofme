@@ -1,0 +1,23 @@
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_stability = 0.5
+set_war_support = 0.75
+
+set_politics = {
+	ruling_party = autocratic
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 90
+	libertarian_left = 10
+}
+add_ideas = AMS_amish_society
+### Country Leaders ###
+recruit_character = AMS_sam_mullet_sr
+
+### Generals ###
+recruit_character = AMS_levi_king_stoltzfus

@@ -1,0 +1,1197 @@
+﻿l_english:
+ 
+ 
+ ### Base TRee
+ VIR_Replace_Northam:0 "Replace Northam"
+ VIR_Replace_Northam_desc:0 "Governor Northam and his supporters have done little to help the growing rebellion brewing withing the borders of Virginia. He Must Go."
+ 
+ VIR_All_hail_the_Crack_king:0 "In the Court of the Crack King"
+ VIR_All_hail_the_Crack_king_desc:0 "Hunter Biden, an American lawyer and painter who is the second son of U.S. President Joe Biden, has been elevated to the position of Governor of Virginia by his father. Many can see that the old addictions of the Younger Biden have re-established themselves, but none mention it."
+ 
+ VIR_consolidate_government_control:0 "Consolidate the Government"
+ VIR_consolidate_government_control_desc:0 "The government has many elements that oppose our agenda. These elements need to be dealt with in order for us to progress our plans."
+ VIR_promise_northamites_an_election:0 "Promise the Northamites an Election"
+ VIR_promise_northamites_an_election_desc:0 "Those still supportive of former governor Ralph Northam demand an election. We shall cave in for now in order to secure their loyalty."
+ VIR_restaff_officer_corps:0 "Restaff the Officer Corps"
+ VIR_restaff_officer_corps_desc:0 "The officer corps are filled with many sympathetic to Trump's cause. They must go."
+ VIR_ban_and_seize_assault_rifles:0 "Ban and Seize Assault Rifles"
+ VIR_ban_and_seize_assault_rifles_desc:0 "One of the main problems of Virginian society are these damn rifles. From school shootings to armed resistance, we shall end all the trouble these rifles caused."
+ VIR_instigate_a_rightist_divide:0 "Instigate a Rightist Divide"
+ VIR_instigate_a_rightist_divide_desc:0 "The right is in a very divided state. One one hand, those who support Trump clash with pro-democracy Republicans, and libertarians clash with fascists. We just need to peel the tarp to bring to light this divide, further weakening our opponents."
+ 
+ VIR_request_foreign_assistance:0 "Request Outside Assistance"
+ VIR_request_foreign_assistance_desc:0 "Virginia is a smoking time bomb ready to explode. We will need help in order to deal with the upcoming mess."
+ VIR_reach_out_to_the_feds:0 "Reach Out to [FRA.GetName]"
+ VIR_reach_out_to_the_feds_desc:0 "The Federal Republic of America, our main supporters, should be the first we turn to for help. If we can secure additional support, we may be better equipped to deal with the upcoming mess."
+ VIR_request_additional_police_units:0 "Request Additional Police Units"
+ VIR_request_additional_police_units_desc:0 "Additional police units will be needed in order to fully secure the rural areas of Virginia, many of which are still loyal to Trump."
+ VIR_reunite_the_left:0 "Reunite the Left"
+ VIR_reunite_the_left_desc:0 "The Left has been divided for far too long! We ANTIFA, Liberals, Socialists, and Social Democrats have the same common enemy: the Trumpists."
+ VIR_invite_leftwing_militias:0 "Invite Left-Wing Militias"
+ VIR_invite_leftwing_militias_desc:0 "Although we may hate to admit it, the radical left have been among the most well-equipped political groups for the situation we currently find ourselves in. They may be useful in the future, or perhaps troublesome..."
+ 
+ VIR_deal_with_hunter_dem:0 "Deal With Hunter Biden"
+ VIR_deal_with_hunter_dem_desc:0 "Governor Biden is a known crack adict who cannot deal with the current crisis we find ourselves in. The legislature must be granted more power."
+ VIR_distract_him:0 "Distract Him"
+ VIR_distract_him_desc:0 "We all know what Governor Biden desires... Some Colombian nose candy will do him well."
+ VIR_keep_him_out_of_the_loop:0 "Keep Him Out of the Loop"
+ VIR_keep_him_out_of_the_loop_desc:0 "We can't have a rogue governor running around making stupid mistakes during this time of crisis! We must find a way to stop him from gaining knowledge on certain issues..."
+ VIR_ensure_public_trust_in_the_legislature:0 "Ensure Trust in the Legislature"
+ VIR_ensure_public_trust_in_the_legislature_desc:0 "The Virginian people need a government they can trust! We are the legislature, we are a competent government!"
+ 
+ 
+ 
+ 
+ 
+ 
+ VIR_Take_down_the_King:0 "Take Down the King"
+ VIR_Take_down_the_King_desc:0 "The Crack King of Virginia is a disgraceful daddy's boy despot, sucking at the tit of power, sapping Virginia of its values so he can have a state-funded supply. we shall be the Liberators of Virginia, and just as Amazons vanquished tyranny, we shall vanquish the Crack King."
+ 
+ VIR_deal_with_hunter:0 "Deal With Hunter"
+ VIR_deal_with_hunter_desc:0 "Governor Hunter Biden is corrupt crack addict! We will not allow nepotism to take hold of Virginia!"
+ VIR_Find_the_Supplier:0 "Find the Supplier"
+ VIR_Find_the_Supplier_desc:0 "Everyone normal knows that Hunter Biden is a crack addict. However, there are still some deniers. We need evidence to change their minds."
+ VIR_spread_allegations_of_nepotism_and_corruption:0 "Expose Corruption and Nepotism"
+ VIR_spread_allegations_of_nepotism_and_corruption_desc:0 "Governor Biden's appointment from DC is a corrupt, autocratic, and nepotistic action! The Virginian people should never and will never stand for it!"
+ VIR_Reveal_the_Crackfederacy:0 "Reveal the Crackfederacy"
+ VIR_Reveal_the_Crackfederacy_desc:0 "Now that we have enough evidence of the crack trade and corruption, we can reveal Hunter Biden's incompetence and prove once and for all he is unfit to govern."
+ 
+ VIR_planning_the_revolt:0 "Planning the Revolt"
+ VIR_planning_the_revolt_desc:0 "placeholder"
+ VIR_reunite_republicans:0 "Reunite the Republican Party"
+ VIR_reunite_republicans_desc:0 "placeholder"
+ VIR_an_olive_branch_to_the_northamites:0 "An Olive Branch to the Northamites"
+ VIR_an_olive_branch_to_the_northamites_desc:0 "placeholder"
+ VIR_infiltrate_the_military:0 "Infiltrate the Military"
+ VIR_infiltrate_the_military_desc:0 "placeholder"
+ VIR_Hide_Weapon_stockpiles:0 "Stockpile Weapons"
+ VIR_Hide_Weapon_stockpiles_desc:0 "placeholder"
+ 
+ VIR_reaching_out:0 "Reapproachment With Radicals"
+ VIR_reaching_out_desc:0 "placeholder"
+ VIR_open_up_to_the_alt_right:0 "Meet With Far-Right Militias"
+ VIR_open_up_to_the_alt_right_desc:0 "placeholder"
+ VIR_smuggle_them_through_the_csa:0 "Smuggle them through the [CSA.GetName]"
+ VIR_smuggle_them_through_the_csa_desc:0 "placeholder"
+ VIR_reach_out_to_libertarian_militias:0 "Reach Out to Libertarian Militias"
+ VIR_reach_out_to_libertarian_militias_desc:0 "placeholder"
+ VIR_secret_transport_through_the_mountains:0 "Secret Transportation through the Mountains"
+ VIR_secret_transport_through_the_mountains_desc:0 "placeholder"
+ 
+ VIR_impending_revolt:0 "Impending Revolt"
+ VIR_the_mountain_rebellion:0 "Right-Wing Revolt!"
+ 
+ RVR_Rebellion_Perfect:0 "Republican Revolt"
+ VIR_Rebellion_gone_bad:0 "Republican Revolt"
+ VIR_Rebellion_gone_good:0 "Small Republican Revolt"
+ RVR_weak_rebellion:0 "Small Republican Revolt"
+ 
+ 
+ ### Tooltips/country flags
+ VIR_Civil_War_tt:0 "The §RWorse§! off Biden is, the §GBetter§! off you will be."
+ VIR_Civil_War_Biden:0 "The §GBetter§! off Biden is, the §RWorse§! off the Republicans will be."
+ 
+ VIR_military_disloyalty_tt:0 "§RCannot train units, disband units, or edit unit templates.§!\n"
+ VIR_GOP_biden_no_take_NoVa_tt:0 "§RThis move ensures that the Federal Republic will not intervene in Northern Virginia!§!"
+ VIR_Weapon_stockpiles:0 "§RVirginian Military Officials will begin to stockpiles weapons for the coming Virginian Civil War§!"
+ RVR_Virginia_Civil_war_Ended:0 "Virginian Civil War has Ended"
+ VIR_Virginia_Civil_war_Ended:0 "Republican Revolt has Ended"
+ VIR_GOP_cw_buff_tt:0 "§CWe will recieve a bonus at the start of the civil war!§!"
+ VIR_dem_cw_debuff_tt:0 "§CThe Democrats will recieve a debuff at the start of the civil war!§!"
+ VIR_dem_cw_less_units_tt:0 "§CThe Democrats will recieve less units at the start of the civil war!§!"
+ VIR_GOP_cw_more_units_tt:0 "§CWe will recieve more units at the start of the civil war!§!"
+ VIR_GOP_recieve_nazi_militia_tt:0 "§CThree Alt-Right Militias will be raised to fight for us at the start of the civil war!§!"
+ VIR_GOP_recieve_lolbert_militia_tt:0 "§CThree Libertarian Militias will be raised to fight for us at the start of the civil war!§!"
+ 
+ VIR_cw_manpower_bonus_tt:0 "§CAt the start of the civil war we will receive more manpower!§!"
+ 
+ VIR_dem_cw_bonus_tt:0 "§CAt the start of the civil war we will receive a small bonus!§!"
+ VIR_cw_gop_split_tt:0 "§CAt the start of the civil war the republicans will receive a debuff!§!"
+ VIR_cw_FRA_units_tt:0 "§CWe will receive units from the [FRA.GetName] at the start of the civil war§!"
+ VIR_cw_leftist_units_tt:0 "§CLeftist militias will join us at the start of the civil war§!"
+ VIR_dem_cw_more_units_tt:0 "§CWe will recieve more units at the start of the civil war!§!"
+ VIR_dem_gun_tt:0 "§CVirginian Military Officials will begin to seizing weapons for the coming Virginian Civil War, leaving more for the left and less for the right§!"
+
+
+
+
+
+
+ ###DEMOCRATIC VIRGINIA
+ 
+ 
+ 
+ #DEMOCRAT TREE
+ VIR_Restore_ties_with_Biden:0 "Bidenist Agreements"
+ VIR_Restore_ties_with_Biden_desc:0 "The Federal Government, seeing the Republican revolt as a minor anti-government riot, has declined to join in the war, but has offered to give us support in other ways."
+ VIR_All_on_our_Own:0 "All on our Own"
+ VIR_All_on_our_Own_desc:0 "The Federal Government, only miles away from our Capitol, have decided that it is simply too dangerous to intervene in Virginia... What Assholes!"
+ VIR_Assess_the_Situation:0 "Assess the Virginian Situation"
+ VIR_Assess_the_Situation_desc:0 "Virginia, our home has fallen into chaos. Now that we have rallied our troops, we at least have the ability to assess our situation."
+ VIR_Desperate_Defensive_Manuevers:0 "Desperate Defensive Manuevers"
+ VIR_Desperate_Defensive_Manuevers_desc:0 "We are losing land and losing it quick, we must conscript every man, woman, and child to defend our Liberal ideas!"
+ VIR_Request_Bidenist_Generals:0 "Call Upon Bidenist Generals"
+ VIR_Request_Bidenist_Generals_desc:0 "There are many within the Bidenist Government who have been asking to be brought in to Virginia to hone their skills as generals against the Republican Rebellion."
+ VIR_the_End_of_the_Revolt:0 "The End of the Revolt"
+ VIR_the_End_of_the_Revolt_desc:0 "The time for Peace has come, the Republicans are no more, and Virginia is reunited"
+
+
+ VIR_The_Donkey_Holds_Firm:0 "§CThe Legitimist Stronghold Holds!§!"
+ VIR_The_Donkey_Holds_Firm_desc:0 "§CThe Legitimist Stronghold Holds!§!"
+ VIR_The_Richmond_Accords:0 "The Richmond Accords"
+ VIR_The_Richmond_Accords_desc:0 "The Richmond Accords"
+
+ 
+ ### Military
+ VIR_The_Military_Steps_in:0 "The §gMilitary§! Steps In"
+ VIR_The_Military_Steps_in_desc:0 "The §gMilitary§! Steps In"
+
+
+
+
+
+ VIR_Hunter_Remains:0 "Nothing Ventured, Nothing Earned"
+ VIR_Hunter_Remains_desc:0 "Nothing Ventured, Nothing Earned"
+ VIR_request_biden_aid:0 "Request Aid from [FRA.GetName]"
+ VIR_request_biden_aid_desc:0 "placeholder"
+ VIR_introduce_bidenomics:0 "Introduce Bidenomics"
+ VIR_introduce_bidenomics_desc:0 "placeholder"
+ VIR_increase_investment_for_FRA_investors:0 "Increase Investment Opportunities"
+ VIR_increase_investment_for_FRA_investors_desc:0 "placeholder"
+ VIR_on_the_right_side_of_the_cw:0 "On the Right Side of History"
+ VIR_on_the_right_side_of_the_cw_desc:0 "placeholder"
+ ### Normal Hunter
+ VIR_Like_father_like_Son:0 "Like Father, Like Son"
+ VIR_Like_father_like_Son_desc:0 "Like Father, Like Son"
+ VIR_Reassure_Virginian_Conservatives:0 "Reassure Virginian Conservative"
+ VIR_Reassure_Virginian_Conservatives_desc:0 "Reassure Virginian Conservative"
+ VIR_Solidify_my_Legitimacy:0 "Solidify Hunter's Legitimacy"
+ VIR_Solidify_my_Legitimacy_desc:0 "Solidify Hunter's Legitimacy"
+ VIR_Honor_Beau:0 "Honor Beau"
+ VIR_Honor_Beau_desc:0 "Honor Beau"
+ VIR_Reassure_Virginian_Democrats:0 "Reassure Virginian Democrats"
+ VIR_Reassure_Virginian_Democrats_desc:0 "Reassure Virginian Democrats"
+ VIR_The_Good_Governor:0 "The Good Governor"
+ VIR_The_Good_Governor_desc:0 "The Good Governor"
+ VIR_Rosemont_Investors:0 "Invite Rosemont Investors"
+ VIR_Rosemont_Investors_desc:0 "Invite Rosemont Investors"
+ VIR_Invest_in_Public_works:0 "Invest in Public Works"
+ VIR_Invest_in_Public_works_desc:0 "Invest in Public Works"
+ VIR_Rebuild_Fast_Food_Infrastructure:0 "Rebuild the Fast Food Infrastructure"
+ VIR_Rebuild_Fast_Food_Infrastructure_desc:0 "Rebuild the Fast Food Infrastructure"
+ VIR_expand_urban_centers:0 "Expand Urban Centers"
+ VIR_expand_urban_centers_desc:0 "placeholder"
+ VIR_virginian_bidenomics:0 "Expand Bidenomics"
+ VIR_virginian_bidenomics_desc:0 "placeholder"
+ VIR_the_nuclear_alternative:0 "The Nuclear Alternative"
+ VIR_the_nuclear_alternative_desc:0 "placeholder"
+ 
+ 
+ 
+ ### Crack King
+ VIR_Boster_the_Drug_Trade:0 "Bolster the Drug Trade"
+ VIR_Boster_the_Drug_Trade_desc:0 "Bolster the Drug Trade"
+ VIR_Columbian_Cocaine:0 "Colombian Nose Candy"
+ VIR_Columbian_Cocaine_desc:0 "Colombian Nose Candy"
+ VIR_Start_our_own_Farms:0 "The Virginian Cocaine Trade"
+ VIR_Start_our_own_Farms_desc:0 "The Virginian Cocaine Trade"
+ VIR_Afghani_Opiates:0 "Afghani Opiates"
+ VIR_Afghani_Opiates_desc:0 "Afghani Opiates"
+ VIR_Work_with_the_Brave_Afghani_Taliban:0 "Work with the Afghani Growers"
+ VIR_Work_with_the_Brave_Afghani_Taliban_desc:0 "Work with the Afghani Growers"
+ VIR_A_Brave_New_World:0 "A Brave New World"
+ VIR_A_Brave_New_World_desc:0 "A Brave New World"
+ VIR_replace_the_police:0 "Replace the Police"
+ VIR_replace_the_police_desc:0 "placeholder"
+ VIR_fire_disloyal_generals:0 "Purge the Officer Corps"
+ VIR_fire_disloyal_generals_desc:0 "placeholder"
+ VIR_rule_by_force:0 "Rule by Force"
+ VIR_rule_by_force_desc:0 "placeholder"
+ VIR_use_the_drug_taxes:0 "Use the Drug Taxes"
+ VIR_use_the_drug_taxes_desc:0 "placeholder"
+ VIR_state_sponsored_crime:0 "State Sponsored Crime"
+ VIR_state_sponsored_crime_desc:0 "placeholder"
+ VIR_cover_up_whats_happening:0 "Cover Up the Terror"
+ VIR_cover_up_whats_happening_desc:0 "placeholder"
+ 
+ VIR_gateway_to_the_american_drug_trade:0 "A Gateway to the American Drug Trade"
+ VIR_gateway_to_the_american_drug_trade_desc:0 "placeholder"
+ 
+ VIR_keep_our_fiefdom:0 "Keep to Our Fiefdom"
+ VIR_keep_our_fiefdom_desc:0 "placeholder"
+ VIR_reaching_out_to_likeminded_people:0 "Reach Out to Likeminded People"
+ VIR_reaching_out_to_likeminded_people_desc:0 "placeholder"
+ VIR_meet_with_kanye:0 "Meet With Kanye"
+ VIR_meet_with_kanye_desc:0 "placeholder"
+ VIR_axis_of_evil_question:0 "An Axis of Evil?"
+ VIR_axis_of_evil_question_desc:0 "placeholder"
+ VIR_secure_drug_corridors:0 "Secure Drug Corridors"
+ VIR_secure_drug_corridors_desc:0 "placeholder"
+ VIR_narconomics:0 "Narconomics"
+ VIR_narconomics_desc:0 "placeholder"
+ VIR_expand_the_narco_industrial_complex:0 "The Narco-Industrial Complex"
+ VIR_expand_the_narco_industrial_complex_desc:0 "placeholder"
+ VIR_covert_diplo:0 "Covert Diplomacy"
+ VIR_covert_diplo_desc:0 "placeholder"
+ VIR_influence_foreign_markets:0 "Influence Foreign Markets"
+ VIR_influence_foreign_markets_desc:0 "placeholder"
+ VIR_money_laundering_networks:0 "Money Laundering Networks"
+ VIR_money_laundering_networks_desc:0 "placeholder"
+ VIR_smuggle_military_supplies:0 "Smuggle Military Supplies"
+ VIR_smuggle_military_supplies_desc:0 "placeholder"
+ VIR_a_new_virginian_society:0 "A New Society"
+ VIR_a_new_virginian_society_desc:0 "placeholder"
+ 
+ VIR_destroy_tucker:0 "Destroy [NRA.GetName]"
+ VIR_destroy_tucker_desc:0 "placeholder"
+ VIR_expand_narcotics_research:0 "Expand Narcotics Research"
+ VIR_expand_narcotics_research_desc:0 "placeholder"
+ VIR_put_the_military_on_meth:0 "Put the Military on Meth"
+ VIR_put_the_military_on_meth_desc:0 "placeholder"
+ VIR_the_need_for_Speed:0 "The Need for Speed"
+ VIR_the_need_for_Speed_desc:0 "placeholder"
+ VIR_kidnap_scientists:0 "Kidnap Scientists"
+ VIR_kidnap_scientists_desc:0 "placeholder"
+ VIR_increase_black_market_arms_trading:0 "Increase Black Market Arms Trading"
+ VIR_increase_black_market_arms_trading_desc:0 "placeholder"
+ VIR_opiate_the_masses:0 "Opiate the Masses"
+ VIR_opiate_the_masses_desc:0 "placeholder"
+ VIR_develop_synthetic_drugs:0 "Develop Synthetic Drugs"
+ VIR_develop_synthetic_drugs_desc:0 "placeholder"
+ VIR_raid_the_pharmacies:0 "Raid the Pharmacies"
+ VIR_raid_the_pharmacies_desc:0 "placeholder"
+ VIR_drug_distribution_centers:0 "Drug Distribution Centers"
+ VIR_drug_distribution_centers_desc:0 "placeholder"
+ VIR_think_faster_not_harder:0 "Think Faster, Not Harder"
+ VIR_think_faster_not_harder_desc:0 "placeholder"
+ VIR_we_like_zoooom:0 "ZOOOOOM"
+ VIR_we_like_zoooom_desc:0 "placeholder"
+ VIR_we_like_vroooom:0 "VROOOOM"
+ VIR_we_like_vroooom_desc:0 "placeholder"
+ 
+ VIR_absorb_our_other_neighbors:0 "Absorb Our Other Neighbors"
+ VIR_absorb_our_other_neighbors_desc:0 "placeholder"
+ VIR_shake_hands_with_the_colonel:0 "Shake Hands With the Colonel"
+ VIR_shake_hands_with_the_colonel_desc:0 "placeholder"
+ 
+ VIR_the_american_cartel:0 "The American Cartel"
+ VIR_the_american_cartel_desc:0 "placeholder"
+ VIR_increase_smuggling_operations:0 "Increase Smuggling Operations"
+ VIR_increase_smuggling_operations_desc:0 "placeholder"
+ VIR_cultivate_a_global_drug_empire:0 "Cultivate a Global Drug Empire"
+ VIR_cultivate_a_global_drug_empire_desc:0 "placeholder"
+ VIR_use_corruption:0 "Use Corruption"
+ VIR_use_corruption_desc:0 "placeholder"
+ VIR_the_mass_drugging_of_america:0 "The Mass Drugging of America"
+ VIR_the_mass_drugging_of_america_desc:0 "placeholder"
+ VIR_destroy_rival_drug_traders:0 "Destroy Rival Drug Traders"
+ VIR_destroy_rival_drug_traders_desc:0 "placeholder"
+ VIR_pro_drug_media:0 "Pro-Drug Media"
+ VIR_pro_drug_media_desc:0 "placeholder"
+ VIR_american_drug_empire:0 "The American Drug Empire"
+ VIR_american_drug_empire_desc:0 "placeholder"
+ VIR_drug_the_leaders:0 "Drug the Leaders"
+ VIR_drug_the_leaders_desc:0 "placeholder"
+ VIR_begin_to_infiltrate_with_drugs:0 "Use Drugs to Infiltrate Neighbors"
+ VIR_begin_to_infiltrate_with_drugs_desc:0 "placeholder"
+ VIR_expand_drug_production:0 "Expand Drug Production"
+ VIR_expand_drug_production_desc:0 "placeholder"
+ VIR_pacify_them_with_drugs:0 "Pacify Them With Drugs"
+ VIR_pacify_them_with_drugs_desc:0 "placeholder"
+ 
+ 
+ VIR_all_other_must_be_player_tt:0 "All other countries must be AI!"
+
+ #Normal Dems?
+ VIR_A_Republic_within_a_Republic:0 "A Republic within a Republic"
+ VIR_A_Republic_within_a_Republic_desc:0 "A Republic within a Republic"
+ VIR_the_President_of_Virginia:0 "The President of Virginia"
+ VIR_the_President_of_Virginia_desc:0 "placeholder"
+ VIR_the_Governor_of_Virginia:0 "The Governor of Virginia"
+ VIR_the_Governor_of_Virginia_desc:0 "placeholder"
+ VIR_Ban_Right_Parties:0 "New Elections"
+ VIR_Ban_Right_Parties_desc:0 "placeholder"
+ VIR_The_Blue_Wave_Flows:0 "The Blue Wave Flows"
+ VIR_The_Blue_Wave_Flows_desc:0 "placeholder"
+ VIR_appease_the_left:0 "Appease the Left"
+ VIR_appease_the_left_desc:0 "placeholder"
+ VIR_industrial_investments:0 "Industrial Investments"
+ VIR_industrial_investments_desc:0 "placeholder"
+ VIR_work_with_small_business:0 "Work With Small Businesses"
+ VIR_work_with_small_business_desc:0 "placeholder"
+ VIR_free_school_meals:0 "Free School Meals"
+ VIR_free_school_meals_desc:0 "placeholder"
+ VIR_subsidize_higher_level_education:0 "Subsidize Higher Level Education"
+ VIR_subsidize_higher_level_education_desc:0 "placeholder"
+ VIR_eliminate_interest_on_student_loan_debt:0 "Eliminate Interest on Student Loan Debt"
+ VIR_eliminate_interest_on_student_loan_debt_desc:0 "placeholder"
+ VIR_alternate_energy_sources:0 "Alternative Energy Sources"
+ VIR_alternate_energy_sources_desc:0 "placeholder"
+ VIR_union_protections:0 "Enact Union Protections"
+ VIR_union_protections_desc:0 "placeholder"
+ VIR_eight_hour_work_days:0 "8 Hour Work Days"
+ VIR_eight_hour_work_days_desc:0 "placeholder"
+ VIR_follow_bidens_economic_plan:0 "Follow Biden's Economic Plan"
+ VIR_follow_bidens_economic_plan_desc:0 "placeholder"
+ VIR_rebuild_infrastructure:0 "Rebuild Infrastructure"
+ VIR_rebuild_infrastructure_desc:0 "placeholder"
+ VIR_tax_reform:0 "Reform the IRS"
+ VIR_tax_reform_desc:0 "placeholder"
+ VIR_virginian_chips_Act:0 "The Virginian CHIPs Act"
+ VIR_virginian_chips_Act_desc:0 "placeholder"
+ 
+ 
+ ### Greens
+ VIR_An_End_to_Leftist_Unity:0 "An End to Leftist Unity"
+ VIR_An_End_to_Leftist_Unity_desc:0 "placeholder"
+ VIR_Green_Party_Emergence:0 "The Rise of the Greens"
+ VIR_Green_Party_Emergence_desc:0 "placeholder"
+ VIR_absorb_left_liberals:0 "Absorb the Left-Liberals"
+ VIR_absorb_left_liberals_desc:0 "placeholder"
+ VIR_olive_branch_to_antifa:0 "An Olive Branch to ANTIFA"
+ VIR_olive_branch_to_antifa_desc:0 "placeholder"
+ VIR_purge_the_bidenites:0 "Purge the Bidenites"
+ VIR_purge_the_bidenites_desc:0 "placeholder"
+ 
+ VIR_a_harsh_climate_tax:0 "A Harsh Climate Tax"
+ VIR_a_harsh_climate_tax_desc:0 "placeholder"
+ VIR_subsidize_renewable_energy:0 "Subsidize Renewables"
+ VIR_subsidize_renewable_energy_desc:0 "placeholder"
+ VIR_close_nuclear_reactors:0 "Close Nuclear Reactors"
+ VIR_close_nuclear_reactors_desc:0 "placeholder"
+ VIR_nuclear_is_clean:0 "Nuclear is Clean!"
+ VIR_nuclear_is_clean_desc:0 "placeholder"
+ VIR_forgive_student_loans_through_quantitative_Easing:0 "Forgive Student Loans Through Quantitative Easing"
+ VIR_forgive_student_loans_through_quantitative_Easing_desc:0 "placeholder"
+ VIR_banking_regulation:0 "Banking Regulation"
+ VIR_banking_regulation_desc:0 "placeholder"
+ VIR_institute_a_progressive_taxation_system:0 "Institute a Progressive Taxation System"
+ VIR_institute_a_progressive_taxation_system_desc:0 "placeholder"
+ VIR_research_carbon_recapture:0 "Research Carbon Recapture"
+ VIR_research_carbon_recapture_desc:0 "placeholder"
+ VIR_medicare_for_all:0 "Medicare for All"
+ VIR_medicare_for_all_desc:0 "placeholder"
+ VIR_reparations_stein:0 "Reparations"
+ VIR_reparations_stein_desc:0 "placeholder"
+ VIR_phase_out_gmos:0 "Phase Out GMOs"
+ VIR_phase_out_gmos_desc:0 "placeholder"
+ VIR_affirmative_action_stein:0 "Increase Affirmative Action"
+ VIR_affirmative_action_stein_desc:0 "placeholder"
+ VIR_declare_food_housing_health_as_human_rights:0 "Food, Housing, Health: Human Rights!"
+ VIR_declare_food_housing_health_as_human_rights_desc:0 "placeholder"
+ VIR_institute_ranked_choice_voting:0 "Introduce Ranked-Choice Voting"
+ VIR_institute_ranked_choice_voting_desc:0 "placeholder"
+ VIR_a_green_future_without_climate_change:0 "A Bright Green Future"
+ VIR_a_green_future_without_climate_change_desc:0 "placeholder"
+ 
+ VIR_stricter_gun_laws:0 "Stricter Gun Laws"
+ VIR_stricter_gun_laws_desc:0 "placeholder"
+ VIR_ban_the_gop:0 "Ban the GOP"
+ VIR_ban_the_gop_desc:0 "placeholder"
+ VIR_tear_down_the_statues:0 "Tear Down Confederate Statues"
+ VIR_tear_down_the_statues_desc:0 "placeholder"
+ VIR_a_woke_virginia:0 "A Woke Virginia"
+ VIR_a_woke_virginia_desc:0 "placeholder"
+ 
+ VIR_end_the_coal_mining:0 "End the Coal Mining"
+ VIR_end_the_coal_mining_desc:0 "placeholder"
+ 
+ VIR_declare_independence_greens:0 "Declare Independence"
+ VIR_declare_independence_greens_desc:0 "placeholder"
+ VIR_alliance_with_the_AFS:0 "Ally With the [AFS.GetName]"
+ VIR_alliance_with_the_AFS_desc:0 "placeholder"
+ VIR_crush_the_colonel:0 "Crush the Colonel"
+ VIR_crush_the_colonel_desc:0 "placeholder"
+ VIR_secure_green_minnesoda:0 "Secure Green Minnesota"
+ VIR_secure_green_minnesoda_desc:0 "placeholder"
+ VIR_great_lakes_hegemony:0 "Hegemony Over the Great Lakes"
+ VIR_great_lakes_hegemony_desc:0 "placeholder"
+ 
+ VIR_rapproachment_with_the_dems:0 "Rapproachment With the Democrats"
+ VIR_rapproachment_with_the_dems_desc:0 "placeholder"
+ VIR_autonomy_in_the_legitmists:0 "Autonomy in the Legitimists"
+ VIR_autonomy_in_the_legitmists_desc:0 "placeholder"
+ 
+ VIR_a_green_america:0 "A Green America"
+ VIR_a_green_america_desc:0 "placeholder"
+ VIR_secure_kentucky:0 "Secure Kentucky"
+ VIR_secure_kentucky_desc:0 "placeholder"
+ VIR_intervene_in_the_south:0 "Intervene in the South"
+ VIR_intervene_in_the_south_desc:0 "placeholder"
+ VIR_end_texan_oil:0 "End Texan Oil"
+ VIR_end_texan_oil_desc:0 "placeholder"
+ VIR_nazis_and_mormons_are_anti_nature:0 "Nazis and Mormons are Anti-Green!"
+ VIR_nazis_and_mormons_are_anti_nature_desc:0 "placeholder"
+ VIR_save_west_coast_from_wildfires:0 "Save the West Coast From Wildfires"
+ VIR_save_west_coast_from_wildfires_desc:0 "placeholder"
+ VIR_save_miami:0 "Save Miami"
+ VIR_save_miami_desc:0 "placeholder"
+ VIR_demand_the_afs_submit:0 "Demand the [AFS.GetName] Submit"
+ VIR_demand_the_afs_submit_desc:0 "placeholder"
+ VIR_BRING_ON_THE_REGULATIONS:0 "REGULATE THEIR ASSES"
+ VIR_BRING_ON_THE_REGULATIONS_desc:0 "placeholder"
+ VIR_absorb_the_other_great_lakes_states:0 "Absorb the Minor Great Lakes States"
+ VIR_absorb_the_other_great_lakes_states_desc:0 "placeholder"
+ VIR_fight_trump:0 "Force Trump Back into the Paris Climate Agreement"
+ VIR_fight_trump_desc:0 "placeholder"
+ VIR_fight_biden:0 "Save the East Coast"
+ VIR_fight_biden_desc:0 "placeholder"
+ 
+ 
+ 
+ 
+ ##### Dems + Normal Hunter Foreign Policy
+ VIR_reopen_trade:0 "Reopen Trade"
+ VIR_reopen_trade_desc:0 "placeholder"
+ VIR_rebuild_norfolk:0 "Rebuild Norfolk"
+ VIR_rebuild_norfolk_desc:0 "placeholder"
+ VIR_virginia_tech_investments:0 "Bolster Virginia Tech"
+ VIR_virginia_tech_investments_desc:0 "placeholder"
+ VIR_increase_foreign_investments:0 "Invite International Investors"
+ VIR_increase_foreign_investments_desc:0 "placeholder"
+ VIR_increase_economic_interventionism:0 "Increase Economic Interventionism"
+ VIR_increase_economic_interventionism_desc:0 "placeholder"
+ VIR_mass_militarization:0 "Mass Militarization"
+ VIR_mass_militarization_desc:0 "placeholder"
+ VIR_the_federal_tank_factory:0 "The Federal Tank Factory"
+ VIR_the_federal_tank_factory_desc:0 "placeholder"
+ VIR_ifv_research:0 "IFV Research"
+ VIR_ifv_research_desc:0 "placeholder"
+ VIR_heavy_tank_research:0 "Heavy Tank Research"
+ VIR_heavy_tank_research_desc:0 "placeholder"
+ VIR_modern_blitz:0 "A Modern Blitz"
+ VIR_modern_blitz_desc:0 "placeholder"
+ VIR_rejoin_the_legitimist_aliance:0 "Rejoin the Legitimist Alliance"
+ VIR_rejoin_the_legitimist_aliance_desc:0 "placeholder"
+ VIR_request_the_eastern_shore:0 "Request the Eastern Shore"
+ VIR_request_the_eastern_shore_desc:0 "placeholder"
+ VIR_end_raids_from_wva:0 "End Raids From [NRA.GetName]"
+ VIR_end_raids_from_wva_desc:0 "placeholder"
+ VIR_march_into_kentucky:0 "March into Kentucky"
+ VIR_march_into_kentucky_desc:0 "placeholder"
+ VIR_integrate_all_of_kfc:0 "Integrate Kentucky"
+ VIR_integrate_all_of_kfc_desc:0 "placeholder"
+ VIR_kill_the_afs:0 "End the American Free State"
+ VIR_kill_the_afs_desc:0 "placeholder"
+ VIR_integrate_the_afs:0 "Integrate the American Free State"
+ VIR_integrate_the_afs_desc:0 "placeholder"
+ VIR_secure_the_great_lakes:0 "Secure the Great Lakes"
+ VIR_secure_the_great_lakes_desc:0 "placeholder"
+ VIR_end_the_second_confederacy:0 "End the Second Confederacy"
+ VIR_end_the_second_confederacy_desc:0 "placeholder"
+ VIR_end_the_floridian_feifdom:0 "End the Floridian Fiefdom"
+ VIR_end_the_floridian_feifdom_desc:0 "placeholder"
+ VIR_unite_with_texas:0 "Unite With Texas"
+ VIR_unite_with_texas_desc:0 "placeholder"
+ VIR_the_southern_united_states_of_america:0 "The Southern United States of America"
+ VIR_the_southern_united_states_of_america_desc:0 "placeholder"
+ 
+ 
+ 
+ 
+ ### Radical Left - Beginning
+ 
+ VIR_The_Revolution_has_Begun:0 "Launchpoint of Another Revolution"
+ VIR_The_Revolution_has_Begun_desc:0 "placeholder"
+ 
+ VIR_Empower_the_League:0 "Empower the Anti-Fascist Leagues"
+ VIR_Empower_the_League_desc:0 "placeholder"
+ VIR_mend_the_leftist_divide:0 "Mend the Leftist Divide"
+ VIR_mend_the_leftist_divide_desc:0 "placeholder"
+ VIR_legacy_of_anti_racist_Action:0 "Legacy of 'Anti-Racist Action'"
+ VIR_legacy_of_anti_racist_Action_desc:0 "placeholder"
+ VIR_arm_the_militias:0 "Arm the Militias"
+ VIR_arm_the_militias_desc:0 "placeholder"
+ VIR_worker_guard_militias:0 "Workforce Militias"
+ VIR_worker_guard_militias_desc:0 "placeholder"
+ VIR_digital_activism:0 "Digital Activism"
+ VIR_digital_activism_desc:0 "placeholder"
+ VIR_dox_the_right:0 "Dox the Right"
+ VIR_dox_the_right_desc:0 "placeholder"
+ VIR_ally_the_unions:0 "Ally with Unions"
+ VIR_ally_the_unions_desc:0 "placeholder"
+ VIR_combine_anarchism_and_syndicalism:0 "Combine Marxism, Anarchism, and Syndicalism"
+ VIR_combine_anarchism_and_syndicalism_desc:0 "placeholder"
+ 
+ VIR_revolutionary_order:0 "Revolutionary Order"
+ VIR_revolutionary_order_desc:0 "placeholder"
+ VIR_appeal_to_the_urban_workers:0 "Appeal to Urban Workers"
+ VIR_appeal_to_the_urban_workers_desc:0 "placeholder"
+ VIR_organize_a_general_strike:0 "Organize a General Strike"
+ VIR_organize_a_general_strike_desc:0 "placeholder"
+ VIR_appeal_to_the_rural_whites:0 "Appeal to Rural Whites"
+ VIR_appeal_to_the_rural_whites_desc:0 "placeholder"
+ VIR_expose_the_bidenite_drug_crisis:0 "Expose the Bidenist Drug Crisis"
+ VIR_expose_the_bidenite_drug_crisis_desc:0 "placeholder"
+ VIR_saving_tucker_carlson:0 "Save Tucker Carlson"
+ VIR_saving_tucker_carlson_desc:0 "placeholder"
+ VIR_marxist_leninist_alliance:0 "A Marxist-Leninist Alliance"
+ VIR_marxist_leninist_alliance_desc:0 "placeholder"
+ VIR_links_with_the_appalachian_popular_front:0 "Links With the Appalachian Popular Front"
+ VIR_links_with_the_appalachian_popular_front_desc:0 "placeholder"
+ VIR_smuggle_weapons_from_the_border:0 "Smuggle Weapons from the Border"
+ VIR_smuggle_weapons_from_the_border_desc:0 "placeholder"
+ VIR_expand_the_strike:0 "Expand the General Strike"
+ VIR_expand_the_strike_desc:0 "placeholder"
+ 
+ VIR_the_true_virginian_revolution:0 "The Real Virginian Revolution"
+ VIR_the_true_virginian_revolution_desc:0 "placeholder"
+ 
+ VIR_convene_the_workers_congress:0 "Convene the Workers Congress"
+ VIR_convene_the_workers_congress_desc:0 "placeholder"
+ 
+ ### ANTIFA
+ VIR_american_antifascist_workers_revolution:0 "The American Antifascist Workers Revolution"
+ VIR_american_antifascist_workers_revolution_desc:0 "placeholder"
+ 
+ VIR_militarize_the_unions:0 "Militarize the Unions"
+ VIR_militarize_the_unions_desc:0 "placeholder"
+ VIR_secure_the_civilian_front:0 "Secure the Civilian Front"
+ VIR_secure_the_civilian_front_desc:0 "placeholder"
+ VIR_military_industrial_syndicate:0 "The Military Industrial Syndicate"
+ VIR_military_industrial_syndicate_desc:0 "placeholder"
+ VIR_assymetrical_warfare:0 "Asymmetrical Warfare"
+ VIR_assymetrical_warfare_desc:0 "placeholder"
+ VIR_discrete_supply_chains:0 "Discrete Supply Chains"
+ VIR_discrete_supply_chains_desc:0 "placeholder"
+ VIR_terrorism:0 "Terrorism"
+ VIR_terrorism_desc:0 ""I swear it was the Muslims!"\n\n-Union Militant found near a terror attack"
+ VIR_ensure_military_desegregation:0 "Ensure Proportional Military Population"
+ VIR_ensure_military_desegregation_desc:0 "placeholder"
+ VIR_the_necessary_evil:0 "The Necessary Evil"
+ VIR_the_necessary_evil_desc:0 "placeholder"
+ VIR_electric_drones:0 "Electric Drones"
+ VIR_electric_drones_desc:0 "placeholder"
+ VIR_nuclear_engines:0 "Nuclear Engines"
+ VIR_nuclear_engines_desc:0 "placeholder"
+ VIR_weaponize_emp:0 "Weaponize EMP"
+ VIR_weaponize_emp_desc:0 "placeholder"
+ VIR_the_quest_for_green_fuel:0 "The Quest for Green Fuel"
+ VIR_the_quest_for_green_fuel_desc:0 "placeholder"
+ VIR_wait_its_actually_more_efficient:0 "Wait... It's Actually More Efficient"
+ VIR_wait_its_actually_more_efficient_desc:0 "placeholder"
+ VIR_green_transport_helis:0 "Green Transport Helicopters"
+ VIR_green_transport_helis_desc:0 "placeholder"
+ VIR_we_are_the_lorax:0 "We Are the Lorax"
+ VIR_we_are_the_lorax_desc:0 "placeholder"
+ 
+ 
+ VIR_liberate_the_economy:0 "Free the Economy"
+ VIR_liberate_the_economy_desc:0 "placeholder"
+ VIR_set_up_mutual_aid_programs:0 "Set Up Mutual Aid Programs"
+ VIR_set_up_mutual_aid_programs_desc:0 "placeholder"
+ VIR_adopt_post_growth_economcis:0 "Adopt Post-Growth Economics"
+ VIR_adopt_post_growth_economcis_desc:0 "placeholder"
+ VIR_formation_of_the_syndicates:0 "Formation of the Syndicates"
+ VIR_formation_of_the_syndicates_desc:0 "placeholder"
+ VIR_prioritize_the_workers:0 "Prioritize the Workers"
+ VIR_prioritize_the_workers_desc:0 "placeholder"
+ VIR_prioritize_the_unions:0 "Prioritize the Unions"
+ VIR_prioritize_the_unions_desc:0 "placeholder"
+ VIR_the_end_of_capitalism:0 "The End of Capitalism"
+ VIR_the_end_of_capitalism_desc:0 "placeholder"
+ VIR_set_up_agricultural_communes:0 "Set Up Agricultural Communes"
+ VIR_set_up_agricultural_communes_desc:0 "placeholder"
+ VIR_open_labor_syndicates:0 "Open Labor Syndicates"
+ VIR_open_labor_syndicates_desc:0 "placeholder"
+ VIR_nationalize_transnational_corporation_assets:0 "Nationalize Transnational Corporation Assets"
+ VIR_nationalize_transnational_corporation_assets_desc:0 "placeholder"
+ VIR_create_worker_cooperatives:0 "Create Worker Cooperatives"
+ VIR_create_worker_cooperatives_desc:0 "placeholder"
+ 
+ VIR_begin_the_liberation_of_the_ppl:0 "Begin the Liberation of the People"
+ VIR_begin_the_liberation_of_the_ppl_desc:0 "placeholder"
+ VIR_denounce_religious_authority:0 "Denounce Religious Authority"
+ VIR_denounce_religious_authority_desc:0 "placeholder"
+ VIR_church_ispeoples_property:0 "Church is the Property of the People"
+ VIR_church_ispeoples_property_desc:0 "placeholder"
+ VIR_ACAB_focus:0 "ACAB"
+ VIR_ACAB_focus_desc:0 "placeholder"
+ VIR_teachers_are_ACAB:0 "Teachers are included in ACAB"
+ VIR_teachers_are_ACAB_desc:0 "placeholder"
+ VIR_ally_the_intellectuals:0 "Ally the Intellectuals"
+ VIR_ally_the_intellectuals_desc:0 "placeholder"
+ VIR_unshackle_the_minds:0 "Unshackle the Minds"
+ VIR_unshackle_the_minds_desc:0 "placeholder"
+ VIR_remove_the_chains_of_patriotism:0 "Remove the Chains of Patriotism"
+ VIR_remove_the_chains_of_patriotism_desc:0 "placeholder"
+ VIR_no_borders_no_nations:0 "No Borders, No Nations"
+ VIR_no_borders_no_nations_desc:0 "placeholder"
+ VIR_abolish_all_prisons:0 "Abolish All Prisons"
+ VIR_abolish_all_prisons_desc:0 "placeholder"
+ VIR_workers_carry_out_justice:0 "Workers Carry Out Justice"
+ VIR_workers_carry_out_justice_desc:0 "placeholder"
+ 
+ VIR_bella_ciao:0 "Bella Ciao"
+ VIR_bella_ciao_desc:0 "placeholder"
+ VIR_destroy_the_oppressive_bureaucracy:0 "Destroy the Oppressive Bureaucracy"
+ VIR_destroy_the_oppressive_bureaucracy_desc:0 "placeholder"
+ VIR_purge_the_bolshevists:0 "Purge the Bolshevik Statists"
+ VIR_purge_the_bolshevists_desc:0 "placeholder"
+ VIR_never_another_mussolini_never_another_stalin:0 "Never Another Mussolini, Never Another Stalin"
+ VIR_never_another_mussolini_never_another_stalin_desc:0 "placeholder"
+ VIR_destroy_the_racists:0 "Destroy the Racists"
+ VIR_destroy_the_racists_desc:0 "placeholder"
+ VIR_integrate_the_lgbtqia:0 "Integrate the LGBTQ+"
+ VIR_integrate_the_lgbtqia_desc:0 "placeholder"
+ VIR_a_true_trade_union_federation:0 "A True Trade Union Federation"
+ VIR_a_true_trade_union_federation_desc:0 "placeholder"
+ VIR_one_race_one_world_one_people:0 "One Race, One World, One People"
+ VIR_one_race_one_world_one_people_desc:0 "placeholder"
+ 
+ VIR_crush_appalachian_fascists:0 "Crush Appalachian Fascists"
+ VIR_crush_appalachian_fascists_desc:0 "placeholder"
+ VIR_meet_with_vermin:0 "Meet With [AFS.GetLeader]"
+ VIR_meet_with_vermin_desc:0 "placeholder"
+ VIR_crush_the_triumvirate:0 "Crush the Triumvirate"
+ VIR_crush_the_triumvirate_desc:0 "placeholder"
+ VIR_the_right_form_of_anarchism:0 "The Right Form of Anarchism"
+ VIR_the_right_form_of_anarchism_desc:0 "placeholder"
+ VIR_fuck_biden:0 "The Democrats' Bureaucracy"
+ VIR_fuck_biden_desc:0 "placeholder"
+ VIR_fuck_trump:0 "Trump's Fascism"
+ VIR_fuck_trump_desc:0 "placeholder"
+ VIR_fuck_kanye:0 "Kanye's Fundamentalism"
+ VIR_fuck_kanye_desc:0 "placeholder"
+ VIR_floridian_Texan_fascism:0 "Destroy the Floridian and Texan Fascists"
+ VIR_floridian_Texan_fascism_desc:0 "placeholder"
+ VIR_montanan_wcz_fascism:0 "Destroy Montana and the Western Command Zone"
+ VIR_montanan_wcz_fascism_desc:0 "placeholder"
+ VIR_mormons_and_nazis_are_fascist:0 "Nazis and Mormons are Fascists!"
+ VIR_mormons_and_nazis_are_fascist_desc:0 "placeholder"
+ VIR_unite_with_PRA_antifa:0 "Unite With West Coast ANTIFA"
+ VIR_unite_with_PRA_antifa_desc:0 "placeholder"
+ VIR_commies_are_Fascist_too:0 "Bolsheviks are Fascists Too!"
+ VIR_commies_are_Fascist_too_desc:0 "placeholder"
+ 
+ 
+ 
+ ### CPUSA
+ 
+ VIR_triumph_of_the_polittburo:0 "Triumph of the National Convention"
+ VIR_triumph_of_the_polittburo_desc:0 "placeholder"
+ VIR_introduce_democratic_centralism:0 "Introduce Democratic Centralism"
+ VIR_introduce_democratic_centralism_desc:0 "placeholder"
+ VIR_the_bill_of_rights_of_socialism:0 "The Bill of Rights of Socialism"
+ VIR_the_bill_of_rights_of_socialism_desc:0 "placeholder"
+ VIR_workers_come_first:0 "Workers come First!"
+ VIR_workers_come_first_desc:0 "placeholder"
+ VIR_a_liveable_wage:0 "A Liveable Wage"
+ VIR_a_liveable_wage_desc:0 "placeholder"
+ VIR_safeguard_personal_property:0 "Safeguard Personal Property"
+ VIR_safeguard_personal_property_desc:0 "placeholder"
+ VIR_radical_government_reform:0 "Radical Government Reform"
+ VIR_radical_government_reform_desc:0 "placeholder"
+ VIR_reform_the_electoral_system:0 "Reform the Electoral System"
+ VIR_reform_the_electoral_system_desc:0 "placeholder"
+ VIR_mass_democracy:0 "Mass Democracy"
+ VIR_mass_democracy_desc:0 "placeholder"
+ VIR_hate_speech_is_not_free_speech:0 "Hate Speech is Not Free Speech"
+ VIR_hate_speech_is_not_free_speech_desc:0 "placeholder"
+ VIR_truly_equal_society:0 "A Truly Equal Society"
+ VIR_truly_equal_society_desc:0 "placeholder"
+ VIR_triumph_of_the_workers:0 "Triumph of the Workers"
+ VIR_triumph_of_the_workers_desc:0 "placeholder"
+ VIR_root_out_revisionism:0 "Root Out Revisionism"
+ VIR_root_out_revisionism_desc:0 "placeholder"
+ VIR_absorb_antifa:0 "Absorb ANTIFA"
+ VIR_absorb_antifa_desc:0 "placeholder"
+ VIR_abolish_gop:0 "Abolish the GOP"
+ VIR_abolish_gop_desc:0 "placeholder"
+ VIR_reinvent_the_virginian_political_spectrum:0 "Reinvent the [VIR.GetAdjective] Political Spectrum"
+ VIR_reinvent_the_virginian_political_spectrum_desc:0 "placeholder"
+ VIR_strengthen_dei_and_affirmative_action:0 "Strengthen DEI and Affirmative Action Programs"
+ VIR_strengthen_dei_and_affirmative_action_desc:0 "placeholder"
+ VIR_the_peoples_revolution:0 "The People's Revolution"
+ VIR_the_peoples_revolution_desc:0 "placeholder"
+ VIR_political_commisars:0 "Politicized Officer Academies"
+ VIR_political_commisars_desc:0 "placeholder"
+ VIR_indoctrinate_the_soldiers:0 "Indoctrinate the Soldiers"
+ VIR_indoctrinate_the_soldiers_desc:0 "placeholder"
+ VIR_learn_from_zhukov:0 "Learn from Zhukov"
+ VIR_learn_from_zhukov_desc:0 "placeholder"
+ VIR_expand_tank_production:0 "Expand Tank Production"
+ VIR_expand_tank_production_desc:0 "placeholder"
+ VIR_arms_against_tyranny:0 "Arms Against Tyranny"
+ VIR_arms_against_tyranny_desc:0 "placeholder"
+ VIR_purge_enemies_of_the_revolution:0 "Purge Enemies of the Revolution"
+ VIR_purge_enemies_of_the_revolution_desc:0 "placeholder"
+ VIR_the_red_army_of_virginia:0 "The Red Army of [VIR.GetName]"
+ VIR_the_red_army_of_virginia_desc:0 "placeholder"
+ VIR_mass_conscription:0 "Mass Conscription"
+ VIR_mass_conscription_desc:0 "placeholder"
+ VIR_improve_supply_lines:0 "Improve Supply Lines"
+ VIR_improve_supply_lines_desc:0 "placeholder"
+ VIR_modernize_existing_command_structures:0 "Modernize Existing Command Structures"
+ VIR_modernize_existing_command_structures_desc:0 "placeholder"
+ VIR_invest_in_modern_warfare:0 "Modern Warfare"
+ VIR_invest_in_modern_warfare_desc:0 "placeholder"
+ 
+ 
+ ### ACP
+ VIR_comrade_hinkle_triumphs:0 "Comrade Hinkle Triumphs!"
+ VIR_comrade_hinkle_triumphs_desc:0 "placeholder"
+ 
+ VIR_secure_foreign_support:0 "Secure Foreign Support"
+ VIR_secure_foreign_support_desc:0 "placeholder"
+ VIR_invite_hezbollah_and_hamas_advisors:0 "Invite Advisors from Hezbollah and Hamas"
+ VIR_invite_hezbollah_and_hamas_advisors_desc:0 "placeholder"
+ 
+ VIR_the_rise_of_conservative_communism:0 "The Rise of Conservative Communism"
+ VIR_the_rise_of_conservative_communism_desc:0 "placeholder"
+ VIR_accept_the_white_replacement_theory:0 "Accept the White Replacement Theory"
+ VIR_accept_the_white_replacement_theory_desc:0 "placeholder"
+ VIR_unleash_the_anger_of_the_working_class:0 "Unleash the Anger of the Working Class"
+ VIR_unleash_the_anger_of_the_working_class_desc:0 "placeholder"
+ VIR_revolutionary_traditionalism:0 "Revolutionary Traditionalism"
+ VIR_revolutionary_traditionalism_desc:0 "placeholder"
+ VIR_revolution_of_the_white_workers:0 "Mobilize the White Working-Class"
+ VIR_revolution_of_the_white_workers_desc:0 "placeholder"
+ VIR_crush_antifa:0 "Crush ANTIFA Remnants"
+ VIR_crush_antifa_desc:0 "placeholder"
+ VIR_dominate_manufacturing:0 "Dominate Manufacturing"
+ VIR_dominate_manufacturing_desc:0 "placeholder"
+ VIR_accelerate_the_fourth_industrial_revolution:0 "Accelerate the Fourth Industrial Revolution"
+ VIR_accelerate_the_fourth_industrial_revolution_desc:0 "placeholder"
+ VIR_free_meal_programs:0 "Free Meal Programs"
+ VIR_free_meal_programs_desc:0 "placeholder"
+ VIR_american_nationalism:0 "Replace Patriotism With Nationalism"
+ VIR_american_nationalism_desc:0 "placeholder"
+ VIR_nationalist_accelerationism:0 "Nationalist Accelerationism"
+ VIR_nationalist_accelerationism_desc:0 "placeholder"
+ VIR_the_vestiges_of_neoliberalism_and_capitalism:0 "The Vestiges of a Neoliberal Society"
+ VIR_the_vestiges_of_neoliberalism_and_capitalism_desc:0 "placeholder"
+ VIR_absorb_the_maga_movement:0 "Absorb the MAGA Movement"
+ VIR_absorb_the_maga_movement_desc:0 "placeholder"
+ VIR_the_true_american_Revolution:0 "The True American Revolution"
+ VIR_the_true_american_Revolution_desc:0 "placeholder"
+ 
+ VIR_american_baathism:0 "American Ba'athism"
+ VIR_american_baathism_desc:0 "placeholder"
+ VIR_converting_the_population:0 "Common Enemy of Islam and Christianity"
+ VIR_converting_the_population_desc:0 "placeholder"
+ VIR_host_bashar_al_assad:0 "Host Bashar al-Assad"
+ VIR_host_bashar_al_assad_desc:0 "placeholder"
+ VIR_christian_islamic_unity:0 "Christian-Islamic Unity"
+ VIR_christian_islamic_unity_desc:0 "placeholder"
+ VIR_begin_the_white_jihad:0 "Begin the 'White Jihad'"
+ VIR_begin_the_white_jihad_desc:0 "placeholder"
+ VIR_successful_white_jihadism:0 "America Under the White Jihad"
+ VIR_successful_white_jihadism_desc:0 "placeholder"
+ 
+ VIR_request_russian_equipment:0 "Request Russian Equipment"
+ VIR_request_russian_equipment_desc:0 "placeholder"
+ VIR_study_csto_doctrine:0 "Study the CSTO Doctrine"
+ VIR_study_csto_doctrine_desc:0 "placeholder"
+ VIR_reactionary_officers:0 "Promote a Reactionary Mentality"
+ VIR_reactionary_officers_desc:0 "placeholder"
+ VIR_patriotic_conscription:0 "Patriotic Conscription"
+ VIR_patriotic_conscription_desc:0 "placeholder"
+ VIR_an_army_that_fights_for_the_nation:0 "An Army that Fights for the Nation"
+ VIR_an_army_that_fights_for_the_nation_desc:0 "placeholder"
+ VIR_invest_in_firepower:0 "Invest in Firepower"
+ VIR_invest_in_firepower_desc:0 "placeholder"
+ VIR_decentralized_warfare_focus:0 "Focus on Decentralized Warfare"
+ VIR_decentralized_warfare_focus_desc:0 "placeholder"
+ VIR_drone_and_plane_experimentation:0 "Experiment With Drones and Planes"
+ VIR_drone_and_plane_experimentation_desc:0 "placeholder"
+ VIR_wonder_weapons:0 "The Virginian Wonder Weapon Division"
+ VIR_wonder_weapons_desc:0 "placeholder"
+ VIR_god_virginia_and_hinkle:0 "God, Virginia, and Hinkle!"
+ VIR_god_virginia_and_hinkle_desc:0 "placeholder"
+ 
+ 
+ 
+ 
+ 
+ 
+ ### Joint CPUSA and ACP
+ VIR_support_the_palestinian_cause:0 "Support the Palestinian Cause"
+ VIR_support_the_palestinian_cause_desc:0 "placeholder"
+ VIR_erradicate_illiteracy:0 "Erradicate Illiteracy"
+ VIR_erradicate_illiteracy_desc:0 "placeholder"
+ VIR_free_uni:0 "Free Higher Level Education"
+ VIR_free_uni_desc:0 "placeholder"
+ VIR_focus_on_heavy_industry:0 "Focus on Heavy Industry"
+ VIR_focus_on_heavy_industry_desc:0 "placeholder"
+ VIR_revitalize_the_rustbelt:0 "Revitalize the Rustbelt"
+ VIR_revitalize_the_rustbelt_desc:0 "placeholder"
+ VIR_wealth_tax:0 "Introduce a Wealth Tax"
+ VIR_wealth_tax_desc:0 "placeholder"
+ VIR_nationalize_utilities:0 "Nationalize Utilities"
+ VIR_nationalize_utilities_desc:0 "placeholder"
+ VIR_nationalize_private_property:0 "Nationalize Private Property"
+ VIR_nationalize_private_property_desc:0 "placeholder"
+ VIR_attempting_autarky:0 "Attempting Autarky"
+ VIR_attempting_autarky_desc:0 "placeholder"
+ VIR_exploit_the_mountain_mines:0 "Exploit the Mountain Mines"
+ VIR_exploit_the_mountain_mines_desc:0 "placeholder"
+ VIR_oppose_free_trade:0 "Oppose Free Trade"
+ VIR_oppose_free_trade_desc:0 "placeholder"
+ VIR_made_in_virginia:0 "Made in Virginia"
+ VIR_made_in_virginia_desc:0 "placeholder"
+ 
+ VIR_meet_with_tucker:0 "Meet With Tucker"
+ VIR_meet_with_tucker_desc:0 "placeholder"
+ VIR_liberate_the_workers_of_wva:0 "Liberate the Workers of [NRA.GetName]"
+ VIR_liberate_the_workers_of_wva_desc:0 "placeholder"
+ VIR_clean_up_appalachia:0 "Clean Up Appalachia"
+ VIR_clean_up_appalachia_desc:0 "placeholder"
+ VIR_tread_on_the_gla:0 "Tread on the [GLA.GetName]"
+ VIR_tread_on_the_gla_desc:0 "placeholder"
+ VIR_invade_trump:0 "Invade the [USA.GetName]"
+ VIR_invade_trump_desc:0 "placeholder"
+ VIR_strike_northeast:0 "Strike the North-East"
+ VIR_strike_northeast_desc:0 "placeholder"
+ VIR_invade_the_kanye:0 "Invade the [CSA.GetName]"
+ VIR_invade_the_kanye_desc:0 "placeholder"
+ VIR_teaxs_and_florida:0 "Crush the Lone Star and the Peninsula"
+ VIR_teaxs_and_florida_desc:0 "placeholder"
+ VIR_control_montana:0 "Blitz the Northern Rockies"
+ VIR_control_montana_desc:0 "placeholder"
+ VIR_liberate_utah_arizona_workers:0 "Liberate the Workers of the Southern Rockies"
+ VIR_liberate_utah_arizona_workers_desc:0 "placeholder"
+ VIR_deal_with_the_PRA:0 "A Deal With the [PRA.GetName]?"
+ VIR_deal_with_the_PRA_desc:0 "placeholder"
+ VIR_the_one_true_revolution:0 "There Can Only Be One Revolution!"
+ VIR_the_one_true_revolution_desc:0 "placeholder"
+ 
+ ### Counter Revolution (Woke Corpos)
+ VIR_conspire_against_the_revolution:0 "Conspire Against the Revolution"
+ VIR_conspire_against_the_revolution_desc:0 "placeholder"
+ VIR_convene_the_corporations:0 "Meet With the Corporations"
+ VIR_convene_the_corporations_desc:0 "placeholder"
+ VIR_return_companies_to_virginia:0 "Return Big Business to Virginia"
+ VIR_return_companies_to_virginia_desc:0 "placeholder"
+ VIR_import_loyalist_workers:0 "Import Loyal Workers"
+ VIR_import_loyalist_workers_desc:0 "placeholder"
+ VIR_concede_greater_powers_to_corporations:0 "Concede Greater Power to the Corporations"
+ VIR_concede_greater_powers_to_corporations_desc:0 "placeholder"
+ VIR_suspend_right_to_protest:0 "Suspend the Right to Protest"
+ VIR_suspend_right_to_protest_desc:0 "placeholder"
+ VIR_subvert_extremist_gatherings:0 "Subvert the Extreme Left"
+ VIR_subvert_extremist_gatherings_desc:0 "placeholder"
+ VIR_increase_police_in_urban_areas:0 "Increase Police Patrols"
+ VIR_increase_police_in_urban_areas_desc:0 "placeholder"
+ VIR_warn_the_fra:0 "Warn the Government of the [FRA.GetName]"
+ VIR_warn_the_fra_desc:0 "placeholder"
+ VIR_replace_governor_biden:0 "Replace Governor Biden"
+ VIR_replace_governor_biden_desc:0 "placeholder"
+ VIR_flush_out_the_ring_leaders:0 "Flush Out the Ring Leaders"
+ VIR_flush_out_the_ring_leaders_desc:0 "placeholder"
+ VIR_crush_the_revolution:0 "Crush the Revolution"
+ VIR_crush_the_revolution_desc:0 "placeholder"
+ 
+ 
+ 
+ # Virginia Dems Events
+ virginia_democrats.1.t:0 "Word From DC"
+ virginia_democrats.1.d:0 "Recent events in the Civil War have left the Federal Government paranoid about their southern flank, and rightfully so. Now that things are stabilizing, we have recieved a summons to Washington to discuss the next step forward. \n\nThe meeting started and although many issues were debated, the verdict on our path forward would eventually be decided. And so we must..."
+ virginia_democrats.1.a:0 "...Let the Department of Defense supervise the state"
+ virginia_democrats.1.b:0 "...Continue on course with Hunter"
+ virginia_democrats.1.c:0 "...Crack down hard on the right, and work towards integration"
+ 
+ virginia_democrats.2.t:0 "Hunter Biden Recovers!"
+ virginia_democrats.2.d:0 ""
+ virginia_democrats.2.a:0 "It's a miracle!"
+ 
+ virginia_democrats.3.t:0 "Honoring Beau Biden"
+ virginia_democrats.3.d:0 ""
+ virginia_democrats.3.a:0 "What a family man"
+ 
+ virginia_democrats.6.t:0 "A Declaration of Independence"
+ virginia_democrats.6.d:0 "A peculiar letter arrived in Richmond today as a woman calling herself Chris Chan has declared the Independent City of Cwcville with its borders encompassing the extent of her house. This is  clearly some kind of joke right? Who even sent this letter? Christine Chandler? Well lets see if she's in the database as some sort of Republican Rebel or something. Oh my mother god! That's a horrible rap sheet! What the heck! Ok well no threat here, just some mentally ill joker."
+ virginia_democrats.6.a:0 "We really need more mental health funding"
+ 
+ virginia_democrats.7.t:0 "The Troll Invasion"
+ virginia_democrats.7.d:0 "Meanwhile at the Independent City of Cwcville! Our Glorious leader Christine Weston Chandler has made the first decrees of the Independent Nation! \n1. No Blacks Allowed \n2. Everyone must address Supreme Leader Chandler as Supreme Leader or Savior, punishment for transgression is death \n3. Trump and his followers are to be destroyed \n4. All bans on sexual activity are now... What's that noise? No, NONONONO, not here, not now. I'm just starting to make my decrees! \n\n"HAHAHAHA you PERVERT thought you could make our own sex nation with some shitty flag! HAHAHAHA" \n\nSTOP! THIS IS MY COUNTRY AND I CAN REMOVE YOU! \n\n"Like to see you try pussy!" \n\nNO, I AM YOUR SUPREME LEADER AND I ORDER YOU TO BOW \n\n"HAHAHA You are so pathetic, retard!" \n\nNO, NO, MOOOOOM GET THEM OUT!!!!! \n\n"HAHAHAHAHAHAHAHAHAHA Let's tear down this stupid flag!" \n"Get the spray cans" \n"Now everyone will know who you are, it says it on your house" \n\nNOOOO LEAVE! \n\n"Nah" \n"Looks like our work is done here boys" \n"Let's leave this pervert to clean this up HAHAHA" \n\n\nWhy, Why would they do this to me."
+ virginia_democrats.7.a:0 "It went as it came, with no one caring..."
+ 
+ virginia_democrats.8.t:0 "We are the Lorax"
+ virginia_democrats.8.d:0 "Can you believe it? First they turn our beautiful state into Industrial Revolution London, then they have the gall to sell bottled air so we could have a few moments of respite! What is this, the Lorax? Man, that's not a bad idea, the people win and restore the environment in that movie, right? Yeah, they do! We are the Lorax Army and we speak for the trees! uproarious laughter ensues Yes, we are the Lorax Army and we are gonna show those environment destroying subjugating greedy assholes what for! It's time to act and show that the woods won’t be harmed when the Lorax is armed."
+ virginia_democrats.8.a:0 "And We Speak for the Trees"
+ 
+ #Virginia Dem ideas
+ VIR_Crackfederacy_hidden:0 "§LCrackfederacy§! §gHidden§!"
+ VIR_Crackfederacy_hidden_desc:0 "The so-called Crackfederacy that Hunter Biden has created is §gHidden§! from the eyes of the Public. Let's hope nobody spills the §Lbeans§!."
+ VIR_Crackfederacy_Accepted:0 "§LCrackfederacy§! §GAccepted§!"
+ VIR_Crackfederacy_Accepted_desc:0 "The so-called Crackfederacy that Hunter Biden has created is §LAccepted and Legal§! in the eyes of the Public. Meaning Hunter can do all the drugs he wants!"
+ VIR_Crackfederacy_Revealed:0 "§LCrackfederacy§! §RRevealed§!"
+ VIR_Crackfederacy_Revealed_desc:0 "The so-called Crackfederacy that Hunter Biden has created has been §RRevealed§! to the eyes of the Public. Many of his previous supporters condemn his illegal activities and reckless money-spending."
+ 
+ #Virginia Dem Country Flags and tooltips
+ VIR_DEMS_hunter_in_rehab:0 "Hunter Biden is in Rehab!"
+ VIR_DEMS_hunter_biden_needs_rehab_tt:0 "§CHunter Biden will go to rehab for 90 days to recover from his crack addiction!§!"
+ 
+ democrat_research_name:0 "Legitimist Research Group"
+ VIR_stayed_loyal_to_biden_flag:0 "§CLoyal to the Federal Republic§!"
+ 
+ #Virginia Dem Leaders
+ VIR_terry_mcauliffe:0 "Terry McAuliffe"
+ 
+ #Virginia Dem TRAITS
+ leader_in_rehab:0 "In Rehab"
+ legitimacy_questioned:0 "Questionable Legitimacy"
+ recovered_addict:0 "Recovered Addict"
+ VIR_army_chief:0 "Virginian Military High Command"
+ VIR_drone_man:0 "Drone Specialist"
+ VIR_terry_mcauliffe_advisor_trait:0 "Popular Former Governor"
+ VIR_ralph_northam_advisor_trait:0 "Legitimist Connections"
+ VIR_MIC:0 "Virginian Tank Factory"
+ VIR_mic_idea_trait:0 "Virginian Tank Factory"
+ 
+
+ #Flags
+ VIR_Republicans_Successful:0 "Successful Republican Revolt"
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ #EVENTS
+ virginia.1.t:0 "Like Father, Like Son"
+ virginia.1.d:0 "Hunter wiped the sweat from his brow as he sat in the waiting room. He had no idea as to why his father had called him to his office, but he was almost certain he wasn't going to like it. His arms began to itch. Before long, it felt like a swarm of fireants had taken over his body. But in the room full of military men and seasoned beaurocrats, he didn't dare give off just how badly his addiction was afflicting him. Nobody could know, least of all his father. So he just wiped the sweat from his forehead a second time.\n\nThe door opened. 'Come in, son.'. Whatever he was about to be told, he hoped it could be short so he could remedy his withdrawal symptoms.\n\n"Now, son, you know I love ya, and you know I've let you off from a lot, which is why I now think it's time you pay me back.". God, what does the old man want now? Some publicity trip? A speech? Looks like I was worried about nothing. "Northam's a great governor, but the Civil War has taken its toll on him. I'm not sure how long he's going to hold out. So I see an opportunity here. The Soul of America rests on me- and as my son, it rests on you. So I'm sending you to Virginia.". What?! Has he finally lost it? Why the fuck would he put me in charge of that frontline rural shithole?\n"Dad--"\n"Now I won't hear any objections from you, sonny, this will be a great experience for you, experience I think you'll find you'll need in the near future. Kiddo...""
+ virginia.1.a:0 "...You'll be a leader, or you won't be at all!"
+ virginia.3.t:0 "Revolt in the Mountains"
+ virginia.3.d:0 "Although we have attempted to crackdown on all political discourse against the Bidenist regime, it seems that Former Governor Robert McDonnell has attempted to rally Republicans, Nazis, and Libertarians in the Mountains of Virginia to fight against our government. Although this revolt is doomed to fail, we must dislodge them from the Mountains of Virginia before we can do any real changes to the Virginian Government. \n\nWith this news coming in, there has also been a declaration of Neutrality from the Nags Head region... But we shall deal with them soon enough"
+ virginia.3.a:0 "For Virginia! For Democracy!"
+ virginia.4.t:0 "Republican Revolution"
+ virginia.4.d:0 "With our success in unifying the many groups who are against Hunter Biden and his Crackfederacy, we can finally prove to the fuckers in D.C. that Virginia is not theirs to control... That Virginia, God Willing, shall smite those who dare to take it's beautiful land and use it to peddle drugs or fight against the Conservative beliefs that have been a building block for Virginia since the Jamestown colony."
+ virginia.4.a:0 "For God and Virginia!"
+
+
+
+ #IDEAS
+ VIR_Virginias_Bloody_Soil:0 "Virginia's Bloody Soil"
+ VIR_Virginias_Bloody_Soil_desc:0 "Virginia is rife with civil strife, our Military, although initially supporting Biden, have taken measures against the Government, and have attempted to depose local politicians who want to side with Biden and those who want to side with Trump. Virginia as she is will not survive the coming months."
+ VIR_Crossroad_of_America:0 "Crossroad of America"
+ VIR_Crossroad_of_America_desc:0 "Virginia is in an interesting spot in the American continent. She is an almost fuedal vassal of the Federalist Government to the North, her military is full of Jorgensen supporting Libertarians and Trump supporting Republicans, she shares a massive border both with the Theocratic Despot Kanye, and his Coalition of Black Nationalists and Klan Members, as well as a large border with the Corperate State of Western Virginia and their Kentucky Fried Puppet."
+ VIR_Rebellion_bad:0 "Virginian Civil War"
+ VIR_Rebellion_bad_desc:0 "With the Republicans consolidating their power by allying Fascists, Monarchists, and the like, what could be a small rebellion has launched into a full-scale Civil War"
+ VIR_Rebellion:0 "Small Republican Revolt"
+ VIR_Rebellion_desc:0 "With the consolidation of Hunter Biden's Cabinet, the Republicans have launched a shitty revolt relegated to the Mountains of Virginia"
+ VIR_Anti_Southern_Stance:0 "Anti-Confederate Stance"
+ VIR_Anti_Southern_Stance_desc:0 "The Confederates, and their new Counterparts across our Southern borders, were and still are traitors to the United States of America."
+ VIR_Hunter_Biden_needs_his_Shit:0 "Biden's Little Dependency"
+ VIR_Hunter_Biden_needs_his_Shit_desc:0 "Hunter Biden has contacted our Cartels with requests to purchase large sums of Cocaine, Crack, Weed, Tobacco, Alcohol... The Whole 9 Yards."
+ VIR_Government_Traitors:0 "Traitors in the Government"
+ VIR_Government_Traitors_desc:0 "Although relatively unknown to the Biden Bureaucracy, there are many in his government actively planning against him."
+ VIR_Military_Traitors:0 "Military Traitors"
+ VIR_Military_Traitors_desc:0 "Although relatively unknown to the Biden Bureaucracy, there are many in the Virginian Military actively planning against him."
+ VIR_Desperate_Defense:0 "Desperate Defense"
+ VIR_Desperate_Defense_desc:0 "Every one must fight for the cause. Virginian Liberalism will not... Nay, CANNOT fall."
+ 
+
+ Wargoal_on_All_Confederates:0 "Gains wargoals on the Entire Confederacy"
+ Wargoal_on_All_Texans:0 "Gains wargoals on the Entirety of Texas"
+ VIR_Experienced_General:0 "Experienced General"
+ VIR_Second_Sherman_trait:0 "§CThe Second Sherman§!"
+
+
+
+ #temp tooltip
+ VIR_cw_event_temp_moved_tt:0 "\n§CCW will now be triggered 1 week after the West Virginian CW until development restarts on Virginia :) \nSorry for the inconvenience \n\n -Turklander§!"
+ w_v.99.t:0 "The Virginian Civil War"
+ w_v.99.d:0 ""
+ w_v.99.a:0 "The Left will prevail!"
+ w_v.99.b:0 "The Right shall rise!"
+ 
+ VIR_civil_war:0 "The Virginian Civil War"
+ VIR_join_a_faction:0 "Join a Faction"
+ VIR_join_biden:0 "Join the Legitimists"
+ VIR_join_trump:0 "Join the Loyalists"
+ 
+ VIR_greater_virginia_cat:0 "Greater Virginia"
+ VIR_form_greater_virginia_dec:0 "Integrate Greater Virginia"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+# Unused/removed
+
+ VIR_Reestablish_the_Military_Division_of_The_Mississippi:0 "§YThe Military Division of The Mississippi§!"
+
+ VIR_Promote_McKenzie_to_General_of_Virginia:0 "§YPromote§! McKenzie"
+
+ VIR_Stand_Firm_Against_the_South:0 "Stand §RFirm§! Against the §LSouth§!"
+
+ VIR_Punish_the_Virginian_Republicans:0 "§MPunish Virginian Traitors§!"
+
+ VIR_The_Second_Sherman:0 "§RThe Second Coming§!"
+
+ VIR_Redesign_the_M1:0 "§GRedesign§! the M1A2"
+
+ VIR_The_Virginian_Heavy_Corps:0 "The §CVirginian§! Heavy Corps"
+
+ VIR_War_Ecenomics:0 "§OWar Economics§!"
+
+ VIR_Rally_Warhawks:0 "Rally §RWarhawks§!"
+
+ VIR_Reach_out_to_Federalist_Cells_in_the_South:0 "Reach out to Trapped §CFederalists§!"
+
+ VIR_Meet_with_McConville:0 "Meet with §OMcConville§!"
+
+ VIR_Encourage_Terrorism_in_the_CSA:0 "Encourage §CUnionist§! Terrorism"
+
+ VIR_Study_Iraqi_Scorched_Earth:0 "Study §RI§!§Wra§!§gq§!"
+
+ VIR_Study_the_March_to_the_Sea:0 "Study §Mthe March to the§! §CSea§!"
+
+ VIR_Down_with_the_Traitors:0 "§RDown with the Traitors!§!"
+
+ VIR_Burn_Atlanta:0 "§MBurn§! Atlanta"
+
+ VIR_A_Federalist_Christmas_Present:0 "§C[FRA.GetLeader]'s§! Christmas Present"
+
+ VIR_Hang_Captured_Confederates:0 "Hang Captured §gConfederates§!"
+
+ VIR_Destroy_Southern_Infrastructure:0 "§MDecimate§! §gSouthern§! Infrastructure"
+
+ VIR_Live_off_the_Land:0 "§GLive off the Land§!"
+
+ VIR_Destroy_Southern_Spirit:0 "Destroy §gSouthern§! Spirit"
+
+ VIR_War_is_Hell:0 "§MWar§! §gis§! §RHell§!"
+
+ VIR_The_Federal_Appendage:0 "The Federal Appendage"
+
+ VIR_Empower_VMI:0 "Empower V.M.I"
+
+ VIR_The_President_Needs_Bodies:0 "The President Needs Bodies"
+
+ VIR_Enforce_a_Pleadge_of_Loyalty:0 "The Pledge of Loyalty"
+
+ VIR_Stamp_out_Rebels:0 "Stamp out Rebellious Tendencies"
+
+ VIR_Research_a_Rebirth_in_Cavalry:0 "Research a Rebirth in Cavalry"
+
+ VIR_Not_Citizens_but_Cadets:0 "Not Citizens, but Cadets"
+
+ VIR_A_Loyalty_to_Democracy:0 "A Loyalty to Democracy"
+
+ VIR_Hearts_of_Gold:0 "Hearts of Gold"
+
+ VIR_Pledge_loyalty_to_the_People:0 "Pledge Loyalty to the People"
+
+ VIR_Readmittance_to_the_Union:0 "Readmittance to the Union"
+
+ VIR_A_Loyalty_to_the_Army:0 "Loyalty to the Army"
+
+ VIR_Hearts_of_Iron:0 "Hearts of Iron"
+
+ VIR_Keep_our_Troops_Mighty:0 "Keep our Troops Mighty"
+
+ VIR_Hail_to_the_Chief:0 "Hail to the Chief"
+
+ VIR_O_Beautiful:0 "O' Beautiful"
+
+ VIR_Not_Virginian_American:0 "Not Virginian; American"
+
+ VIR_Patriotism_is_your_Freedom:0 "Patriotism is your Freedom"
+
+ VIR_Rebuild_Military_industrial_Complex:0 "Rebuild the Military Industrial Complex"
+
+ VIR_Learn_from_Afghanistan_Guerillas:0 "Learn from Afghani Guerillas"
+
+ ###BOOG PATH###
+
+ RVR_The_Virginian_Revolution:0 "The Virginian §0Revolution§!"
+
+ RVR_Secure_the_North:0 "Secure the North"
+
+ RVR_Secure_the_Mountains:0 "Secure the Mountains"
+
+ RVR_Secure_the_South:0 "Secure the South"
+
+ RVR_The_Yellow_Terror:0 "§YThe Yellow Terror§!"
+
+ RVR_Hang_Politicians:0 "§MHang§! Politicians"
+
+ RVR_Rip_Apart_the_Lawbooks:0 "§OBurn§! Lawbooks"
+
+ RVR_Hang_Taxcollectors:0 "§RExecute§! Tax Collectors"
+
+ RVR_Fuck_Taxes:0 "§MFUCK TAXES§!"
+
+ RVR_Exploit_the_Sex_Offender_Registry:0 "Exploit the §0Sex Offender§! Registry"
+ RVR_Exploit_the_Sex_Offender_Registry_desc:0 "The Best Thing the Old Government ever did was to create a registry of those who preyed upon the innocents, this registry can be used as a glorified hunting list... $50 a head!"
+ RVR_Unfriendly_Competition:0 "Give the State Monopoly on Violence Competition"
+
+ RVR_Liberty_or_Death:0 "§YLiberty§! or §RDeath§!"
+
+ RVR_The_Policies_of_the_Boog:0 "Policies of the §0Boogaloo§!"
+
+ RVR_Legalize_All_Firearms:0 "Legalize Every Firearm"
+
+ RVR_Legalize_All_Drugs:0 "Legalize all the Drugs"
+
+ RVR_Where_we_are_going_You_dont_Need_Licenses:0 "Where We're Going, We Don't Need §RLicenses§!"
+
+ RVR_Burn_the_DMV:0 "§OBurn§! your Local DMV"
+
+ RVR_Legalize_Vigilantism:0 "Legalize §gVigilantism§!"
+
+ RVR_An_eye_for_an_Eye:0 "An Eye for An Eye"
+
+ RVR_Keep_Dunn:0 "Keep §0Dunn§!"
+
+ RVR_Dismantle_the_Presidency:0 "Dismantle the Presidency"
+
+ RVR_Boogaloo_Economics:0 "§GBoogaloo Economics§!"
+
+ RVR_Printers_go_Brrrrr:0 "Printer go §GBr§!§Yrr§!§Orr§!§Rrr§!"
+
+ RVR_Bring_Back_the_Gold:0 "Bring Back the §YGold§!"
+
+ RVR_Seize_Fed_Gold:0 "Seize Federal §YGold§!"
+
+ RVR_The_Virginian_Mint:0 "The §CVirginian Mint§!"
+
+ RVR_The_Freer_the_Market:0 "The Freer The Market..."
+
+ RVR_The_Freer_the_People:0 "...The Freer The People"
+
+ RVR_America_was_Never_Truly_Free:0 "§YAmerica was Never Truly Free...§!"
+
+ RVR_But_We_Shall_Make_it_Free:0 "§R...But We Shall Make It§!"
+
+ 
+ 
+
+

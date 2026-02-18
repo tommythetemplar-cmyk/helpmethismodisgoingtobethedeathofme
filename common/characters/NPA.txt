@@ -1,0 +1,964 @@
+characters={
+
+	### Country Leaders ###
+	NPA_republican_mike_pence = {
+		name = NPA_mike_pence
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/pence.dds"
+			}
+			army = {
+				small = "GFX_idea_NPA_Mike_Pence_advisor"
+			}
+		}
+		country_leader = {
+			traits = { NPA_insane }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = { 
+				NPA_greybeard
+				NPA_champion_of_the_people
+			}
+			ideology = fundamentalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Mike_Pence_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+				NOT = { 
+					has_country_flag = NPA_Pence_LockedUp 
+				}
+			}
+			available = {
+				NOT = {
+					OR = {
+						NPA_republican_mike_pence = { is_country_leader = yes }
+						NPA_autocratic_mike_pence = { is_country_leader = yes }
+					}
+				}
+				NOT = { 
+					has_country_flag = NPA_pence_not_dead_yet 
+					has_country_flag = NPA_Pence_LockedUp 
+				}
+				NOT = { 
+					OR = { 
+						has_government = libertarian_left 
+						has_government = authoritarian_left 
+					} 
+				}
+			}
+			traits = {
+				NPA_Mike_Pence_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_autocratic_mike_pence = {
+		name = NPA_mike_pence
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/pence.dds"
+			}
+			army = {
+				small = "GFX_idea_NPA_Mike_Pence_Arrested_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Mike_Pence_Arrested_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+				has_country_flag = NPA_Pence_LockedUp
+			}
+			available = {
+				has_country_flag = NPA_Pence_LockedUp
+				NOT = { has_country_flag = NPA_pence_not_dead_yet }
+			}
+			traits = {
+				NPA_Mike_Pence_Arrested_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_miles_taylor = {
+		name = NPA_miles_taylor
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/taylor.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/NPA/Miles_Taylor_General.dds"
+				large = "gfx/leaders/NPA/taylor.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { trait_cautious politically_connected } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 26 
+		}
+	}
+	NPA_regional_communes = {
+		name = NPA_regional_communes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/anarchy.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = anarchism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NPA_caesar_pence = {
+		name = "Pencus Maximus"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/pence_caesar.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				NPA_greybeard
+				NPA_novus_imperator
+			}
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NPA_ben_shapiro = {
+		name = "Ben Shapiro"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/shapiro.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				political_dancer
+			}
+			ideology = fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {
+				political_dancer
+			}
+			ideology = rino
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NPA_liz_cheney = {
+		name = "Liz Cheney"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/liz_cheney.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				hawk
+			}
+			ideology = neocon
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NPA_john_bolton = {
+		name = "John Bolton"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/bolton.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				hawk
+			}
+			ideology = fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {
+				hawk
+			}
+			ideology = neocon
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NPA_doanld_rainwater = {
+		name = NPA_doanld_rainwater
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NPA/Donald_Rainwater.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = libertarian_ideology
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	#NPA_jose_d_padilla = {
+	#	name = NPA_jose_d_padilla
+	#	portraits = {
+	#		civilian = {
+	#			large = "gfx/leaders/NPA/jose_d_padilla.dds"
+	#		}
+	#	}
+	#	country_leader = {
+	#		traits = {}
+	#		ideology = communism
+	#		expire = "2060.1.1.1"
+	#		id = -1
+	#	}
+	#}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	NPA_eric_holcomb = {
+		name = NPA_eric_holcomb
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Eric_Holcomb_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Eric_Holcomb_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				has_government = republican
+			}
+			traits = {
+				NPA_Eric_Holcomb_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_angela_ahrendts = {
+		name = NPA_angela_ahrendts
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Angela_Ahrendts_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Angela_Ahrendts_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				
+			}
+			traits = {
+				NPA_Angela_Ahrendts_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_john_green = {
+		name = NPA_john_green
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_John_Green_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_John_Green_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				
+			}
+			traits = {
+				NPA_John_Green_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_martha_hoover = {
+		name = NPA_martha_hoover
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Martha_Hoover_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Martha_Hoover_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				NOT = { has_government = autocratic }
+			}
+			traits = {
+				NPA_Martha_Hoover_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_trey_hollingsworth = {
+		name = NPA_trey_hollingsworth
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Trey_Hollingsworth_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Trey_Hollingsworth_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				
+			}
+			traits = {
+				NPA_Trey_Hollingsworth_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_todd_christopher_young = {
+		name = NPA_todd_christopher_young
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Todd_Christopher_Young_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Todd_Christopher_Young_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				has_completed_focus = NPA_old_republican_party_reshuffle
+			}
+			traits = {
+				NPA_Todd_Christopher_Young_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_lauren_ganapini = {
+		name = NPA_lauren_ganapini
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Lauren_Ganapini_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Lauren_Ganapini_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				has_completed_focus = NPA_gain_respect_of_democrats
+			}
+			traits = {
+				NPA_Lauren_Ganapini_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_jared_hall = {
+		name = NPA_jared_hall
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Jared_Hall_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Jared_Hall_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				has_government = libertarian_right
+				#has_completed_focus = NPA_corporationist_paradise
+			}
+			traits = {
+				NPA_Jared_Hall_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_mike_schmuhl = {
+		name = NPA_mike_schmuhl
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Mike_Schmuhl_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Mike_Schmuhl_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				OR = { 
+					has_government = democrat 
+					has_government = libertarian_left 
+					has_government = authoritarian_left 
+				}
+			}
+			traits = {
+				NPA_Mike_Schmuhl_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_robert_kagan = {
+		name = NPA_robert_kagan
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Robert_Kagan_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Robert_Kagan_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				has_completed_focus = NPA_new_ranks_and_hierarchy 
+			}
+			available = {
+				has_completed_focus = NPA_new_ranks_and_hierarchy
+			}
+			traits = {
+				NPA_Robert_Kagan_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_bill_kristol = {
+		name = NPA_bill_kristol
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_Bill_Kristol_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_Bill_Kristol_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				has_completed_focus = NPA_new_ranks_and_hierarchy 
+			}
+			available = {
+				has_completed_focus = NPA_new_ranks_and_hierarchy
+			}
+			traits = {
+				NPA_Bill_Kristol_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_iaf_militia = {
+		name = NPA_iaf_militia
+		portraits = {
+			army = {
+				small = "GFX_idea_NPA_IAF_Militia_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_IAF_Militia_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				OR = {
+					has_government = libertarian_left
+					#has_completed_focus = NPA_the_republican_thaw
+				}
+			}
+			traits = {
+				NPA_IAF_Militia_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	NPA_jason_padgett = {
+		name = "Jason D. Padgett"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/jason_padget_advisor.tga"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/NPA/jason_padget_advisor.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NPA_jason_padget_advisor
+			cost = 150
+			allowed = {
+				tag = NPA 
+			}
+			visible = {
+				tag = NPA 
+			}
+			available = {
+				
+			}
+			traits = {
+				NPA_acquired_savant
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	NPA_dale_shetler = {
+		name = NPA_dale_shetler
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Dale_Shetler_General.dds"
+				large = "gfx/leaders/NPA/Dale_Shetler.dds"
+			}
+		}
+		field_marshal = {
+			traits = { war_hero old_guard aggressive_assaulter } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 21 
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = NPA_dale_shetler_adviser
+			cost = 100
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_chief_offensive_2
+			}
+		}
+	}
+	NPA_timothy_j_winslow = {
+		name = NPA_timothy_j_winslow
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Timothy_J_Winslow_General.dds"
+				large = "gfx/leaders/NPA/Timothy_J_Winslow.dds"
+			}
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 4
+			legacy_id = 22 
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = NPA_tim_winslow_adviser
+			cost = 50
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_chief_reform_1
+			}
+		}
+	}
+	NPA_dale_lyles = {
+		name = NPA_dale_lyles
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Dale_Lyles_General.dds"
+				large = "gfx/leaders/NPA/lyles.dds"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 23 
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NPA_dale_lyles_advisor
+			cost = 100
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_regrouping_2
+			}
+		}
+	}
+	NPA_daniel_degelow = {
+		name = NPA_daniel_degelow
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Daniel_Degelow_General.dds"
+				large = "gfx/leaders/NPA/Daniel_Degelow.dds"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard infantry_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 24 
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NPA_daniel_degelow_advisor
+			cost = 50
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_infantry_1
+			}
+		}
+	}
+	NPA_ronald_l_baird = {
+		name = NPA_ronald_l_baird
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Ronald_L_Baird_General.dds"
+				large = "gfx/leaders/NPA/Ronald_L_Baird.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 25 
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NPA_ronald_l_baird_advisor
+			cost = 100
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_logistics_2
+			}
+		}
+	}
+	NPA_chad_wolf = {
+		name = NPA_chad_wolf
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Chad_Wolf_General.dds"
+				large = "gfx/leaders/NPA/wolf.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless politically_connected } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 27 
+		}
+	}
+	NPA_daniel_keem = {
+		name = NPA_daniel_keem
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/Daniel_Keem_General.dds"
+				large = "gfx/leaders/NPA/keemstar.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality harsh_leader guerilla_fighter fast_as_fuck } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 28 
+		}
+	}
+	NPA_ryan_routh = {
+		name = NPA_ryan_routh
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/ryan_routh.dds"
+				large = "gfx/leaders/NPA/ryan_routh.png"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero trait_reckless harsh_leader guerilla_fighter } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+
+	#high command
+	NPA_michael_d_stohler = {
+		name = "Michael Stohler"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/michael_stohler.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = NPA_michael_stohler
+			cost = 150
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_chief_safety_3
+			}
+		}
+	}
+	NPA_michael_e_dixon = {
+		name = "Michael Dixon"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/michael_dixon.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NPA_michael_dixon
+			cost = 100
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_air_combat_training_2
+			}
+		}
+	}
+	#theorists
+	NPA_tony_giordano = {
+		name = "Tony Giordano"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/tony_giordano.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = NPA_tony_giordano
+			cost = 100
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_warfare_theorist
+			}
+		}
+	}
+	NPA_dusty_lamborn = {
+		name = "Dusty Lamborn"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NPA/dusty_lamborn.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = NPA_dusty_lanborn
+			cost = 100
+			allowed = {
+				original_tag = NPA
+			}
+			visible = {
+				original_tag = NPA
+			}
+			available = {
+				
+			}
+			traits = {
+				 military_theorist 
+			}
+		}
+	}
+}

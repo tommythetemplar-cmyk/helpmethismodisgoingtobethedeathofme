@@ -1,0 +1,1189 @@
+characters={
+
+	### Country Leaders ###
+	LGB_ru_paul = {
+		name = "RuPaul Charles"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/paul.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_britain_fosyth = {
+		name = "Britain Forsyth"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_britain_fosyth.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_george_santos = {
+		name = "George Santos"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/george_santos.dds"
+				small = "gfx/interface/ideas/LGB/george_santos_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Progressive_Republicans
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_george_santos_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	PRA_caitlyn_jenner = { #Biggest meme of West Coast Wars
+		name = PRA_caitlyn_jenner
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Jenner.tga"
+			}
+		}
+		country_leader = {
+			traits = { Transgender_Republican }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = { Transgender_Republican }
+			ideology = gay_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_john_bel_edwards = {
+		name = LGB_john_bel_edwards
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/edwards.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	#LGB_nazi_furry = {
+	#	name = "The 'Furrer'"
+	#	portraits = {
+	#		civilian = {
+	#			large = "gfx/leaders/LGB/nazi_furry.dds"
+	#			small = "gfx/interface/ideas/LGB/nazi_furry_advisor.dds"
+	#		}
+	#	}
+	#	country_leader = {
+	#		traits = {
+	#			LGB_der_furrer
+	#			LGB_likes_animals
+	#		}
+	#		ideology = gay_fascism
+	#		expire = "2060.1.1.1"
+	#		id = -1
+	#	}
+	#	advisor = {
+	#		slot = political_advisor
+	#		idea_token = LGB_nazi_furry_advisor
+	#		cost = 150
+	#		allowed = {
+	#			tag = LGB
+	#		}
+	#		visible = { 
+	#			tag = LGB
+	#		}
+	#		available = { 
+	#		    has_government = autocratic
+	#		}
+	#		traits = {
+	#			LGB_furry_nazi_trait
+	#		}
+	#	}
+	#}
+	LGB_jessica_yaniv = {
+		name = "Jessica Yaniv"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/jessica_yaniv.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = gay_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_lily_tino = {
+		name = "Lily Tino"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/lily_tino.dds"
+				small = "gfx/interface/ideas/LGB/lily_tino.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				LGB_transfemme_crusader_trait
+			}
+			ideology = gay_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = LGB_lily_tino_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+			    has_government = autocratic
+			}
+			traits = {
+				LGB_transfemme_crusader_trait
+			}
+		}
+	}
+	LGB_Janusz_Korwin_Mikke = {
+		name = "Janusz Korwin-Mikke"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/Janusz_Korwin_Mikke.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				LGB_femboy_lover_trait
+				LGB_polish_envoy_trait
+			}
+			ideology = gay_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_hatsune_miku = {
+		name = "Hatsune Miku"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/hatsune_miku.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				LGB_hatsune_miku_trait
+				LGB_miku_decree_trait
+				LGB_miku_legitimacy_questioned_trait
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_teto = {
+		name = "Kasane Teto"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_teto.dds"
+				small = "gfx/interface/ideas/LGB/LGB_teto_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_teto.dds"
+				small = "gfx/interface/ideas/LGB/LGB_teto_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = LGB_teto_advisor_chief
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_teto_advisor_chief_trait
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_teto_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_teto_advisor_trait
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 5
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 4
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_vflower = {
+		name = "V Flower"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_vflower.dds"
+				small = "gfx/interface/ideas/LGB/LGB_vflower_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_vflower.dds"
+				small = "gfx/interface/ideas/LGB/LGB_vflower_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = LGB_vflower_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_vflower_trait
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_gapuko = {
+		name = "Kamui Gakupo"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_gapuko.dds"
+				small = "gfx/interface/ideas/LGB/LGB_gapuko_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_gapuko.dds"
+				small = "gfx/interface/ideas/LGB/LGB_gapuko_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = theorist
+			idea_token = LGB_gapuko_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				military_theorist 
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_kaito = {
+		name = "Kaito"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_kaito.dds"
+				small = "gfx/interface/ideas/LGB/LGB_kaito_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_kaito.dds"
+				small = "gfx/interface/ideas/LGB/LGB_kaito_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = LGB_kaito_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_kaito_trait
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_neru = {
+		name = "Akita Neru"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_neru.dds"
+				small = "gfx/interface/ideas/LGB/LGB_neru_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_neru.dds"
+				small = "gfx/interface/ideas/LGB/LGB_neru_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_neru_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_neru_trait
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_gumi = {
+		name = "Megpoid"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_gumi.dds"
+				small = "gfx/interface/ideas/LGB/LGB_gumi_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_gumi.dds"
+				small = "gfx/interface/ideas/LGB/LGB_gumi_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_gumi_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_gumi_trait
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_rin = {
+		name = "Kagamine Rin"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_rin.dds"
+				small = "gfx/interface/ideas/LGB/LGB_rin_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_rin.dds"
+				small = "gfx/interface/ideas/LGB/LGB_rin_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LGB_rin_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_rin_trait
+			}
+		}
+		field_marshal = {
+			skill = 6
+			attack_skill = 6
+			defense_skill = 6
+			planning_skill = 5
+			logistics_skill = 5
+			visible = { has_government = authoritarian_left }
+		}
+	}
+	LGB_len = {
+		name = "Kagamine Len"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_len.dds"
+				small = "gfx/interface/ideas/LGB/LGB_len_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_len.dds"
+				small = "gfx/interface/ideas/LGB/LGB_len_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LGB_len_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_len_trait
+			}
+		}
+		field_marshal = {
+			skill = 6
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 6
+			logistics_skill = 6
+			visible = { has_government = authoritarian_left }
+		}
+
+	}
+	LGB_megurine_luka = {
+		name = "Megurine Luka"
+		female = yes
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_megurine_luka.dds"
+				small = "gfx/interface/ideas/LGB/LGB_megurine_luka.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_megurine_luka.dds"
+				small = "gfx/interface/ideas/LGB/LGB_megurine_luka.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LGB_megurine_luka_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_megurine_luka_trait
+			}
+		}
+		field_marshal = {
+			skill = 6
+			attack_skill = 5
+			defense_skill = 5
+			planning_skill = 6
+			logistics_skill = 6
+			visible = { has_government = authoritarian_left }
+		}
+
+	}
+	LGB_fukase = {
+		name = "Fukase"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_fukase.dds"
+				small = "gfx/interface/ideas/LGB/LGB_fukase.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_fukase.dds"
+				small = "gfx/interface/ideas/LGB/LGB_fukase.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		scientist = {
+			traits = { scientist_trait_fast_learner }
+			skills = {
+				specialization_land = 1
+			}
+			visible = {
+				LGB = { has_government = authoritarian_left }
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_fukase_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_fukase_jester_trait
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 6
+			logistics_skill = 4
+			visible = { has_government = authoritarian_left }
+		}
+
+	}
+	LGB_oliver = {
+		name = "Oliver"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_oliver.dds"
+				small = "gfx/interface/ideas/LGB/LGB_oliver.dds"
+			}
+			army = {
+				large = "gfx/leaders/LGB/LGB_oliver.dds"
+				small = "gfx/interface/ideas/LGB/LGB_oliver.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LGB_oliver_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+				LGB_oliver_naval_trait
+			}
+		}
+		navy_leader = {
+			skill = 6
+			attack_skill = 5
+			defense_skill = 5
+			maneuvering_skill = 6
+			coordination_skill = 6
+			visible = { has_government = authoritarian_left }
+		}
+
+	}
+	LGB_dr_dareka = {
+		name = "Dr. Dareka"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/dr_dareka.dds"
+				small = "gfx/interface/ideas/LGB/dr_dareka.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_dr_dareka_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+			}
+		}
+		scientist = {
+			traits = { scientist_trait_fast_learner }
+			skills = {
+				specialization_nuclear = 4
+			}
+			visible = {
+				LGB = { has_government = authoritarian_left }
+			}
+		}
+	}
+	LGB_Nekomura_Iroha = {
+		name = "Nekomura Iroha"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/Nekomura_Iroha.dds"
+				small = "gfx/interface/ideas/LGB/Nekomura_Iroha.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LGB_Nekomura_Iroha_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				has_government = authoritarian_left
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_MEIKA_Hime_and_Mikoto = {
+		name = "MEIKA Hime and Mikoto"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/MEIKA_Hime_and_Mikoto.dds"
+				small = "gfx/interface/ideas/LGB/MEIKA_Hime_and_Mikoto.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+			}
+			ideology = Authoritarian_Liberalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LGB_MEIKA_Hime_and_Mikoto_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+			}
+			available = { 
+			    has_government = authoritarian_left
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_felix_cipher = {
+		name = "Felix Cipher"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/felix_cipher.dds"
+				small = "gfx/interface/ideas/LGB/felix_cipher.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				LGB_gay_white_supremacy_trait
+			}
+			ideology = gay_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_felix_cipher_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+			    has_government = autocratic
+			}
+			traits = {
+				LGB_master_propagandist_trait
+			}
+		}
+	}
+	LGB_gay_nick_fuentes = {
+		name = "Nick Fuentes"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/gay_nick_fuentes.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				LGB_gay_white_supremacy_trait
+			}
+			ideology = gay_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_khaled_mohammed_khaled = {
+		name = "DJ Khaled"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/DJ_Khaled.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LGB_barley_the_burr = {
+		name = "Barley the Burr"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/LGB_barleytheburr.dds"
+				small = "gfx/interface/ideas/LGB/LGB_barleytheburr.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_barley_the_burr_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = democrat
+					has_government = libertarian_left
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_anthony_woods = {
+		name = "Anthony Woods"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/anthony_woods.dds"
+				small = "gfx/interface/ideas/LGB/anthony_woods_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_anthony_woods_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = democrat
+					has_government = libertarian_left
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_bill_crews = {
+		name = "Bill Crews"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/bill_crews.dds"
+				small = "gfx/interface/ideas/LGB/bill_crews_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Progressive_Republicans
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_bill_crews_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_richard_grenell = {
+		name = "Richard Grenell"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/richard_grenell.dds"
+				small = "gfx/interface/ideas/LGB/richard_grenell_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Progressive_Republicans
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_richard_grenell_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = republican
+					has_government = libertarian_right
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_madison_cawthorn = {
+		name = "Madison Cawthorn"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/madison_cawthorn.dds"
+				small = "gfx/interface/ideas/LGB/madison_cawthorn_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Progressive_Republicans
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_madison_cawthorn_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { 
+					country_exists = APA
+				}
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = republican
+					has_government = autocratic
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	LGB_vicky_osterweil = {
+		name = "Vicky Osterweil"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LGB/vicky_osterweil.dds"
+				small = "gfx/interface/ideas/LGB/vicky_osterweil_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LGB_vicky_osterweil_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = { 
+				OR = {
+					has_government = libertarian_left
+					has_government = democrat
+				}
+			}
+			traits = {
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	LGB_alex_ketchum = {
+		name = LGB_alex_ketchum
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LGB/Alex_Ketchum_General.dds"
+				large = "gfx/leaders/LGB/Alex_Ketchum.png"
+			}
+		}
+		corps_commander = {
+			traits={} 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = theorist
+			idea_token = LGB_alex_ketchum_advisor
+			cost = 150
+			allowed = {
+				tag = LGB
+			}
+			visible = { 
+				tag = LGB
+				NOT = { has_government = authoritarian_left }
+			}
+			available = {
+			}
+			traits = {
+			}
+		}
+	}
+}

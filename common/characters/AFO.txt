@@ -1,0 +1,109 @@
+characters={
+
+	### Country Leaders ###
+	AFO_matthew_higer = {
+		name = AFO_matthew_higer
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFO/higer.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/AFO/Matthew_Higer_General.dds"
+				large = "gfx/leaders/AFO/higer.dds"
+			}
+		}
+		country_leader = {
+			ideology = Authoritative_Democracy
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = establishment
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits={ career_officer harsh_leader paratrooper } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AFO_your_dad = { #Joke leader if you couldn't tell 
+		name = AFO_your_dad
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/your_dad.dds"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_capitalism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	AFO_christopher_azzano = {
+		name = AFO_christopher_azzano
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFO/Christopher_Azzano_General.dds"
+				large = "gfx/leaders/AFO/azzano.dds"
+			}
+		}
+		corps_commander = {
+			traits={ career_officer trait_cautious } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AFO_john_teichert = {
+		name = AFO_john_teichert
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFO/John_Teichert_General.dds"
+				large= "gfx/leaders/AFO/teichert.dds"
+			}
+		}
+		corps_commander = {
+			traits={ career_officer media_personality } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	#Scientists
+	AFO_arthur_f_huber_ii = {
+		name = "Art Huber Jr."
+		portraits = {
+			army = {
+				large = "gfx/leaders/AFO/arthur_huber_scientist.tga"
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_resourceful scientist_trait_aircraft_specialist scientist_trait_rocketry_specialist }
+			skills = {
+				specialization_air = 4
+			}
+		}
+	}
+}

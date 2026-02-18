@@ -1,0 +1,181 @@
+﻿l_english:
+
+ #focuses
+ SKY_the_Unlikely_Outcome:0 "The Unlikely Outcome"
+ SKY_the_Unlikely_Outcome_desc:0 "Though the odds were stacked against us, nobody doubted the success our revolution would have!"
+
+ SKY_Seize_the_Colonels_Assets:0 "Seize the Mad Colonels Assets"
+ SKY_Seize_the_Colonels_Assets_desc:0 "Like Adolf Hitler, the Mad Colonel and his hooligan army invaded and plundered our dear commonwealth of all her riches and resources. Taking back what's our and then some does not begin to repair the soul of this country, though it's a start."
+
+ SKY_Working_POWS:0 "Work Prisoners of War"
+ SKY_Working_POWS_desc:0 "With the end of the National Uprising, many of the Mad Colonels bandits and mercenaries fleed. The unlucky few who didn't were captured by our forces. Our country needs to be rebuilt and what better way than to put our former enslavers to work in the wretched coal mines where so many of us bled black."
+
+ SKY_Create_Peoples_Economic_Council:0 "Create the Peoples Economic Council"
+ SKY_Create_Peoples_Economic_Council_desc:0 "The economy can't be left to one person, rather a group of experts that can better plan to propel our economy to the next level." 
+
+ SKY_Working_Volunteers:0 "The Working Volunteers"
+ SKY_Working_Volunteers_desc:0 "With the end of the war, the Peoples Volunteers Legions were disbanded leaving the brave souls of our revolution without work. With the nation slowly piecing itself back together various industrial jobs have opened up, a perfect oppertunity for our revolutionary soldiers to continue their servous to the Commonwealth."
+
+ SKY_Repair_Factories:0 "Repair Battered Factories"
+ SKY_Repair_Factories_desc:0 "No doubt our ability to cripple the enemy's industrial sector was crucial in our victory. Now though we are left as a backwater nation with factories that fall apart faster than we can repair them. We must focus our efforts to get these factories up and running as soon as possible."
+
+ SKY_Highway_Repair:0 "The Highway Repair Plan"
+ SKY_Highway_Repair_desc:0 "Our roads were devastated during the national uprising, repairs are far overdue."
+
+ SKY_Land_Reforms:0 "Land Reforms"
+ SKY_Land_Reforms_desc:0 "The land desecrated by the Colonel and his goons must be returned to the people!"
+
+ SKY_Civilian_Development:0 "Develop the Civilian Sector"
+ SKY_Civilian_Development_desc:0 "We must make sure the common folk are taken care of before doing anything else."
+
+ SKY_Bent_but_Unbroken:0 "Bent but Unbroken"
+ SKY_Bent_but_Unbroken_desc:0 "Though our people have gone through a turbulent period, we will rise from the ashes united and stronger than ever!"
+ 
+ #IDEAS
+ KFC_Support:0 "Popular Support"
+ KFC_Support_desc:0 ""
+ 
+ KFC_Supply_Trucks_Raided:0 "Supply Lines Raided"
+ KFC_Supply_Trucks_Raided_desc:0 "Arnold Farrs' Red Partisans have raided our supply lines!"
+ 
+ KFC_Black_Market_Purchases:0 "Black Market Purchases"
+ KFC_Black_Market_Purchases_desc:0 ""
+ 
+ KFC_Trench_Battle:0 "Trench Battle"
+ KFC_Trench_Battle_desc:0 "Sometimes older tactics are needed to fight against the enemy"
+ 
+ KFC_Guerrilla_Warfare:0 "Guerrilla Warfare"
+ KFC_Guerrilla_Warfare_desc:0 ""
+
+ KFC_Economic_Disaster:0 "Wounds from the National Uprising"
+ KFC_Economic_Disaster_desc:0 "With our economy in shambles and our infrastructure destroyed how can we ever hope to climb out of this pit of dispair in the aftermath of the National Uprising?"
+
+ KFC_Economic_Disaster2:0 "Wounds from the National Uprising"
+ KFC_Economic_Disaster2_desc:0 "With our economy in shambles and our infrastructure destroyed how can we ever hope to climb out of this pit of dispair in the aftermath of the National Uprising?"
+
+ KFC_Economic_Disaster3:0 "Wounds from the National Uprising"
+ KFC_Economic_Disaster3_desc:0 "With our economy in shambles and our infrastructure destroyed how can we ever hope to climb out of this pit of dispair in the aftermath of the National Uprising?"
+
+ KFC_Economic_Disaster4:0 "Wounds from the National Uprising"
+ KFC_Economic_Disaster4_desc:0 "With our economy in shambles and our infrastructure destroyed how can we ever hope to climb out of this pit of dispair in the aftermath of the National Uprising?"
+
+ KFC_market_socialism:0 "Market Socialism"
+ KFC_market_socialism_desc:0 ""
+
+ KFC_mines_reopened:0 "Welcome to the Coal Fields"
+ KFC_mines_reopened_desc:0 ""
+
+ KFC_factory_recontruction:0 "Factory Reconstruction Initiative"
+ KFC_factory_recontruction_desc:0 ""
+
+ KFC_Colonels_Bounty:0 "The Mad Colonels Bounty"
+ KFC_Colonels_Bounty_desc:0 ""
+
+ KFC_POW_Laborers:0 "POW Laborers"
+ KFC_POW_Laborers_desc:0 ""
+ 
+ KFC_Volunteers_to_Workers:0 "Soldiers to Workers"
+ KFC_Volunteers_to_Workers_desc:0 ""
+
+ KFC_Full_Employment:0 "Full Employment"
+ KFC_Full_Employment_desc:0 ""
+
+ KFC_production_quotas:0 "Production Quotas"
+ KFC_production_quotas_desc:0 ""
+
+ KFC_railway_focus:0 "Railway Initiative"
+ KFC_railway_focus_desc:0 ""
+
+ KFC_infrastructure_focus:0 "Infrastructure Initiative"
+ KFC_infrastructure_focus_desc:0 ""
+ 
+ KFC_land_reforms_spirit:0 "Seized Farmland"
+ KFC_land_reforms_spirit_desc:0 ""
+
+ #tooltips
+ land_reforms_decisions_loc:0 "Gains: GLand Reform! decisions"
+ peoples_economic_council_decisions_loc:0 "Gains: REconomic Council! decisions"
+ highway_repair_decisions_loc:0 "Gains: YInfrastructure Project! decisions"
+ civilian_development_decisions_loc:0 "Gains: YCivilian Development! decisions"
+ sky_disband_loc:0 "Divisions will RDISBAND! after the end of a conflict."
+ 
+ #Commie decisions
+ KFC_Communist_decisions:0 "The Peoples War"
+ KFC_Communist_decisions_desc:0 "The people have risen up to defend our fledgling eutopia from annihilation and we will win by any means necessary."
+ KFC_Raise_Popular_Support:0 "Raise Popular Support"
+ KFC_Raise_Popular_Support_desc:0 "Our war effort hinges on the support from our populous."
+ KFC_Mobilize_Volunteers:0 "Mobilize Volunteers"
+ KFC_Mobilize_Volunteers_desc:0 "We must bolster our army by mobilizing the common man!"
+ KFC_Saboteur_Operations:0 "Saboteur Operations"
+ KFC_Saboteur_Operations_desc:0 "Operations behind enemy lines will hinder our enemies ability to effectively wage war."
+ KFC_Supply_Raids:0 "Supply Raids"
+ KFC_Supply_Raids_desc:0 "Operations behind enemy lines will hinder our enemies ability to effectively wage war."
+ Black_Market_Dealings:0 "Black Market Dealings"
+ Black_Market_Dealings_desc:0 "Our equipment shortages can be managed by purchasing supplies from outside sources."
+ KFC_Digging_In:0 "Digging In"
+ KFC_Digging_In_desc:0 "Sometimes older tactics are needed to fight against the enemy"
+ KFC_Guerrilla_WarfareSKY:0 "The Book of Guerrilla Warfare"
+ KFC_Guerrilla_WarfareSKY_desc:0 "The Pathet Lao, the ZANU, and the Korean Resistance, all won their wars through the usage of asymmetrical warfare and we will do the same."
+ KFC_Economic_Council_decisions:0 "The Peoples Economic Council"
+ KFC_Economic_Council_decisions_desc:0 "The economy can't be left to one person, rather a group of experts that can better plan to propel our economy to the next level."
+ KFC_Establish_Market_Socialism:0 "Establish Market Socialism"
+ KFC_Establish_Market_Socialism_desc:0 "Market socialism is a type of economic system involving social ownership of the means of production within the framework of a market economy."
+ KFC_Reopening_the_mines:0 "Reopen the Mines"
+ KFC_Reopening_the_mines_desc:0 "At the moment the only people who work the mines are our former oprressors, but even working them to death isn't driving production far enough. Though our people may be skeptical the conditions they're working in is far better than anything the Mad Colonels regime ever gave the rest of us."
+ KFC_institute_production_quotas:0 "Institute Production Quotas"
+ KFC_institute_production_quotas_desc:0 ""
+ KFC_full_labor_force_employment:0 "Establish Full Employment"
+ KFC_full_labor_force_employment_desc:0 "The country needs to be rebuilty and with the fall of the Mad Colonels regime our people are out of a job.."
+ KFC_Free_Education:0 "Establish Universal Education"
+ KFC_Free_Education_desc:0 "The people have a right to a decent education."
+ KFC_Seize_the_Colonels_Mansions:0 "Seize the Mad Colonels Riches"
+ KFC_Seize_the_Colonels_Mansions_desc:0 "The Mad Colonel left behind a vast amount of wealth. Seizing these assets would greatly assist us in rebuilding the country."
+ KFC_Redistribute_the_Colonels_farms:0 "Redistribute the Mad Colonels Farms"
+ KFC_Redistribute_the_Colonels_farms_desc:0 ""
+ KFC_Build_Infrastructure_focus:0 "Infrastructure Directive"
+ KFC_Build_Infrastructure_focus_desc:0 ""
+ KFC_Build_Railways_focus:0 "Railway Directive"
+ KFC_Build_Railways_focus_desc:0 ""
+ KFC_Build_infrastructure_kentucky:0 "Nationwide Infrastructure Projects"
+ KFC_Build_infrastructure_kentucky_desc:0 ""
+ KFC_Civilian_dev_industry:0 "Create Government Sponsored Businesses"
+ KFC_Civilian_dev_industry_desc:0 ""
+ 
+ #events SKY
+ kentucky.18.t:0 "The Farrist Uprising"
+ kentucky.18.d:0 "The once said to be invincible regime of the Mad Colonel has begun to crumble. The  Kentucky workers, Coal miners, Socialists and other lower class individual have rebelled against the Mad Colonels rule. \n\nThe rebellious faction, led by Arnold Farr and other high ranking far-leftist leaders has taken position in the rural countryside of the state. Farrs' faction has started large scale guerrilla conflicts throughout the countryside, roads and towns no longer being any safe due to the reality of this war."
+ kentucky.18.a:0 "Kill them all!"
+ kentucky.18.b:0 "The revolution has arrived!"
+ 
+ kentucky.35.t:0 "Supply Trucks Raided"
+ kentucky.35.d:0 "A Mercenary and his men marched through the fields of the Kentucky countryside, the distant sound of battle erupted through the sky every so often. The men had been deployed to search for an missing supply convoy that went missing hours ago. The convoy was carrying high value weaponry and ammunition to the frontlines, although it seems that things didn’t go to plan. \n\nThe Mercenary and his men reached the top of a large hill in the middle of a field, the hill looking over a large portion of land around them. To the north of the group’s position were large pillars of smoke that rose high into the sky. \n\nSeeing the smoke in the distance the group quickly set out to reach the smoke in quick timing, reaching the position in less than half an hour. The convoy’s remains were laid across an once bustling highway, no one has ever dared to go against an highway convoy… at least not until now. The convoy… the entire convoy and surrounding fields burned brightly and hotly as whatever would’ve done this track’s were now gone. Although in the end it was obvious who would have the guts to commit such act…"
+ kentucky.35.a:0 "Those damn Reds."
+ 
+ kentucky.36.t:0 "A Successful Raiding Party"
+ kentucky.36.d:0 ""
+ kentucky.36.a:0 "Keep up the pressure."
+ 
+ kentucky.37.t:0 "Highways to Hell"
+ kentucky.37.d:0 "In the night smoldering fires raged from railways, roads, and factories."
+ kentucky.37.a:0 "Those Damn Reds.."
+ 
+ kentucky.38.t:0 "Black Market"
+ kentucky.38.d:0 "The Black Market"
+ kentucky.38.a:0 "Purchase AK-47's"
+ kentucky.38.b:0 "Purchase Artillery"
+ kentucky.38.c:0 "Purchase Special Equipment"
+ kentucky.38.e:0 "Purchase Fighter Jets"
+ 
+ 
+ kentucky.39.t:0 "A Nation in Shambles"
+ kentucky.39.d:0 ""
+ kentucky.39.a:0 "We will rebuild.."
+ 
+ kentucky.40.t:0 "Reopening the Coal Mines"
+ kentucky.40.d:0 ""
+ kentucky.40.a:0 "It is a necessary measure.."
+ 
+ kentucky.41.t:0 "Rise of the Red Commonwealth"
+ kentucky.41.d:0 ""
+ kentucky.41.a:0 "Now the real revolution can begin!"
+ 

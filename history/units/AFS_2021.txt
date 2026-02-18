@@ -1,0 +1,167 @@
+division_template = {
+   name = "Green Army Infantry"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Free Ponies"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 0 y = 3 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+		cavalry = { x = 1 y = 3 }
+	}
+}
+division_template = {
+	name = "Leftist Irregular Militias"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Marine Division"
+	division_names_group = USA_MAR_01
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 1 y = 0 }
+		marine = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		logistics_company = { x = 0 y = 1 }
+		signal_company = { x = 0 y = 2 }
+	}
+}
+
+########################################################
+#Mattis
+units = {
+	division = {
+		name = "1st Marine Division"
+		location = 2092
+		division_template = "Marine Division"
+		start_experience_factor = 1
+		start_equipment_factor = 0.4
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "2nd Marine Division"
+		location = 3048
+		division_template = "Marine Division"
+		start_experience_factor = 1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.5
+	}
+	division = {
+		name = "3nd Marine Division"
+		location = 4645
+		division_template = "Marine Division"
+		start_experience_factor = 1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.5
+	}
+#Hawkins / Green Army
+	division = {
+		name = "Mother Nature's Soldiers"
+		location = 901
+		division_template = "Green Army Infantry"
+		start_experience_factor = 0.6
+		start_equipment_factor = 0.3
+		start_manpower_factor = 0.4
+	}
+	division = {
+		name = "Saviors of Terra"
+		location = 9077
+		division_template = "Green Army Infantry"
+		start_experience_factor = 0
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.8
+	}
+	division = {
+		name = "Defenders of Terra"
+		location = 1824
+		division_template = "Green Army Infantry"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+		start_manpower_factor = 0.2
+	}
+	division = {
+		name = "Lorax's Loyal Soldiers"
+		location = 8774
+		division_template = "Green Army Infantry"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+		start_manpower_factor = 0.2
+	}
+	division = {
+		name = "Militarized Gardeners"
+		location = 2921
+		division_template = "Green Army Infantry"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+		start_manpower_factor = 0.2
+	}
+#Vermin / Anarchist
+	division = {
+		name = "Vermin's Freedom Fighting Ponies"
+		location = 8686
+		division_template = "Free Ponies"
+		start_experience_factor = 0
+		start_equipment_factor = 0.8
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "Bronies For Supreme"
+		location = 8891
+		division_template = "Free Ponies"
+		start_experience_factor = 0
+		start_equipment_factor = 0.8
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "ANTIFA City Guard"
+		location = 9049
+		division_template = "Leftist Irregular Militias"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.55
+		start_manpower_factor = 0.87
+	}
+	division = {
+		name = "Father Anarchy's Sons And Daughters"
+		location = 9049
+		division_template = "Leftist Irregular Militias"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.42
+		start_manpower_factor = 0.56
+	}
+	division = {
+		name = "LGBTQ+ Defense Force"
+		location = 6411
+		division_template = "Leftist Irregular Militias"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.42
+		start_manpower_factor = 0.56
+	}
+}

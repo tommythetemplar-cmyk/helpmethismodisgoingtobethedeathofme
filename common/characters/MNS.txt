@@ -1,0 +1,46 @@
+characters={
+
+	### Country Leaders ###
+	MNS_Mike_Lindell = {
+		name = "Mike Lindell"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MIN/Mike_Lindell.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	#Pete Hegseth
+	MNS_pete_hegseth = {
+		name = "Pete Hegseth"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MIN/pete_hegseth.png"
+			}
+			army = {
+				large = "gfx/leaders/MIN/pete_hegseth.png"
+			}
+		}
+		#country_leader = {
+		#	traits = { dictator }
+		#	ideology = trumpist
+		#}
+		country_leader = {
+			traits = { dictator }
+			ideology = fascism
+		}
+		field_marshal = {
+			traits = { infantry_officer media_personality substance_abuser organizer} 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+}

@@ -1,0 +1,753 @@
+﻿l_english:
+#Tooltips and flags
+no_collapse:0 "No Dixie Collapse"
+lou_csa_intervention_kanyeists:0 "Theocratic Louisiana"
+lou_csa_intervention_cajuns:0 "Cajun Louisiana"
+lou_theocratic_decisions:0 "§YNew Decisions§! aimed at §0Strengthening the Christian Elements§! of our §RState§! Become §CAvailable§!"
+LOU_alligators_tt:0 "Decisions Related to Alligator Trapping Become Available"
+LOU_left_wing_theocracy_idea_modify_tt: "Modify §Y$LOU_left_wing_theocracy_idea$§! by:"
+LOU_right_wing_theocracy_idea_modify_tt: "Modify §Y$LOU_right_wing_theocracy_idea$§! by:"
+LOU_armed_forces_modify_tt: "Modify §Y$LOU_armed_forces$§! by:"
+
+
+#Ideas
+LOU_left_wing_theocracy_idea:0 "Left-Wing Theocracy"
+LOU_right_wing_theocracy_idea:0 "Right-Wing Theocracy"
+
+LOU_sharing_is_caring:0 "Sharing is Caring"
+
+
+##### Theocratic focuses ######
+
+
+LOU_dixie:0 "Theocratic Revolt"
+LOU-dixie_desc:0 "Placeholder"
+
+LOU_kanye_commanders:0 "Kanye’s Commanders"
+LOU_kanye_commanders_desc:0 "Placeholder"
+
+LOU_receive_arms:0 "Receive Arms"
+LOU_receive_arms_desc:0 "Placeholder"
+
+LOU_military_district_of_louisiana:0 "Military District of Louisiana"
+LOU_military_district_of_louisiana_desc:0 "Placeholder"
+
+LOU_kanyeism:0 "Kanyeist Doctrine"
+LOU_kanyeism_desc:0 "Placeholder"
+
+LOU_organize_the_military:0 "Organize the Military"
+LOU_organize_the_military_desc:0 "Placeholder"
+
+LOU_disband_militias:0 "Disband Militias"
+LOU_disband_militias_desc:0 "Placeholder"
+
+LOU_integrate_militias:0 "Integrate the Militias"
+LOU_integrate_militias_desc:0 "Placeholder"
+
+LOU_independent_high_command:0 "An Independent High Command"
+LOU_independent_high_command_desc:0 "Placeholder"
+
+LOU_confederate_advisors:0 "Confederate Advisers"
+LOU_confederate_advisors_desc:0 "Placeholder"
+
+LOU_better_guns:0 "Better Guns"
+LOU_better_guns_desc:0 "Placeholder"
+
+LOU_more_guns:0 "More Guns"
+LOU_more_guns_desc:0 "Placeholder"
+
+LOU_military_reform_complete:0 "Finish Military Reforms"
+LOU_military_reform_complete_desc:0 "Placeholder"
+
+LOU_laffayette_flight_school:0 "Lafayette Flight School"
+LOU_laffayette_flight_school_desc:0 "Placeholder"
+
+LOU_christian_flying1:0 "Bringers of Judgement"
+LOU_christian_flying1_desc:0 "Placeholder"
+
+LOU_christian_flying2:0 "Bomb the Heretics"
+LOU_christian_flying2_desc:0 "Placeholder"
+
+LOU_christian_planes1:0 "Flying Angels"
+LOU_christian_planes1_desc:0 "Placeholder"
+
+LOU_christian_planes2:0 "Moses’s Flying Ark"
+LOU_christian_planes2_desc:0 "Placeholder"
+
+LOU_baton_rouge_training_grounds:0 "Baton Rouge Training Grounds"
+LOU_baton_rouge_training_grounds_desc:0 "Placeholder"
+
+LOU_crusader_spirit:0 "Crusader Spirit"
+LOU_crusader_spirit_desc:0 "Placeholder"
+
+LOU_teutonic_legacy:0 "Teutonic Legacy"
+LOU_teutonic_legacy_desc:0 "Placeholder"
+
+LOU_christian_tanks:0 "Armored Innovation"
+LOU_christian_tanks_desc:0 "Placeholder"
+
+LOU_christian_arty:0 "Shell the Non-Believers"
+LOU_christian_arty_desc:0 "Placeholder
+
+LOU_new_orleans_naval_academy:0 "New Orleans Naval Academy"
+LOU_new_orleans_naval_academy_desc:0 "Placeholder"
+
+LOU_christian_shipbuilding:0 "Builders of the Ark"
+LOU_christian_shipbuilding_desc:0 "Placeholder"
+
+LOU_christian_destroyers:0 "God's Fleet"
+LOU_christian_destroyers_desc:0 "Placeholder"
+
+LOU_christian_subs:0 "Convert the Fish"
+LOU_christian_subs_desc:0 "Placeholder"
+
+LOU_expand_naval_strategy:0 "Expand Naval Strategy"
+LOU_expand_naval_strategy_desc:0 "Placeholder"
+
+LOU_eliminate_white_nationalists:0 "Eliminate White Nationalists"
+LOU_eliminate_white_nationalists_desc:0 "Placeholder"
+
+LOU_partial_reparations:0 "Partial Reparations"
+LOU_partial_reparations_desc:0 "Placeholder"
+
+LOU_root_out_klan_influence:0 "Root Out Klan Influence"
+LOU_root_out_klan_influence_desc:0 "Placeholder"
+
+LOU_seperate_but_equal:0 "Separate but Equal"
+LOU_seperate_but_equal_desc:0 "Placeholder"
+
+LOU_a_more_consolidated_approach:0 "A More Consolidated Approach"
+LOU_a_more_consolidated_approach_desc:0 "Placeholder"
+
+LOU_rewrite_constitution:0 "Rewrite the Constitution"
+LOU_rewrite_constitution_desc:0 "Placeholder"
+
+LOU_remove_secularism:0 "Remove Secularism"
+LOU_remove_secualrism_desc:0 "Placeholder"
+
+LOU_jesus_loves_us:0 "Jesus Loves Us"
+LOU_jesus_loves_us_desc:0 "Placeholder"
+
+LOU_eliminate_black_nationalists:0 "Eliminate Black Nationalists"
+LOU_eliminate_black_nationalists_desc:0 "Placeholder"
+
+LOU_increase_police_budget:0 "Increase Police Budget"
+LOU_increase_police_budget_desc:0 "Placeholder"
+
+LOU_criminalize_drug_use:0 "Criminalize Drug Use"
+LOU_criminalize_drug_use_desc:0 "Placeholder"
+
+LOU_break_gangs:0 "Break Gangs"
+LOU_break_gangs_desc:0 "Placeholder"
+
+LOU_complete_control_question:0 "Integration"
+LOU_complete_control_question_desc:0 "Placeholder"
+
+LOU_the_western_bulwark:0 "The Western Bulwark"
+LOU_the_western_bulwark_desc:0 "Placeholder"
+
+LOU_request_arkansas:0 "Request Arkansas"
+LOU_request_arkansas_desc:0 "Placeholder"
+
+LOU_a_better_tomorrow:0 "A Better Tomorrow"
+LOU_a_better_tomorrow_desc:0 "Placeholder"
+
+LOU_prove_our_loyalty:0 "Prove our Loyalty"
+LOU_prove_our_loyalty_desc:0 "Placeholder"
+
+LOU_god_is_watching:0 "God is Watching..."
+LOU_god_is_watching_desc:0 "Placeholder"
+
+LOU_so_is_kanye:0 "...So is Kanye"
+LOU_so_is_kanye_desc:0 "Placeholder"
+
+LOU_jesuit_missionaries:0 "Jesuit Missionaries"
+LOU_jesuit_missionaries_desc:0 "Placeholder"
+
+LOU_spread_the_gospel:0 "Spread the Gospel"
+LOU_spread_the_gospel_desc:0 "Placeholder"
+
+LOU_forget_past:0 "Forget Your past, Forget Your failures"
+LOU_forget_past_desc:0 "Placeholder"
+
+LOU_ban_the_gays:0 "Ban Homosexuality"
+LOU_ban_the_gays_desc:0 "Placeholder"
+
+LOU_ban_crt:0 "Ban CRT"
+LOU_ban_crt_desc:0 "Placeholder"
+
+LOU_allow_christian_immigrants:0 "Allow Christian Immigrants"
+LOU_allow_christian_immigrants_desc:0 "Placeholder"
+
+LOU_work_with_civil_servants:0 "Work with Civil Servants"
+LOU_work_with_civil_servants_desc:0 "Placeholder"
+
+LOU_a_christian_coalition:0 "A Christian Coalition"
+LOU_a_christian_coalition_desc:0 "Placeholder"
+
+LOU_inner_party_elections:0 "Inner Party Elections"
+LOU_inner_party_elections_desc:0 "Placeholder"
+
+LOU_the_left:0 "The Left"
+LOU_the_left_desc:0 "Placeholder"
+
+LOU_love_your_neighbor:0 "Love Your Neighbor"
+LOU_love_your_neighbor_desc:0 "Placeholder"
+
+LOU_fund_churches:0 "Fund Churches"
+LOU_fund_churches_desc:0 "Placeholder"
+
+LOU_new_testament:0 "New Testament"
+LOU_new_testament_desc:0 "Placeholder"
+
+LOU_care_for_the_poor:0 "Show Capitalists the Compassion of God"
+LOU_care_for_the_poor_desc:0 "Placeholder"
+
+LOU_christian_warfare:0 "Theological Combat"
+LOU_christian_warfare_desc:0 "Placeholder"
+
+LOU_do_not_covet:0 "Do Not Covet"
+LOU_do_not_covet_desc:0 "Placeholder"
+
+LOU_open_orphanage:0 "Care for the Children of our Enemies"
+LOU_open_orphanage_desc:0 "Placeholder"
+
+LOU_gods_love:0 "God Loves You!"
+LOU_gods_love_desc:0 "Placeholder"
+
+LOU_be_a_good_samaritan:0 "Be a Good Samaritan"
+LOU_be_a_good_samaritan_desc:0 "Placeholder"
+
+LOU_bring_justice_to_injustice:0 "Bring Justice to Injustice"
+LOU_bring_justice_to_injustice_desc:0 "Placeholder"
+
+LOU_jesus_compassion:0 "Remember Jesus' Compassion"
+LOU_jesus_compassion_desc:0 "Placeholder"
+
+LOU_for_god_is_all_forgiving:0 "For God is Forgiving"
+LOU_for_god_is_all_forgiving_desc:0 "Placeholder"
+
+LOU_the_right:0 "The Right"
+LOU_the_right_desc:0 "Placeholder"
+
+LOU_fund_christian_businesses:0 "Fund Christian Businesses"
+LOU_fund_christian_businesses_desc:0 "Placeholder"
+
+LOU_private_charity:0 "Private Charity"
+LOU_private_charity_desc:0 "Placeholder"
+
+LOU_the_old_testament:0 "The Old Testament"
+LOU_the_old_testament_desc:0 "Placeholder"
+
+LOU_preach_genesis:0 "Support Televangelism"
+LOU_preach_genesis_desc:0 "Placeholder"
+
+LOU_balanced_budget:0 "Balanced Budget"
+LOU_balanced_budget_desc:0 "Placeholder"
+
+LOU_thou_shall_not_worship_idols:0 "Thou Shalt Not Worship Idols"
+LOU_thou_shall_not_worship_idols_desc:0 "Placeholder"
+
+LOU_honor_your_father_and_mother:0 "Honor Your Father and Mother"
+LOU_honor_your_father_and_mother_desc:0 "Placeholder"
+
+LOU_god_is_jealous:0 "God is Jealous"
+LOU_god_is_jealous_desc:0 "Placeholder"
+
+LOU_thou_shalt_not_commit_adultery:0 "Thou Shalt not Commit Adultery"
+LOU_thou_shalt_not_commit_adultery_desc:0 "Placeholder"
+
+LOU_the_right_to_live:0 "The Right to Live"
+LOU_the_right_to_live_desc:0 "Placeholder"
+
+LOU_outlaw_blasphemy:0 "Outlaw Blasphemy"
+LOU_outlaw_blasphemy_desc:0 "Placeholder"
+
+LOU_for_god_is_all_powerful:0 "For God is All Powerful"
+LOU_for_god_is_all_powerful_desc:0 "Placeholder"
+
+LOU_one_nation_under_god:0 "One Nation Under God"
+LOU_one_nation_under_god_desc:0 "Placeholder"
+
+LOU_the_tenth_crusade:0 "The Tenth Crusade"
+LOU_the_tenth_crusade_desc:0 "Placeholder"
+
+LOU_seize_rio:0 "Seize Rio"
+LOU_seize_rio_desc:0 "Placeholder"
+
+LOU_westward_push:0 "Westward Push"
+LOU_westward_push_desc:0 "Placeholder"
+
+LOU_invade_oklahoma:0 "Invade Oklahoma"
+LOU_invade_oklahoma_desc:0 "Placeholder"
+
+LOU_confederate_investments:0 "Confederate Investments"
+LOU_confederate_investments_desc:0 "Placeholder
+
+LOU_restore_new_orleans:0 "Restore New Orleans"
+LOU_restore_new_orleans_desc:0 "Placeholder"
+
+LOU_exploitation_of_resources:0 "Exploitation of Resources"
+LOU_exploitation_of_resources_desc:0 "Placeholder"
+
+LOU_sort_out_years_of_neglect:0 "Sort Out Years of Neglect"
+LOU_sort_out_years_of_neglect_desc:0 "Placeholder"
+
+LOU_attract_companies:0 "Attract Companies"
+LOU_attract_companies_desc:0 "Placeholder"
+
+LOU_pearl_of_the_gulf:0 "Pearl of the Gulf"
+LOU_pearl_of_the_gulf_desc:0 "Placeholder"
+
+LOU_hub_of_gulf_trade:0 "Hub of Gulf Trade"
+LOU_hub_of_gulf_trade_desc:0 "Placeholder"
+
+LOU_artificial_resource_production:0 "Artificial Resource Production"
+LOU_artificial_resource_production_desc:0 "Placeholder"
+
+LOU_oil_prospecting:0 "Oil Prospecting"
+LOU_oil_prospecting_desc:0 "Placeholder"
+
+LOU_expanding_mines:0 "Expand Mining Operations"
+LOU_expanding_mines_desc:0 "Placeholder"
+
+LOU_improve_education_access_christian:0 "Improve Education Access"
+LOU_improve_education_access_christian_desc:0 "Placeholder"
+
+LOU_expand_new_orleans_education_facilities_christian:0 "Restore and Expand Catholic Schooling"
+LOU_expand_new_orleans_education_facilities_christian_desc:0 "Placeholder"
+
+LOU_expand_civ_industry:0 "Expand Civilian Industry"
+LOU_expand_civ_industry_desc:0 "Placeholder"
+
+LOU_jobs_in_mil_production:0 "Expand Military Industry"
+LOU_jobs_in_mil_production_desc:0 "Placeholder"
+
+LOU_the_collapse:0 "The Collapse"
+LOU_the_collapse_desc:0 "Placeholder"
+
+LOU_expand_logistical_construction:0 "Expand Logistical Construction"
+LOU_expand_logistical_construction_desc:0 "Placeholder"
+
+LOU_bringer_of_international_aid:0 "Bringer of International Aid"
+LOU_bringer_of_international_aid_desc:0 "Placeholder"
+
+LOU_the_only_professional_army:0 "The Only Professional Army"
+LOU_the_only_professional_army_desc:0 "Placeholder"
+
+LOU_seize_trucks:0 "Seize Civilian Trucks"
+LOU_seize_trucks_desc:0 "placeholder"
+
+LOU_the_only_proffessional_army:0 "The Only Professional Army in the Belt"
+LOU_the_only_proffessional_army_desc:0 "placeholder"
+
+LOU_invite_volunteers:0 "Invite Volunteers"
+LOU_invite_volunteers_desc:0 "placeholder"
+
+LOU_become_a_contendor:0 "Become a Contender"
+LOU_become_a_contendor_desc:0 "placeholder"
+
+LOU_seize_weapon_depots:0 "Seize Weapon Depots"
+LOU_seize_weapon_depots_desc:0 "placeholder"
+
+LOU_only_stable_nation:0 "The Only Stable Nation in the Belt"
+LOU_only_stable_nation_desc:0 "placeholder"
+
+LOU_peacekeeping_mission:0 "Peacekeeping Missions"
+LOU_peacekeeping_mission_desc:0 "placeholder"
+
+LOU_CSA_victory:0 "§ROur §WFinal §BVictory"
+LOU_CSA_victory_desc:0 "placeholder"
+
+LOU_CSA_APA:0 "Invite Tennessee"
+LOU_CSA_APA_desc:0 "placeholder"
+
+LOU_last_bastion_of_kanyeism:0 "The Last Bastion of Kanyeism"
+LOU_last_bastion_of_kanyeism_desc:0 "placeholder"
+
+LOU_end_of_another_crisis:0 "The End of Another Crisis"
+LOU_end_of_another_crisis_desc:0 "placeholder"
+
+LOU_another_military_reformation:0 "Another Military Reformation"
+LOU_another_military_reformation_desc:0 "placeholder"
+
+LOU_christian_indoctrination:0 "Christian Indoctrination"
+LOU_christian_indoctrination_desc:0 "placeholder"
+
+LOU_expand_economic_mobilization:0 "Expand Economic Mobilization"
+LOU_expand_economic_mobilization_desc:0 "placeholder"
+
+LOU_intoduce_mandatory_conscription:0 "Introduce Mandatory Conscription"
+LOU_intoduce_mandatory_conscription_desc:0 "placeholder"
+
+LOU_diversify_the_high_command:0 "Diversify the High Command"
+LOU_diversify_the_high_command_desc:0 "placeholder"
+
+LOU_integrate_local_militias:0 "Integrate Local Militias"
+LOU_integrate_local_militias_desc:0 "placeholder"
+
+LOU_standardize_equipment:0 "Standardize Equipment"
+LOU_standardize_equipment_desc:0 "placeholder"
+
+LOU_utilize_new_scientists:0 "Utilize New Scientists"
+LOU_utilize_new_scientists_desc:0 "placeholder"
+
+LOU_work_discovered_blueprints:0 "Work On Discovered Blueprints.."
+LOU_work_discovered_blueprints_desc:0 "placeholder"
+
+LOU_wonders_from_god:0 "..Or Wonders From God?"
+LOU_wonders_from_god_desc:0 "placeholder"
+
+LOU_army_of_god:0 "The Army of §YGod"
+LOU_army_of_god_desc:0 "placeholder"
+
+LOU_instability_problems:0 "Instability Problems"
+LOU_instability_problems_desc:0 "placeholder"
+
+LOU_stamp_out_regional_identities:0 "Stamp Out Regional Identities"
+LOU_stamp_out_regional_identities_desc:0 "placeholder"
+
+LOU_crush_nationalistic_sentiments:0 "Crush Nationalistic Sentiments"
+LOU_crush_nationalistic_sentiments_desc:0 "placeholder
+
+LOU_end_factionalism:0 "End Factionalism"
+LOU_end_factionalism_desc:0 "placeholder"
+
+LOU_begin_the_trials:0 "Begin the Trials"
+LOU_begin_the_trials_desc:0 "placeholder"
+
+LOU_trial_of_black_nationalists:0 "Trial of Black Nationalists"
+LOU_trial_of_black_nationalists_desc:0 "placeholder"
+
+LOU_trial_of_klan_leaders:0 "Trial of Klan Leaders"
+LOU_trial_of_klan_leaders_desc:0 "placeholder"
+
+LOU_trial_of_libertarians:0 "Trial of Libertarians"
+LOU_trial_of_libertarians_desc:0 "placeholder"
+
+LOU_trial_of_zionists:0 "Trial of Zionists"
+LOU_trial_of_zionists_desc:0 "placeholder"
+
+LOU_trial_of_the_federalists:0 "Trial of the Federalists"
+LOU_trial_of_the_federalists_desc:0 "placeholder"
+
+LOU_trial_of_the_unionists:0 "Trial of the Unionists"
+LOU_trial_of_the_unionists_desc:0 "placeholder"
+
+LOU_trial_of_the_traitors:0 "Trial of the Traitors"
+LOU_trial_of_the_traitors_desc:0 "Placeholder"
+
+LOU_reconstruction:0 "Reconstruction"
+LOU_reconstruction_desc:0 "placeholder"
+
+LOU_rebuild_destroyed_industries:0 "Rebuild Destroyed Industries"
+LOU_rebuild_destroyed_industries_desc:0 "placeholder"
+
+LOU_repave_roads:0 "Repave Roads"
+LOU_repave_roads_desc:0 "placeholder"
+
+LOU_clean_up_unusable_land:0 "Clean Up Unusable Land"
+LOU_clean_up_unusable_land_desc:0 "placeholder"
+
+LOU_achieving_kanyes_dream:0 "The §0Graduation §Wof Louisiana"
+LOU_achieving_kanyes_dream_desc:0 "placeholder"
+
+LOU_deal_with_overextension:0 "Deal With Overextension"
+LOU_deal_with_overextension_desc:0 "placeholder"
+
+LOU_connect_the_secluded_areas:0 "Connect With Secluded Areas"
+LOU_connect_the_secluded_areas_desc:0 "placeholder"
+
+LOU_expand_internet_access:0 "Expand Internet Access"
+LOU_expand_internet_access_desc:0 "placeholder
+
+LOU_promote_urbanization:0 "Promote Urbanization"
+LOU_promote_urbanization_desc:0 "placeholder"
+
+LOU_only_louisiana_no_longer:0 "'Only Louisiana' No Longer!"
+LOU_only_louisiana_no_longer_desc:0 "placeholder"
+
+LOU_a_more_central_capital:0 "A More Central Capital"
+LOU_a_more_central_capital_desc:0 "placeholder"
+
+LOU_centralization:0 "Centralization"
+LOU_centralization_desc:0 "placeholder"
+
+LOU_revitalize_coastal_economy:0 "Revitalize the Coast"
+LOU_revitalize_coastal_economy_desc:0 "placeholder"
+
+LOU_expand_agricultural_sector:0 "Expand the Agricultural Sector"
+LOU_expand_agricultural_sector_desc:0 "placeholder"
+
+LOU_reopen_appalachian_mines:0 "Reopen Appalachian Mines"
+LOU_reopen_appalachian_mines_desc:0 "placeholder"
+
+LOU_gods_miracle:0 "§YGod's Miracle"
+LOU_gods_miracle_desc:0 "placeholder"
+
+#final conquest
+LOU_legacy_of_the_bible_belt:0 "Legacy of the Bible Belt"
+LOU_legacy_of_the_bible_belt_desc:0 "placeholder"
+LOU_sacred_mission:0 "A Sacred Mission"
+LOU_sacred_mission_desc:0 "placeholder"
+LOU_claim_the_rest_of_the_peninsula:0 "Conquer Florida"
+LOU_claim_the_rest_of_the_peninsula_desc:0 "placeholder"
+LOU_appeal_to_hispanic_catholics:0 "Appeal to Hispanic Catholics"
+LOU_appeal_to_hispanic_catholics_desc:0 "placeholder"
+LOU_march_into_virginia:0 "Invade Virginia"
+LOU_march_into_virginia_desc:0 "placeholder"
+LOU_the_land_of_virgin_mary:0 "The Land of Virgin Mary"
+LOU_the_land_of_virgin_mary_desc:0 "placeholder"
+LOU_claim_the_rest_of_appalachia:0 "Liberate Northern Appalachia"
+LOU_claim_the_rest_of_appalachia_desc:0 "placeholder"
+LOU_christ_your_liberator:0 "Christ Your Liberator"
+LOU_christ_your_liberator_desc:0 "placeholder"
+LOU_the_ones_who_started_this:0 "Bringer of Judgement"
+LOU_the_ones_who_started_this_desc:0 "placeholder"
+LOU_reclaim_the_great_lakes:0 "Great Lakes Under God"
+LOU_reclaim_the_great_lakes_desc:0 "placeholder"
+LOU_invade_the_rockies:0 "God's Will Reaches the Rockies"
+LOU_invade_the_rockies_desc:0 "placeholder"
+LOU_invade_the_southwest:0 "Bring Christ to the Nazis"
+LOU_invade_the_southwest_desc:0 "placeholder"
+LOU_claim_maine:0 "Reach the Unreachables"
+LOU_claim_maine_desc:0 "placeholder"
+LOU_reach_out_to_mormons:0 "End the False Christians"
+LOU_reach_out_to_mormons_desc:0 "placeholder"
+LOU_satanic_marxists:0 "Satanic Marxists"
+LOU_satanic_marxists_desc:0 "placeholder"
+LOU_invade_cascadia:0 "Teach Shea the True Way of God"
+LOU_invade_cascadia_desc:0 "placeholder"
+LOU_alaskan_hawaiian_ultimatum:0 "Demand Pacific Submission"
+LOU_alaskan_hawaiian_ultimatum_desc:0 "placeholder"
+LOU_holy_order_of_america:0 "The Holy Dominion"
+LOU_holy_order_of_america_desc:0 "placeholder"
+LOU_seize_rio:0 "Seize Rio"
+LOU_seize_rio_desc:0 "placeholder"
+LOU_westward_push:0 "Westward Push"
+LOU_westward_push_desc:0 "placeholder"
+LOU_invade_oklahma:0 "Invade Oklahoma"
+LOU_invade_oklahoma_desc:0 "placeholder"
+
+#### frabce #####
+
+LOU_anti_german_revolt:0 "§BPour §Wla §YLouisiane!"
+LOU_anti_german_revolt_desc:0 "placeholder"
+
+LOU_rally_the_people:0 "Rally the People"
+LOU_rally_the_people_desc:0 "placeholder"
+
+LOU_raise_french_regiments:0 "Raise French Regiments"
+LOU_raise_french_regiments_desc:0 "placeholder"
+
+LOU_ending_franco_german_war:0 "Ending Our Great War"
+LOU_ending_franco_german_war_desc:0 "placeholder"
+
+LOU_integrate_natchez_corner:0 "Integrate the Natchez Corner"
+LOU_integrate_natchez_corner_desc:0 "placeholder"
+
+LOU_referendum_on_the_future:0 "Referendum on the Future"
+LOU_referendum_on_the_future_desc:0 "placeholder"
+
+LOU_surprise_monarchist_victory:0 "Surprise Monarchist Victory"
+LOU_surprise_monarchist_victory_desc:0 "placeholder"
+
+LOU_begin_campaigns:0 "Begin Campaigns"
+LOU_begin_campaigns_desc:0 "pLACEHOLDEWR"
+
+LOU_the_second_monarchist_referendum:0 "The Second Monarchist Referendum"
+LOU_the_second_monarchist_referendum_desc:0 "placeholder"
+
+#### Economy + Army ####
+
+LOU_the_old_ways:0 "The Old Ways"
+LOU_the_old_ways_desc:0 "placeholder"
+
+LOU_french_education:0 "French Education System"
+LOU_french_education_desc:0 "placeholder"
+
+LOU_specialization:0 "Specialization"
+LOU_specialization_desc:0 "palceohlder"
+
+LOU_standardization:0 "Standardization"
+LOU_standardization_desc:0 "placeholder"
+
+LOU_machine_tooling:0 "Machine Tooling"
+LOU_machine_tooling_desc:0 "placeholder"
+
+LOU_focus_construction:0 "Focus Construction"
+LOU_focus_construction_desc:0 "placeholder"
+
+LOU_more_machine_tooling:0 "Further Machine Tooling"
+LOU_more_machine_tooling_desc:0 "placeholder"
+
+LOU_open_new_universities:0 "Open New Universities"
+LOU_open_new_universities_desc:0 "placeholder
+
+LOU_imperial_factories:0 "Imperial Factories"
+LOU_imperial_factories_desc:0 "Palceholder"
+
+LOU_new_orleans_trading_hub:0 "New Orleans Trading Hub"
+LOU_new_orleans_trading_hub_desc:0 "PLAceholder"
+
+LOU_use_the_rivers:0 "Use the Rivers"
+LOU_use_the_rivers_desc:0 "placeholder"
+
+LOU_expand_the_farms:0 "Expand the Farms"
+LOU_expand_the_farms_desc:0 "placeholder"
+
+LOU_aristocratic_investments:0 "Aristocratic Investments"
+LOU_aristocratic_investments_desc:0 "placeholder"
+
+LOU_capitalists_new_nobles:0 "Nobles of Capitalism"
+LOU_capitalists_new_nobles_desc:0 "placeholfder"
+
+LOU_reject_corporatism:0 "Reject Corporatism"
+LOU_reject_corporatism_desc:0 "placeholder"
+
+LOU_befriend_mic:0 "Befriend Mic"
+LOU_befriend_mic_desc:0 "placeholder"
+
+LOU_focus_heavy_industry:0 "Focus on Heavy Industry"
+LOU_focus_heavy_industry_desc:0 "placeholder"
+
+LOU_focus_light_industry:0 "Focus on Light Industry"
+LOU_focus_light_industry_desc:0 "placeholder"
+
+LOU_booming_monarchical_economy:0 "Booming Monarchical Economy"
+LOU_booming_monarchical_economy_desc:0 "plaehlder"
+
+LOU_build_royal_guard:0 "Return of the Royal Guard"
+LOU_build_royal_guard_desc:0 "placeholder"
+
+LOU_build_navy:0 "The Armada"
+LOU_build_navy_desc:0 "Placeholder"
+
+LOU_sub_focus:0 "Submarine Focus"
+LOU_sub_focus_desc:0 "placeholder"
+
+LOU_capital_ship_focus:0 "Capital Ship Focus"
+LOU_capital_ship_focus_desc:0 "placeholder"
+
+LOU_navy_academy_new_orleans:0 "Navy Academy of New Orleans"
+LOU_navy_academy_new_orleans_desc:0 "placeholder"
+
+LOU_screens:0 "Screen Production"
+LOU_screens_desc:0 "placeholder"
+
+LOU_heavy_boats:0 "Heavy Boat Production"
+LOU_heavy_boats_desc:0 "placeholder"
+
+LOU_build_air:0 "The Aeronavy"
+LOU_build_air_desc:0 "placeholder"
+
+LOU_cas_focus:0 "CAS Focus"
+LOU_cas_focus_desc:0 "placeholder"
+
+LOU_strat_focus:0 "Strategic Bombing Focus"
+LOU_strat_focus_desc:0 "placeholder"
+
+LOU_expand_training:0 "Expand Training Facilities"
+LOU_expand_training_desc:0 "pplcveho"
+
+LOU_light_planes:0 "Light Plane Production"
+LOU_light_planes_desc:0 "placeholder"
+
+LOU_heavy_planes:0 "Heavy Plane Production"
+LOU_heavy_planes_desc:0 "Pplanes"
+
+LOU_restructure_military:0 "The Army"
+LOU_restructure_military_desc:0 "placeholder"
+
+LOU_traditional_tactics:0 "Traditional Tactics"
+LOU_traditional_tactics_desc:0 "placeholder"
+
+LOU_modern_tactics:0 "Modern Tactics"
+LOU_modern_tactics_desc:0 "placeholder"
+
+LOU_french_military_legacy:0 "French Military Legacy"
+LOU_french_military_legacy_desc:0 "placeholder"
+
+LOU_light_arms:0 "Light Arm Production"
+LOU_light_arms_desc:0 "plceolder"
+
+LOU_heavy_arms:0 "Heavy Arm Production"
+LOU_heavy_arms_desc:0 "placholder"
+
+#### Bonapartist ####
+
+LOU_bonaparte:0 "Bonaparte!"
+LOU_bonaparte_desc:0 "placeholder"
+
+#### Orleanist ####
+
+LOU_orleans_candidate:0 "Orleans!"
+LOU_orleans_candidate_desc:0 "placeholder"
+
+#### Louisianan ####
+
+LOU_a_true_louisianian:0 "A True Louisianian"
+LOU_a_true_louisianian_desc:0 "PLACEHOLDER"
+
+LOU_a_gulf_kingdom:0 "A Gulf Kingdom"
+LOU_a_gulf_kingdom_desc:0 "Placeholder"
+
+LOU_pacifism:0 "Pacifism"
+LOU_pacifism_desc:0 "placeholder"
+
+LOU_ally_oklahoma:0 "Ally Oklahoma"
+LOU_ally_oklahoma_desc:0 "placeholder"
+
+LOU_ally_bush:0 "Ally Bush"
+LOU_ally_bush_desc:0 "placeholder"
+
+LOU_ally_nmx:0 "Ally New Mexico"
+LOU_ally_nmx_desc:0 "Placeholder"
+
+LOU_expansionism:0 "Expansionism"
+LOU_expansionism_desc:0 "placeholder"
+
+LOU_reintroduce_mandatory_conscription:0 "Reintroduce Mandatory Conscription"
+LOU_reintroduce_mandatory_conscription_desc:0 "placeholder"
+
+LOU_build_up_armed_forces:0 "Build Up the Armed Forces"
+LOU_build_up_armed_forces_desc:0 "plceholder"
+
+LOU_increase_veteran_bonuses:0 "Increase Veteran Bonuses"
+LOU_increase_veteran_bonuses_desc:0 "placeholder"
+
+LOU_ai_help_with_commanding_units:0 "Use AI in Tactical Command"
+LOU_ai_help_with-commanding_units_desc:0 "placeholder"
+
+LOU_unconventional_army_in_conventional_world:0 "An Unconventional Army in a Conventional World"
+LOU_unconventional_army_in_conventional_world_desc:0 "Placeholder"
+
+LOU_take_advantage_of_dixie_collapse:0 "Take Advantage of Dixie's Collapse"
+LOU_take_advantage_of_dixie_collapse_desc:0 "Placeholde"
+
+LOU_attack_bush:0 "Attack Bush"
+LOU_attack_bush_desc:0 "placehgolder"
+
+LOU_attack_nmx:0 "Attack New Mexico"
+LOU_attack_nmx_desc:0 "placeohlder"
+
+LOU_attack_oklahoma:0 "Attack Oklahoma"
+LOU_attack_oklahoma_desc:0 "Wplaceholder"
+
+LOU_strike_florida:0 "Strike Florida"
+LOU_strike_florida_desc:0 "placeholder"
+
+LOU_attack_virginia:0 "Attack Virginia"
+LOU_attack_virginia_desc:0 "placeholder"
+
+LOU_attack_kentucky:0 "Attack Kentucky"
+LOU_attack_kentucky_desc:0 "placehgolder"
+
+LOU_kingdom_of_dixie:0 "The Kingdom of Dixie"
+LOU_kingdom_of_dixie_desc:0 "placeholder"
+
+
+
+
+
+

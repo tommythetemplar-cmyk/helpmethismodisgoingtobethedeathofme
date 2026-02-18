@@ -1,0 +1,24 @@
+
+state={
+	id=488
+	name="STATE_488"
+	provinces={
+		 92 552 694 2753 3698 3937 5586 9460 9468 9533
+	}
+		history={
+		owner = UTA
+		add_core_of = UTA
+		add_claim_by = MOL
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			2753 1 #Tonopah
+		}
+
+	}
+ 
+ state_category=wasteland
+ manpower=2978
+	buildings_max_level_factor=1.000
+}

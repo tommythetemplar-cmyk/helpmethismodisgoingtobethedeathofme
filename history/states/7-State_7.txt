@@ -1,0 +1,51 @@
+
+state={
+	id=7
+	name="STATE_7"
+	resources={
+		steel=39.000
+		rubber=10.000
+	}
+
+	history={
+		owner = CAN
+		add_core_of = CAN
+		add_core_of = QUE
+		victory_points = {
+			2595 5 
+		}
+		victory_points = {
+			3432 3 
+		}
+		victory_points = {
+			4180 5 
+		}
+		victory_points = {
+			6986 1 
+		}
+		victory_points = {
+			4643 1 
+		}
+		victory_points = {
+			304 1 
+		}
+		victory_points = {
+			3993 1 
+		}
+		victory_points = {
+			1293 1 
+		}
+		buildings = {
+			infrastructure = 2
+		}
+
+	}
+
+	provinces={
+		26 59 69 107 172 304 333 390 415 418 453 639 644 646 654 682 695 743 789 1241 1246 1256 1293 1329 1348 1358 1405 1425 1494 1597 1660 1661 1685 1750 1823 1850 1930 2019 2124 2128 2280 2354 2409 2469 2595 2957 3179 3199 3357 3432 3726 3993 4038 4103 4180 4258 4285 4627 4643 4856 4980 5023 5211 5593 5932 6026 6326 6609 6617 6621 6671 6672 6702 6782 6792 6811 6848 6912 6945 6960 6986 7075 7180 7214 7286 7449 7541 19442 19444 19447 19457 19462 19463 19469 19476 19477 19478 19482 19483 
+	}
+	manpower=350000
+	buildings_max_level_factor=8.000
+	state_category=town
+	local_supplies=0.000
+}

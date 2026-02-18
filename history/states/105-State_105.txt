@@ -1,0 +1,40 @@
+
+state={
+	id=105
+	name="STATE_105"
+
+	history={
+		owner = CAN
+		add_core_of = CAN
+		victory_points = {
+			2315 20 
+		}
+		victory_points = {
+			6963 15 
+		}
+		buildings = {
+			infrastructure = 8
+			industrial_complex = 2
+			arms_factory = 5
+			dockyard = 2
+			2315 = {
+				naval_base = 7
+
+			}
+			6963 = {
+				naval_base = 5
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		2315 5600 6931 6963 
+	}
+	manpower=2642825
+	buildings_max_level_factor=8.000
+	state_category=metropolis
+	local_supplies=0.000
+}

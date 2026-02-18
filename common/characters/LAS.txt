@@ -1,0 +1,1199 @@
+characters={
+
+	### Country Leaders ###
+	LAS_carolyn_goodman = {
+		name = LAS_carolyn_goodman
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/goodman.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				aloof_authority_alt
+			}
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_judith_whitmer = {
+		name = LAS_judith_whitmer
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/goodman.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_joe_lombardo = {
+		name = LAS_joe_lombardo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/lombardo.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/Joe_Lombardo_General.dds"
+				large = "gfx/leaders/LAS/lombardo.dds"
+			}
+		}
+		#country_leader = {
+		#	traits = {}
+		#	ideology = conservative
+		#	expire = "2060.1.1.1"
+		#	id = -1
+		#}
+		country_leader = {
+			traits = {}
+			ideology = military_dictatorship
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	LAS_john_lee = {
+		name = LAS_john_lee
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/John_Lee.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = neocon
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_bo_gritz = {
+		name = LAS_bo_gritz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/Bo_Gritz.png"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = populist_conservatism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_case_cunningham = {
+		name = LAS_case_cunningham
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/Case_Cunningham.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/Case_Cunningham_General.dds"
+				large = "gfx/leaders/LAS/Case_Cunningham.png"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { air_force_ties } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	LAS_bill_hornbuckle = {
+		name = LAS_bill_hornbuckle
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/Bill_Hornbuckle.tga"
+			}
+		}
+		country_leader = {
+			traits = { LAS_MGM }
+			ideology = anarcho_capitalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_anthony_carano = {
+		name = LAS_anthony_carano
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/Anthony_Caarano.tga"
+			}
+		}
+		country_leader = {
+			traits = { LAS_Caesar }
+			ideology = corporatocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_michael_ramirez = { #Cartel Puppet Leader
+		name = LAS_michael_ramirez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/Ramirez.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	LAS_allen_ford = { #Orange Order Leader
+		name = "Allen Ford"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_allen_ford.png"
+			}
+			army = {
+				large = "gfx/leaders/LAS/LAS_allen_ford.png"
+			}
+		}
+		#country_leader = {
+		#	traits = {
+		#		###
+		#	}
+		#	ideology = fundamentalism
+		#}
+	}
+	LAS_council_of_families = {
+		name = "Council of Families"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/portrait_RAJ_the_board_of_directors.dds"
+			}
+		}
+	}
+	LAS_penn_and_teller = {
+		name = "Penn & Teller"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_penn_and_teller.tga"
+			}
+		}
+	}
+	LAS_stavros_anthony = {
+		name = "Stavros Anthony"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_stavros_anthony.tga"
+				small = "gfx/interface/ideas/LAS/stavros_anthony_advisor.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/stavros_anthony_advisor.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				###
+			}
+			ideology = trumpist
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_stavros_anthony_advisor
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				has_completed_focus = LAS_orthodox_approach
+			}
+			traits = {
+				 RAJ_GOE_a_way_with_words
+			}
+		}
+	}
+	LAS_ross_goodman = {
+		name = "Ross Goodman"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_ross_goodman.tga"
+				small = "gfx/interface/ideas/LAS/LAS_ross_goodman_advisor.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_ross_goodman_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_ross_goodman_advisor
+			cost = 125
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				has_completed_focus = LAS_groom_the_successor
+				LAS_ross_goodman = {
+					is_country_leader = no
+				}
+			}
+			traits = {
+				 LAS_heir_apparant
+			}
+		}
+	}
+	LAS_noah_malgeri = {
+		name = "Noah Malgeri"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_noah_malgeri.dds"
+			}
+		}
+	}
+	LAS_keenan_korth = {
+		name = "Keenan Korth"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_keenan_korth.tga"
+			}
+		}
+		country_leader = {
+			traits = {
+				technocrat
+			}
+			ideology = syndicalism
+		}
+	}
+
+	LAS_paul_kim = {
+		name = "Paul Kim" #Tesla Firebomber- card carrying member of CPUSA
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_paul_kim.tga"
+			}
+		}
+		country_leader = {
+			traits = {
+				JUNO_unpopular 
+			}
+			ideology = maoism
+		}
+	}
+
+	LAS_david_armstrong_jones_second_earl_of_snowdon = {
+		name = "Viscount Linley"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/LAS_david_armstrong_jones.tga"
+			}
+			army = {
+				large = "gfx/leaders/LAS/LAS_david_armstrong_jones.tga"
+			}
+		}
+	}
+
+	LAS_tristan_morrow = { #SECRET PATH
+		name = "Tristan Morrow"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LAS/tristan_morrow.dds"
+			}
+			army = {
+				large = "gfx/leaders/LAS/tristan_morrow.dds"
+			}
+		}
+	}
+
+	### Military Leaders ###
+	## Army ##
+	# Nellis Air Force Base #
+	LAS_curtiss_bass = {
+		name = LAS_curtiss_bass
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/Curtiss_Bass_General.dds"
+				large = "gfx/leaders/LAS/Curtiss_Bass.png"
+			}
+		}
+		corps_commander = {
+			traits = { air_force_ties } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	LAS_richard_a_goodman = {
+		name = LAS_richard_a_goodman
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/Richard_A_Goodman_General.dds"
+				large = "gfx/leaders/LAS/Richard_A_Goodman.png"
+			}
+		}
+		corps_commander = {
+			traits = { air_force_ties } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	# Las Vegas Law Enforcment #
+	LAS_kevin_mcmahill = {
+		name = LAS_kevin_mcmahill
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/Kevin_McMahill_General.dds"
+				large = "gfx/leaders/LAS/mcmahill.dds"
+			}
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	LAS_pamela_ojeda = {
+		name = "Pamela Ojeda"
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/pamela_ojeda.dds"
+				large = "gfx/leaders/LAS/pamela_ojeda.tga"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer urban_assault_specialist } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LAS_pamela_ojeda
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_concealment_2
+			}
+		}
+	}
+	LAS_mike_gauthier = {
+		name = "Mike Gauthier"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/Mike_Gauthier_General.dds"
+				large = "gfx/leaders/LAS/mike_gauthier.tga"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer trickster ranger trait_mountaineer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LAS_mike_gauthier
+			cost = 50
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 navy_amphibious_assault_1
+			}
+		}
+	}
+	#Orange Guy
+	LAS_michael_butler = {
+		name = "Michael Butler"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/Michael_Butler_General.png"
+				large = "gfx/leaders/LAS/LAS_michael_butler.png"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/LAS/Michael_Butler_General.png"
+				large = "gfx/leaders/LAS/LAS_michael_butler.png"
+			}
+		}
+		corps_commander = {
+			traits = { militias_officer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_michael_butler_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				#has_government = autocratic
+			}
+			traits = {
+				 royalist_bulldog
+			}
+		}
+	}
+
+	LAS_mad_dog_adair = {
+		name = "Johnny Adair"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/Johnny_Adair_General.dds"
+				large = "gfx/leaders/LAS/LAS_johnny_adair.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless harsh_leader inflexible_strategist trickster guerilla_fighter substance_abuser } 
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = LAS_2_contact_uda
+			}
+		}
+	}
+
+	#ADVISORS
+	LAS_piff_the_magic_dragon = {
+		name = "John van der Put"
+		portraits = {
+			civilian = { small = "gfx/interface/ideas/LAS/piff_the_magic_dragon.tga" }
+			army = { small = "gfx/interface/ideas/LAS/piff_the_magic_dragon.tga" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_piff_the_magic_dragon_advisor
+			cost = 50
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				has_completed_focus = LAS_entertainment_industry
+			}
+			traits = {
+				 LAS_piff_the_magic_dragon
+			}
+		}
+	}
+	LAS_tick_segerblom = {
+		name = "Tick Segerblom"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/tick_segerblom.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/tick_segerblom.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_tick_segerblom_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 GER_price_commissioner
+			}
+		}
+		
+	}
+	LAS_william_mccurdy_ii = {
+		name = "William McCurdy II"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/william_mccurdy.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/william_mccurdy.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_william_mccurdy_ii_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 industry_reformer
+			}
+		}
+		
+	}
+	LAS_michael_naft = {
+		name = "Michael Naft"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/michael_naft.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/michael_naft.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_michael_naft_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 fortification_engineer
+			}
+		}
+		
+	}
+	LAS_andy_matthews = {
+		name = "Andy Matthews"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/andy_matthews.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/andy_matthews.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_andy_matthews_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 silent_workhorse
+			}
+		}
+		
+	}
+	LAS_pamela_goynes_brown = {
+		name = "Pamela Goynes-Brown"
+		gender = female
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/pamela_goynes_brown.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/pamela_goynes_brown.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_pamela_brown_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 captain_of_industry
+			}
+		}
+		
+	}
+	LAS_justin_jones = {
+		name = "Justin Jones"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/justin_jones.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/justin_jones.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_justin_jones_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 war_industrialist
+			}
+		}
+		
+	}
+	LAS_brian_knudsen = {
+		name = "Brian Knudsen"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/brian_knudsen.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/brian_knudsen.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_brian_knudsen_advisor
+			cost = 150
+			available  = {
+				has_intelligence_agency  = yes 
+			}
+			allowed  = {
+				has_dlc = "La Resistance"
+			}
+			traits = {
+				 head_of_intelligence
+			}
+		}
+		
+	}
+	LAS_james_b_gibson = {
+		name = "James B. Gibson"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/james_gibson.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/james_gibson.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_james_gibson_advisor
+			cost = 150
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 leftist_independent
+			}
+		}
+		
+	}
+	LAS_jack_truman = {
+		name = "Jack Truman"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/jack_truman.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/jack_truman.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_jack_truman_advisor
+			cost = 200
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 GER_film_director
+			}
+		}
+		
+	}
+	LAS_harry_reid_jr = {
+		name = "Harry Reid Jr."
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/harry_s_reid.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/harry_s_reid.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_harry_s_reid_advisor
+			cost = 0
+			can_be_fired = no
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 LAS_antagonistic_hegemon
+			}
+		}
+		
+	}
+
+	LAS_ryann_juden = {
+		name = "Ryann Juden"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/ryann_juden.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/ryann_juden.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_ryann_juden_advisor
+			cost = 160 #slightly inflated cost due to have two positive traits.
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 quartermaster_general professional_crisis_solver
+			}
+		}
+		
+	}
+
+	LAS_robert_telles = {
+		name = "Robert Telles"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/robert_telles.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/robert_telles.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_robert_telles_advisor
+			cost = 50
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 JUNO_minister_trade_development
+			}
+		}
+		
+	}
+
+	LAS_jeff_german = {
+		name = "Jeff German"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LAS/jeff_german.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LAS/jeff_german.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LAS_jeff_german_advisor
+			cost = 50
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 liberal_journalist
+			}
+		}
+		
+	}
+
+
+	#army advisors
+
+	LAS_kevin_mcmahill = {
+		name = "Kevin McMahill"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_kevin_mcmahill_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = LAS_kevin_mcmahill
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_chief_defensive_2
+			}
+		}
+	}
+	LAS_doug_gillespie = {
+		name = "Doug Gillespie"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_doug_gellespie_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = LAS_doug_gillespie
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_chief_offensive_2
+			}
+		}
+	}
+	LAS_andy_johnson = {
+		name = "Andy Johnson"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_andy_johnson_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = LAS_andy_johnson
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_chief_night_operations_2
+			}
+		}
+	}
+	LAS_anthony_blake = {
+		name = "Tony Blake"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_anthony_blake_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = LAS_anthony_blake
+			cost = 200
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_chief_ground_support_3
+			}
+		}
+	}
+	LAS_bobby_kawamura = {
+		name = "Bobby Kawamura"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_bobby_kawamura_advisor.dds"
+				large = "gfx/leaders/LAS/bobby_kawamura.tga"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = LAS_bobby_kawamura
+			cost = 50
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 navy_chief_maneuver_1
+			}
+		}
+		navy_leader = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+			traits = {
+				blockade_runner
+			}
+		}
+	}
+
+	LAS_andrew_walsh = {
+		name = "Andrew Walsh"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_andrew_walsh_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LAS_andrew_walsh
+			cost = 200
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_regrouping_3
+			}
+		}
+	}
+	LAS_dori_koren = {
+		name = "Dori Koren"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_dori_koren_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LAS_dori_koren
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_infantry_2
+			}
+		}
+	}
+	LAS_jamie_prosser = {
+		name = "Jamie Prosser"
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_jamie_prosser_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LAS_jamie_prosser
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_air_superiority_2
+			}
+		}
+	}
+	LAS_fred_haas = {
+		name = "Fred Haas"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_fred_haas_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LAS_fred_haas
+			cost = 50
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_logistics_1
+			}
+		}
+	}
+	LAS_mike_gennaro = {
+		name = "Mike Gennaro"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LAS/LAS_mike_gennaro_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = LAS_mike_gennaro
+			cost = 100
+			allowed = {
+				original_tag = LAS
+			}
+			visible = {
+				original_tag = LAS
+			}
+			available = {
+				
+			}
+			traits = {
+				 military_theorist 
+			}
+		}
+	}
+
+
+	### SCIENTISTS ###
+
+	LAS_jaeyun_moon = {
+		name = "Jaeyun Moon"
+		portraits = {
+			army = {
+				large = "gfx/leaders/LAS/LAS_SCIENTIST_Jaeyun_Moon.tga"
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_rocketry_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
+}

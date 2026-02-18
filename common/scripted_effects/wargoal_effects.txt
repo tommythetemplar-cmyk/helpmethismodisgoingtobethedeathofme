@@ -1,0 +1,169 @@
+### This is meant for countries that have collapses or regional wargoals and if u want to have these wargoals streamlined instead of cluttering code :)
+# From Turklander
+
+### Kentucky Wargoals
+effect_kill_kentucky = {
+	custom_effect_tooltip = effect_kill_KFC_tt
+	every_country_with_original_tag = {
+		original_tag_to_check = KFC
+		ROOT = {
+			create_wargoal = {
+    			target = PREV
+    			type = annex_everything
+			}
+		}
+	}
+}
+
+## Texas and Texas Collapse
+War_on_texas_collapse_tags = { #using global.texas_collapse
+	for_each_scope_loop = { #This loops declare the wars
+    	array = global.texas_collapse
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV 
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+	custom_effect_tooltip = effect_kill_TEX_tt
+}
+
+### CSA Collapse Wargoals
+RVR_kill_the_CSA = {
+	custom_effect_tooltip = Wargoal_on_All_Confederates
+	for_each_scope_loop = { #This loops declare the wars
+    		array = global.south_collapse
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV 
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+}
+
+
+
+### PRA Collapse Wargoals
+effect_kill_the_PRA = {
+	custom_effect_tooltip = effect_kill_the_PRA_tt
+	for_each_scope_loop = { #This loops declare the wars
+    		array = global.cali_anarchist_collapse
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV 
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+	for_each_scope_loop = { #This loops declare the wars
+    		array = global.cali_normal_collapse
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV 
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+}
+
+
+### Central America Wargoals
+effect_kill_central_america = {
+	custom_effect_tooltip = effect_kill_central_america_tt
+	for_each_scope_loop = { #This loops declare the wars
+    		array = global.central_american_countries
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV
+						TAG = PREV
+						is_in_faction_with = PREV
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+}
+
+
+### Mexico and collapse Wargoals
+effect_kill_mexico = {
+	custom_effect_tooltip = effect_kill_mexico_tt
+	for_each_scope_loop = { #This loops declare the wars
+    		array = global.mexican_collapse_countries
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV
+						TAG = PREV
+						is_in_faction_with = PREV
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+}
+
+
+### Caribbean Wargoals
+effect_kill_caribbean = {
+	custom_effect_tooltip = effect_kill_caribbean_tt
+	for_each_scope_loop = { #This loops declare the wars
+    		array = global.caribbean_countries
+		ROOT = {
+			if = { 
+				limit = {
+					NOT = { 
+						has_wargoal_against = PREV
+						TAG = PREV
+						is_in_faction_with = PREV
+					}
+				}
+				create_wargoal = {
+    					target = PREV
+    					type = annex_everything
+				}
+			}
+		}
+	}
+}

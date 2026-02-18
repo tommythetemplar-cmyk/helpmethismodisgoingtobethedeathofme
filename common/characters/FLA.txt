@@ -1,0 +1,716 @@
+characters={
+
+	### Country Leaders ###
+	FLA_tex_watson = {
+		name = FLA_tex_watson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FLA/Tex_Watson.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/FLA/Tex_Watson_General.dds"
+				large = "gfx/leaders/FLA/Tex_Watson.dds"
+			}
+		}
+		country_leader = {
+			desc = "TEX_WATSON_DESC"
+			ideology = anarchism
+			traits = { FLA_manson_family_trait }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { harsh_leader guerilla_fighter substance_abuser }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	FLA_charles_brownlett = {
+		name = FLA_charles_brownlett
+		portraits = {
+			army = {
+				small = "GFX_idea_charles_brownlett_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = charles_brownlett
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				silent_workhorse 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_kristopher_patterson = {
+		name = FLA_kristopher_patterson
+		portraits = {
+			army = {
+				small = "GFX_idea_kristopher_patterson_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = kristopher_patterson
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				head_of_intelligence 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_reynaldo_colon = {
+		name = FLA_reynaldo_colon
+		portraits = {
+			army = {
+				small = "GFX_idea_reynaldo_colon_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = reynaldo_colon
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				financial_expert 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_otis_dawayne_ryan = {
+		name = FLA_otis_dawayne_ryan
+		portraits = {
+			army = {
+				small = "GFX_idea_otis_dawayne_ryan_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = otis_dawayne_ryan
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				financial_expert 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_randy_petersilge = {
+		name = FLA_randy_petersilge
+		portraits = {
+			army = {
+				small = "GFX_idea_randy_petersilge_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = randy_petersilge
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				war_industrialist 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_adam_christian_johnson = {
+		name = FLA_adam_christian_johnson
+		portraits = {
+			army = {
+				small = "GFX_idea_adam_christian_johnson_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = adam_christian_johnson
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				popular_figurehead 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_jonathan_crenshaw = {
+		name = FLA_jonathan_crenshaw
+		portraits = {
+			army = {
+				small = "GFX_idea_jonathan_crenshaw_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = jonathan_crenshaw
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				prince_of_terror 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_randy_constan = {
+		name = "Randy Constan" #this guy is nucking futs
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FLA/randy_constan.dds"
+				large = "gfx/leaders/FLA/randy_constan.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FLA_randy_constan
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				FLA_peter_pan
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = { media_personality trickster substance_abuser }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	# Military Staff (Some double as military leaders) #
+	FLA_william_d_mcclish = {
+		name = FLA_william_d_mcclish
+		portraits = {
+			army = {
+				small = "GFX_idea_william_d_mcclish_advisor"
+				large = "gfx/leaders/FLA/william_d_mcclish_g.tga"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = william_d_mcclish
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_chief_offensive_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist substance_abuser}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FLA_micheal_drejka = {
+		name = FLA_micheal_drejka
+		portraits = {
+			army = {
+				small = "GFX_idea_michael_drejka_advisor"
+				large = "gfx/leaders/FLA/micheal_drejka_g.tga"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = michael_drejka
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_chief_defensive_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { inflexible_strategist substance_abuser }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FLA_octavius_jessie_henderson = {
+		name = FLA_octavius_jessie_henderson
+		portraits = {
+			army = {
+				small = "GFX_idea_octavius_jessie_henderson_advisor"
+				large = "gfx/leaders/FLA/octavius_jessie_henderson_g.tga"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = octavius_jessie_henderson
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_chief_maneuver_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter substance_abuser}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FLA_abdiwali_abdiqadir_muse = {
+		name = FLA_abdiwali_abdiqadir_muse
+		portraits = {
+			navy = {
+				small = "GFX_idea_abdiwali_abdiqadir_muse_advisor"
+				large = "gfx/leaders/FLA/abdiwali_abdiqadir_muse_g.tga"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = abdiwali_abdiqadir_muse
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				navy_chief_commerce_raiding_3 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		navy_leader = {
+			traits = { seawolf }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+	FLA_paul_rae = {
+		name = FLA_paul_rae
+		portraits = {
+			army = {
+				small = "GFX_idea_paul_rae_advisor"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = paul_rae
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				navy_chief_maneuver_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_herra_hamilton_moreno = {
+		name = FLA_herra_hamilton_moreno
+		portraits = {
+			army = {
+				small = "GFX_idea_herra_hamilton_moreno_advisor"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = herra_hamilton_moreno
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				air_chief_night_operations_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_robert_stienstra = {
+		name = FLA_robert_stienstra
+		portraits = {
+			army = {
+				small = "GFX_idea_robert_stienstra_advisor"
+				large = "gfx/leaders/FLA/robert_stienstra_g.tga"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = robert_stienstra
+			cost = 150
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				air_chief_ground_support_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser bearer_of_artillery }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	FLA_christopher_green = {
+		name = FLA_christopher_green
+		portraits = {
+			army = {
+				small = "GFX_idea_christopher_green_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = christopher_green
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_artillery_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	FLA_david_whitlow = {
+		name = FLA_david_whitlow
+		portraits = {
+			army = {
+				small = "GFX_idea_david_whitlow_advisor"
+				large = "gfx/leaders/FLA/david_whitlow_g.tga"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = david_whitlow
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_armored_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser armor_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FLA_lonnie_maddox = {
+		name = FLA_lonnie_maddox
+		portraits = {
+			army = {
+				small = "GFX_idea_lonnie_maddox_advisor"
+				large = "gfx/leaders/FLA/lonnie_maddox_g.tga"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = lonnie_maddox
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_cavalry_3 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FLA_trey_cornwell = {
+		name = FLA_trey_cornwell
+		portraits = {
+			army = {
+				small = "GFX_idea_trey_cornwell_advisor"
+				large = "gfx/leaders/FLA/trey_cornwell_g.tga"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = trey_cornwell
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				army_regrouping_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser trait_reckless }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	FLA_patrick_obrien = {
+		name = FLA_patrick_obrien
+		portraits = {
+			army = {
+				small = "GFX_idea_patrick_o'brien_advisor"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = patrick_obrien
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = FLA
+			}
+			visible = {
+				tag = FLA
+			}
+			available = {
+				tag = FLA
+			}
+			traits = {
+				mass_assault_expert 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	FLA_xavier_javern_cummings = {
+		name = FLA_xavier_javern_cummings
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FLA/David_Whitlow_General.dds"
+				large = "gfx/leaders/FLA/xavier_javern_cummings_g.tga"
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser trickster }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	FLA_joshua_james = {
+		name = FLA_joshua_james
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/FLA/Joshua_James_General.dds"
+				large = "gfx/leaders/FLA/joshua_james_g.tga"
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser swamp_fox }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+}

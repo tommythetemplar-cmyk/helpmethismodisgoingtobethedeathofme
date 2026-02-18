@@ -1,0 +1,1478 @@
+
+joint_focus = {
+	id = FRA_VIR_connect_capitals
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_connect_capitals
+
+	X = 0
+	Y = 0
+
+	offset = {
+		x = -90
+		y = 0
+		trigger = {
+			tag = FRA
+		}
+	}
+	offset = {
+		x = 37
+		y = 8
+		trigger = {
+			tag = VIR
+		}
+	}
+
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	allow_branch = {
+		VIR = {
+			exists = yes
+			NOT = {
+				has_completed_focus = VIR_The_Revolution_has_Begun
+				#has_country_flag = VIR_stayed_loyal_to_biden_flag
+			}
+		}
+		FRA = {
+			exists = yes
+		}
+	}
+	available = {
+		VIR = {
+			has_country_flag = VIR_stayed_loyal_to_biden_flag
+			exists = yes
+		}
+		FRA = {
+			exists = yes
+		}
+	}
+
+	completion_reward_joint_originator = {
+		build_railway = {
+    			level = 1
+    			fallback = yes
+    			#path = { 1942 1051 8590 8581 8637 3561 }
+    			start_province = 4426
+    			target_province = 3690 
+		}
+	}
+
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+
+joint_focus = {
+	id = FRA_VIR_espionage
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_espionage
+
+	X = -4
+	Y = 1
+	relative_position_id = FRA_VIR_connect_capitals
+
+	prerequisite = {
+		focus = FRA_VIR_connect_capitals
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		if = {
+			limit = { NOT = { has_intelligence_agency = yes } }
+			create_intelligence_agency = yes
+			add_ideas = FRA_VIR_intelligence_coordination
+		}
+		gain_random_agency_upgrade = yes
+	}
+}
+joint_focus = {
+	id = FRA_VIR_unify_covert_ops
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_unify_covert_ops
+
+	X = 0
+	Y = 1
+	relative_position_id = FRA_VIR_espionage
+
+	prerequisite = {
+		focus = FRA_VIR_espionage
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+		set_faction_spymaster = yes
+	}
+
+	completion_reward = {	
+		gain_random_agency_upgrade = yes
+		gain_random_agency_upgrade = yes
+	}
+}
+
+
+
+
+joint_focus = {
+	id = FRA_VIR_economy
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_economy
+
+	X = -7
+	Y = 1
+	relative_position_id = FRA_VIR_connect_capitals
+
+	prerequisite = {
+		focus = FRA_VIR_connect_capitals
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			} 
+			add_extra_state_shared_building_slots = 1		
+			add_building_construction = {
+    				type = industrial_complex
+    				level = 1
+    				instant_build = yes
+			}
+		}		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_strengthen_DMV_light_industry
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_strengthen_DMV_light_industry
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_economy
+
+	prerequisite = {
+		focus = FRA_VIR_economy
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 655
+					state = 242
+					state = 244
+				}
+			}
+			add_extra_state_shared_building_slots = 2	
+			add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+			}
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_joint_research
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_joint_research
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_economy
+
+	prerequisite = {
+		focus = FRA_VIR_economy
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+		every_country = {
+			limit = {
+				OR = {
+					is_in_faction_with = FRA
+					tag = VIR
+				}
+			}
+			add_to_tech_sharing_group = democrat_research
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+
+joint_focus = {
+	id = FRA_VIR_physical_science
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_physical_science
+
+	X = 0
+	Y = 1
+	relative_position_id = FRA_VIR_joint_research
+
+	prerequisite = {
+		focus = FRA_VIR_joint_research
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {	
+		188 = {
+			add_building_construction = {
+				type = nuclear_facility
+    			level = 1
+    			instant_build = yes
+				province = 4426
+			}
+		}	
+		221 = {
+			add_building_construction = {
+				type = nuclear_facility
+    			level = 1
+    			instant_build = yes
+				province = 8497
+			}
+		}
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1.5
+			ahead_reduction = 2
+			uses = 1
+			category = nuclear
+		}
+	}
+}
+
+joint_focus = {
+	id = FRA_VIR_electronic_science
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_electronic_science
+
+	X = 1
+	Y = 2
+	relative_position_id = FRA_VIR_strengthen_DMV_light_industry
+
+	prerequisite = {
+		focus = FRA_VIR_joint_research
+	}
+	prerequisite = {
+		focus = FRA_VIR_strengthen_DMV_light_industry
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = electronics
+		}
+	}
+}
+
+joint_focus = {
+	id = FRA_VIR_industrial_science
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_industrial_science
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_strengthen_DMV_light_industry
+
+	prerequisite = {
+		focus = FRA_VIR_strengthen_DMV_light_industry
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = industry
+		}
+	}
+}
+joint_focus = {
+	id = FRA_VIR_exploit_mines_in_western_normal_virginia
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_exploit_mines_in_western_normal_virginia
+
+	X = -0
+	Y = 1
+	relative_position_id = FRA_VIR_industrial_science
+
+	prerequisite = {
+		focus = FRA_VIR_industrial_science
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = { tag = VIR }
+	completion_reward_joint_originator = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 169
+					state = 477
+				}
+			}
+			add_extra_state_shared_building_slots = 2	
+			add_building_construction = {
+    				type = infrastructure
+    				level = 2
+    				instant_build = yes
+			}
+		}
+		add_resource = {
+			type = aluminium
+			amount = 25
+			state = 169
+		}
+		add_resource = {
+			type = aluminium
+			amount = 25
+			state = 477
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_expand_operations_into_west_va
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_expand_operations_into_west_va
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_exploit_mines_in_western_normal_virginia
+
+	prerequisite = {
+		focus = FRA_VIR_exploit_mines_in_western_normal_virginia
+	}
+	prerequisite = {
+		focus = FRA_VIR_electronic_science
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = { 
+		tag = VIR 
+		500 = {
+			is_controlled_by = VIR
+		}
+		501 = {
+			is_controlled_by = VIR
+		}
+	}
+	completion_reward_joint_originator = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 500
+					state = 501
+				}
+			}
+			add_extra_state_shared_building_slots = 2	
+			add_building_construction = {
+    				type = infrastructure
+    				level = 2
+    				instant_build = yes
+			}
+		}
+		add_resource = {
+			type = tungsten
+			amount = 25
+			state = 500
+		}
+		add_resource = {
+			type = tungsten
+			amount = 25
+			state = 501
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_kfc_operations
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_kfc_operations
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_expand_operations_into_west_va
+
+	prerequisite = {
+		focus = FRA_VIR_expand_operations_into_west_va
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = { 
+		tag = VIR 
+		375 = {
+			is_controlled_by = VIR
+		}
+		575 = {
+			is_controlled_by = VIR
+		}
+	}
+	completion_reward_joint_originator = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 375
+					state = 575
+				}
+			}
+			add_extra_state_shared_building_slots = 2	
+			add_building_construction = {
+    				type = infrastructure
+    				level = 2
+    				instant_build = yes
+			}
+		}
+		add_resource = {
+			type = aluminium
+			amount = 15
+			state = 375
+		}
+		add_resource = {
+			type = tungsten
+			amount = 15
+			state = 575
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_csa_operations
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_csa_operations
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_expand_operations_into_west_va
+
+	prerequisite = {
+		focus = FRA_VIR_expand_operations_into_west_va
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = { 
+		tag = VIR 
+		266 = {
+			is_controlled_by = VIR
+		}
+		280 = {
+			is_controlled_by = VIR
+		}
+	}
+	completion_reward_joint_originator = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 266
+					state = 280
+				}
+			}
+			add_extra_state_shared_building_slots = 2	
+			add_building_construction = {
+    				type = infrastructure
+    				level = 2
+    				instant_build = yes
+			}
+		}
+		add_resource = {
+			type = aluminium
+			amount = 15
+			state = 266
+		}
+		add_resource = {
+			type = tungsten
+			amount = 15
+			state = 280
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+
+
+joint_focus = {
+	id = FRA_VIR_restart_planes
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_restart_planes
+
+	X = 2
+	Y = 1
+	relative_position_id = FRA_VIR_joint_research
+
+	prerequisite = {
+		focus = FRA_VIR_joint_research
+	}
+
+	prerequisite = {
+		focus = FRA_VIR_use_worchester
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = { tag = FRA }
+
+	completion_reward_joint_originator = {
+		625 = {
+			add_building_construction = {
+				type = air_facility
+    			level = 1
+    			instant_build = yes
+				province = 2513
+			}
+		}
+	}
+
+	completion_reward = {		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_investments_into_air_sp
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_investments_into_air_sp
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_restart_planes
+
+	prerequisite = {
+		focus = FRA_VIR_restart_planes
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_breakthrough_progress = {
+			specialization = specialization_air
+			value = 0.75
+		}
+	}
+}
+joint_focus = {
+	id = FRA_VIR_fighter_ace_training
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_fighter_ace_training
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_restart_planes
+
+	prerequisite = {
+		focus = FRA_VIR_restart_planes
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		air_experience = 50
+	}
+}
+joint_focus = {
+	id = FRA_VIR_air_innovations
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_air_innovations
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_fighter_ace_training
+
+	prerequisite = {
+		focus = FRA_VIR_fighter_ace_training
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.5
+			uses = 2
+			category = air_doctrine
+		}	
+	}
+}
+joint_focus = {
+	id = FRA_VIR_drones
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_drones
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_air_innovations
+
+	prerequisite = {
+		focus = FRA_VIR_air_innovations
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 2
+			category = drones
+		}	
+	}
+}
+joint_focus = {
+	id = FRA_VIR_light_air
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_light_air
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_air_innovations
+
+	prerequisite = {
+		focus = FRA_VIR_air_innovations
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	completion_reward_joint_originator = {
+	}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 2
+			category = light_air
+		}	
+	}
+}
+
+
+
+
+joint_focus = {
+	id = FRA_VIR_army
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_army
+
+	X = 0
+	Y = 1
+	relative_position_id = FRA_VIR_connect_capitals
+
+	prerequisite = {
+		focus = FRA_VIR_connect_capitals
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			} 
+			add_extra_state_shared_building_slots = 2	
+			add_building_construction = {
+    				type = arms_factory
+    				level = 2
+    				instant_build = yes
+			}
+		}
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_use_worchester
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_use_worchester
+
+	X = -2
+	Y = 1
+	relative_position_id = FRA_VIR_army
+
+	prerequisite = {
+		focus = FRA_VIR_army
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+		tag = FRA
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_breakthrough_progress = {
+			specialization = specialization_land
+			value = 0.75
+		}
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_unite_general_staff
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_unite_general_staff
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_army
+
+	prerequisite = {
+		focus = FRA_VIR_army
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_ideas = FRA_VIR_united_general_staf
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_doctrinal_advancements
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_doctrinal_advancements
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_unite_general_staff
+
+	prerequisite = {
+		focus = FRA_VIR_use_worchester
+	}
+	prerequisite = {
+		focus = FRA_VIR_unite_general_staff
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.5
+			uses = 2
+			category = land_doctrine
+		}
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_joint_training
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_joint_training
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_unite_general_staff
+	prerequisite = {
+		focus = FRA_VIR_unite_general_staff
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		army_experience = 50
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_advance_small_arms_development
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_advance_small_arms_development
+
+	X = 0
+	Y = 1
+	relative_position_id = FRA_VIR_use_worchester
+
+	prerequisite = {
+		focus = FRA_VIR_use_worchester
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 2
+			category = infantry_weapons
+		}
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_mechanization
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_mechanization
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_advance_small_arms_development
+
+	prerequisite = {
+		focus = FRA_VIR_advance_small_arms_development
+	}
+	prerequisite = {
+		focus = FRA_VIR_doctrinal_advancements
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 2
+			category = cat_mechanized_equipment
+		}
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_heavy_tonk
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_heavy_tonk
+
+	X = 1
+	Y = 1
+	relative_position_id = FRA_VIR_mechanization
+
+	prerequisite = {
+		focus = FRA_VIR_mechanization
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 2
+			category = cat_heavy_armor
+		}
+	}		
+}
+joint_focus = {
+	id = FRA_VIR_ifv
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_ifv
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_mechanization
+
+	prerequisite = {
+		focus = FRA_VIR_mechanization
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+	
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 2
+			category = ifv
+		}
+	}		
+}
+
+
+
+joint_focus = {
+	id = FRA_VIR_navy
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_navy
+
+	X = 4
+	Y = 1
+	relative_position_id = FRA_VIR_connect_capitals
+
+	prerequisite = {
+		focus = FRA_VIR_connect_capitals
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				is_coastal = yes
+			} 
+			add_extra_state_shared_building_slots = 1		
+			add_building_construction = {
+    				type = dockyard
+    				level = 1
+    				instant_build = yes
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				is_coastal = yes
+			} 
+			add_extra_state_shared_building_slots = 1		
+			add_building_construction = {
+    				type = dockyard
+    				level = 1
+    				instant_build = yes
+			}
+		}		
+	}
+}
+joint_focus = {
+	id = FRA_VIR_norfolk
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_norfolk
+
+	X = 2
+	Y = 1
+	relative_position_id = FRA_VIR_navy
+
+	prerequisite = {
+		focus = FRA_VIR_navy
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+		tag = VIR
+	}
+
+	completion_reward_joint_originator = {
+		654 = {
+			add_building_construction = {
+				
+				type = naval_facility
+    			level = 1
+    			instant_build = yes
+				province = 4567
+			}
+		}
+
+	}
+
+	completion_reward = {	
+	
+	}
+}
+joint_focus = {
+	id = FRA_VIR_norfolk_reap_benefits
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_norfolk_reap_benefits
+
+	X = 0
+	Y = 1
+	relative_position_id = FRA_VIR_norfolk
+
+	prerequisite = {
+		focus = FRA_VIR_norfolk
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {	
+		add_breakthrough_progress = {
+			specialization = specialization_naval
+			value = 0.75
+		}
+	}
+}
+joint_focus = {
+	id = FRA_VIR_reestablish_sealanes
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_reestablish_sealanes
+
+	X = -1
+	Y = 1
+	relative_position_id = FRA_VIR_navy
+
+	prerequisite = {
+		focus = FRA_VIR_navy
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {	
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				is_coastal = yes
+			} 
+			add_extra_state_shared_building_slots = 1		
+			add_building_construction = {
+    				type = dockyard
+    				level = 1
+    				instant_build = yes
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				is_coastal = yes
+			} 
+			add_extra_state_shared_building_slots = 1		
+			add_building_construction = {
+    				type = dockyard
+    				level = 1
+    				instant_build = yes
+			}
+		}	
+	}
+}
+joint_focus = {
+	id = FRA_VIR_naval_schooling
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_naval_schooling
+
+	X = -2
+	Y = 1
+	relative_position_id = FRA_VIR_norfolk
+	
+	prerequisite = {
+		focus = FRA_VIR_reestablish_sealanes
+		focus = FRA_VIR_navy
+	}
+	prerequisite = {
+		focus = FRA_VIR_norfolk
+		focus = FRA_VIR_navy
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.5
+			uses = 2
+			category = naval_doctrine
+		}
+	}
+}
+joint_focus = {
+	id = FRA_VIR_joint_exercises
+	search_filters = { joint }
+	icon = GFX_goal_FRA_VIR_joint_exercises
+
+	X = 0
+	Y = 1
+	relative_position_id = FRA_VIR_naval_schooling
+	
+	prerequisite = {
+		focus = FRA_VIR_naval_schooling
+	}
+	cost = 3
+	text_icon = NORDIC_focus_style
+	ai_will_do = {
+		factor = 1
+	}
+	joint_trigger = {
+  		OR = {
+			tag = FRA
+			tag = VIR
+		}
+	}
+	available = {
+	}
+
+	#completion_reward_joint_originator = {
+
+	#}
+
+	completion_reward = {	
+		navy_experience = 50
+	}
+}

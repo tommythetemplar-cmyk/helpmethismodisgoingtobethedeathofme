@@ -1,0 +1,66 @@
+characters={
+
+	### Country Leaders ###
+	VER_david_zuckerman = {
+		name = VER_david_zuckerman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VER/zuckerman.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/VER/David_Zuckerman_General.dds"
+				large = "gfx/leaders/VER/zuckerman.dds"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { media_personality ranger guerilla_fighter } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	VER_gregory_knight = {
+		name = VER_gregory_knight
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/VER/Gregory_Knight_General.dds"
+				large = "gfx/leaders/VER/knight.png"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer inflexible_strategist ranger } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	VER_david_mikolaities = {
+		name = VER_david_mikolaities
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/VER/David_Mikolaities_General.dds"
+				large = "gfx/leaders/VER/mikolaities.png"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard trait_cautious ranger } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}

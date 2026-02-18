@@ -1,0 +1,1318 @@
+FLO_be_based_cat = {
+
+	FLO_allow_drinking_and_driving = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_ideas = {
+				FLO_ban_porn
+			}
+		}
+	}
+	
+	FLO_force_sex_changes = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_war_support = 0.10
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+		}
+	}
+	
+	FLO_gay_conversion_therapy = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_manpower = -3000
+			navy_experience = -30
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+	}
+	
+	FLO_public_executions = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_manpower = -100
+			add_tech_bonus = {
+				name = infantry_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+	}
+	
+	FLO_new_jim_crow = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_ideas = {
+				FLO_jim_crow
+			}
+		}
+	}
+	
+	FLO_ban_vaccines = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.05
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.10
+			}
+			add_ideas = {
+				FLO_banned_vaccines
+			}
+		}
+	}
+	
+	FLO_shoot_hobos = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_manpower = -2000
+			580 = {
+				add_extra_state_shared_building_slots = 3
+			}
+			353 = {
+				add_extra_state_shared_building_slots = 3
+			}
+			397 = {
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+	
+	FLO_americanize_city_names = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			set_province_name = { id = 3280 name = "Jefferson"}
+			set_province_name = { id = 3241 name = "Washington"}
+			set_province_name = { id = 11175 name = "Trump Town"}
+			set_province_name = { id = 3202 name = "Jackson"}
+			set_province_name = { id = 5979 name = "Fort Lee"}
+			set_province_name = { id = 11186 name = "Rockwellville"}
+			set_province_name = { id = 65 name = "Pelleysberg"}
+			set_province_name = { id = 11236 name = "Woodrowberg"}
+			set_province_name = { id = 11274 name = "Fuentesville"}	
+			set_province_name = { id = 1390 name = "James Earl Ray Beach"}	
+			set_province_name = { id = 11056 name = "Madison"}	
+			set_province_name = { id = 11006 name = "Barronsburg"}	
+			set_province_name = { id = 11008 name = "Dukeville"}				
+		}
+	}
+	
+	FLO_derek_chauvin_statue = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+			add_popularity = {
+			    ideology = republican
+			    popularity = 0.05
+			}
+			add_popularity = {
+			    ideology = libertarian_left
+			    popularity = -1
+			}	
+			add_popularity = {
+			    ideology = democrat
+			    popularity = -1
+			}
+		}
+	}
+	
+	FLO_open_carry = {
+	
+		icon = military_operation
+
+		allowed = {
+			original_tag = FLO
+		}
+		
+		fire_only_once = yes
+		
+		available = {
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		visible = {
+			original_tag = FLO
+			OR = {
+				has_completed_focus = FLO_be_based
+				has_completed_focus = FLO_be_the_alpha
+			}
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.01
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = 1000
+			    producer = FLO
+			}
+		}
+	}
+}
+
+
+
+FLO_caribbean_unification_cat = {
+	FLO_caribbean_unification = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			has_completed_focus = FLO_offensive_defense
+			NOT = { has_global_flag = antilles_formed_flag }
+			
+		}
+
+		available = {
+			all_state = {
+				OR = {
+					NOT = {
+						OR = {
+							is_core_of = CUB
+							is_core_of = CUC
+							is_core_of = GTB
+							is_core_of = HAI
+							is_core_of = HBI
+							is_core_of = DOM
+							is_core_of = BAH
+							is_core_of = PUE
+						}
+					}
+					is_controlled_by = FLO
+					controller = {
+						ROOT = { is_puppet_of = FLO }
+					}
+				}
+			}
+		}
+
+		complete_effect = {
+			set_cosmetic_tag = antilles 
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			every_state = { 
+				limit = {
+					OR = {
+						is_core_of = CUB
+						is_core_of = CUC
+						is_core_of = GTB
+						is_core_of = HAI
+						is_core_of = HBI
+						is_core_of = DOM
+						is_core_of = BAH
+						is_core_of = PUE
+					}
+				}
+				add_core_of = FLO
+			}
+			every_country = {
+				limit = {
+					AND = { 
+						is_puppet_of = FLO
+						OR = {
+							tag = CUB
+							tag = CUC
+							tag = GTB
+							tag = HAI
+							tag = HBI
+							tag = DOM
+							tag = BAH
+							tag = PUE
+						}
+					}
+				}
+				FLO = {
+					if = {
+						limit = { PREV = { is_puppet_of = FLO } }
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				set_global_flag = antilles_formed_flag
+
+			}
+		}
+
+		ai_will_do = {
+			base = 2000
+		}
+	}
+
+	attack_the_netherlands_antilles = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			has_completed_focus = FLO_offensive_defense
+			
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_curacao_flag }
+		}
+
+		available = {
+			has_war = no
+			NOT = { controls_state = 466 }
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			create_wargoal = {
+				type = annex_everything
+				target = HOL
+			}
+		}
+	}
+
+	integrate_the_netherlands_antilles = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_curacao_flag }
+		}
+
+		available = {
+			
+			466 = {
+				is_fully_controlled_by = ROOT
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			every_state = {
+				limit = { is_core_of = HOL }
+				add_core_of = FLO
+			}
+
+			hidden_effect = {
+				set_global_flag = integrated_curacao_flag
+			}
+		}
+
+		ai_will_do = {
+			base = 2000
+		}
+	}
+
+	attack_trinidad_and_tobago = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_TAT_flag }
+		}
+
+		available = {
+			has_war = no
+			NOT = { controls_state = 458 }
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			create_wargoal = {
+				type = annex_everything
+				target = TAT
+			}
+		}
+	}
+
+	integrate_trinidad_and_tobago = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_TAT_flag }
+		}
+
+		available = {
+			
+			458 = {
+				is_fully_controlled_by = ROOT
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			every_state = {
+				limit = { is_core_of = TAT }
+				add_core_of = FLO
+			}
+
+			hidden_effect = {
+				set_global_flag = integrated_TAT_flag
+			}
+		}
+
+		ai_will_do = {
+			base = 2000
+		}
+	}
+
+	attack_jamaica = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			has_completed_focus = FLO_offensive_defense
+			
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_JAM_flag }
+		}
+
+		available = {
+			has_war = no
+			NOT = { controls_state = 408 }
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			create_wargoal = {
+				type = annex_everything
+				target = JAM
+			}
+		}
+	}
+
+	integrate_jamaica = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			has_completed_focus = FLO_offensive_defense
+			
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_JAM_flag }
+		}
+
+		available = {
+			
+			408 = {
+				is_fully_controlled_by = ROOT
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			every_state = {
+				limit = { is_core_of = JAM }
+				add_core_of = FLO
+			}
+
+			hidden_effect = {
+				set_global_flag = integrated_JAM_flag
+			}
+		}
+
+		ai_will_do = {
+			base = 2000
+		}
+	}
+
+	attack_belize = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_BLZ_flag }
+		}
+
+		available = {
+			has_war = no
+			NOT = { controls_state = 408 }
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			create_wargoal = {
+				type = annex_everything
+				target = BLZ
+			}
+		}
+	}
+
+	integrate_belize = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_BLZ_flag }
+		}
+
+		available = {
+			
+			408 = {
+				is_fully_controlled_by = ROOT
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			every_state = {
+				limit = { is_core_of = BLZ }
+				add_core_of = FLO
+			}
+
+			hidden_effect = {
+				set_global_flag = integrated_BLZ_flag
+			}
+		}
+
+		ai_will_do = {
+			base = 2000
+		}
+	}
+
+	attack_DART = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_DART_flag }
+		}
+
+		available = {
+			has_war = no
+			NOT = { controls_state = 159 }
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			create_wargoal = {
+				type = annex_everything
+				target = CAY
+			}
+		}
+	}
+
+	integrate_DART = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_DART_flag }
+		}
+
+		available = {
+			
+			159 = {
+				is_fully_controlled_by = ROOT
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			every_state = {
+				limit = { is_core_of = CAY }
+				add_core_of = FLO
+			}
+
+			hidden_effect = {
+				set_global_flag = integrated_DART_flag
+			}
+		}
+
+		ai_will_do = {
+			base = 2000
+		}
+	}
+
+	seize_Cozumel = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		cost = 50
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = seized_cozumel_flag }
+		}
+
+		available = {
+			has_global_flag = integrated_DART_flag
+			has_global_flag = integrated_JAM_flag
+			has_global_flag = integrated_curacao_flag
+			has_global_flag = integrated_TAT_flag
+			NOT = { controls_state = 665 }
+		}
+
+		complete_effect = {
+			every_country = {
+				limit = { 665 = { is_core_of = PREV } }
+				add_opinion_modifier = {
+					target = FLO
+					modifier = hostile_status 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			transfer_state = 665
+			add_state_core = 665
+			
+			hidden_effect = {
+				set_global_flag = seized_cozumel_flag
+			}
+		}
+	}
+
+	seize_bay_islands = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		cost = 50
+		
+		visible = {
+			original_tag = FLO
+			
+			has_completed_focus = FLO_offensive_defense
+			
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = seized_bay_islands_flag }
+		}
+
+		available = {
+			has_global_flag = integrated_DART_flag
+			has_global_flag = integrated_JAM_flag
+			has_global_flag = integrated_curacao_flag
+			has_global_flag = integrated_TAT_flag
+			NOT = { controls_state = 548 }
+		}
+
+		complete_effect = {
+			every_country = {
+				limit = { 548 = { is_core_of = PREV } }
+				add_opinion_modifier = {
+					target = FLO
+					modifier = hostile_status 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			transfer_state = 548
+			add_state_core = 548
+			
+			hidden_effect = {
+				set_global_flag = seized_bay_islands_flag
+			}
+		}
+	}
+
+	seize_atlantico = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		cost = 50
+		
+		visible = {
+			original_tag = FLO
+			
+			has_completed_focus = FLO_offensive_defense
+			
+			has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = seized_atlantico_flag }
+		}
+
+		available = {
+			has_global_flag = integrated_DART_flag
+			has_global_flag = integrated_JAM_flag
+			has_global_flag = integrated_curacao_flag
+			has_global_flag = integrated_TAT_flag
+			NOT = { controls_state = 673 }
+		}
+
+		complete_effect = {
+			every_country = {
+				limit = { 673 = { is_core_of = PREV } }
+				add_opinion_modifier = {
+					target = FLO
+					modifier = hostile_status 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			transfer_state = 673
+			add_state_core = 673
+			
+			hidden_effect = {
+				set_global_flag = seized_atlantico_flag
+			}
+		}
+	}
+
+	integrate_Nicaragua = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		cost = 50
+		
+		visible = {
+			original_tag = FLO
+			
+			has_completed_focus = FLO_offensive_defense
+			
+			#has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_nicaragua_flag }
+		}
+
+		available = {
+			NOT = { country_exists = NIC }
+			core_compliance = {
+				occupied_country_tag = NIC
+				value > 40
+			}
+		}
+
+		complete_effect = {
+			every_state = {
+				limit = { is_core_of = NIC }
+				add_core_of = FLO
+			}
+			
+			hidden_effect = {
+				set_global_flag = integrated_nicaragua_flag
+			}
+		}
+	}
+
+	integrate_Venezuela = { 
+
+		icon = GFX_decision_generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FLO
+		}
+		
+		cost = 100
+		
+		visible = {
+			original_tag = FLO
+			
+			
+			has_completed_focus = FLO_offensive_defense
+			#has_global_flag = antilles_formed_flag	
+			NOT = { has_global_flag = integrated_venezuela_flag }
+		}
+
+		available = {
+			NOT = { country_exists = VEN }
+			core_compliance = {
+				occupied_country_tag = VEN
+				value > 40
+			}
+		}
+
+		complete_effect = {
+			every_state = {
+				limit = { is_core_of = VEN }
+				add_core_of = FLO
+			}
+			
+			hidden_effect = {
+				set_global_flag = integrated_venezuela_flag
+			}
+		}
+	}
+
+}
+
+FLD_american_unification_cat = {
+	FLD_unification_wars_decision = { 
+
+		icon = generic_form_nation
+		
+		allowed = {
+			OR = {
+				original_tag = FLO
+				original_tag = FLD
+			}
+		}
+		available = {
+			has_war = no
+			NOT = { has_country_flag = FLD_preparing_for_war_flag }
+		}
+		visible = {
+			FROM = {
+				NOT = {
+					tag = ROOT
+				}
+				is_neighbor_of = ROOT
+			}
+		}
+		days_remove = 15
+		fire_only_once = yes
+
+		target_array = global.country_owns_American_State
+		
+		war_with_target_on_remove = yes
+		
+		complete_effect = {
+			set_country_flag = FLD_preparing_for_war_flag
+		}
+		
+		remove_effect = {
+			clr_country_flag = FLD_preparing_for_war_flag
+			declare_war_on = {
+    			target = FROM
+    			type = annex_everything
+			}
+			FROM = {
+				remove_from_array = {
+					array = global.country_owns_American_State
+					value = THIS.id
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 25
+				strength_ratio = {
+    				tag = FROM
+    				ratio > 2
+				}
+			}
+			modifier = {
+				factor = 0.25
+				strength_ratio = {
+    				tag = FROM
+    				ratio < 0.75
+				}
+			}
+			modifier = {
+				factor = 0
+				NOT = {
+					ROOT = {
+						is_neighbor_of = FROM
+					}
+				}
+			}
+		}
+	}
+}
+
+
+FLD_hurricane_proofing_cat = {
+	FLD_support_education_on_hurricanes_decision = {
+		fire_only_once = yes
+		cost = 30
+		ai_will_do = {
+			base = 5
+		}
+		days_remove = 30
+		visible = {
+			has_country_flag = FLD_unlocked_hurricane_decisions_flag
+		}
+		remove_effect = {
+			add_ideas = FLD_hurricane_measure_1
+			set_country_flag = FLD_set_up_hurricane_education_flag
+		}
+	}
+	FLD_open_department_of_disaster_relief_decision = {
+		fire_only_once = yes
+		cost = 30
+		ai_will_do = {
+			base = 5
+		}
+		days_remove = 30
+		visible = {
+			has_country_flag = FLD_unlocked_hurricane_decisions_2_flag
+		}
+		available = {
+			has_country_flag = FLD_set_up_hurricane_education_flag
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = FLD_hurricane_measure_1
+				add_idea = FLD_hurricane_measure_2
+			}
+			set_country_flag = FLD_has_opened_department_of_disaster_relief_flag
+		}
+	}
+	FLD_set_up_government_subsidized_hurricane_insurance_decision = {
+		fire_only_once = yes
+		cost = 30
+		ai_will_do = {
+			base = 5
+		}
+		days_remove = 30
+		visible = {
+			has_country_flag = FLD_unlocked_hurricane_decisions_3_flag
+		}
+		available = {
+			has_country_flag = FLD_has_opened_department_of_disaster_relief_flag
+		}
+		remove_effect = {
+			swap_ideas = {
+				remove_idea = FLD_hurricane_measure_2
+				add_idea = FLD_hurricane_measure_3
+			}
+		}
+	}
+	FLD_strengthen_infrastructure_decision = {
+		state_target = yes
+		fire_only_once = yes
+		cost = 30
+		ai_will_do = {
+			base = 5
+		}
+		on_map_mode = map_and_decisions_view 
+		days_remove = 60
+		visible = {
+			has_country_flag = FLD_unlocked_hurricane_infra_decisions_flag
+			FROM = {
+				OR = {
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT }
+				}
+			}
+		}
+		target_array = global.hurricane_affectable_states
+		modifier = {
+			consumer_goods_factor = 0.02
+		}
+		remove_effect = {
+			FROM = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_to_variable = {
+					var = state_hurricane_protection_level_var
+					value = 1
+					tooltip = state_will_be_more_protected_from_hurricane_tt
+				}
+			}
+		}
+	}
+	FLD_build_shelters_decision = {
+		state_target = yes
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = {
+			base = 5
+		}
+		on_map_mode = map_and_decisions_view 
+		days_remove = 150
+		visible = {
+			has_country_flag = FLD_unlocked_hurricane_shelters_decisions_flag
+			FROM = {
+				OR = {
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT }
+				}
+			}
+		}
+		target_array = global.hurricane_affectable_states
+		modifier = {
+			consumer_goods_factor = 0.05
+		}
+		remove_effect = {
+			FROM = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				add_to_variable = {
+					var = state_hurricane_protection_level_var
+					value = 1
+					tooltip = state_will_be_more_protected_from_hurricane_tt
+				}
+			}
+		}
+	}
+}

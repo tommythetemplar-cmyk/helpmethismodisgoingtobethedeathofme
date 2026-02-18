@@ -1,0 +1,448 @@
+add_namespace = national_guard
+
+#Introduction event
+country_event = { 
+	id = national_guard.1
+	title = national_guard.1.t
+	desc = national_guard.1.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = national_guard.1.a
+		hidden_effect = {					
+			set_party_name = {
+				ideology = autocratic
+				long_name = RIO_nat_guard_auth_long
+				name = RIO_nat_guard_auth
+			}
+			set_party_name = {
+				ideology = republican
+				long_name = RIO_settlers
+				name = RIO_settlers
+			}
+			set_party_name = {
+				ideology = democrat
+				long_name = RIO_tejas_moderates_long
+				name = RIO_tejas_moderates
+			}
+			set_party_name = {
+				ideology = libertarian_left
+				long_name = RIO_tejas_radicals_long
+				name = RIO_tejas_radicals
+			}
+			set_party_name = {
+				ideology = authoritarian_left
+				long_name = RIO_nat_guard_left_long
+				name = RIO_nat_guard_left
+			}
+			set_party_name = {
+				ideology = libertarian_right
+				long_name = RIO_border_control
+				name = RIO_border_control
+			}
+		}
+	}
+}
+
+#Orders From The Top
+country_event = { 
+	id = national_guard.2
+	title = national_guard.2.t
+	desc = national_guard.2.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #Loyalty
+		name = national_guard.2.a 
+		ai_chance = { factor = 100 }
+		complete_national_focus = RIO_reap_fruits_of_loyalty
+	}
+	option = { #Independence
+		name = national_guard.2.b
+		ai_chance = { factor = 0 }
+		complete_national_focus = RIO_our_judgement_is_better
+	}
+}
+
+#the loyal state
+country_event = { 
+	id = national_guard.3
+	title = national_guard.3.t
+	desc = national_guard.3.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = national_guard.3.a 
+		set_country_flag = loyal_state
+		complete_national_focus = RIO_a_loyal_state
+	}
+}
+
+#the independent state
+country_event = { 
+	id = national_guard.4
+	title = national_guard.4.t
+	desc = national_guard.4.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = national_guard.4.a 
+		complete_national_focus = RIO_new_freedom
+		TEX = {
+			set_autonomy = {
+				target = RIO
+				autonomous_state = autonomy_free
+				end_wars = yes
+				end_civil_wars = yes
+			}
+		}
+	}
+}
+#the independent state texas pov
+country_event = { 
+	id = national_guard.5
+	title = national_guard.5.t
+	desc = national_guard.5.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #womp womp
+		name = national_guard.5.a 
+	}
+}
+#Rio will declare war texas pov
+country_event = { 
+	id = national_guard.6
+	title = national_guard.6.t
+	desc = national_guard.6.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #ok
+		name = national_guard.6.a 
+	}
+}
+
+
+#Fate of Rio Grande, nat guard version
+country_event = { 
+	id = national_guard.7
+	title = national_guard.7.t
+	desc = national_guard.7.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = national_guard.7.a
+		complete_national_focus = RIO_national_guard_on_top
+	}
+}
+#Fate of Rio Grande, migrant version
+country_event = { 
+	id = national_guard.8
+	title = national_guard.8.t
+	desc = national_guard.8.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = national_guard.8.a
+		complete_national_focus = RIO_migrants_topple_the_guard
+	}
+}
+#Fate of Rio Grande, settler version
+country_event = { 
+	id = national_guard.9
+	title = national_guard.9.t
+	desc = national_guard.9.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = national_guard.9.a
+		complete_national_focus = RIO_settlers_association_control
+	}
+}
+
+#trial of the settlers
+country_event = { 
+	id = national_guard.10
+	title = national_guard.10.t
+	desc = national_guard.10.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #deportation
+		name = national_guard.10.a
+		add_manpower = -50000
+		add_stability = 0.1
+		remove_ideas = RIO_american_settlers
+		complete_national_focus = RIO_settler_sentencing
+	}
+	option = { #penal slavery
+		name = national_guard.10.b
+		remove_ideas = RIO_american_settlers
+		add_offsite_building = { type = industrial_complex level = 1 }
+		complete_national_focus = RIO_settler_sentencing
+	}
+}
+#trial of the national guard
+country_event = { 
+	id = national_guard.11
+	title = national_guard.11.t
+	desc = national_guard.11.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #army front lines
+		name = national_guard.11.a
+		add_manpower = 100000
+		complete_national_focus = RIO_natguard_sentencing
+	}
+	option = { #penal slavery
+		name = national_guard.11.b
+		add_offsite_building = { type = arms_factory level = 1 }
+		complete_national_focus = RIO_natguard_sentencing
+	}
+}
+#elections
+country_event = { 
+	id = national_guard.12
+	title = national_guard.12.t
+	desc = national_guard.12.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #PRI
+		name = national_guard.12.a
+			set_politics = {
+				ruling_party = democrat
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 1
+			}
+			set_party_name = {
+				ideology = democrat 
+				name = MEX_republican_party
+				long_name = MEX_republican_party
+			}
+			create_country_leader = {
+				name = "Sonia Villareal"
+				picture = "gfx/leaders/TEX/RIO_sonia_villareal.dds"
+				ideology = progressive
+				expire = "2060.1.1"
+				traits = {
+				}
+			}
+			add_ideas = RIO_corrupt
+	}
+	option = { #MORENA           
+		name = national_guard.12.b
+			set_politics = {
+				ruling_party = libertarian_left
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = 1
+			}
+			set_party_name = {
+				ideology = libertarian_left 
+				name = MEX_libertarian_left_party
+				long_name = MEX_libertarian_left_party
+			}
+			create_country_leader = {
+				name = "Jacobo Rodriguez"
+				picture = "gfx/leaders/TEX/RIO_jacobo_rodriguez.dds"
+				ideology = democratic_socialism
+				expire = "2060.1.1"
+				traits = {
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_stability = 0.2
+		}
+	}
+	option = { #Independent      
+		name = national_guard.12.c
+			set_politics = {
+				ruling_party = authoritarian_left
+			}
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 1
+			}
+			set_party_name = {
+				ideology = authoritarian_left 
+				name = RIO_auth_left_hispanic
+				long_name = RIO_auth_left_hispanic
+			}
+			create_country_leader = {
+				name = "Lorenzo Menera"
+				picture = "gfx/leaders/TEX/RIO_lorenzo_menera.dds"
+				ideology = christian_communism
+				expire = "2060.1.1"
+				traits = {
+				}
+			}
+			add_ideas = RIO_cartel_funding
+	}
+}
+
+#santana falls ill
+country_event = { 
+	id = national_guard.13
+	title = national_guard.13.t
+	desc = national_guard.13.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #declare new elections
+		name = national_guard.13.a
+		hidden_effect = {
+			country_event = {
+				id = national_guard.12
+				days = 0
+			}
+		}
+	}
+}
+#switch to rio?
+country_event = { 
+	id = national_guard.14
+	title = national_guard.14.t
+	desc = national_guard.14.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #yes
+		name = national_guard.14.a
+		RIO = { 
+			change_tag_from = ROOT
+		}
+	}
+	option = { #no
+		name = national_guard.14.b
+	}
+}
+
+#nat guard objective success
+news_event = { 
+	id = national_guard.15
+	title = national_guard.15.t
+	desc = national_guard.15.d
+	picture = event_RIO_national_guard_border_state
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #army front lines
+		name = national_guard.15.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 18
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"rio_guard_audio"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}	
+	}
+}
+#migrant triumph
+news_event = { 
+	id = national_guard.16
+	title = national_guard.16.t
+	desc = national_guard.16.d
+	picture = event_RIO_hispanic_empire
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #army front lines
+		name = national_guard.16.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 19
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"rio_migrant_audio"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}	
+	}
+}
+#settler victory
+news_event = { 
+	id = national_guard.17
+	title = national_guard.17.t
+	desc = national_guard.17.d
+	picture = event_RIO_settler_empire
+	is_triggered_only = yes
+	#fire_only_once = yes
+	option = { #army front lines
+		name = national_guard.17.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 20
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"rio_settler_audio"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}	
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#blood meridian
+country_event = { 
+	id = national_guard.600
+	title = national_guard.600.t
+	desc = national_guard.600.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #declare new elections
+		name = national_guard.600.a
+		set_country_flag = rio_blood_meridian
+		mark_focus_tree_layout_dirty = yes
+	}
+}

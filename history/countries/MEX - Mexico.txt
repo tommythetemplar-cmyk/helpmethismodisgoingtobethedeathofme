@@ -1,0 +1,84 @@
+capital = 651
+
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2018.7.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 0
+	republican = 22
+	democrat = 16
+	authoritarian_left = 0
+	libertarian_right = 8
+	libertarian_left = 54
+}
+
+add_ideas = {
+	Crippled_Economy
+	MEX_slow_the_fuck_down
+}
+
+### Country Leaders ###
+recruit_character = MEX_andres_obrador
+recruit_character = MEX_salvador_cienfuegos
+
+
+
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = MEX.id
+	index = 0
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = RMX.id
+	index = 1
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = ZAP.id
+	index = 2
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = BJC.id
+	index = 3
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = RMX.id
+	index = 4
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = WMX.id
+	index = 5
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = CAR.id
+	index = 6
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = YUC.id
+	index = 7
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = ADF.id
+	index = 8
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = RIO.id
+	index = 9
+}
+add_to_array = {
+	array = global.mexican_collapse_countries
+	value = PVB.id
+	index = 10
+}
+

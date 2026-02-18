@@ -1,0 +1,939 @@
+add_namespace = carribean
+
+#protests in Cuba
+country_event = {
+	id = carribean.1
+	title = carribean.1.t
+	desc = carribean.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.1.a
+		every_state = {
+			limit = {
+				is_core_of = CUB
+			}
+			add_core_of = CUC
+			hidden_effect = {
+				add_claim_by = GTB
+			}
+		}
+	}
+}
+#Haitian president Assassinated
+country_event = {
+	id = carribean.2
+	title = carribean.2.t
+	desc = carribean.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.2.a
+		kill_country_leader = yes
+		create_country_leader = {
+			name = "Claude Joseph"
+			picture = "gfx/leaders/HAI/joseph.dds"
+			expire = "2060.1.1"
+			ideology = neocon
+			traits = {
+				HAI_interim_president
+			}
+		}
+		news_event = { id = carribean.3 }
+		add_ideas = HBI_cat_food
+		hidden_effect = {
+			country_event = { id = carribean.4 days = 4 }
+		}
+		activate_advisor = HAI_jodel_lessage_adviser
+	}
+}
+#above but as news event
+news_event = {
+	id = carribean.3
+	title = carribean.3.t
+	desc = carribean.3.d
+	picture = event_haiti_01
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = carribean.3.a
+		trigger = { NOT = { original_tag = DOM } }
+	}
+	option = {
+		name = carribean.3.b
+		trigger = { original_tag = DOM }
+	}
+}
+#Haitian Civil War begins
+country_event = {
+	id = carribean.4
+	title = carribean.4.t
+	desc = carribean.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			HBI = {
+				transfer_state = 499
+				add_state_core = 499
+				add_state_core = 498
+				add_state_core = 405
+				add_country_leader_trait = CARRIBEAN_WAR_desperate_haitians
+			}
+			transfer_units_fraction= {
+				target = HBI
+				size = 0.5
+				stockpile_ratio = 0.4
+				army_ratio = 0.5
+				navy_ratio = 0.1
+				air_ratio = 0.2
+			}
+			CUB = { country_event = { id = carribean.5 days = 2 } }
+			DOM = { country_event = { id = carribean.9 days = 1 } }
+			FLO = {
+				transfer_state = 596
+			}
+			596 = {
+			add_core_of = FLO
+			}
+			country_event = { id = carribean.14 days = 70 }
+		}
+	}
+	option = {
+		name = carribean.4.a
+		declare_war_on = {
+		    target = HBI
+		    type = annex_everything
+		}
+		swap_ruler_traits = { remove = HAI_interim_president add = CARRIBEAN_WAR_desperate_haitians }
+	}
+}
+#Cuban Civil War begins
+country_event = {
+	id = carribean.5
+	title = carribean.5.t
+	desc = carribean.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			set_global_flag = carribean_war_globflag
+			create_faction = carribean_communist_alliance
+			add_to_faction = HAI
+			CUC = {
+				transfer_state = 349
+				create_faction = carribean_liberal_alliance
+				add_to_faction = HBI
+			}
+			transfer_units_fraction= {
+				target = CUC
+				size = 0.5
+				stockpile_ratio = 0.5
+				army_ratio = 0.4
+				navy_ratio = 0.0
+				air_ratio = 0.7
+			}
+			FLO = {
+				country_event = {
+					id = carribean.6
+				}
+			}
+			NIC = { country_event = carribean.11 }
+			CUC = {
+				country_event = {
+					id = carribean.24
+					months = 24
+				}
+			}
+		}
+	}
+	option = {
+		name = carribean.5.a
+		declare_war_on = {
+		    target = CUC
+		    type = annex_everything
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					GTB = {
+						has_country_leader = { name = "Osama Bin Laden" ruling_only = yes }
+					}
+				}
+				GTB = { country_event = { id = carribean.7 hours = 5 } }
+				else = {
+					news_event = { id = carribean.8 days = 1 }
+				}
+			}
+		}
+	}
+}
+#Florida is alerted to Cubans leaving to fight in the Cuban Civil War
+country_event = {
+	id = carribean.6
+	title = carribean.6.t
+	desc = carribean.6.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.6.a
+		ai_chance = {
+			factor = 10
+		}
+		add_manpower = -5000
+		CUC = {
+			add_manpower = 5000
+		}
+	}
+	option = {
+		name = carribean.6.b
+		ai_chance = {
+			factor = 10
+		}
+		add_manpower = -5000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -5000
+			producer = FLO
+		}
+		CUC = {
+			add_manpower = 5000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = FLO
+			}
+		}
+	}
+}
+#Jihad Time
+country_event = {
+	id = carribean.7
+	title = carribean.7.t
+	desc = carribean.7.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.7.a
+		news_event = {
+			id = carribean.8
+			days = 1
+		}
+		create_faction = caribbean_jihadi_alliance
+		ROOT = {
+			division_template = {
+				name = "Jihadi Infantry"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 0 y = 1 }
+				}
+			}
+			490 = {
+				create_unit = {
+					division = "name = \"1st Jihadi Division\" division_template = \"Jihadi Infantry\" start_experience_factor = 0.4" 
+					owner = GTB
+				}
+				create_unit = {
+					division = "name = \"2nd Jihadi Division\" division_template = \"Jihadi Infantry\" start_experience_factor = 0.4" 
+					owner = GTB
+				}
+				create_unit = {
+					division = "name = \"3rd Jihadi Division\" division_template = \"Jihadi Infantry\" start_experience_factor = 0.4" 
+					owner = GTB
+				}
+			}
+		}
+		declare_war_on = {
+		    target = CUC
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = CUB
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = HAI
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = HBI
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = DOM
+		    type = annex_everything
+		}
+		hidden_effect = {
+			every_country = {
+				limit = {
+					NOT = {
+						OR = {
+							has_government = autocratic
+							original_tag = HCI
+						}
+					}
+				}
+				add_opinion_modifier = {
+				    target = ROOT
+				    modifier = POR_the_fifth_empire_has_threatening_ambitions 
+				}
+			}
+		}
+	}
+}
+#news event for Caribbean War
+news_event = {
+	id = carribean.8
+	title = carribean.8.t
+	desc = carribean.8.d
+	picture = event_news_cuba_02
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = carribean.8.a
+	}
+}
+#Dominican Republic intervenes in Haitian  Civil War
+country_event = {
+	id = carribean.9
+	title = carribean.9.t
+	desc = carribean.9.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.9.a
+		declare_war_on = {
+		    target = HAI
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = HBI
+		    type = annex_everything
+		}
+		create_faction = dominican_sphere_faction
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.05
+		}
+	}
+}
+#DOM go Fashy?
+country_event = {
+	id = carribean.10
+	title = carribean.10.t
+	desc = carribean.10.d
+	picture = event_fascists_01
+	trigger = {
+		original_tag = DOM
+		NOT = {
+			has_government = autocratic
+		}
+		is_subject = no
+		autocratic > 0.33
+	}
+	fire_only_once = yes
+	#March on Santo Domingo
+	option = {
+		name = carribean.10.a
+		add_stability = -0.10
+		set_politics = {
+		    ruling_party = autocratic
+		    elections_allowed = no
+		}
+		if = {
+			limit = {
+				has_cosmetic_tag = HAI_hispaniola
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+}
+
+#Nicaragua sends support to Cuba
+country_event = {
+	id = carribean.11
+	title = carribean.11.t
+	desc = carribean.11.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			add_ideas = NIC_caribbean_intervention
+		}
+	}
+	option = {
+		name = carribean.11.a
+		effect_tooltip = { add_ideas = NIC_caribbean_intervention }
+	}
+}
+
+#Fuhrer Bukele
+country_event = {
+	id = carribean.12
+	title = carribean.12.t
+	desc = carribean.12.d
+	#picture =
+	fire_only_once = yes
+	trigger = {
+		original_tag = ELS
+		has_government = republican
+		is_subject = no
+		OR = {
+			republican > 0.70
+			has_war = yes
+		}
+	}
+	#this would debase our ideals
+	option = {
+		name = carribean.12.a
+		add_political_power = 150
+		ai_chance = {
+			factor = 0
+		}
+	}
+	#LONG LIVE BUKELE
+	option = {
+		name = carribean.12.b
+		set_portraits = {
+		    character = ELS_nayib_bukele
+		    civilian = { large ="GFX_portrait_ELS_evil_bukele" }
+		}
+		add_popularity = {
+		    ideology = autocratic
+		    popularity = 0.60
+		}
+		set_party_name = {
+		    ideology = autocratic
+		    long_name = ELS_republican_party
+		    name = ELS_republican_party
+		}
+		add_country_leader_role = {
+		    character = ELS_nayib_bukele
+		    promote_leader = yes
+		    country_leader = {
+		        ideology = fascism #should this be Social Nationalism instead? discuss.
+		        traits = {  }
+		    }
+		}
+		set_politics = {
+		    ruling_party = autocratic
+		    elections_allowed = no
+		}
+		swap_ideas = {
+			remove_idea = ELS_cecot
+			add_idea = ELS_cecot_1
+		}
+		news_event = {
+			id = carribean.13
+			hours = 12
+		}
+		hidden_effect = {
+			country_event = { id = carribean.19 days = 400 }
+			add_country_leader_role = {
+			    character = ELS_erick_salguero
+			    promote_leader = yes
+			    country_leader = {
+			        ideology = conservative
+			        traits = {  }
+			    }
+			}
+			set_party_name = {
+			    ideology = republican
+			    long_name = ELS_republican_alt_party_long
+			    name = ELS_republican_alt_party
+			}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#news event for Bukele self-coup
+news_event = {
+	id = carribean.13
+	title = carribean.13.t
+	desc = carribean.13.d
+	picture = news_event_els_bukele_1
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = carribean.13.a
+		trigger = {
+			original_tag = ELS
+		}
+	}
+	option = {
+		name = carribean.13.b
+		trigger = {
+			NOT = { original_tag = ELS }
+		}
+	}
+}
+#Lord Miles lands in Gonave
+country_event = {
+	id = carribean.14
+	title = carribean.14.t
+	desc = carribean.14.d
+	picture = event_lord_miles
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			HCI = {
+				add_state_core = 675
+				transfer_state = 675
+				load_oob = "HCI_2021"
+				activate_advisor = HCI_kenny_smith_advisor
+				activate_advisor = HCI_myron_gaines_advisor
+				country_event = { id = carribean.16 days = 370 }
+				country_event = { id = carribean.17 days = 1470 }
+			}
+			DOM = {
+				country_event = carribean.15
+			}
+			HBI = { 
+				country_event = carribean.15
+			}
+			every_state = {
+				limit = {
+					is_core_of = HAI
+				}
+				add_core_of = HCI
+			}
+			every_state = {
+				limit = {
+					is_core_of = DOM
+				}
+				add_claim_by = HCI
+			}
+		}
+	}
+	#fuck!
+	option = {
+		name = carribean.14.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+	#play as
+	option = {
+		name = carribean.14.b
+		HCI = { change_tag_from = ROOT }
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#DOM and HBI also get a chance to play.
+country_event = {
+	id = carribean.15
+	title = carribean.14.t
+	desc = carribean.14.d
+	picture = event_lord_miles
+	is_triggered_only = yes
+	#fire_only_once = yes
+	#fuck!
+	option = {
+		name = carribean.14.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+	#play as
+	option = {
+		name = carribean.14.b
+		HCI = { change_tag_from = ROOT }
+		ai_chance = {
+			factor = 0
+		}
+	}
+	#We've Got To Kill
+	option = {
+		name = carribean.14.c
+		trigger = { original_tag = DOM }
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#Routledgia Grows
+country_event = {
+	id = carribean.16
+	title = carribean.16.t
+	desc = carribean.16.d
+	picture = event_lord_miles
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.16.a
+		add_stability = 0.10
+		675 = {
+			add_manpower = 10000
+			set_state_category = town
+			add_resource = {
+			    type = steel
+			    amount = 6
+			}
+			add_victory_points = {
+				province = 11773
+				value = 3
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+    				type = dockyard
+    				level = 1
+    				instant_build = yes
+			}
+		}
+	}
+}
+#King Miles
+country_event = {
+	id = carribean.17
+	title = carribean.17.t
+	desc = carribean.17.d
+	picture = event_lord_miles
+	is_triggered_only = yes
+	trigger = {
+		original_tag = HCI
+		is_subject = no
+	}
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			load_oob = "HCI_2025"
+		}
+	}
+	option = {
+		name = carribean.17.a
+		add_ideas = HCI_islamo_christo_voodoo_syncreticism
+		add_manpower = 10000
+		add_equipment_to_stockpile = {
+		    type = infantry_equipment
+		    amount = 1500
+		}
+		HCI_lord_miles = {
+			set_portraits = { civilian = { large = "GFX_portrait_HCI_king_miles" } army = { large = "GFX_portrait_HCI_king_miles" } }
+			set_character_name = "Faustin III"
+			swap_country_leader_traits = {
+			    remove = HAI_lord_miles
+			    add = HAI_lord_miles_1
+			    ideology = Christian_Libertarianism
+			}
+			effect_tooltip = {
+				add_country_leader_role = {
+				    promote_leader = yes
+				    country_leader = {
+				        ideology = fundamentalism
+				        traits = {  }
+				    }
+				}
+			}
+			hidden_effect = {
+				add_country_leader_role = {
+				    promote_leader = yes
+				    country_leader = {
+				        ideology = fundamentalism
+				        traits = { HAI_lord_miles_1 HAI_landed_adventurer }
+				    }
+				}
+			}
+		}
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.70
+		}
+		hidden_effect = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.10
+			}
+		}
+		set_politics = {
+		    ruling_party = autocratic
+		    elections_allowed = no
+		    long_name = HCI_house_routledge_party
+		    name = HCI_house_routledge_party
+		}
+		set_cosmetic_tag = HCI_routledgia_alt_ct
+		news_event = {
+			id = carribean.18
+			hours = 12
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	#no thanks
+	option = {
+		name = carribean.17.b
+		add_stability = 0.30
+		ai_chance = {
+			factor = 0
+		}
+	}
+	#become a ceremonial monarch
+	option = {
+		name = carribean.17.c
+		add_stability = 0.15
+		set_politics = {
+		    ruling_party = autocratic
+		    elections_allowed = no
+		}
+		HCI_kenny_smith = { add_country_leader_trait = supreme_leader }
+		add_advisor_role = {
+		    character = HCI_lord_miles
+		    activate = yes
+		    advisor = {
+		        slot = political_advisor
+		        cost = 150
+		        idea_token = HCI_lord_miles_as_king_advisor
+		        traits = {
+		            dynasty_founder
+		        }
+		    }
+		}
+		HCI_lord_miles = { set_character_name = "Faustin III" }
+	}
+}
+#news event for above
+news_event = {
+	id = carribean.18
+	title = carribean.18.t
+	desc = carribean.18.d
+	picture = news_event_lord_miles_takeover
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = carribean.18.a
+	}
+}
+
+#Bukele begins great war of pacification
+country_event = {
+	id = carribean.19
+	title = carribean.19.t
+	desc = carribean.19.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.19.a
+		ai_chance = {
+			factor = 100
+		}
+		set_cosmetic_tag = ELS_centro_america_ct
+		add_timed_idea = {
+			idea = ELS_central_american_war_good
+			days = 72
+		}
+		HON = {
+			add_timed_idea = {
+				idea = ELS_central_american_war_bad
+				days = 30
+			}
+		}
+		GUA = {
+			add_timed_idea = {
+				idea = ELS_central_american_war_bad
+				days = 32
+			}
+		}
+		every_state = {
+			limit = {
+				OR = {
+					state = 367
+					state = 321
+					state = 547
+					state = 369
+					state = 546
+					state = 370
+					state = 52
+					state = 464
+					state = 462
+					state = 448
+					state = 454
+					state = 457
+					state = 336
+					state = 667
+				}
+			}
+			add_claim_by = ROOT
+		}
+		declare_war_on = {
+		    target = HON
+		    type = annex_everything
+		}
+		declare_war_on = {
+		    target = GUA
+		    type = annex_everything
+		}
+		if = {
+			limit = {
+				GUA = {
+					is_in_faction = no
+				}
+				HON = {
+					is_in_faction = no
+				}
+			}
+			HON = {
+				create_faction = "Quetzaltenango Treaty"
+				add_to_faction = GUA
+			}
+		}
+		NIC = {
+			hidden_effect = {
+				country_event = {
+					id = carribean.21
+					days = 74
+				}
+			}
+		}
+		news_event = carribean.20
+	}
+	#nah I don't think I will
+	option = {
+		name = carribean.19.b
+		add_war_support = -0.30
+		add_popularity = {
+			ideology = democrat
+			popularity = 0.45
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#news event for above
+news_event = {
+	id = carribean.20
+	title = carribean.20.t
+	desc = carribean.20.d
+	picture = news_event_els_bukele_2
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = carribean.20.a
+		trigger = { original_tag = ELS }
+	}
+	option = {
+		name = carribean.20.b
+		trigger = { NOT = { original_tag = ELS } }
+	}
+}
+#nicaragua joins in
+country_event = {
+	id = carribean.21
+	title = carribean.21.t
+	desc = carribean.21.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.21.a
+		declare_war_on = {
+		    target = ELS
+		    type = annex_everything
+		}	
+		if = {
+			limit = {
+				HON = {
+					is_faction_leader = yes
+				}
+				is_in_faction = no
+			}
+			HON = {
+				add_to_faction = NIC
+			}
+			else_if = {
+				limit = {
+					is_in_faction = yes
+					HON = {
+						is_faction_leader = yes
+					}
+				}
+				give_military_access = HON
+				HON = { give_military_access = NIC }
+			}
+		}
+	}
+}
+#USA is informed of Bukele's Exile
+country_event = {
+	id = carribean.22
+	title = carribean.22.t
+	desc = carribean.22.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.22.a
+		show_ideas_tooltip = USA_nayib_bukele_idea
+		set_country_flag = USA_nayib_bukele_is_in_denver
+		unlock_decision_tooltip = USA_restore_bukele
+	}
+}
+#news event for Bukele Exile
+news_event = {
+	id = carribean.23
+	title = carribean.23.t
+	desc = carribean.23.d
+	picture = news_event_els_bukele_3
+	is_triggered_only = yes
+	major = yes
+	#we will help them
+	option = {
+		name = carribean.23.a
+		trigger = { original_tag = USA }
+	}
+	#he flew too close to the sun
+	option = {
+		name = carribean.23.b
+		trigger = {
+			NOT = {
+				original_tag = USA
+			}
+		}
+	}
+}
+
+#Death of Vladimir Roca
+country_event = {
+	id = carribean.24
+	title = carribean.24.t
+	desc = carribean.24.d
+	picture = event_Anarchist_Revolt 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = carribean.24.a
+		kill_ideology_leader = authoritarian_left
+		add_political_power = 70
+		add_popularity = {
+			ideology = authoritarian_left
+			popularity = -0.05
+		}
+		hidden_effect = {
+			add_country_leader_role = {
+			    character = CUC_socialist_unity_council
+			    promote_leader = yes
+			    country_leader = {
+			        ideology = juche
+			        traits = { divided_interests }
+			    }
+			}
+		}
+	}
+}

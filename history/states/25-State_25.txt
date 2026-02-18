@@ -1,0 +1,65 @@
+
+state={
+	id=25
+	name="STATE_25"
+	provinces={
+		927 1257 1325 1959 2039 2113 2313 3066 3522 3542 4315 4663 5027 5028 5287 5567 6367 6398 7327 7339 7363 7364 7381 7392 7411 7417 7425 7441 7483 7487 7507 7517 7537 7544 7569 7620 7638 7666 7681 7714 7754 7872 19486
+	}
+
+	resources={
+		steel = 17
+	}
+
+		history={
+		owner = MIN
+		add_core_of = FRA
+		add_core_of = MNS
+		#add_core_of = MIL
+		add_core_of = MIN
+
+		victory_points = {
+		 	7872 20 #St Paul
+		}
+		
+		victory_points = {
+		 	7441 2 #Riverton
+		}
+		
+		victory_points = {
+		 	7620 1 #Pine City
+		}
+		
+		victory_points = {
+		 	1959 2 #Milaca
+		}
+		
+		victory_points = {
+		 	7381 1 #Aitkin
+		}
+		
+		victory_points = {
+		 	927 7 #StCloud
+		}
+		victory_points = {
+		 	4663 9 #Blaine
+		}
+		victory_points = {
+		 	2113 10 #Woodbury
+		}
+		victory_points = {
+			1257 2 #Brainerd
+		}
+		victory_points = {
+		 	7364 1 #Cloquet
+		}
+
+		buildings = {
+			infrastructure = 7
+			industrial_complex = 2
+			arms_factory = 1
+		}
+	}
+ state_category=large_city
+ manpower=1612907
+	buildings_max_level_factor=1.000
+}

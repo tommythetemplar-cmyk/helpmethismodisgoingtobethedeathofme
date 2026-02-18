@@ -1,0 +1,27 @@
+
+state={
+	id=387
+	name="STATE_387"
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			538 1 
+		}
+		victory_points = {
+			10955 1 
+		}
+	}
+
+	provinces={
+		53 321 450 538 1157 3639 4043 4397 5621 10955 11054 
+	}
+	manpower=80191
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

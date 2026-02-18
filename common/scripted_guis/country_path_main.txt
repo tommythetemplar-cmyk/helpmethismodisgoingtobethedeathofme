@@ -1,0 +1,376 @@
+scripted_gui = {
+	country_path_button= {
+		window_name = "country_path_container"
+		context_type = player_context
+		parent_window_token = politics_tab     
+		visible = {
+            always = yes
+		}
+		effects = {
+			Country_paths_button_oc_click = {
+				if = {
+					limit = { NOT = { has_country_flag = country_path_opened } }
+					set_country_flag = country_path_opened
+				}
+				else = {
+					clr_country_flag = country_path_opened
+				}
+			}
+		}
+		ai_enabled = {
+            always = no
+		}
+	}
+    
+}
+
+scripted_gui = {
+
+	country_path_main_placeholder = {
+		context_type = player_context
+		window_name = "country_path_placeholder_container"
+		visible = {
+            has_country_flag = country_path_opened
+			NOT = {
+				tag = FRA
+				tag = GRL 
+				tag = TEX
+				tag = GLA
+				tag = SIN
+				tag = PRA
+				tag = CAS
+				tag = CSA
+				tag = PAC
+			}
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+	}
+	
+
+	# FRA #
+	FRA_country_path_main = {
+		context_type = player_context
+		window_name = "FRA_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = FRA
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+		effects = {
+			Country_paths_next_button_click = {
+				clr_country_flag = country_path_opened
+				set_country_flag = country_path_opened_page2
+			}
+		}
+		
+		effects = {
+			FRA_path_background_click = {
+				country_event = bidone_pathguides.1
+			}
+		}
+		effects = {
+			FRA_path_background2_click = {
+				country_event = bidone_pathguides.2
+			}
+		}
+		effects = {
+			FRA_path_background3_click = {
+				country_event = bidone_pathguides.3
+			}
+		}
+		effects = {
+			FRA_path_background4_click = {
+				country_event = bidone_pathguides.4
+			}
+		}
+	}
+	FRA_country_path_page_2 = {
+		context_type = player_context
+		window_name = "FRA_country_path_page_2"
+		visible = {
+            has_country_flag = country_path_opened_page2
+			tag = FRA
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened_page2
+			}
+		}
+		effects = {
+			Country_paths_back_button_click = {
+				set_country_flag = country_path_opened
+				clr_country_flag = country_path_opened_page2
+			}
+		}
+
+		effects = {
+			FRA_path_background_2_1_click = {
+				country_event = bidone_pathguides.5
+			}
+		}
+		effects = {
+			FRA_path_background_2_2_click = {
+				country_event = bidone_pathguides.6
+			}
+		}
+	}
+	
+	# GRL #
+	GRL_country_path_main = {
+		context_type = player_context
+		window_name = "GRL_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = GRL
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		
+		effects = {
+			GRL_path_background_click = {
+				country_event = greenland_pathguides.1
+			}
+		}
+		effects = {
+			GRL_path_background2_click = {
+				country_event = greenland_pathguides.2
+			}
+		}
+		effects = {
+			GRL_path_background3_click = {
+				country_event = greenland_pathguides.3
+			}
+		}
+		effects = {
+			GRL_path_background4_click = {
+				country_event = greenland_pathguides.4
+			}
+		}
+
+	}
+
+	# TEX #
+	TEX_country_path_main = {
+		context_type = player_context
+		window_name = "TEX_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = TEX
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+		effects = {
+			Country_paths_next_button_click = {
+				clr_country_flag = country_path_opened
+				set_country_flag = country_path_opened_page2
+			}
+		}
+		
+		effects = {
+			TEX_path_background_click = {
+				country_event = texas_path_guides.1
+			}
+		}
+		effects = {
+			TEX_path_background2_click = {
+				country_event = texas_path_guides.2
+			}
+		}
+		effects = {
+			TEX_path_background3_click = {
+				country_event = texas_path_guides.3
+			}
+		}
+		effects = {
+			TEX_path_background4_click = {
+				country_event = texas_path_guides.4
+			}
+		}
+	}
+	TEX_country_path_page_2 = {
+		context_type = player_context
+		window_name = "TEX_country_path_page_2"
+		visible = {
+            has_country_flag = country_path_opened_page2
+			tag = TEX
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened_page2
+			}
+		}
+		effects = {
+			Country_paths_back_button_click = {
+				set_country_flag = country_path_opened
+				clr_country_flag = country_path_opened_page2
+			}
+		}
+
+		effects = {
+			TEX_path_background_2_1_click = {
+				country_event = texas_path_guides.5
+			}
+		}
+		effects = {
+			TEX_path_background_2_2_click = {
+				country_event = texas_path_guides.6
+			}
+		}
+	}
+	
+	GLA_country_path_main = {
+		context_type = player_context
+		window_name = "GLA_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = GLA
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		effects = {
+			GLA_path_background_click = {
+				country_event = great_lakes_pathguides.1
+			}
+		}
+		effects = {
+			GLA_path_background2_click = {
+				country_event = great_lakes_pathguides.2
+			}
+		}
+	}
+	
+	PRA_country_path_main = {
+		context_type = player_context
+		window_name = "PRA_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = PRA
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		effects = {
+			PRA_path_background_click = {
+				country_event = PRA_path_guides.1
+			}
+		}
+	}
+	
+	SIN_country_path_main = {
+		context_type = player_context
+		window_name = "SIN_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = SIN
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		effects = {
+			SIN_path_background_click = {
+				country_event = SIN_path_guides.1
+			}
+		}
+		effects = {
+			SIN_path_background2_click = {
+				country_event = SIN_path_guides.2
+			}
+		}
+	}
+	
+	CAS_country_path_main = {
+		context_type = player_context
+		window_name = "CAS_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = CAS
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		effects = {
+			CAS_path_background_click = {
+				country_event = CAS_path_guides.1
+			}
+		}
+	}
+	
+	CSA_country_path_main = {
+		context_type = player_context
+		window_name = "CSA_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = CSA
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		effects = {
+			CSA_path_background_click = {
+				country_event = CSA_path_guides.1
+			}
+		}
+	}
+	
+	PAC_country_path_main = {
+		context_type = player_context
+		window_name = "PAC_country_path_container"
+		visible = {
+            has_country_flag = country_path_opened
+			tag = PAC
+		}
+		effects = {
+			Country_paths_close_button_click = {
+				clr_country_flag = country_path_opened
+			}
+		}
+
+		effects = {
+			PAC_path_background_click = {
+				country_event = PAC_path_guides.1
+			}
+		}
+		effects = {
+			PAC_path_background2_click = {
+				country_event = PAC_path_guides.2
+			}
+		}
+		effects = {
+			PAC_path_background3_click = {
+				country_event = PAC_path_guides.3
+			}
+		}
+	}
+}
+

@@ -1,0 +1,111 @@
+characters={
+
+	### Country Leaders ###
+	ZIO_capers_funnye = {
+		name = ZIO_capers_funnye
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ZIO/funnye.dds"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ZIO_nissim_black = {
+		name = ZIO_nissim_black
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ZIO/Nissim_Black.dds"
+			}
+		}
+		country_leader = {
+			ideology = establishment
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ZIO_ariel_samson = {
+		name = ZIO_ariel_samson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ZIO/Ariel_Samson.dds"
+			}
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large = "gfx/leaders/ZIO/Ariel_Samson.dds"
+			}
+		}
+		country_leader = {
+			ideology = populist_conservatism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { brilliant_strategist } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	ZIO_dov_ben_ephraim = {
+		name = ZIO_dov_ben_ephraim
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large = "gfx/leaders/ZIO/bhi_1.dds"
+			}
+		}
+		field_marshal = {
+			traits = { war_hero old_guard } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	ZIO_elijah_israel = {
+		name = ZIO_elijah_israel
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/ZIO/bhi_2.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	ZIO_ahlazar_banlawya = {
+		name = ZIO_ahlazar_banlawya
+		portraits = {
+			army={
+				small = "GFX_idea_africa_generic_1"
+				large= "gfx/leaders/ZIO/bhi_3.dds"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+}

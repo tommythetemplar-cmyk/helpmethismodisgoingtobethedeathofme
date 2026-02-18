@@ -1,0 +1,24 @@
+state={
+	id=629
+	name="STATE_629"
+	history={
+		owner = MEX
+		add_core_of = MEX
+		victory_points = {
+			3599 17
+		}
+		victory_points = {
+			4256 12
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		3599 4256 
+	}
+	manpower=1971520
+	state_category = pastoral
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

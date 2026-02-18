@@ -1,0 +1,1096 @@
+characters={
+
+	### Country Leaders ###
+	AFS_vermin_supreme = {
+		name = AFS_vermin_supreme
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/vermin.dds"
+			}
+			army={
+				small = "GFX_idea_AFS_vermin_supreme_advisor"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_VERMIN_SUPREME"
+			ideology = anarchism
+			traits = { old_figurehead }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_vermin_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+			}
+			available = {
+				NOT = {
+					has_government = libertarian_left
+				}
+			}
+			traits = {
+				old_figurehead 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_howie_hawkins = { 
+		name = AFS_howie_hawkins
+		#gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/howie.dds"
+			}
+			army={
+				small = "GFX_idea_AFS_howie_advisor"
+			}
+		}
+		country_leader = {
+			ideology = eco_authoritarianism
+			traits = { AFS_leading_the_green_front }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_howie_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+			}
+			available = {
+				NOT = {
+					has_government = authoritarian_left
+				}
+			}
+			traits = {
+				AFS_leading_the_green_front
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_james_mattis = {
+		name = AFS_james_mattis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/Mad_Dog_Mattis.png"
+			}
+			army={
+				small = "GFX_idea_AFS_james_mattis_advisor"
+				large = "gfx/leaders/AFS/Mad_Dog_Mattis.png"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { retired_officer }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits={ brilliant_strategist politically_connected mattis_loyalist_trait commando } 
+			skill = 5
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 101
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_mattis_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+			}
+			available = {
+				NOT = {
+					has_government = autocratic
+				}
+			}
+			traits = {
+				retired_officer
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_mike_dewine = {
+		name = AFS_mike_dewine
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/Mike_DeWine.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFS_jd_vance = {
+		name = AFS_jd_vance
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_jd_vance.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFS_environmental_salvation_council = {
+		name = AFS_environmental_salvation_council
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_environmental_salvation_council.dds"
+			}
+		}
+		country_leader = {
+			ideology = misanthropic_dictatorship
+			traits = {}
+			expire = "2350.1.1.1"
+			id = -1
+		}
+	}
+	AFS_jd_vance = {
+		name = AFS_jd_vance
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_jd_vance.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFS_charlie_earl = {
+		name = AFS_charlie_earl
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_charlie_earl.dds"
+			}
+		}
+		country_leader = {
+			ideology = libertarian_ideology
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFS_nickie_antonio = {
+		name = AFS_nickie_antonio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_nickie_antonio.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberal
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	AFS_alex_triantafilou = {
+		name = AFS_alex_triantafilou
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_alex_triantafilou.dds"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	AFS_angela_walker = {
+		name = AFS_angela_walker
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_angela_walker_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_angela_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = authoritarian_left
+			}
+			available = {
+				has_government = authoritarian_left
+			}
+			traits = {
+				AFS_hawkins_second_in_command
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_margaret_flowers = {
+		name = AFS_margaret_flowers
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_margaret_flowers_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_flowers_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = authoritarian_left
+			}
+			available = {
+				has_government = authoritarian_left
+			}
+			traits = {
+				AFS_public_health_minister
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_ted_berry = {
+		name = "Ted Berry"
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_ted_berry_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_berry_advisor
+			cost = 150
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = authoritarian_left
+			}
+			available = {
+				has_government = authoritarian_left
+			}
+			traits = {
+				AFS_green_judge
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+
+    ### DeWine/Vance Advisors ###
+	AFS_jim_tressel = {
+		name = AFS_jim_tressel
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_jim_tressel_advisor.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_jim_tressel.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_tressel_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = republican
+				has_country_leader = {
+                    name = "J.D Vance"
+                    ruling_only = yes
+                }
+				NOT = {
+					has_country_leader = {
+                        name = "Jim Tressel"
+                        ruling_only = yes
+                    }
+				}
+			}
+			available = {
+				has_government = republican
+			}
+			traits = {
+				AFS_vice_president_of_ohio
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_dave_yost = {
+		name = AFS_dave_yost
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_dave_yost_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_yost_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = republican
+			}
+			available = {
+				has_government = republican
+			}
+			traits = {
+				attornery_general
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_frank_larose = {
+		name = AFS_frank_larose
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_frank_larose_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_larose_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = republican
+			}
+			available = {
+				has_government = republican
+			}
+			traits = {
+				secretary_of_state
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_keith_faber = {
+		name = AFS_keith_faber
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_keith_faber_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_faber_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = republican
+			}
+			available = {
+				has_government = republican
+			}
+			traits = {
+				AFS_auditor
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_robert_sprague = {
+		name = AFS_robert_sprague
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_robert_sprague_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_sprague_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = republican
+			}
+			available = {
+				has_government = republican
+			}
+			traits = {
+				secretary_of_the_treasury
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_charles_cornish_dale = {
+		name = AFS_charles_cornish_dale
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_charles_cornish_dale_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_cornish_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = autocratic
+				has_country_leader = {
+                    name = "JD Vance"
+                    ruling_only = yes
+                }
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				secretary_of_the_treasury
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	
+	# Military Staff #
+	AFS_david_goldfein = {
+		name = AFS_david_goldfein
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = AFS_aoc_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				has_government = autocratic
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				air_chief_reform_3
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	AFS_barry_croft = {
+		name = AFS_barry_croft
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/Barry_Croft_General.dds"
+				large= "gfx/leaders/AFS/croft.dds"
+			}
+		}
+		corps_commander = {
+			traits={ war_hero supreme_loyalist_trait guerilla_fighter } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	AFS_andrea_ritchie = {
+		name = AFS_andrea_ritchie
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_andrea_ritchie.dds"
+				large= "gfx/leaders/AFS/AFS_andrea_ritchie.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_ritchie_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = libertarian_left
+			}
+			available = {
+				has_government = libertarian_left
+			}
+			traits = {
+				AFS_the_anarchist_lawyer
+				AFS_anarchist_activist
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits={ supreme_loyalist_trait politically_connected } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	AFS_margaret_killjoy = {
+		name = AFS_margaret_killjoy
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_margaret_killjoy.dds"
+				large= "gfx/leaders/AFS/AFS_margaret_killjoy.tga"
+			}
+		}
+		corps_commander = {
+			traits={ supreme_loyalist_trait } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	AFS_laura_jane_grace = {
+		name = AFS_laura_jane_grace
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_laura_jane_grace_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_laura_jane_grace.tga"
+			}
+		}
+		corps_commander = {
+			traits={ supreme_loyalist_trait politically_connected } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_bradbrook_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = libertarian_left
+			}
+			available = {
+				has_government = libertarian_left
+			}
+			traits = {
+				AFS_anarchist_punk_artist
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_gail_bradbrook = {
+		name = AFS_gail_bradbrook
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_gail_bradbrook_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_gail_bradbrook.tga"
+			}
+		}
+		corps_commander = {
+			traits={ hawkins_loyalist_trait politically_connected } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_bradbrook_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = authoritarian_left
+			}
+			available = {
+				has_government = authoritarian_left
+			}
+			traits = {
+				AFS_extinction_rebellion_founder
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_roger_hallam = {
+		name = AFS_roger_hallam
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_roger_hallam_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_roger_hallam.tga"
+			}
+		}
+		corps_commander = {
+			traits={ hawkins_loyalist_trait politically_connected } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_hallam_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = authoritarian_left
+			}
+			available = {
+				has_government = authoritarian_left
+			}
+			traits = {
+				AFS_extinction_rebellion_co_founder
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_dennis_lambert = {
+		name = AFS_dennis_lambert
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_dennis_lambert_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_dennis_lambert.tga"
+			}
+		}
+		corps_commander = {
+			traits={ hawkins_loyalist_trait politically_connected } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+
+	AFS_venn = {
+		name = AFS_venn
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFS/AFS_venn.dds"
+			}
+			army={
+				small = "GFX_idea_AFS_venn_advisor"
+				large = "gfx/leaders/AFS/AFS_venn.dds"
+			}
+		}
+		corps_commander = {
+			traits={ politically_connected hawkins_loyalist_trait AFS_annihilationist } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		country_leader = {
+			ideology = misanthropic_dictatorship
+			traits = {  }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+
+	AFS_stanley_mcchrystal = {
+		name = AFS_stanley_mcchrystal
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/Stanley_McChrystal_General.dds"
+				large= "gfx/leaders/AFS/mcchrystal.dds"
+			}
+		}
+		corps_commander = {
+			traits={ old_guard politically_connected inflexible_strategist mattis_loyalist_trait organisational_leader } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_mcchrystal_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = autocratic
+				has_country_leader = {
+                    name = "James Mattis"
+                    ruling_only = yes
+                }
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				AFS_mattis_second_in_command
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_michael_akey = {
+		name = AFS_michael_akey
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/Michael_Akey_General.dds"
+				large= "gfx/leaders/AFS/Michael_Akey.png"
+			}
+		}
+		corps_commander = {
+			traits={ old_guard mattis_loyalist_trait } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_akey_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = autocratic
+				OR = {
+				    has_country_leader = {
+                        name = "James Mattis"
+                        ruling_only = yes
+                    }
+					has_country_leader = {
+                        name = "Stanley McChrystal"
+                        ruling_only = yes
+                    }
+				}
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				AFS_resistance_crusher
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_tommy_ray_franks = {
+		name = "Tommy Franks"
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/Tommy_Franks_General.dds"
+				large= "gfx/leaders/AFS/tommy_franks.png"
+			}
+		}
+		corps_commander = {
+			traits={ old_guard mattis_loyalist_trait bearer_of_artillery desert_fox } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_franks_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = autocratic
+				OR = {
+				    has_country_leader = {
+                        name = "James Mattis"
+                        ruling_only = yes
+                    }
+					has_country_leader = {
+                        name = "Stanley McChrystal"
+                        ruling_only = yes
+                    }
+				}
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				AFS_ensurer_of_the_stratocracy
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	AFS_charles_a_flynn = {
+		name = "Charles Flynn"
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/Charles_A_Flynn_General.dds"
+				large= "gfx/leaders/AFS/charles_a_flynn.tga"
+			}
+		}
+		corps_commander = {
+			traits={ career_officer mattis_loyalist_trait infantry_leader commando } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AFS_mcchrystal_advisor
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = AFS
+			}
+			visible = {
+				tag = AFS
+				has_government = autocratic
+				OR = {
+				    has_country_leader = {
+                        name = "James Mattis"
+                        ruling_only = yes
+                    }
+					has_country_leader = {
+                        name = "Stanley McChrystal"
+                        ruling_only = yes
+                    }
+				}
+			}
+			available = {
+				has_government = autocratic
+			}
+			traits = {
+				AFS_mattis_second_in_command
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+
+	AFS_jonathan_m_stewart = {
+		name = AFS_jonathan_m_stewart
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_jonathan_m_stewart_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_jonathan_m_stewart.tga"
+			}
+		}
+		corps_commander = {
+			traits={ national_guard_member } 
+			skill = 4
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+			visible = { 
+			    tag = AFS
+			    has_completed_focus = AFS_againist_the_triumvirate
+		    }
+		}
+	}
+
+	AFS_richard_w_kerwood = {
+		name = AFS_richard_w_kerwood
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_richard_w_kerwood_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_richard_w_kerwood.tga"
+			}
+		}
+		corps_commander = {
+			traits={ national_guard_member } 
+			skill = 4
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+			visible = { 
+			    tag = AFS
+			    has_completed_focus = AFS_againist_the_triumvirate
+		    }
+		}
+	}
+
+	AFS_william_a_workley = {
+		name = AFS_william_a_workley
+		gender = male
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/AFS_william_a_workley_advisor.dds"
+				large= "gfx/leaders/AFS/AFS_william_a_workley.tga"
+			}
+		}
+		corps_commander = {
+			traits={ national_guard_member } 
+			skill = 4
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+			visible = { 
+			    tag = AFS
+			    has_completed_focus = AFS_againist_the_triumvirate
+		    }
+		}
+	}
+
+	AFS_deborah_ashenhurst = {
+		name = AFS_deborah_ashenhurst
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/AFS/Deborah_Ashenhurst_General.dds"
+				large= "gfx/leaders/AFS/Deborah_Ashenhurst.png"
+			}
+		}
+		corps_commander = {
+			traits={ national_guard_member } 
+			skill = 4
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+			visible = { 
+			    tag = AFS
+			    has_completed_focus = AFS_againist_the_triumvirate
+		    }
+		}
+	}
+}

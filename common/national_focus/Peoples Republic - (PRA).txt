@@ -1,0 +1,5364 @@
+focus_tree = {
+	id = Bernie
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PRA
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 0 y = 15000 }
+	focus = {
+		id = PRA_Workers_Congress
+		icon = GFX_focus_generic_soviet_politics
+		cost = 2.00
+		x = 10
+		y = 0
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = Workers_Congress
+		}
+
+	}
+	focus = {
+		id = The_Cascadian_Question
+		icon = GFX_focus_MON_Intervene_In_Cascadia
+		cost = 5.00
+		x = 5
+		y = 1
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = PRA_Workers_Congress
+		}
+		bypass = {
+			NOT = {
+				CAS = {
+					exists = yes
+				}
+			}
+		}
+		completion_reward = {
+			add_war_support = -0.01
+		}
+
+	}
+	focus = {
+		id = recognize_the_stalemate
+		icon = GFX_focus_generic_provoke_border_clashes
+		cost = 5.00
+		x = 5
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Cascadian_Question
+		}
+		bypass = {
+			NOT = {
+				CAS = {
+					exists = yes
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+
+	}
+	focus = {
+		id = The_Seattle_Peace_Accord
+		icon = GFX_focus_generic_treaty
+		cost = 20
+		x = 5
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = recognize_the_stalemate
+		}
+		bypass = {
+			CAS = {
+				exists = no
+			}
+		}
+		
+		select_effect = {
+			country_event = {
+				id = seattle_accords.1
+				days = 5
+			}
+		}
+		
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.1
+			add_war_support = -0.05
+		}
+	}
+	focus = {
+		id = Form_an_iron_curtain
+		icon = GFX_goal_generic_war_with_comintern
+		cost = 5.00
+		x = 5
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Seattle_Peace_Accord
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.1
+		}
+	}
+
+	focus = {
+		id = The_Fleet_Question
+		icon = GFX_goal_generic_occupy_states_coastal
+		cost = 2.00
+		x = 15
+		y = 1
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			has_completed_focus = Form_an_iron_curtain
+		}
+		bypass = {
+			not  = {
+				has_war_with = PAC
+			}
+		}
+		prerequisite = {
+			focus = PRA_Workers_Congress
+		}
+		completion_reward = {
+			add_war_support = 0.05
+		}
+
+	}
+	focus = {
+		id = Use_the_Chinese_Help
+		icon = GFX_goal_chinesefriendship
+		cost = 4.00
+		x = 17
+		y = 2
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Fleet_Question
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = 1000
+			    producer = PRC
+			}
+			add_offsite_building = { type = arms_factory level = 3 }
+			hidden_effect = {
+				PAC = {
+					set_country_flag = China_has_invaded
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+			division_template = {
+				name = "Chinese Volunteers"
+				is_locked = yes
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					military_police = { x = 0 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"4th ''Hong Kong'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.6" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"3rd ''Shanghai'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.7" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"2nd ''Wuhan'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.4" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"1st ''Beijing'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.6" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"5th ''Guangzhou'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.9" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"6th ''Tianjin'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.5" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"1st Local Chinese Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.3" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"7th ''Chengdu'' Division\" division_template = \"Chinese Volunteers\" start_experience_factor = 0.1" 
+					owner = PRA
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = Chinese_Artillery
+		icon = GFX_focus_MON_China
+		cost = 5.00
+		x = 17
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Use_the_Chinese_Help
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = artillery_equipment
+			    amount = 500
+			    producer = PRC
+			}
+		}
+
+	}
+	focus = {
+		id = Chinese_Tanks
+		icon = GFX_focus_generic_tank_production
+		cost = 2.00
+		x = 18
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Chinese_Artillery
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = medium_tank_chassis
+			    amount = 1000
+			    producer = PRC
+			}
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+		}
+
+	}
+	focus = {
+		id = Chinese_Planes
+		icon = GFX_goal_generic_air_fighter
+		cost = 2.00
+		x = 16
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Chinese_Artillery
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = fighter_equipment_0
+			    amount = 1000
+			    producer = PRC
+			}
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 1
+				technology = fighter
+
+			}
+		}
+
+	}
+	focus = {
+		id = Stabilize_the_Bay_area
+		icon = GFX_focus_spr_the_anti_fascist_workers_revolution
+		cost = 10.00
+		x = 15
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Infiltrate_Hawaiian_Society
+			focus = Infiltrate_Alaskan_Society
+		}
+		bypass = {
+			not  = {
+				has_war_with = PAC
+			}
+		}
+		prerequisite = {
+			focus = Chinese_Planes
+		}
+		prerequisite = {
+			focus = Chinese_Tanks
+		}
+		completion_reward = {
+			add_stability = 0.15
+			army_experience = 25
+			navy_experience = 25
+		}
+
+	}
+	focus = {
+		id = Infiltrate_their_Ranks
+		icon = GFX_focus_prc_infiltration
+		cost = 5.00
+		x = 13
+		y = 2
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Fleet_Question
+		}
+		completion_reward = {
+			PAC = {
+				add_political_power = -25
+				add_stability = -0.05
+				add_war_support = -0.05
+				add_command_power = -75
+			}
+		}
+
+	}
+	focus = {
+		id = A_Red_Spy_ring
+		icon = GFX_focus_prc_maoism
+		cost = 5.00
+		x = 13
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Infiltrate_their_Ranks
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				create_intelligence_agency = yes
+				add_ideas = PRA_left_wing_secret_police
+			}
+			else = {
+				add_ideas = PRA_left_wing_secret_police
+			}
+		}
+
+	}
+	focus = {
+		id = Infiltrate_Hawaiian_Society
+		icon = GFX_focus_generic_coastal_fort
+		cost = 10.00
+		x = 12
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = A_Red_Spy_ring
+		}
+		bypass = {
+			not  = {
+				has_war_with = PAC
+			}
+		}
+		mutually_exclusive = {
+			focus = Infiltrate_Alaskan_Society
+		}
+		completion_reward = {
+			PAC = {
+				country_event = { id = fleet_P.48 days = 10 } 
+			}
+		}
+
+	}
+	focus = {
+		id = Infiltrate_Alaskan_Society
+		icon = GFX_focus_GRE_a_land_of_mountains
+		cost = 10.00
+		x = 14
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = A_Red_Spy_ring
+		}
+		bypass = {
+			not  = {
+				has_war_with = PAC
+			}
+		}
+		mutually_exclusive = {
+			focus = Infiltrate_Hawaiian_Society
+		}
+		completion_reward = {
+			PAC = {
+				country_event = { id = fleet_P.47 days = 10 } 
+			}
+		}
+
+	}
+	focus = {
+		id = Redistribute_Civillian_Arms
+		icon = GFX_goal_generic_small_arms
+		cost = 10.00
+		x = 10
+		y = 2
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Fleet_Question
+		}
+		prerequisite = {
+			focus = The_Cascadian_Question
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = 15000
+			    producer = PRA
+			}
+		}
+
+	}
+	focus = {
+		id = Exploit_Silicon_Valley
+		icon = GFX_focus_generic_socialist_science
+		cost = 5.00
+		x = 10
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Redistribute_Civillian_Arms
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = Align_big_tech
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		cost = 5.00
+		x = 10
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Exploit_Silicon_Valley
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = Absorb_Amazon
+		icon = GFX_focus_spr_class_war
+		cost = 3.00
+		x = 10
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		bypass = {
+			country_exists = BJC
+		}
+		prerequisite = {
+			focus = Align_big_tech
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			every_country = {
+				limit = {
+					controls_state = 22
+				}
+				country_event = { id = mexico.9 days = 10 }
+			}
+		}
+
+	}
+	focus = {
+		id = American_Great_Patriotic_War
+		icon = GFX_focus_spa_the_war_of_vengeance
+		cost = 3.00
+		x = 10
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Absorb_Amazon
+		}
+		prerequisite = {
+			focus = Stabilize_the_Bay_area
+		}
+		prerequisite = {
+			focus = Form_an_iron_curtain
+		}
+		completion_reward = {
+			add_political_power = 150
+		    add_war_support = 0.15
+		}
+
+	}
+	focus = {
+		id = Crush_Seattle_Soveriegnty
+		icon = GFX_goal_se_put_down
+		cost = 12.00
+		x = 1
+		y = 7
+		ai_will_do = { 
+			factor = 300
+			modifier = {
+      			factor = 0 
+      			OR = {
+          			has_game_rule = {
+              			rule = SAZ_FREE
+             			option = SAZ_FREE_YES_PRA
+          			}
+				}
+			}
+		}
+		available = {
+			NOT = {
+				has_war_with = PAC
+				has_war_with = CAS
+			}
+			OR = {
+				has_completed_focus = The_Chinese_help
+				has_completed_focus = ANTIFA_concessions
+			}
+			owns_state = 125
+			owns_state = 136
+		}
+		prerequisite = {
+			focus = American_Great_Patriotic_War
+		}
+		mutually_exclusive = {
+			focus = Seattle_Development_Plan
+			focus = Seattle_Immigration_Decree
+		}
+		cancel_if_invalid = yes
+		completion_reward = {
+			add_political_power = -50
+			add_command_power = -25
+		}
+	}
+	focus = {
+		id = Bolster_The_Garrison
+		icon = GFX_focus_generic_manpower
+		cost = 7.00
+		x = 1
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Crush_Seattle_Soveriegnty
+		}
+		completion_reward = {
+			add_manpower = -500
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -250
+				producer = PRA
+			}
+		}
+	}
+	focus = {
+		id = Annex_Seattle
+		icon = GFX_goal_se_annex
+		cost = 7.00
+		x = 1
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Bolster_The_Garrison
+		}
+		bypass = {
+			
+		}
+		available = {
+			
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = The_Chinese_help
+				}
+				add_popularity = {
+					ideology = authoritarian_left
+					popularity = 0.05
+				}
+			}
+			else = {
+				add_popularity = {
+					ideology = libertarian_left
+					popularity = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = Seattle_Development_Plan
+		icon = GFX_focus_SOV_merge_plants
+		cost = 10.00
+		x = 3
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = American_Great_Patriotic_War
+		}
+		available = {
+			NOT = {
+				has_war_with = PAC
+				has_war_with = CAS
+			}
+			has_completed_focus = Tow_the_line 
+			owns_state = 125
+			owns_state = 136
+		}
+		mutually_exclusive = {
+			focus = Crush_Seattle_Soveriegnty
+			focus = Seattle_Immigration_Decree
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.01
+			IF = {
+				Limit = {
+					has_completed_focus = Tow_the_line
+				}
+				end_puppet = SAZ
+			}
+		}
+	}
+	focus = {
+		id = Rebuild_Seattles_Industries
+		icon = GFX_goal_continuous_non_factory_construct
+		cost = 5.00
+		x = 3
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Seattle_Development_Plan
+		}
+		bypass = {
+			
+		}
+		completion_reward = {
+			125 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = Shining_City_On_The_Sea
+		icon = GFX_focus_POL_develop_polish_shipbuilding
+		cost = 10.00
+		x = 3
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Rebuild_Seattles_Industries
+		}
+		bypass = {
+			
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = Seattle_Immigration_Decree
+		icon = GFX_focus_generic_treaty
+		cost = 10.00
+		x = 5
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = American_Great_Patriotic_War
+		}
+		available = {
+			NOT = {
+				has_war_with = PAC
+				has_war_with = CAS
+			}
+			NOT = {
+				owns_state = 125
+				owns_state = 136
+			}
+		}
+		mutually_exclusive = {
+			focus = Crush_Seattle_Soveriegnty
+			focus = Seattle_Development_Plan
+			}
+		completion_reward = {
+			add_manpower = 257432
+			CAS = {
+				add_manpower = -257432
+			}
+		}
+	}
+	focus = {
+		id = Put_them_to_Work_Seattle
+		icon = GFX_goal_Generalship_to_Celebs
+		cost = 4.00
+		x = 5
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Seattle_Immigration_Decree
+		}
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}
+	}
+	focus = {
+		id = Propose_Dual_Citizenship
+		icon = GFX_goal_Make_Peace
+		cost = 4.00
+		x = 5
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Put_them_to_Work_Seattle
+		}
+		completion_reward = {
+			add_stability = 0.03
+			CAS = {
+				add_stability = 0.07
+			}
+		}
+	}
+	focus = {
+		id = ANTIFA_concessions
+		icon = GFX_goal_antifa_Concessions
+		cost = 1.00
+		x = 21
+		y = 7
+		available = {
+			NOT = {
+				has_war_with = PAC
+			}
+			is_ai = no
+		}
+		prerequisite = {
+			focus = American_Great_Patriotic_War
+		}
+		mutually_exclusive = {
+			focus = Tow_the_line
+		}
+		mutually_exclusive = {
+			focus = The_Chinese_help
+		}
+		ai_will_do = { 
+			factor = 300
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_COMMUNIST
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_TOW
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_FEDERAL
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_COLLAPSE
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = unfinished_content_warning_tooltip
+			add_stability = -0.25
+			remove_ideas = HappyChinese
+			hidden_effect = {
+				if = {
+					limit = {
+						owns_state = 125
+						owns_state = 136
+					}
+					country_event = {
+						id = seattle_independence.1
+						days = 5
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Establish_No_Police_Zones
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		cost = 10.00
+		x = 20
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = ANTIFA_concessions
+		}
+		completion_reward = {
+			add_stability = -0.2
+			add_manpower = -3500
+			add_ideas = No_More_Police
+		}
+	}
+	focus = {
+		id = Solidify_the_Movement
+		icon = GFX_focus_spr_masters_of_our_own_fate
+		cost = 10.00
+		x = 20
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Establish_No_Police_Zones
+		}
+		completion_reward = {
+			add_war_support = 0.15
+		}
+	}
+	focus = {
+		id = Reveal_Chinese_Hypocracy
+		icon = GFX_goal_pc_asisa
+		cost = 5.00
+		x = 22
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = ANTIFA_concessions
+		}
+		completion_reward = {
+			add_ideas = AngeredChinese
+		}
+	}
+	focus = {
+		id = Default_on_our_Debts
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		cost = 5.00
+		x = 24
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = ANTIFA_concessions
+		}
+		completion_reward = {
+			add_timed_idea = {
+    			idea = Defaulted_on_Debts
+    			days = 90
+			}
+		}
+	}
+	focus = {
+		id = The_Chinese_Fascists
+		icon = GFX_focus_focus_fra_fascist_threat
+		cost = 5.00
+		x = 23
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Default_on_our_Debts
+		}
+		prerequisite = {
+			focus = Reveal_Chinese_Hypocracy
+		}
+		completion_reward = {
+			custom_effect_tooltip = pra_loose_communist_generals
+			delete_unit_template_and_units = {
+				division_template = "Chinese Volunteers"
+    			disband = no
+			}
+		}
+	}
+	focus = {
+		id = Replace_the_Old_Man
+		icon = GFX_goal_No_more_Bernie
+		cost = 10.00
+		x = 21
+		y = 10
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Chinese_Fascists
+		}
+		prerequisite = {
+			focus = Solidify_the_Movement
+		}
+		prerequisite = {
+			focus = Crush_Seattle_Soveriegnty
+			focus = Propose_Dual_Citizenship
+		}
+		completion_reward = {
+			custom_effect_tooltip = pra_loose_american_generals
+			load_focus_tree = Tree_Anarchist_California
+			retire_character = PRA_bernie_sanders
+			PRA_peter_lamborn_wilson = {
+				promote_character = yes
+			}
+			set_cosmetic_tag = Anarchist_California
+			delete_unit_template_and_units = {
+				division_template = "National Guard"
+    			disband = yes
+			}
+			hidden_effect = {
+				retire_character = PRA_authleft_bernie_sanders
+				every_unit_leader = {
+					limit = {
+						has_trait = anarchist_ally
+					}
+					remove_unit_leader_trait = anarchist_ally
+				}
+			}
+		}
+	}
+	focus = {
+		id = Tow_the_line
+		icon = GFX_goal_generic_neutrality_focus
+		cost = 1.00
+		x = 15
+		y = 7
+		available = {
+			NOT = {
+				has_war_with = PAC
+			}
+		}
+		mutually_exclusive = {
+			focus = ANTIFA_concessions
+		}
+		mutually_exclusive = {
+			focus = The_Chinese_help
+		}
+		prerequisite = {
+			focus = American_Great_Patriotic_War
+		}
+		ai_will_do = { 
+			factor = 300
+			modifier = {
+      				factor = 0 
+      				OR = {
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_COMMUNIST
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_ANARCHY
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			add_stability = -0.05
+			remove_ideas = HappyAnarchists
+			remove_ideas = HappyChinese
+			add_ideas = AngeredAnarchists
+			add_ideas = AngeredChinese
+		}
+	}
+	focus = {
+		id = DEMOCRATIC_Socialism
+		icon = GFX_goal_support_democracy
+		cost = 3.00
+		x = 14
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Tow_the_line
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = Promise_Elections
+		icon = GFX_goal_MOL_census
+		cost = 5.00
+		x = 14
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = DEMOCRATIC_Socialism
+		}
+		completion_reward = {
+			country_event = { id = California.10 days = 60 }
+		}
+	}
+	focus = {
+		id = Push_out_the_Radicals
+		icon = GFX_goal_Drain_the_Swamp
+		cost = 20.00
+		x = 16
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Tow_the_line
+		}
+		select_effect = {
+			country_event = { id = California.20 days = 14 }
+		}
+		completion_reward = {
+			add_war_support = -0.05
+			add_political_power = -50
+		}
+	}
+	focus = {
+		id = Push_them_out_slowly
+		icon = GFX_goal_MOL_This_Takes_Time
+		cost = 15.00
+		x = 18
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			has_country_flag = Successfully_Deradicalized
+		}
+		prerequisite = {
+			focus = Push_out_the_Radicals
+		}
+		mutually_exclusive = {
+			focus = Force_them_out_now
+		}
+		completion_reward = {
+			custom_effect_tooltip = pra_loose_communist_generals
+			custom_effect_tooltip = pra_loose_anarchist_generals
+			add_stability = 0.15
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.05
+			}
+			add_ideas = Sizzle_out_Radicalism
+			delete_unit_template_and_units = {
+				division_template = "Chinese Volunteers"
+    			disband = no
+			}
+			delete_unit_template_and_units = {
+				division_template = "Antifa Brigade"
+    			disband = yes
+			}
+			remove_ideas = AngeredAnarchists
+			remove_ideas = AngeredChinese
+		}
+	}
+	focus = {
+		id = Force_them_out_now
+		icon = GFX_goal_No_Immigrants
+		cost = 3.00
+		x = 16
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			has_country_flag = Fuckedup
+		}
+		prerequisite = {
+			focus = Push_out_the_Radicals
+		}
+		mutually_exclusive = {
+			focus = Push_them_out_slowly
+		}
+		completion_reward = {
+			custom_effect_tooltip = pra_californian_collapse_generals
+			add_stability = -0.05
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.30
+			}
+			delete_unit_template_and_units = {
+				division_template = "Chinese Volunteers"
+				disband = no
+			}
+			delete_unit_template_and_units = {
+				division_template = "Antifa Brigade"
+				disband = yes
+			}
+			remove_ideas = AngeredAnarchists
+			remove_ideas = AngeredChinese
+			custom_effect_tooltip = Vice_President_abandons_us
+			if = {
+				limit = {
+					has_idea = Peter_Lamborn_Wilson
+				}
+				remove_ideas = Peter_Lamborn_Wilson
+				add_ideas = Andrew_Yang
+			}
+			else_if = {
+				limit = {
+					has_idea = Joe_Sims
+				}
+				remove_ideas = Joe_Sims
+				add_ideas = Andrew_Yang
+			}
+			hidden_effect = {
+				country_event = { id = California.2 days = 40 }
+				set_global_flag = PRA_Bidenist_Collapse
+				set_country_flag = VP_Abandonment
+				every_state = {
+					limit = { 
+						is_owned_by = PRA
+						NOT = { state = 456 }
+						NOT = { state = 427 }
+						NOT = { state = 298 }
+					}
+					set_demilitarized_zone = yes
+				}
+				every_unit_leader = {
+					limit = {
+						has_trait = american_loyalist
+					}
+					remove_unit_leader_trait = american_loyalist
+				}
+			}
+		}
+	}
+	focus = {
+		id = Amazing_Grace
+		icon = GFX_goal_Happy_Bernie
+		cost = 10.00
+		x = 15
+		y = 10
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Promise_Elections
+		}
+		prerequisite = {
+			focus = Force_them_out_now
+			focus = Push_them_out_slowly
+		}
+		prerequisite = {
+			focus = Shining_City_On_The_Sea
+			focus = Propose_Dual_Citizenship
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = democrat
+			}
+			hidden_effect = {
+				load_focus_tree = Democratic_California
+				set_cosmetic_tag = Western_Bidenists
+				remove_ideas = Class_Conflict_Cali
+				set_country_flag = pra_did_amazing_grace
+				every_unit_leader = {
+					limit = {
+						has_trait = american_loyalist
+					}
+					remove_unit_leader_trait = american_loyalist
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = The_Chinese_help
+		icon = GFX_goal_China_Concessions
+		cost = 1.00
+		x = 9
+		y = 7
+		available = {
+			NOT = {
+				has_war_with = PAC
+			}
+		}
+		mutually_exclusive = {
+			focus = ANTIFA_concessions
+		}
+		mutually_exclusive = {
+			focus = Tow_the_line
+		}
+		prerequisite = {
+			focus = American_Great_Patriotic_War
+		}
+		ai_will_do = { 
+			factor = 300
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+						rule = PRA_political_path
+             			option = PRA_PATH_TOW
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_FEDERAL
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_COLLAPSE
+          			}
+					has_game_rule = {
+              			rule = PRA_political_path
+             			option = PRA_PATH_ANARCHY
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			add_stability = 0.05
+			remove_ideas = HappyAnarchists
+			add_ideas = AngeredAnarchists
+			hidden_effect = {
+				if = {
+					limit = {
+						owns_state = 125
+						owns_state = 136
+					}
+					country_event = {
+						id = seattle_independence.1
+						days = 5
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Recognize_One_China_Borders
+		icon = GFX_focus_chi_one_china_policy
+		cost = 5.00
+		x = 8
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Chinese_help
+		}
+		completion_reward = {
+			add_war_support = 0.15
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = Invite_Chinese_Businessmen
+		icon = GFX_goal_China_deal
+		cost = 6.00
+		x = 8
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Recognize_One_China_Borders
+		}
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 3 }
+			add_offsite_building = { type = industrial_complex level = 3 }
+			add_ideas = Chinese_Businessmen
+			set_division_template_lock = {
+				division_template = "Chinese Volunteers"
+				is_locked = no
+			}
+		}
+	}
+	focus = {
+		id = Purge_Republicans
+		icon = GFX_goal_Anti_Trump
+		cost = 4.40
+		x = 10
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Chinese_help
+		}
+		completion_reward = {
+			add_manpower = -5932
+			add_stability = -0.01
+			add_popularity = {
+				ideology = republican
+				popularity = -1.0
+			}
+			add_popularity = {
+				ideology = autocratic
+				popularity = -1.0
+			}
+		}
+	}
+	focus = {
+		id = Purge_Democrats
+		icon = GFX_goal_Anti_Biden
+		cost = 4.40
+		x = 12
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Chinese_help
+		}
+		completion_reward = {
+			add_manpower = -20249
+			add_stability = -0.7
+			add_popularity = {
+				ideology = democrat
+				popularity = -0.5
+			}
+		}
+	}
+	focus = {
+		id = Purge_Anarchists
+		icon = GFX_goal_ANTIFA_burn
+		cost = 5
+		x = 11
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Purge_Democrats
+		}
+		prerequisite = {
+			focus = Purge_Republicans
+		}
+		completion_reward = {
+			custom_effect_tooltip = pra_loose_anarchist_generals
+			add_manpower = -14372
+			add_stability = -0.17
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.55
+			}
+			remove_ideas = AngeredAnarchists
+			delete_unit_template_and_units = {
+				division_template = "Antifa Brigade"
+    			disband = yes
+			}
+		}
+	}
+	focus = {
+		id = Chairman_Sanders
+		icon = GFX_goal_Chairman_Sanders
+		cost = 10
+		x = 9
+		y = 10
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Purge_Anarchists
+		}
+		prerequisite = {
+			focus = Invite_Chinese_Businessmen
+		}
+		prerequisite = {
+			focus = Annex_Seattle
+			focus = Propose_Dual_Citizenship
+		}
+		completion_reward = {
+			custom_effect_tooltip = pra_loose_american_generals
+			load_focus_tree = Chinese_California
+			set_cosmetic_tag = Peoples_Republic
+			delete_unit_template_and_units = {
+				division_template = "National Guard"
+    			disband = yes
+			}
+			set_politics = {
+				ruling_party = authoritarian_left
+			}
+			hidden_effect = {
+				every_unit_leader = {
+					limit = {
+						has_trait = communist_ally
+					}
+					remove_unit_leader_trait = communist_ally
+				}
+			}
+		}
+	}
+}
+
+
+#Fallen California tree
+
+
+
+focus_tree = {
+    id = Fallen_California
+    country = {
+	factor = 0
+    }
+    default = no
+    focus = {
+		id = Secure_our_territory
+		icon = GFX_goal_Kick_the_House_down
+		cost = 7.00
+		x = 5
+		y = 0
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			set_cosmetic_tag = PRA_Fallen
+			swap_ideas = {
+			    remove_idea = Civil_war_Imminent
+			    add_idea = Californian_Collapse_Idea
+			}
+			set_faction_name = Californian_Faction_1
+		}
+
+	}
+	focus = {
+		id = East_Coast_support
+		icon = GFX_goal_Biden_Handshake
+		cost = 5.00
+		x = 3
+		y = 1
+		prerequisite = {
+			focus = Secure_our_territory
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = Bidenist_Troops
+		icon = GFX_goal_Biden_and_cop_saluting
+		cost = 10.00
+		x = 3
+		y = 2
+		prerequisite = {
+			focus = East_Coast_support
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			FRA = {
+				add_manpower = -10000
+			}
+			add_manpower = 10000
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st East Coast Division\" division_template = \"National Guard\" start_experience_factor = 0.6" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"2nd East Coast Division\" division_template = \"National Guard\" start_experience_factor = 0.7" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"3rd East Coast Division\" division_template = \"National Guard\" start_experience_factor = 0.5" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"4th East Coast Division\" division_template = \"National Guard\" start_experience_factor = 0.8" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"5th East Coast Division\" division_template = \"National Guard\" start_experience_factor = 0.6" 
+					owner = PRA
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = Promise_Latino_Representation
+		icon = GFX_focus_tex_bilingual
+		cost = 7.00
+		x = 7
+		y = 1
+		available = {
+			ABG = {
+				has_completed_focus = Arizona_Independence
+			}
+			JFR = {
+				has_completed_focus = The_2nd_Reagan
+			}
+			ACF = {
+				has_completed_focus = Reconciliation
+			}
+			has_completed_focus = Bidenist_Troops
+		}
+		prerequisite = {
+			focus = Secure_our_territory
+		}
+		mutually_exclusive = {
+			focus = Crush_the_Rebellions
+		}
+		ai_will_do = { 
+			factor = 10
+			modifier = {
+      				factor = 10 
+      				OR = {
+					has_game_rule = {
+              			rule = PRA_collapse_path
+             			option = PRA_COLLAPSE_PATH_CONFED
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			ACF = {
+				country_event = { id = California.31 days = 5 }
+			}
+		}
+
+	}
+	focus = {
+		id = Meet_With_the_Terminator
+		icon = GFX_goal_Jefferson_Meeting
+		cost = 5.00
+		x = 7
+		y = 2
+		prerequisite = {
+			focus = Promise_Latino_Representation
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			JFR = {
+				country_event = { id = California.32 days = 5 }
+			}
+		}
+
+	}
+	focus = {
+		id = Crush_the_Rebellions
+		icon = GFX_goal_Crush_Rebels
+		cost = 10.00
+		x = 9
+		y = 1
+		prerequisite = {
+			focus = Secure_our_territory
+		}
+		available = {
+			OR = {
+				ABG = {
+					has_completed_focus = The_Border_Guard
+				}
+				JFR = {
+					has_completed_focus = Republicanism_has_failed
+				}
+				ACF = {
+					OR = {
+						has_completed_focus = Visigothic_Kingdom
+						has_completed_focus = Sons_of_Guadaloupe
+					}
+				}
+			}
+			has_completed_focus = Bidenist_Troops
+		}
+		mutually_exclusive = {
+			focus = Promise_Latino_Representation
+		}
+		ai_will_do = { 
+			factor = 10
+			modifier = {
+      			factor = 10
+      			OR = {
+					has_game_rule = {
+              			rule = PRA_collapse_path
+             			option = PRA_COLLAPSE_PATH_SWORD
+          			}
+      			}
+   			}
+		}
+		completion_reward = {
+			add_war_support = 0.12
+		}
+
+	}
+	focus = {
+		id = California_Shall_Be_United
+		icon = GFX_goal_Guy_with_Sword_flag
+		cost = 10.00
+		x = 9
+		y = 2
+		prerequisite = {
+			focus = Crush_the_Rebellions
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_No_Quarter
+			create_wargoal = {
+			    target = HLY
+			    type = annex_everything
+			}
+			create_wargoal = {
+			    target = CST
+			    type = annex_everything
+			}
+		}
+
+	}
+	focus = {
+		id = Fight_on_America
+		icon = GFX_goal_Excited_Bernie
+		cost = 10.00
+		x = 5
+		y = 3
+		prerequisite = {
+			focus = Meet_With_the_Terminator
+			focus = California_Shall_Be_United
+		}
+		prerequisite = {
+			focus = Bidenist_Troops
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_war_support = 0.1
+
+		}
+
+	}
+	focus = {
+		id = The_Four_Allies
+		icon = GFX_goal_A_New_America
+		cost = 5.00
+		x = 7
+		y = 4
+		prerequisite = {
+			focus = Fight_on_America
+		}
+		mutually_exclusive = {
+			focus = California_Reunited
+		}
+		available = {
+			has_war = no
+			NOT = {
+				has_completed_focus = California_Shall_Be_United
+			}
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			load_focus_tree = The_New_Confederation
+			set_global_flag = Article_of_Confederation_Bernie
+			set_faction_name = Californian_Confederation
+			set_cosmetic_tag = South_Californian_Republic
+			hidden_effect = {
+				remove_ideas = Class_Conflict_Cali
+				remove_ideas = Workers_Congress
+				remove_ideas = Weak_Workers_Congress
+				remove_ideas = Californian_Collapse_Idea
+				JFR = {
+					remove_ideas = Californian_Collapse_Idea
+				}
+				ABG = {
+					remove_ideas = Californian_Collapse_Idea
+				}
+				NVD = {
+					remove_ideas = Californian_Collapse_Idea
+				}
+			}
+			remove_ideas = Californian_Collapse_Idea
+		}
+	}
+	focus = {
+		id = California_Reunited
+		icon = GFX_goal_Republic_Triumphant
+		cost = 5.00
+		x = 3
+		y = 4
+		prerequisite = {
+			focus = Fight_on_America
+		}
+		mutually_exclusive = {
+			focus = The_Four_Allies
+		}
+		available = {
+			has_war = no
+			ABG = {
+				exists = no
+			}
+			ACF = {
+				OR = {
+					exists = no
+					is_ally_with = PRA
+				}
+			}
+			JFR = {
+				OR = {
+					exists = no
+					is_ally_with = PRA
+				}
+			}
+			SAC = {
+				OR = {
+					exists = no
+					is_ally_with = PRA
+				}
+			}
+			PRC = {
+				OR = {
+					exists = no
+					is_ally_with = PRA
+				}
+			}
+			HLY = {
+				OR = {
+					exists = no
+					is_ally_with = PRA
+				}
+			}
+			CST = {
+				OR = {
+					exists = no
+					is_ally_with = PRA
+				}
+			}
+
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			load_focus_tree = Democratic_California
+			set_faction_name = Western_Legitimists
+			set_cosmetic_tag = Western_Bidenists
+			hidden_effect = {
+				remove_ideas = Class_Conflict_Cali
+				remove_ideas = Workers_Congress
+				remove_ideas = Weak_Workers_Congress
+				remove_ideas = Californian_Collapse_Idea
+			}
+		}
+	}
+}
+
+
+
+#Confederation of States
+
+focus_tree = {
+    id = The_New_Confederation
+    country = {
+	factor = 0
+    }
+    default = no
+    focus = {
+		id = Reunite_Southern_California
+		icon = GFX_focus_generic_treaty
+		cost = 2.00
+		x = 10
+		y = 0
+		prerequisite = {
+
+		}
+		completion_reward = {
+			ACF = { #California offers annexation
+				country_event = { id = California.33 days = 5 }
+			}
+		}
+	}
+	focus = {
+		id = The_Interior
+		icon = GFX_goal_generic_national_unity
+		cost = 2.00
+		x = 5
+		y = 1
+		prerequisite = {
+			focus = Reunite_Southern_California
+		}
+		completion_reward = {
+			add_stability = 0.15
+		}
+	}
+	focus = {
+		id = Stepping_down
+		icon = GFX_goal_Bernie_sad_moment
+		cost = 2.00
+		x = 5
+		y = 2
+		prerequisite = {
+			focus = The_Interior
+		}
+		completion_reward = {
+			retire_character = PRA_bernie_sanders
+			PRA_californian_congress = {
+				promote_character = yes
+			}
+			hidden_effect = {
+				news_event = { id = News_Events.6 days = 82 }
+			}
+		}
+	}
+	focus = {
+		id = Yang_Gang
+		icon = GFX_goal_Andrew_Yang
+		cost = 2.00
+		x = 0
+		y = 3
+		prerequisite = {
+			focus = Stepping_down
+		}
+		available = {
+			has_idea = Andrew_Yang
+		}
+		mutually_exclusive = {
+			focus = Schmidt_Libertarian
+		}
+		mutually_exclusive = {
+			focus = Duf_Sundheim_Presidency
+		}
+		completion_reward = {
+			retire_character = PRA_californian_congress
+			remove_ideas = Andrew_Yang
+			add_ideas = Generic_Vacant_Vice_President
+			PRA_andrew_yang = {
+				promote_character = yes
+			}
+		}
+	}
+	focus = {
+		id = Send_out_stimmies
+		icon = GFX_goal_Stimulus_Checks
+		cost = 10.00
+		x = 0
+		y = 4
+		prerequisite = {
+			focus = Yang_Gang
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = -50
+			add_ideas = Universal_Basic_Income
+		}
+	}
+	focus = {
+		id = Support_Alternative_Power
+		icon = GFX_goal_Alt_Energy
+		cost = 10.00
+		x = 0
+		y = 5
+		prerequisite = {
+			focus = Send_out_stimmies
+		}
+		completion_reward = {
+			add_timed_idea = {
+    			idea = Alternate_Power
+    			days = 180
+			}
+		}
+	}
+	focus = {
+		id = Finish_His_Reforms
+		icon = GFX_goal_Sanders_Legacy
+		cost = 2
+		x = 2
+		y = 4
+		prerequisite = {
+			focus = Yang_Gang
+		}
+		completion_reward = {
+			add_ideas = The_Embers_of_his_Flame
+			add_ideas = Fatima_Iqbal_Zubair
+			remove_ideas = Generic_Vacant_Vice_President
+		}
+	}
+	focus = {
+		id = Defy_Biden
+		icon = GFX_goal_Anti_Biden_Flag
+		cost = 10.00
+		x = 2
+		y = 5
+		prerequisite = {
+			focus = Finish_His_Reforms
+		}
+		completion_reward = {
+			add_timed_idea = {
+    			idea = Fuck_Joe
+    			days = 180
+			}
+		}
+	}
+	focus = {
+		id = Keep_Cali_Democratic
+		icon = GFX_goal_Work_with_Democrats
+		cost = 10.00
+		x = 1
+		y = 6
+		prerequisite = {
+			focus = Support_Alternative_Power
+		}
+		prerequisite = {
+			focus = Defy_Biden
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.15
+			}
+			add_ideas = DemocratCalifornia
+		}
+	}
+
+	focus = {
+		id = Schmidt_Libertarian
+		icon = GFX_goal_Scott_Schmidt
+		cost = 5
+		x = 5
+		y = 3
+		prerequisite = {
+			focus = Stepping_down
+		}
+		mutually_exclusive = {
+			focus = Yang_Gang
+		}
+		mutually_exclusive = {
+			focus = Duf_Sundheim_Presidency
+		}
+		completion_reward = {
+			add_ideas = PRA_StarChild
+			hidden_effect = {
+				remove_ideas = Generic_Vacant_Vice_President
+				remove_ideas = Andrew_Yang
+			}
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.1
+			}
+			set_politics = {
+				ruling_party = libertarian_right
+			}
+		}
+	}
+	focus = {
+		id = Cut_Taxes
+		icon = GFX_goal_Denounce_Big_Money
+		cost = 10.00
+		x = 6
+		y = 4
+		prerequisite = {
+			focus = Schmidt_Libertarian
+		}
+		completion_reward = {
+			add_ideas = Minimal_Taxes
+		}
+	}
+	focus = {
+		id = Reppeal_Gun_Laws
+		icon = GFX_goal_Repeal_Gun_Laws
+		cost = 10.00
+		x = 6
+		y = 5
+		prerequisite = {
+			focus = Cut_Taxes
+		}
+		completion_reward = {
+			add_stability = -0.07
+		}
+	}
+	focus = {
+		id = Work_With_Elon
+		icon = GFX_goal_Free_Market_Solutions
+		cost = 2.00
+		x = 4
+		y = 4
+		prerequisite = {
+			focus = Schmidt_Libertarian
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = To_the_moon
+		icon = GFX_goal_To_The_Moon
+		cost = 10.00
+		x = 4
+		y = 5
+		prerequisite = {
+			focus = Work_With_Elon
+		}
+		completion_reward = {
+			add_ideas = Encouraged_Market_Freedom
+		}
+	}
+	focus = {
+		id = Instill_Libertarian_Ideals
+		icon = GFX_goal_Work_with_Libertarians
+		cost = 10.00
+		x = 5
+		y = 6
+		prerequisite = {
+			focus = To_the_moon
+		}
+		prerequisite = {
+			focus = Reppeal_Gun_Laws
+		}
+		completion_reward = {
+			add_ideas = Legacy_of_the_Gold_Rush
+		}
+	}
+	focus = {
+		id = Duf_Sundheim_Presidency
+		icon = GFX_goal_Duf_Sundheim
+		cost = 2
+		x = 10
+		y = 3
+		prerequisite = {
+			focus = Stepping_down
+		}
+		mutually_exclusive = {
+			focus = Schmidt_Libertarian
+		}
+		mutually_exclusive = {
+			focus = Yang_Gang
+		}
+		completion_reward = {
+			hidden_effect = {
+				remove_ideas = Generic_Vacant_Vice_President
+				remove_ideas = Andrew_Yang
+			}
+			add_ideas = Shawn_Steel
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+			set_politics = {
+				ruling_party = republican
+			}
+		}
+	}
+	focus = {
+		id = Legacy_Of_Republican_California
+		icon = GFX_goal_Ronnie
+		cost = 10.00
+		x = 9
+		y = 4
+		prerequisite = {
+			focus = Duf_Sundheim_Presidency
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = Democrats_Ruined_California
+				days = 180
+			}
+		}
+	}
+	focus = {
+		id = Reaganomics_Works
+		icon = GFX_goal_Divert_California_Funds
+		cost = 10.00
+		x = 9
+		y = 5
+		prerequisite = {
+			focus = Legacy_Of_Republican_California
+		}
+		completion_reward = {
+			add_ideas = Reaganomics
+		}
+	}
+	focus = {
+		id = Repeal_Bernie_Reforms
+		icon = GFX_goal_Socialist_Books
+		cost = 2.00
+		x = 11
+		y = 4
+		prerequisite = {
+			focus = Duf_Sundheim_Presidency
+		}
+		completion_reward = {
+			add_stability = -0.1
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = Defy_Trump
+		icon = GFX_goal_Anti_Trump_Flag
+		cost = 10.00
+		x = 11
+		y = 5
+		prerequisite = {
+			focus = Repeal_Bernie_Reforms
+		}
+		completion_reward = {
+			add_timed_idea = {
+    			idea = Fuck_Donnie
+    			days = 180
+			}
+		}
+	}
+	focus = {
+		id = Republicanism_Makes_Sense
+		icon = GFX_goal_Work_with_Republicans
+		cost = 10.00
+		x = 10
+		y = 6
+		prerequisite = {
+			focus = Reaganomics_Works
+		}
+		prerequisite = {
+			focus = Defy_Trump
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Reaganomics
+			    add_idea = Legacy_of_Ronald_Reagan
+			}
+		}
+	}
+
+	focus = {
+		id = The_Exterior
+		icon = GFX_goal_generic_defence
+		cost = 2.00
+		x = 20
+		y = 1
+		prerequisite = {
+			focus = Reunite_Southern_California
+		}
+		completion_reward = {
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = Work_with_Jefferson
+		icon = GFX_goal_Jefferson_Meeting
+		cost = 2.00
+		x = 15
+		y = 2
+		prerequisite = {
+			focus = The_Exterior
+		}
+		completion_reward = {
+			add_political_power = 25
+			JFR = {
+				add_political_power = 25
+			}
+		}
+	}
+	focus = {
+		id = Yreka_Investments
+		icon = GFX_focus_mex_privatisation
+		cost = 2.00
+		x = 15
+		y = 3
+		prerequisite = {
+			focus = Work_with_Jefferson
+		}
+		completion_reward = {
+			JFR = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+    					type = arms_factory
+    					level = 1
+    					instant_build = yes
+    				}
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+    				}
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+    					type = industrial_complex
+    					level = 1
+    					instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Reunite_the_Roads
+		icon = GFX_goal_Try_A_Different_Route
+		cost = 2.00
+		x = 15
+		y = 4
+		prerequisite = {
+			focus = Yreka_Investments
+		}
+		completion_reward = {
+			JFR = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+    					type = infrastructure
+    					level = 2
+    					instant_build = yes
+    				}
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+    					type = infrastructure
+    					level = 2
+    					instant_build = yes
+    				}
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+    					type = infrastructure
+    					level = 2
+    					instant_build = yes
+    				}
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    				type = infrastructure
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+   					type = infrastructure
+   					level = 2
+    				instant_build = yes
+    			}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+    				type = infrastructure
+   					level = 2
+    				instant_build = yes
+    			}
+			}
+		}
+	}
+	focus = {
+		id = Work_with_Nevada
+		icon = GFX_goal_Adam_Laxalt
+		cost = 2.00
+		x = 20
+		y = 2
+		prerequisite = {
+			focus = The_Exterior
+		}
+		completion_reward = {
+			add_political_power = 25
+			NVD = {
+				add_political_power = 25
+			}
+		}
+	}
+	focus = {
+		id = Reno_Investments
+		icon = GFX_goal_Promote_Nevada_Industry
+		cost = 2.00
+		x = 20
+		y = 3
+		prerequisite = {
+			focus = Work_with_Nevada
+		}
+		completion_reward = {
+			NVD = {
+				add_ideas = PRA_Reno_Casinos
+			}
+		}
+	}
+	focus = {
+		id = Relieve_Nevada_Militias
+		icon = GFX_goal_National_Guard_Smaller
+		cost = 2.00
+		x = 20
+		y = 4
+		prerequisite = {
+			focus = Reno_Investments
+		}
+		completion_reward = {
+			NVD = {
+				add_manpower = 100000
+			}
+			add_manpower = -100000
+		}
+	}
+	focus = {
+		id = Restore_Cascadian_Democracy
+		icon = GFX_goal_Cascadian_War_Cry
+		cost = 2.00
+		x = 16
+		y = 5
+		prerequisite = {
+			focus = Relieve_Nevada_Militias
+		}
+		prerequisite = {
+			focus = Reunite_the_Roads
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = CAS
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = SAZ
+			}
+		}
+	}
+	focus = {
+		id = Montana_Sovereignty
+		icon = GFX_focus_MON_Father_Of_The_State
+		cost = 2.00
+		x = 18
+		y = 5
+		prerequisite = {
+			focus = Relieve_Nevada_Militias
+		}
+		prerequisite = {
+			focus = Reunite_the_Roads
+		}
+		completion_reward = {
+			create_wargoal = {
+    			type = puppet_wargoal_focus
+    			target = MON
+			}
+			hidden_effect = {
+				create_wargoal = {
+    				type = puppet_wargoal_focus
+    				target = LYM
+				}
+				create_wargoal = {
+	    			type = puppet_wargoal_focus
+    				target = BKF
+				}
+			}
+		}
+	}
+	focus = {
+		id = Subjugate_Nevada
+		icon = GFX_goal_Make_Nevada_Greater
+		cost = 2.00
+		x = 22
+		y = 5
+		prerequisite = {
+			focus = Relieve_Nevada_Militias
+		}
+		prerequisite = {
+			focus = Move_on_Texan_New_Mexico
+			focus = New_Mexico_for_Alliance
+		}
+		completion_reward = {
+			NVD = {
+				add_state_core = 419
+				add_state_core = 393
+				add_state_core = 487
+				add_state_core = 46
+				add_state_core = 491
+				add_state_core = 488
+				add_state_core = 117
+				add_state_core = 354
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = LAS
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = UTA
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = AFO
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = MOL
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = SIN
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = HOP
+			}
+		}
+	}
+	focus = {
+		id = Grant_Utah_lands
+		icon = GFX_goal_UTA_Mormon_Fire
+		cost = 2.00
+		x = 24
+		y = 5
+		prerequisite = {
+			focus = Relieve_Nevada_Militias
+		}
+		prerequisite = {
+			focus = Move_on_Texan_New_Mexico
+			focus = New_Mexico_for_Alliance
+		}
+		completion_reward = {
+			ABG = {
+				create_wargoal = {
+					type = annex_everything
+					target = UTA
+				}
+			}
+		}
+	}
+	focus = {
+		id = Work_with_Arizona_New_Mexico
+		icon = GFX_goal_Arizona_New_Mexico
+		cost = 2.00
+		x = 25
+		y = 2
+		prerequisite = {
+			focus = The_Exterior
+		}
+		completion_reward = {
+			add_political_power = 25
+			ABG = {
+				add_political_power = 25
+			}
+		}
+	}
+	focus = {
+		id = Move_on_Amerika_reich
+		icon = GFX_goal_kill_james_mason
+		cost = 2.00
+		x = 25
+		y = 3
+		prerequisite = {
+			focus = Work_with_Arizona_New_Mexico
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = HOP
+			}
+		}
+	}
+	focus = {
+		id = New_Mexico_for_Alliance
+		icon = GFX_goal_New_Mexico_Freedom
+		cost = 2.00
+		x = 24
+		y = 4
+		prerequisite = {
+			focus = Move_on_Amerika_reich
+		}
+		available = {
+			TEX = {
+				NOT = {
+					has_government = autocratic
+					has_government = authoritarian_left
+				}
+			}
+		}
+		mutually_exclusive = {
+			focus = Move_on_Texan_New_Mexico
+		}
+		completion_reward = {
+			TEX = {
+				country_event = { id = border_patrol.9 days = 10 }
+			}
+		}
+	}
+	focus = {
+		id = Move_on_Texan_New_Mexico
+		icon = GFX_goal_Texan_Coup
+		cost = 2.00
+		x = 26
+		y = 4
+		prerequisite = {
+			focus = Move_on_Amerika_reich
+		}
+		available = {
+			TEX = {
+				OR = {
+					has_government = autocratic
+					has_government = authoritarian_left
+				}
+			}
+		}
+		mutually_exclusive = {
+			focus = New_Mexico_for_Alliance
+		}
+		completion_reward = {
+			ABG = {
+				add_state_core = 335
+				add_state_core = 310
+				add_state_core = 249
+				create_wargoal = {
+					type = annex_everything
+					target = TEX
+				}
+			}
+		}
+	}
+}
+
+
+
+#Democratic Tree starts here
+
+
+
+focus_tree = {
+    id = Democratic_California
+    country = {
+	factor = 0
+    }
+    continuous_focus_position = { x = 5000 y = 15000 }
+    default = no
+    focus = {
+		id = The_Republic_Stands_Triumphant
+		icon = GFX_goal_Republic_Triumphant
+		cost = 2.00
+		x = 15
+		y = 0
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.15
+			set_cosmetic_tag = Western_Bidenists
+		}
+
+	}
+	focus = {
+		id = Election_of_2025
+		icon = GFX_goal_Californian_Election
+		cost = 5.00
+		x = 15
+		y = 1
+		prerequisite = {
+			focus = The_Republic_Stands_Triumphant
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.45 days = 10 }
+		}
+	}
+	focus = {
+		id = The_Democratic_Ticket
+		icon = GFX_goal_Democrat_Ticket
+		cost = 3.00
+		x = 15
+		y = 2
+		available = {
+			has_country_flag = Democrats_Favoured
+		}
+		prerequisite = {
+			focus = Election_of_2025
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.46 days = 5 }
+		}
+	}
+	focus = {
+		id = The_Lieutenant
+		icon = GFX_goal_Eleni_Koukalanis
+		cost = 5.00
+		x = 13
+		y = 3
+		available = {
+			has_country_flag = LT_Governor_Kounalakis
+		}
+		prerequisite = {
+			focus = The_Democratic_Ticket
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.15
+			}
+		}
+	}
+	focus = {
+		id = A_Woman_in_Power
+		icon = GFX_goal_A_Woman_in_Power
+		cost = 5.00
+		x = 13
+		y = 4
+		prerequisite = {
+			focus = The_Lieutenant
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.01
+		}
+	}
+	focus = {
+		id = Blind_eye_to_Corruption
+		icon = GFX_goal_Blind_Eye_to_Corruption
+		cost = 5.00
+		x = 13
+		y = 5
+		prerequisite = {
+			focus = A_Woman_in_Power
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Corruption_Rampant
+		}
+	}
+	focus = {
+		id = Consolidate_the_Establishment
+		icon = GFX_goal_Consolidate_the_Establishment
+		cost = 5.00
+		x = 13
+		y = 6
+		prerequisite = {
+			focus = Blind_eye_to_Corruption
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.05
+			add_war_support = -0.05
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.65
+			}
+			add_popularity = {
+				ideology = republican
+				popularity = 0.35
+			}
+		}
+	}
+	focus = {
+		id = Things_as_they_were
+		icon = GFX_goal_The_Return_of_America
+		cost = 5.00
+		x = 13
+		y = 7
+		prerequisite = {
+			focus = Consolidate_the_Establishment
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Corruption_Rampant
+			    add_idea = PRA_Corruption_is_as_American_as_Apple_Pie
+			}
+		}
+	}
+	focus = {
+		id = Celebrate_the_Establishment
+		icon = GFX_goal_Celebrate_the_Establishment
+		cost = 5.00
+		x = 15
+		y = 8
+		prerequisite = {
+			focus = Things_as_they_were
+			focus = Not_left_not_Right_But_Forward
+			focus = Lower_Homelessness
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_ideas = PRA_Establishment_Entrenched
+		}
+	}
+	focus = {
+		id = The_Governor
+		icon = GFX_goal_Gavin_Newsom
+		cost = 5.00
+		x = 17
+		y = 3
+		available = {
+			has_country_flag = Governor_Newsom
+		}
+		prerequisite = {
+			focus = The_Democratic_Ticket
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.15
+			}
+		}
+	}
+	focus = {
+		id = Shake_Hands_with_big_Tech
+		icon = GFX_goal_Shake_Hands_with_Big_Tech
+		cost = 5.00
+		x = 17
+		y = 4
+		prerequisite = {
+			focus = The_Governor
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Big_Tech
+		}
+	}
+	focus = {
+		id = Encourage_LGBTQ_Enlistment
+		icon = GFX_goal_Encourage_LGBTQ_Enlistment
+		cost = 5.00
+		x = 17
+		y = 5
+		prerequisite = {
+			focus = Shake_Hands_with_big_Tech
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Gay_Regiments
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = Raise_Taxes
+		icon = GFX_goal_Raise_Taxes
+		cost = 5.00
+		x = 17
+		y = 6
+		prerequisite = {
+			focus = Encourage_LGBTQ_Enlistment
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Californian_Taxes
+		}
+	}
+	focus = {
+		id = Lower_Homelessness
+		icon = GFX_goal_Lower_Homelessness
+		cost = 5.00
+		x = 17
+		y = 7
+		prerequisite = {
+			focus = Raise_Taxes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_manpower = 165248
+		}
+	}
+	focus = {
+		id = The_Philanthropist
+		icon = GFX_goal_Andrew_Yang
+		cost = 5.00
+		x = 15
+		y = 3
+		available = {
+			has_country_flag = Andrew_Yang_Gang
+		}
+		prerequisite = {
+			focus = The_Democratic_Ticket
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.15
+			}
+		}
+	}
+	focus = {
+		id = Alt_Power
+		icon = GFX_goal_Alt_Energy
+		cost = 5.00
+		x = 15
+		y = 4
+		prerequisite = {
+			focus = The_Philanthropist
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_timed_idea = {
+    			idea = Alternate_Power
+    			days = 180
+			}
+		}
+	}
+	focus = {
+		id = Stimulus_Checks
+		icon = GFX_goal_Stimulus_Checks
+		cost = 5.00
+		x = 15
+		y = 5
+		prerequisite = {
+			focus = Alt_Power
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = -50
+			add_ideas = Universal_Basic_Income
+		}
+	}
+	focus = {
+		id = Expand_the_Yang_Gang
+		icon = GFX_goal_Expand_the_Yang_Gang
+		cost = 5.00
+		x = 15
+		y = 6
+		prerequisite = {
+			focus = Stimulus_Checks
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Yang_Gang_Idealism
+		}
+	}
+	focus = {
+		id = Not_left_not_Right_But_Forward
+		icon = GFX_goal_Not_Left_Not_Right_but_Forward
+		cost = 5.00
+		x = 15
+		y = 7
+		prerequisite = {
+			focus = Expand_the_Yang_Gang
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = PRA_Yang_Gang_Idealism
+			    add_idea = PRA_Yang_Gang_Forwardism
+			}
+		}
+	}
+	focus = {
+		id = The_Republican_Ticket
+		icon = GFX_goal_Republican_Ticket
+		cost = 3.00
+		x = 5
+		y = 2
+		available = {
+			has_country_flag = Republicans_Favoured
+		}
+		prerequisite = {
+			focus = Election_of_2025
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.47 days = 5 }
+		}
+	}
+	focus = {
+		id = The_Libertarian
+		icon = GFX_goal_Scott_Schmidt
+		cost = 5.00
+		x = 3
+		y = 3
+		available = {
+			has_country_flag = Scott_Schmidt
+		}
+		prerequisite = {
+			focus = The_Republican_Ticket
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.20
+			}
+		}
+	}
+	focus = {
+		id = Repeal_Gun_Laws
+		icon = GFX_goal_Repeal_Gun_Laws
+		cost = 5.00
+		x = 3
+		y = 4
+		prerequisite = {
+			focus = The_Libertarian
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.70 days = 10 } #Repeal Fails
+		}
+	}
+	focus = {
+		id = Try_Harder
+		icon = GFX_goal_Try_Harder
+		cost = 5.00
+		x = 3
+		y = 5
+		prerequisite = {
+			focus = Repeal_Gun_Laws
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.71 days = 10 } #Repeal Fails Again
+		}
+	}
+	focus = {
+		id = Try_A_Different_Route
+		icon = GFX_goal_Try_A_Different_Route
+		cost = 5.00
+		x = 3
+		y = 6
+		prerequisite = {
+			focus = Try_Harder
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.72 days = 25 } #Repeal Works
+		}
+	}
+	focus = {
+		id = Promote_the_Free_Market
+		icon = GFX_goal_Free_Market_Solutions
+		cost = 5.00
+		x = 3
+		y = 7
+		prerequisite = {
+			focus = Try_A_Different_Route
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Encouraged_Market_Freedom
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = The_Nevadan #Hidden Caitlyn Jenner path
+		icon = GFX_goal_Adam_Laxalt
+		cost = 5.00
+		x = 7
+		y = 3
+		available = {
+			has_country_flag = Nevadan_Laxalt
+		}
+		prerequisite = {
+			focus = The_Republican_Ticket
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.15
+			}
+		}
+	}
+	focus = {
+		id = Promote_Nevada_Industry
+		icon = GFX_goal_Promote_Nevada_Industry
+		cost = 5.00
+		x = 7
+		y = 4
+		available = {
+			PRA_adam_laxalt = { is_country_leader = yes }
+		}
+		prerequisite = {
+			focus = The_Nevadan
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.15
+			452 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+			394 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    					type = industrial_complex
+    					level = 2
+    					instant_build = yes
+				}
+			}
+
+		}
+	}
+	focus = {
+		id = Ignore_California
+		icon = GFX_goal_Ignore_California
+		cost = 5.00
+		x = 7
+		y = 5
+		available = {
+			PRA_adam_laxalt = { is_country_leader = yes }
+		}
+		prerequisite = {
+			focus = Promote_Nevada_Industry
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.05
+			add_political_power = -25
+		}
+	}
+	focus = {
+		id = Divert_Californian_Funds
+		icon = GFX_goal_Divert_California_Funds
+		cost = 5.00
+		x = 7
+		y = 6
+		available = {
+			PRA_adam_laxalt = { is_country_leader = yes }
+		}
+		prerequisite = {
+			focus = Ignore_California
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Funds_Diverted
+		}
+	}
+	focus = { #Imagine having a focus that breaks a country, but no one knows because no one plays the path
+		id = Make_Nevada_Greater
+		icon = GFX_goal_Make_Nevada_Greater
+		cost = 5.00
+		x = 7
+		y = 7
+		available = {
+			PRA_adam_laxalt = { is_country_leader = yes }
+		}
+		prerequisite = {
+			focus = Divert_Californian_Funds
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			NVD = {
+				add_state_core = 452
+				add_state_core = 394
+				add_state_core = 419
+				add_state_core = 393
+				add_state_core = 487
+				add_state_core = 46
+				add_state_core = 488
+				add_state_core = 117
+				add_state_core = 354
+				add_ideas = PRA_Funds_Diverted_Nevada
+				puppet = PRA
+				set_cosmetic_TAG = Nevada_Western_Bidenists
+				If = {
+					Limit = {
+						452 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 452
+				}
+				If = {
+					Limit = {
+						394 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 394
+				}
+				If = {
+					Limit = {
+						419 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 419
+				}
+				If = {
+					Limit = {
+						393 = {
+							is_controlled_by = PRA
+						}	
+					}
+					transfer_state = 393
+				}
+				If = {
+					Limit = {
+						487 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 487
+				}
+				If = {
+					Limit = {
+						46 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 46
+				}
+				If = {
+					Limit = {
+						491 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 491
+				}
+				If = {
+					Limit = {
+						488 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 488
+				}
+				If = {
+					Limit = {
+						117 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 117
+				}
+				If = {
+					Limit = {
+						354 = {
+							is_controlled_by = PRA
+						}
+					}
+					transfer_state = 354
+				}
+			}
+			set_cosmetic_TAG = Bidenist_Californian_Puppet
+			NVD = { change_tag_from = PRA }
+		}
+	}
+	focus = {
+		id = The_Terminator
+		icon = GFX_goal_Arnold_Schwarzenegger
+		cost = 5.00
+		x = 5
+		y = 3
+		available = {
+			has_country_flag = Arnie_the_Terminator
+		}
+		prerequisite = {
+			focus = The_Republican_Ticket
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.30
+			}
+		}
+	}
+	focus = {
+		id = A_Strongman
+		icon = GFX_goal_A_Strongman
+		cost = 5.00
+		x = 5
+		y = 4
+		prerequisite = {
+			focus = The_Terminator
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_war_support = 0.15
+		}
+	}
+	focus = {
+		id = For_A_Strong_California
+		icon = GFX_goal_For_a_strong_California
+		cost = 5.00
+		x = 5
+		y = 5
+		prerequisite = {
+			focus = A_Strongman
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Strongman_Idealism
+		}
+	}
+	focus = {
+		id = Naturalize_Current_Immigrants
+		icon = GFX_goal_Neutralise_Current_Immigrants
+		cost = 5.00
+		x = 5
+		y = 6
+		prerequisite = {
+			focus = For_A_Strong_California
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = PRA_Naturalization
+				days = 360
+			}
+		}
+	}
+	focus = {
+		id = Work_with_Democrats
+		icon = GFX_goal_Work_with_Democrats_Grey
+		cost = 5.00
+		x = 5
+		y = 7
+		prerequisite = {
+			focus = Naturalize_Current_Immigrants
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.05
+			}
+			add_stability = 0.15
+		}
+	}
+	focus = {
+		id = Speak_out_Against_Trump
+		icon = GFX_goal_Anti_Trump_Flag
+		cost = 5.00
+		x = 5
+		y = 8
+		prerequisite = {
+			focus = Work_with_Democrats
+			focus = Promote_the_Free_Market
+			focus = Make_Nevada_Greater
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Fuck_Donnie
+		}
+	}
+	focus = {
+		id = The_Savior_of_California
+		icon = GFX_goal_Reelection_of_Bernie
+		cost = 2.00
+		x = 25
+		y = 2
+		available = {
+			has_country_flag = Continued_the_Bern
+		}
+		prerequisite = {
+			focus = Election_of_2025
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = I_know_who_is_Corrupt
+		icon = GFX_goal_I_knew_who_is_corrupt
+		cost = 2.00
+		x = 22
+		y = 3
+		prerequisite = {
+			focus = The_Savior_of_California
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_manpower = -2500
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.1
+			}
+		}
+	}
+	focus = {
+		id = And_May_God_Have_Mercy_on_your_soul
+		icon = GFX_goal_and_may_god_have_mercy
+		cost = 2.00
+		x = 22
+		y = 4
+		prerequisite = {
+			focus = I_know_who_is_Corrupt
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.4
+			}
+			add_manpower = -10000
+		}
+	}
+	focus = {
+		id = Crack_down_on_the_old_Government
+		icon = GFX_goal_crack_down_on_the_old_government
+		cost = 2.00
+		x = 22
+		y = 5
+		prerequisite = {
+			focus = And_May_God_Have_Mercy_on_your_soul
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PRA_Crackdown_on_Socialists
+		}
+	}
+	focus = {
+		id = A_Progressive_America
+		icon = GFX_goal_A_Progressive_America
+		cost = 2.00
+		x = 28
+		y = 3
+		prerequisite = {
+			focus = The_Savior_of_California
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Progressive_America
+			add_ideas = PRA_Californian_Taxes
+		}
+	}
+	focus = {
+		id = Medicare_for_all
+		icon = GFX_goal_Medicare_for_All
+		cost = 2.00
+		x = 27
+		y = 4
+		prerequisite = {
+			focus = A_Progressive_America
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Medicare_4_all
+		}
+	}
+	focus = {
+		id = Free_College
+		icon = GFX_goal_Pay_Student_Tuitions
+		cost = 2.00
+		x = 27
+		y = 5
+		prerequisite = {
+			focus = Medicare_for_all
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Free_College
+		}
+	}
+	focus = {
+		id = Cut_down_on_surveillance
+		icon = GFX_goal_Cut_Down_on_Surveillance
+		cost = 2.00
+		x = 29
+		y = 4
+		prerequisite = {
+			focus = A_Progressive_America
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = -15
+		}
+	}
+	focus = {
+		id = A_New_Civil_Rights_Bill
+		icon = GFX_goal_A_New_Civil_Right_Bill
+		cost = 2.00
+		x = 29
+		y = 5
+		prerequisite = {
+			focus = Cut_down_on_surveillance
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.15
+			add_political_power = 120
+		}
+	}
+	focus = {
+		id = Put_down_the_Axe
+		icon = GFX_goal_put_down_the_axe
+		cost = 2.00
+		x = 25
+		y = 6
+		prerequisite = {
+			focus = A_New_Civil_Rights_Bill
+		}
+		prerequisite = {
+			focus = Free_College
+		}
+		prerequisite = {
+			focus = Crack_down_on_the_old_Government
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = Address_claims_of_Illegitimacy
+		icon = GFX_goal_Bernie_sad_moment
+		cost = 2.00
+		x = 25
+		y = 7
+		prerequisite = {
+			focus = Put_down_the_Axe
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = -0.2
+		}
+	}
+	focus = {
+		id = Retire_In_Peace
+		icon = GFX_goal_Happy_Bernie
+		cost = 2.00
+		x = 25
+		y = 8
+		prerequisite = {
+			focus = Address_claims_of_Illegitimacy
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.25
+			retire_character = PRA_bernie_sanders
+			PRA_karren_bass = {
+				promote_character = yes
+			}
+			hidden_effect = {
+				news_event = { id = News_events.17 days = 1 }
+				news_event = { id = News_Events.6 days = 720 }
+			}
+		}
+	}
+	focus = {
+		id = Work_with_Washington
+		icon = GFX_CAN_Help_Biden
+		cost = 2.00
+		x = 40
+		y = 0
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			country_exists = FRA
+		}
+		completion_reward = {
+			army_experience = 25
+			add_command_power = 25
+
+		}
+	}
+	focus = {
+		id = The_last_Bastion_of_Hope
+		icon = GFX_goal_generic_fortify_city
+		cost = 2.00
+		x = 42
+		y = 0
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			NOT = {
+				country_exists = FRA
+			}
+		}
+		completion_reward = {
+			add_war_support = 0.15
+		}
+	}
+	focus = {
+		id = Meet_in_the_Middle
+		icon = GFX_goal_generic_military_deal
+		cost = 2.00
+		x = 40
+		y = 1
+		prerequisite = {
+			focus = Work_with_Washington
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Legitimist_Fervor
+		}
+	}
+	focus = {
+		id = From_Sea_to_shining_Sea
+		icon = GFX_focus_MON_America_Needed_No_More
+		cost = 2.00
+		x = 42
+		y = 1
+		prerequisite = {
+			focus = The_last_Bastion_of_Hope
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = The_Remnants_of_Old_America
+		}
+	}
+	focus = {
+		id = Deal_With_The_Neighbors
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		cost = 2.00
+		x = 41
+		y = 2
+		available = {
+			OR = {
+				has_completed_focus = The_Savior_of_California 
+				has_completed_focus = The_Lieutenant 
+				has_completed_focus = The_Governor 
+				has_completed_focus = The_Philanthropist 
+				has_completed_focus = The_Nevadan 
+				has_completed_focus = The_Terminator 
+				has_completed_focus = The_Libertarian 
+			}
+		}		
+		prerequisite = {
+			focus = From_Sea_to_shining_Sea
+			focus = Meet_in_the_Middle
+		}
+		ai_will_do = { 
+			factor = 10
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = The_Fascist_Menace
+		icon = GFX_focus_For_Aryans
+		cost = 2.00
+		x = 37
+		y = 3
+		prerequisite = {
+			focus = Deal_With_The_Neighbors
+		}
+		ai_will_do = { 
+			factor = 20
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = Free_The_Tribes
+		icon = GFX_goal_kill_james_mason
+		cost = 2.00
+		x = 37
+		y = 4
+		prerequisite = {
+			focus = The_Fascist_Menace
+		}
+		ai_will_do = { 
+			factor = 30
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = HOP
+			}
+		}
+	}
+	focus = {
+		id = Reunite_The_Pacific_Costline
+		icon = GFX_focus_MON_Intervene_In_Cascadia
+		cost = 2.00
+		x = 37
+		y = 5
+		prerequisite = {
+			focus = Free_The_Tribes
+		}
+		ai_will_do = { 
+			factor = 50
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = CAS
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = LIB
+			}
+		}
+	}
+	focus = {
+		id = We_Are_All_Americans
+		icon = GFX_goal_Fight_for_Freedom
+		cost = 2.00
+		x = 36
+		y = 6
+		prerequisite = {
+			focus = Reunite_The_Pacific_Costline
+		}
+		mutually_exclusive = {
+			focus = No_Sympathy_For_The_Devil
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = Fascists_in_the_Military
+				days = 360
+			}
+		}
+	}
+	focus = {
+		id = No_Sympathy_For_The_Devil
+		icon = GFX_goal_Down_with_the_Black_Swastika
+		cost = 2.00
+		x = 38
+		y = 6
+		prerequisite = {
+			focus = Reunite_The_Pacific_Costline
+		}
+		mutually_exclusive = {
+			focus = We_Are_All_Americans
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = Stamp_out_American_Fascism
+				days = 180
+			}
+		}
+	}
+	focus = {
+		id = Recognize_Molossian_Claims
+		icon = GFX_goal_MOL_Birth_of_a_Nation
+		cost = 2.00
+		x = 35
+		y = 3
+		prerequisite = {
+			focus = Deal_With_The_Neighbors
+		}
+		mutually_exclusive = {
+			focus = No_More_Microstates
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			diplomatic_relation = {
+    			country = MOL
+   				relation = non_aggression_pact
+    			active = yes
+			}
+			diplomatic_relation = {
+    			country = LAS
+   				relation = non_aggression_pact
+    			active = yes
+			}
+			diplomatic_relation = {
+    			country = AFO
+   				relation = non_aggression_pact
+    			active = yes
+			}
+		}
+	}
+	focus = {
+		id = Offer_Autonomy_For_Subjugation
+		icon = GFX_goal_generic_intelligence_exchange
+		cost = 2.00
+		x = 35
+		y = 4
+		prerequisite = {
+			focus = Recognize_Molossian_Claims
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			MOL = {
+				country_event = { id = California.60 days = 5 }
+			}
+			LAS = {
+				country_event = { id = California.60 days = 5 }
+			}
+			AFO = {
+				country_event = { id = California.60 days = 5 }
+			}
+		}
+	}
+	focus = {
+		id = Calling_Fellow_Lovers_Of_Liberty
+		icon = GFX_goal_support_democracy
+		cost = 2.00
+		x = 35
+		y = 5
+		prerequisite = {
+			focus = Offer_Autonomy_For_Subjugation
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			Every_state = {
+    			Limit = { is_core_of = LAS}
+				Add_core_of = PRA
+			}
+			Every_state = {
+    			Limit = { is_core_of = MOL}
+				Add_core_of = PRA
+			}
+			Every_state = {
+    			Limit = { is_core_of = AFO}
+				Add_core_of = PRA
+			}
+
+		}
+	}
+	focus = {
+		id = No_More_Microstates
+		icon = GFX_goal_MOL_What_Now
+		cost = 2.00
+		x = 33
+		y = 3
+		prerequisite = {
+			focus = Deal_With_The_Neighbors
+		}
+		mutually_exclusive = {
+			focus = Recognize_Molossian_Claims
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_war_support = 0.07
+		}
+	}
+	focus = {
+		id = Infiltrate_The_Cities
+		icon = GFX_focus_prc_infiltration
+		cost = 2.00
+		x = 33
+		y = 4
+		prerequisite = {
+			focus = No_More_Microstates
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			MOL = {
+				add_stability = -0.15
+				add_war_support = -0.15
+				add_political_power = -50
+			}
+			LAS = {
+				add_stability = -0.15
+				add_war_support = -0.15
+				add_political_power = -50
+			}
+			AFO = {
+				add_stability = -0.15
+				add_war_support = -0.15
+				add_political_power = -50
+			}
+		}
+	}
+	focus = {
+		id = Move_in_on_City_States
+		icon = GFX_goal_MOL_Work_With
+		cost = 2.00
+		x = 33
+		y = 5
+		prerequisite = {
+			focus = Infiltrate_The_Cities
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = MOL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = AFO
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = End_The_Unabomber_Once_And_For_All
+		icon = GFX_goal_Focus_GROG_BOYS
+		cost = 2.00
+		x = 34
+		y = 6
+		prerequisite = {
+			focus = Move_in_on_City_States
+			focus = Calling_Fellow_Lovers_Of_Liberty
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = SIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = UTA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = Offer_Reunification_To_Alaska
+		icon = GFX_goal_generic_improve_relations
+		cost = 2.00
+		x = 41
+		y = 3
+		prerequisite = {
+			focus = Deal_With_The_Neighbors
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			ALA = {
+				country_event = { id = California.40 days = 5 }
+			}
+		}
+	}
+	focus = {
+		id = Alaskan_Oil
+		icon = GFX_goal_generic_oil_refinery
+		cost = 2.00
+		x = 41
+		y = 4
+		prerequisite = {
+			focus = Offer_Reunification_To_Alaska
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			ALA = {
+				give_resource_rights = {
+					receiver = PRA
+					state = 2
+				}
+				give_resource_rights = {
+					receiver = PRA
+					state = 11
+				}
+				give_resource_rights = {
+					receiver = PRA
+					state = 14
+				}
+				give_resource_rights = {
+					receiver = PRA
+					state = 16
+				}
+				give_resource_rights = {
+					receiver = PRA
+					state = 96
+				}
+				give_resource_rights = {
+					receiver = PRA
+					state = 404
+				}
+			}
+		}
+	}
+	focus = {
+		id = Offer_Reunification_To_Hawaii
+		icon = GFX_goal_generic_improve_relations
+		cost = 2.00
+		x = 43
+		y = 3
+		prerequisite = {
+			focus = Deal_With_The_Neighbors
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			PAC = {
+				country_event = { id = California.41 days = 5 }
+			}
+		}
+	}
+	focus = {
+		id = Lessons_From_Old_Maui
+		icon = GFX_focus_generic_home_defense
+		cost = 2.00
+		x = 43
+		y = 4
+		prerequisite = {
+			focus = Offer_Reunification_To_Hawaii
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			PAC = {
+				add_stability = 0.05
+			}
+		}
+	}
+	focus = {
+		id = Recall_the_Pacific_Remnants
+		icon = GFX_goal_Guy_with_Sword_flag
+		cost = 2.00
+		x = 42
+		y = 5
+		prerequisite = {
+			focus = Lessons_From_Old_Maui
+			focus = Alaskan_Oil
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_manpower = 100000
+		}
+	}
+	focus = {
+		id = Recommission_Surrendered_Ships
+		icon = GFX_goal_pc_shipping
+		cost = 2.00
+		x = 40
+		y = 6
+		prerequisite = {
+			focus = Recall_the_Pacific_Remnants
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			#Add a navy
+			PAC = {
+				transfer_navy = {
+					target = PRA
+				}
+			}
+		}
+	}
+	focus = {
+		id = Welcome_back_Marines
+		icon = GFX_goal_pc_marine
+		cost = 2.00
+		x = 42
+		y = 6
+		prerequisite = {
+			focus = Recall_the_Pacific_Remnants
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = PAC_home_of_the_marines
+			PAC = {
+				remove_ideas = PAC_home_of_the_marines
+			}
+		}
+	}
+	focus = {
+		id = Work_With_Locals
+		icon = GFX_goal_MOL_variations
+		cost = 2.00
+		x = 44
+		y = 6
+		prerequisite = {
+			focus = Recall_the_Pacific_Remnants
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			Every_state = {
+    			Limit = { is_core_of = ALA }
+				Add_core_of = PRA
+			}
+			Every_state = {
+    			Limit = { is_core_of = PAC }
+				Add_core_of = PRA
+			}
+		}
+	}
+	focus = {
+		id = Skirmishes_in_the_Rockes
+		icon = GFX_goal_Hunters
+		cost = 2.00
+		x = 46
+		y = 3
+		prerequisite = {
+			focus = Deal_With_The_Neighbors
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = Put_Down_The_ILFM
+		icon = GFX_goal_ILFM_Support
+		cost = 2.00
+		x = 45
+		y = 4
+		prerequisite = {
+			focus = Skirmishes_in_the_Rockes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = The_Montana_Question
+		icon = GFX_focus_MON_Take_Over_The_National_Guard
+		cost = 2.00
+		x = 47
+		y = 4
+		prerequisite = {
+			focus = Skirmishes_in_the_Rockes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			IF ={
+				limit = {
+					MON = {
+						has_government = democrat
+					}
+				}
+				MON = {
+					country_event = { id = California.42 days = 5 }
+				}
+			}
+			else = {
+				create_wargoal = {
+					target = MON
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LYM
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = BKF
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = Imprison_Bullock_and_Stankiewicz
+		icon = GFX_focus_MON_Father_Of_The_State
+		cost = 2.00
+		x = 46
+		y = 6
+		prerequisite = {
+			focus = The_Montana_Question
+			focus = Put_Down_The_ILFM
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			NOT = {
+				country_exists = MON
+				country_exists = IDA
+			}
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = Bring_the_Albertans_to_the_table
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		cost = 2.00
+		x = 49
+		y = 5
+		prerequisite = {
+			focus = The_Montana_Question
+		}
+		available = {
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			white_peace = WPC
+			add_to_faction = WPC
+		}
+	}
+	focus = {
+		id = A_Loyal_Canada
+		icon = GFX_goal_Loyal_Canada
+		cost = 2.00
+		x = 49
+		y = 6
+		prerequisite = {
+			focus = Bring_the_Albertans_to_the_table
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			puppet = WPC
+			WPC = {
+				set_cosmetic_tag = American_Canada
+			}
+		}
+	}
+	focus = {
+		id = A_Reunited_Pacific
+		icon = GFX_goal_Allagash_or_War
+		cost = 2.00
+		x = 42
+		y = 7
+		prerequisite = {
+			focus = Work_With_Locals
+		}
+		prerequisite = {
+			focus = Welcome_back_Marines
+		}
+		prerequisite = {
+			focus = Recommission_Surrendered_Ships
+		}
+		prerequisite = {
+			focus = Imprison_Bullock_and_Stankiewicz
+		}
+		prerequisite = {
+			focus = End_The_Unabomber_Once_And_For_All
+		}
+		prerequisite = {
+			focus = No_Sympathy_For_The_Devil
+			focus = We_Are_All_Americans
+		}
+		available = {
+			NOT = {
+				country_exists = CAS
+				country_exists = MON
+				country_exists = LAS
+				country_exists = HOP
+				country_exists = MOL
+				country_exists = UTA
+			}
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.15
+			Every_state = {
+    			Limit = { is_controlled_by = PRA }
+				Add_core_of = PRA
+			}
+		}
+	}
+	focus = {
+		id = Position_troops_in_New_Mexico
+		icon = GFX_goal_New_Mexico_Freedom
+		cost = 2.00
+		x = 39
+		y = 8
+		prerequisite = {
+			focus = A_Reunited_Pacific
+		}
+		mutually_exclusive = {
+			focus = Send_Diplomats_to_Texas
+		}
+		available = {
+			TEX = {
+				NOT = {
+					has_government = Democrat
+				}
+			}
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = Prepare_For_Invasion
+		icon = GFX_goal_mr_peanut
+		cost = 2.00
+		x = 37
+		y = 9
+		prerequisite = {
+			focus = Position_troops_in_New_Mexico
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Texan_Invasion_prep
+		}
+	}
+	focus = {
+		id = Disregard_Texan_Sovereignty
+		icon = GFX_goal_National_Guard_Smaller
+		cost = 2.00
+		x = 38
+		y = 10
+		prerequisite = {
+			focus = Prepare_For_Invasion
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			TEX = {
+				add_ideas = Bidenist_Border_Crossings
+				add_stability = -0.05
+			}
+		}
+	}
+	focus = {
+		id = Meet_with_Oklahoma_and_Lousiana_Seperatists
+		icon = GFX_goal_Generic_Volunteer_Corps
+		cost = 2.00
+		x = 41
+		y = 9
+		prerequisite = {
+			focus = Position_troops_in_New_Mexico
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			country_event = { id = California.43 days = 5 } #When War Starts with Texas Oklahoma and Lousiana can break free under Democrats
+		}
+	}
+	focus = {
+		id = Secure_Loyal_Oil
+		icon = GFX_goal_Loyal_Oil_Exxon_Mobile
+		cost = 2.00
+		x = 40
+		y = 10
+		prerequisite = {
+			focus = Meet_with_Oklahoma_and_Lousiana_Seperatists
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_resource = {
+			    type = oil
+			    amount = 24
+			    state = 3
+			}
+		}
+	}
+	focus = {
+		id = Launch_The_Coup
+		icon = GFX_goal_Texan_Coup
+		cost = 2.00
+		x = 39
+		y = 11
+		prerequisite = {
+			focus = Secure_Loyal_Oil
+		}
+		prerequisite = {
+			focus = Disregard_Texan_Sovereignty
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			LOU = {
+				transfer_state = 306
+				transfer_state = 312
+				set_cosmetic_tag = Louisiana_Feds
+			}
+			OKL = {
+				transfer_state = 272
+				transfer_state = 259
+				transfer_state = 258
+				transfer_state = 278
+				set_cosmetic_tag = Oklahoma_Feds
+			}
+			BET = {
+				transfer_state = 249
+				transfer_state = 143
+				set_cosmetic_tag = Texan_Feds
+			}
+			puppet = BET
+			puppet = OKL
+			puppet = LOU
+			declare_war_on = {
+			    target = TEX
+			    type = annex_everything
+			}
+			hidden_effect = {
+				LOU = {
+					set_politics = {
+						ruling_party = democrat
+					}
+				}
+				OKL = {
+					set_politics = {
+						ruling_party = democrat
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Exploit_their_Disadvantages
+		icon = GFX_goal_Free_Texan_Army_Coup
+		cost = 2.00
+		x = 37
+		y = 11
+		prerequisite = {
+			focus = Secure_Loyal_Oil
+		}
+		prerequisite = {
+			focus = Disregard_Texan_Sovereignty
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			puppet = BET
+			puppet = OKL
+			puppet = LOU
+			hidden_effect = {
+				LOU = {
+					set_politics = {
+					ruling_party = democrat
+					}
+					set_cosmetic_tag = Louisiana_Feds
+
+				}
+				OKL = {
+					set_politics = {
+					ruling_party = democrat
+					}
+					set_cosmetic_tag = Oklahoma_Feds
+				}
+				BET = {
+					set_cosmetic_tag = Texan_Feds
+				}
+				declare_war_on = {
+    				target = CRN
+				    type = annex_everything
+				}
+				declare_war_on = {
+    				target = CRU
+				    type = annex_everything
+				}
+				declare_war_on = {
+    				target = FTA
+				    type = annex_everything
+				}
+				declare_war_on = {
+    				target = FAL
+				    type = annex_everything
+				}
+				declare_war_on = {
+    				target = BSH
+				    type = annex_everything
+				}
+				declare_war_on = {
+    				target = TEX
+				    type = annex_everything
+				}
+				declare_war_on = {
+    				target = TEX
+				    type = annex_everything
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = Send_Diplomats_to_Texas
+		icon = GFX_goal_generic_intelligence_exchange
+		cost = 2.00
+		x = 45
+		y = 8
+		prerequisite = {
+			focus = A_Reunited_Pacific
+		}
+		mutually_exclusive = {
+			focus = Position_troops_in_New_Mexico
+		}
+		available = {
+			TEX = {
+				has_government = Democrat
+			}
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_stability = 0.05
+			TEX = {
+				add_stability = 0.05
+				add_political_power = 25
+				add_popularity = {
+					ideology = democrat
+					popularity = 0.1
+				}
+			}
+		}
+	}
+	focus = {
+		id = Work_With_Texans
+		icon = GFX_goal_Beto_ORourke_Victory
+		cost = 2.00
+		x = 43
+		y = 9
+		prerequisite = {
+			focus = Send_Diplomats_to_Texas
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			TEX = {
+				add_popularity = {
+					ideology = democrat
+					popularity = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = Offer_Unprecedented_Autonomy
+		icon = GFX_focus_tex_bigot
+		cost = 2.00
+		x = 44
+		y = 10
+		prerequisite = {
+			focus = Work_With_Texans
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			TEX = {
+				add_popularity = {
+					ideology = democrat
+					popularity = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = Joint_Military_Excersizes
+		icon = GFX_focus_generic_military_mission
+		cost = 2.00
+		x = 47
+		y = 9
+		prerequisite = {
+			focus = Send_Diplomats_to_Texas
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			army_experience = 50
+			TEX = {
+				army_experience = 50
+			}
+		}
+	}
+	focus = {
+		id = Texan_Traditions
+		icon = GFX_focus_tex_gun
+		cost = 2.00
+		x = 46
+		y = 10
+		prerequisite = {
+			focus = Joint_Military_Excersizes
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = Texan_Military_Traditions
+			TEX = {
+				add_ideas = Texan_Military_Traditions
+			}
+		}
+	}
+	focus = {
+		id = Texan_American_Friendship_Treaty
+		icon = GFX_focus_generic_treaty
+		cost = 2.00
+		x = 45
+		y = 11
+		prerequisite = {
+			focus = Texan_Traditions
+		}
+		prerequisite = {
+			focus = Offer_Unprecedented_Autonomy
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			TEX = {
+				country_event = { id = California.53 days = 10 }
+			}
+		}
+	}
+	focus = {
+		id = Rejoin_Legitimists
+		icon = GFX_goal_Biden_and_cop_saluting
+		cost = 2.00
+		x = 40
+		y = 12
+		prerequisite = {
+			focus = Texan_American_Friendship_Treaty
+			focus = Launch_The_Coup
+			focus = Exploit_their_Disadvantages
+		}
+		available = {
+			country_exists = FRA
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			dismantle_faction = yes
+			FRA = {
+				add_to_faction = PRA
+			}
+
+		}
+	}
+	focus = {
+		id = Raise_Atlantic_Regiments
+		icon = GFX_goal_pc_draft
+		cost = 2.00
+		x = 42
+		y = 12
+		prerequisite = {
+			focus = Texan_American_Friendship_Treaty
+			focus = Launch_The_Coup
+			focus = Exploit_their_Disadvantages
+		}
+		available = {
+			NOT = {
+				country_exists = FRA
+			}
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			division_template = {
+				name = "Bidenist Remnants"
+				is_locked = yes
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st ''Kamala'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.6" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"3rd ''Biden'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.7" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"2nd ''Clinton'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.4" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"1st ''Obama'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.6" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"5th ''McConnell'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.9" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"6th ''Roosevelt'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.5" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"1st American Restorationist Front\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.3" 
+					owner = PRA
+				}
+				create_unit = {
+					division = "name = \"7th ''Shermanite'' Division\" division_template = \"Bidenist Remnants\" start_experience_factor = 0.1" 
+					owner = PRA
+				}
+			}
+		}
+	}
+	focus = {
+		id = Help_Reunite_The_East_Coast
+		icon = GFX_goal_Crush_Rebels
+		cost = 2.00
+		x = 39
+		y = 13
+		prerequisite = {
+			focus = Raise_Atlantic_Regiments
+			focus = Rejoin_Legitimists
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = VIR
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = RVR
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = OBX
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KFC
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = BOS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ARC
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = Clean_The_Great_Lakes
+		icon = GFX_goal_Boog_Shield
+		cost = 2.00
+		x = 37
+		y = 13
+		prerequisite = {
+			focus = Raise_Atlantic_Regiments
+			focus = Rejoin_Legitimists
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = DET
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ISA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KMT
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = AFS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIN
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = March_to_Georgia
+		icon = GFX_goal_attack_csa
+		cost = 2.00
+		x = 41
+		y = 13
+		prerequisite = {
+			focus = Raise_Atlantic_Regiments
+			focus = Rejoin_Legitimists
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = CSA
+				type = annex_everything
+			}
+			hidden_EFFECT = {
+				create_wargoal = {
+					target = FLO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = LGB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KKK
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = APA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = AFR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = CSB
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ZIO
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = RMV
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = JEB
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = Finish_Trump
+		icon = GFX_goal_Anti_Trump
+		cost = 2.00
+		x = 43
+		y = 13
+		prerequisite = {
+			focus = Raise_Atlantic_Regiments
+			focus = Rejoin_Legitimists
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = USA
+				type = annex_everything
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = NPA
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = KAN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = NBR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = DAK
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = MNS
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = IOW
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = Reunite_America
+		icon = GFX_goal_We_do_a_Little_Trolling
+		cost = 2.00
+		x = 42
+		y = 14
+		prerequisite = {
+			focus = Finish_Trump
+		}
+		prerequisite = {
+			focus = March_to_Georgia
+		}
+		prerequisite = {
+			focus = Clean_The_Great_Lakes
+		}
+		prerequisite = {
+			focus = Help_Reunite_The_East_Coast
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			unlock_decision_category_tooltip = American_reunification
+			unlock_decision_tooltip = reunification_ultimatum
+			unlock_decision_tooltip = reunification_wars
+			unlock_decision_tooltip = integrate_state
+			set_country_flag = {
+    				flag = reunification_start
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = Two_Americas
+		icon = GFX_goal_Diocletian
+		cost = 2.00
+		x = 41
+		y = 15
+		prerequisite = {
+			focus = Reunite_America
+		}
+		mutually_exclusive = {
+			focus = Bend_the_Knee
+			focus = Restore_the_Mantle
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			FRA = {
+				country_event = { id = California.44 days = 5 }
+			}
+		}
+	}
+	focus = {
+		id = Restore_the_Mantle
+		icon = GFX_goal_Republic_Triumphant
+		cost = 2.00
+		x = 45
+		y = 15
+		prerequisite = {
+			focus = Reunite_America
+		}
+		mutually_exclusive = {
+			focus = Bend_the_Knee
+			focus = Two_Americas
+		}
+		available = {
+			NOT = {
+				country_exists = FRA
+			}
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			set_cosmetic_tag = PRA_United_States_of_America
+			IF = {
+				limit = {
+					TEX = {
+						is_puppet_of = PRA
+					}
+				}
+				PRA = {
+					annex_country = {
+						target = TEX
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					OKL = {
+						is_puppet_of = PRA
+					}
+				}
+				PRA = {
+					annex_country = {
+						target = OKL
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					LOU = {
+						is_puppet_of = PRA
+					}
+				}
+				PRA = {
+					annex_country = {
+						target = LOU
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					PAC = {
+						is_puppet_of = PRA
+					}
+				}
+				PRA = {
+					annex_country = {
+						target = PAC
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ALA = {
+						is_puppet_of = PRA
+					}
+				}
+				PRA = {
+					annex_country = {
+						target = ALA
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Bend_the_Knee
+		icon = GFX_goal_Unite_with_Biden
+		cost = 2.00
+		x = 43
+		y = 15
+		prerequisite = {
+			focus = Reunite_America
+		}
+		mutually_exclusive = {
+			focus = Two_Americas
+			focus = Restore_the_Mantle
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			FRA = {
+				annex_country = {
+					target = PRA
+					transfer_troops = yes
+				}
+			}
+			IF = {
+				limit = {
+					TEX = {
+						is_puppet_of = PRA
+					}
+				}
+				FRA = {
+					annex_country = {
+						target = TEX
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					OKL = {
+						is_puppet_of = PRA
+					}
+				}
+				FRA = {
+					annex_country = {
+						target = OKL
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					LOU = {
+						is_puppet_of = PRA
+					}
+				}
+				FRA = {
+					annex_country = {
+						target = LOU
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					PAC = {
+						is_puppet_of = PRA
+					}
+				}
+				FRA = {
+					annex_country = {
+						target = PAC
+						transfer_troops = yes
+					}
+				}
+			}
+			IF = {
+				limit = {
+					ALA = {
+						is_puppet_of = PRA
+					}
+				}
+				FRA = {
+					annex_country = {
+						target = ALA
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = Reunite_Canada
+		icon = GFX_goal_Invade_Canada
+		cost = 2.00
+		x = 49
+		y = 13
+		prerequisite = {
+			focus = Raise_Atlantic_Regiments
+			focus = Rejoin_Legitimists
+		}
+		prerequisite = {
+			focus = A_Loyal_Canada
+		}
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			create_wargoal = {
+				target = CAN
+				type = annex_everything
+			}
+			hidden_effect = {
+				create_wargoal = {
+					target = BRC
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = VAN
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ARY
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = ALT
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = PTR
+					type = annex_everything
+				}
+				create_wargoal = {
+					target = QUE
+					type = annex_everything
+				}
+			}
+		}
+	}
+}

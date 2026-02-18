@@ -1,0 +1,26 @@
+
+state={
+	id=403
+	name="STATE_403"
+	provinces={
+		554 2594 2674 2977 6090 6292 9493 9529 9553 9558 
+	}
+	history={
+		owner = NRA
+		add_core_of = NRA
+
+		buildings = {
+			infrastructure = 5
+			arms_factory = 1
+			industrial_complex = 1
+			synthetic_refinery = 1
+		}
+
+		victory_points = {
+			6090 3 #Beckley
+		}
+
+	}
+ state_category=town 
+ manpower=121061
+}

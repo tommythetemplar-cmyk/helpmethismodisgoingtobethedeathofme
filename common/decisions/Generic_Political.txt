@@ -1,0 +1,1268 @@
+
+
+GEN_Political_Allignment = {
+
+	support_wing_republican = {
+
+		icon = GFX_decision_politics_republican
+	
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			NOT = { has_country_flag = reform_done }
+			NOT = { has_government = authoritarian_left }
+
+
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 120
+
+		modifier = {
+			republican_drift = 0.05
+ 			political_power_gain = -0.2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			set_country_flag = started_republican
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_government = republican
+				OR = {
+					democrat > 0.9
+					autocratic > 0.9
+					authoritarian_left > 0.9
+					libertarian_left > 0.9
+					libertarian_right > 0.9
+				}
+				add = 200
+			}
+		}
+	}
+	
+	support_wing_democrat = {
+
+		icon = GFX_decision_politics_democrat
+
+		allowed = {
+			NOT = { tag = ISA }
+		}
+
+		visible = {
+			NOT = { has_country_flag = reform_done }
+			NOT = { has_government = autocratic }
+
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 120
+
+		modifier = {
+			democrat_drift = 0.05
+ 			political_power_gain = -0.2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			set_country_flag = started_democrat
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_government = democrat
+				OR = {
+					republican > 0.9
+					autocratic > 0.9
+					authoritarian_left > 0.9
+					libertarian_left > 0.9
+					libertarian_right > 0.9
+				}
+				add = 200
+			}
+		}
+	}
+	
+	support_wing_libertarian_right = {
+
+		icon = GFX_decision_politics_libertarian_right
+
+		allowed = {
+			NOT = { tag = ISA }
+		}
+
+		visible = {
+			NOT = { has_country_flag = reform_done }
+			NOT = { has_government = authoritarian_left }
+
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 120
+
+		modifier = {
+			libertarian_right_drift = 0.05
+ 			political_power_gain = -0.2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			set_country_flag = started_libertarian_right
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_government = libertarian_right
+				OR = {
+					democrat > 0.9
+					autocratic > 0.9
+					authoritarian_left > 0.9
+					libertarian_left > 0.9
+					republican > 0.9
+				}
+				add = 200
+			}
+		}
+	}
+	support_wing_libertarian_left = {
+
+		icon = GFX_decision_politics_libertarian_left
+
+		allowed = {
+			NOT = { tag = USA }
+		}
+
+		visible = {
+			NOT = { has_country_flag = reform_done }
+			NOT = { has_government = autocratic }
+
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 120
+
+		modifier = {
+			libertarian_left_drift = 0.05
+ 			political_power_gain = -0.2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			set_country_flag = started_libertarian_left
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_government = libertarian_left
+				OR = {
+					democrat > 0.9
+					autocratic > 0.9
+					authoritarian_left > 0.9
+					republican > 0.9
+					libertarian_right > 0.9
+				}
+				add = 200
+			}
+		}
+	}
+	support_wing_autocratic = {
+
+		icon = GFX_decision_politics_autocratic
+
+		allowed = {
+			NOT = { tag = CUB }
+		}
+
+		visible = {
+			NOT = { has_country_flag = reform_done }
+			NOT = { has_government = authoritarian_left }
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 120
+
+		modifier = {
+			autocratic_drift = 0.05
+ 			political_power_gain = -0.2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			set_country_flag = started_autocratic
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_government = autocratic
+				OR = {
+					democrat > 0.9
+					republican > 0.9
+					authoritarian_left > 0.9
+					libertarian_left > 0.9
+					libertarian_right > 0.9
+				}
+				add = 200
+			}
+		}
+	}
+	support_wing_authoritarian_left = {
+
+		icon = GFX_decision_politics_authoritarian_left
+
+		allowed = {
+			NOT = { tag = CSA }
+		}
+
+		visible = {
+			
+			NOT = { has_country_flag = reform_done }
+			NOT = { has_government = autocratic }
+
+
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 120
+
+		modifier = {
+			authoritarian_left_drift = 0.05
+ 			political_power_gain = -0.2
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+			set_country_flag = started_authoritarian_left
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				has_government = authoritarian_left
+				OR = {
+					democrat > 0.9
+					autocratic > 0.9
+					republican > 0.9
+					libertarian_left > 0.9
+					libertarian_right > 0.9
+				}
+				add = 200
+			}
+		}
+	}
+	political_status_quo = {
+
+		icon = GFX_decision_generic_independence
+
+		visible = {
+			
+		}
+		
+		available = { 
+			has_stability < 0.5
+		}
+		
+		fire_only_once = no
+		
+		cost = 75
+
+		days_remove = 50
+
+		complete_effect = {
+			add_stability = 0.05
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	war_support_status_quo = {
+
+		icon = GFX_decision_generic_civil_support
+
+		visible = {
+			
+		}
+		
+		available = { 
+			has_war_support < 0.5
+		}
+		
+		fire_only_once = no
+		
+		cost = 75
+
+		days_remove = 50
+
+		complete_effect = {
+			add_war_support = 0.05
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	Operation_Paperclip_2 = {
+
+    	icon = generic_research
+
+        allowed = {
+            OR = {
+                original_tag = FRA
+                original_tag = USA
+                original_tag = ENG
+                original_tag = FFR
+                original_tag = TEX
+            }
+		}
+
+		visible = {
+            NOT = { has_government = authoritarian_left }
+            NOT = { has_government = autocratic }
+        }
+        cost = 100
+        fire_only_once = yes
+        days_remove = -1
+
+        available = {
+            CSA = { has_government = autocratic } 
+        }
+
+        modifier = {
+            research_speed_factor = 0.05
+            stability_factor = -0.05
+        }
+        ai_will_do = {
+			factor = 1
+		}
+    }
+}
+GEN_Militaristic_Experience = {
+	GEN_Create_A_Naval_Branch = {
+
+		icon = generic_naval
+
+		visible = {
+			is_major = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 75
+
+		days_remove = 35
+
+		complete_effect = {
+			navy_experience = 50
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	GEN_Centralize_our_Army = {
+
+		icon = military_operation
+
+		visible = {
+			NOT = {
+				OR = {
+					has_government = libertarian_right
+					has_government = libertarian_left
+				}
+			}
+			is_major = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 75
+
+		days_remove = 35
+
+		complete_effect = {
+			army_experience = 50
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	GEN_Decentralize_our_Army = {
+
+		icon = military_operation
+
+		visible = {
+			OR = {
+				has_government = libertarian_right
+				has_government = libertarian_left
+			}
+			is_major = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 120
+
+		days_remove = 60
+
+		complete_effect = {
+			army_experience = 15
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	GEN_Create_A_Air_Force_Branch = {
+
+		icon = generic_air
+
+		visible = {
+			is_major = no
+		}
+		
+		fire_only_once = yes
+		
+		cost = 75
+
+		days_remove = 35
+
+		complete_effect = {
+			air_experience = 50
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+GEN_Find_Weapons = {
+	GEN_Host_Gun_Buyback_Programs = {
+		icon = generic_decision
+
+		visible = {
+			OR = {
+				has_government = libertarian_left
+				has_government = democrat
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 50
+
+		days_remove = 100
+
+		complete_effect = {
+			add_stability = -0.05
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 500
+   				producer = ROOT
+			}
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	GEN_Encourage_Gun_Ownership = {
+		icon = generic_assassination
+
+		visible = {
+			OR = {
+				has_government = libertarian_right
+				has_government = republican
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 35
+
+		days_remove = 75
+
+		complete_effect = {
+			add_war_support = 0.05
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 200
+   				producer = ROOT
+			}
+			add_manpower = 200
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	GEN_Seize_Civilian_Guns = {
+		icon = generic_civil_support
+
+		visible = {
+			OR = {
+				has_government = autocratic
+				has_government = authoritarian_left
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 75
+
+		days_remove = 35
+
+		complete_effect = {
+			add_stability = -0.1
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 1000
+   				producer = ROOT
+			}
+			add_manpower = -350
+			hidden_effect = {
+			
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+GEN_Hire_Mercs = {
+	GEN_Hire_Academi = {
+		icon = generic_assassination
+		cost = 250
+		is_good = yes
+		fire_only_once = no
+		days_remove = 45
+		available = { 
+			num_of_civilian_factories > 6
+			NOT = {
+				OR = {
+					has_idea = G4S
+					has_idea = Canopy
+					has_idea = Aegis
+					has_idea = Defion
+					has_idea = Academi
+					has_idea = Wagner
+				}
+			}
+		}
+		visible = {
+			OR = {
+				is_major = no
+				original_tag = HOP
+				original_tag = SIN
+				original_tag = UTA
+			}
+		}
+		modifier = {
+			civilian_factory_use = 5
+		}
+		complete_effect = {
+			division_template = {
+				name = "Academi Forces"
+				is_locked = yes
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					infantry = { x = 2 y = 3 }
+
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					artillery_brigade = { x = 3 y = 2 }
+					artillery_brigade = { x = 3 y = 3 }
+			
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { 
+					ROOT = { has_full_control_of_state = PREV }  
+				}
+				create_unit = {
+					division = "name = \"1st ''Iraqi Freedom'' Academi Forces\" division_template = \"Academi Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd ''Ol' Blackwater'' Academi Forces\" division_template = \"Academi Forces\" start_experience_factor = 0.7 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"3rd ''Fuck the Middle East'' Academi Forces\" division_template = \"Academi Forces\" start_experience_factor = 0.6 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"4th Academi Forces\" division_template = \"Academi Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"5th Academi Forces\" division_template = \"Academi Forces\" start_experience_factor = 0.9 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"6th Academi Forces\" division_template = \"Academi Forces\" start_experience_factor = 0.7 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+			}
+			ACD = {
+				random_unit_leader = {
+					limit = {
+						has_trait = Academi_group_trait
+					}
+					set_nationality = ROOT
+				}
+			}
+			add_ideas = Academi
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 2500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 1500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = artillery_equipment_2
+    			amount = 1500
+    			producer = ROOT
+			}
+			country_event = { id = Mercs.5 days = 365 } 
+		}
+	}
+	GEN_Hire_Aegis = {
+		icon = generic_assassination
+		cost = 125
+		is_good = yes
+		fire_only_once = no
+		days_remove = 45
+		available = { 
+			num_of_civilian_factories > 4
+			NOT = {
+				OR = {
+					has_idea = G4S
+					has_idea = Canopy
+					has_idea = Aegis
+					has_idea = Defion
+					has_idea = Academi
+					has_idea = Wagner
+				}
+			}
+		}
+		visible = {
+			OR = {
+				is_major = no
+				original_tag = HOP
+				original_tag = SIN
+				original_tag = UTA
+			}
+		}
+		modifier = {
+			civilian_factory_use = 3
+		}
+		complete_effect = {
+			division_template = {
+				name = "Aegis Security Division"
+				is_locked = yes
+				priority = 1
+				regiments = {
+					motorized = { x = 0 y = 0 }
+					motorized = { x = 0 y = 1 }
+					motorized = { x = 0 y = 2 }
+					motorized = { x = 0 y = 3 }
+					motorized = { x = 0 y = 4 }
+
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 1 y = 4 }
+			
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { 
+					ROOT = { has_full_control_of_state = PREV }  
+				}
+				create_unit = {
+					division = "name = \"1st Aegis Security Division\" division_template = \"Aegis Security Division\" start_experience_factor = 0.5 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Aegis Security Division\" division_template = \"Aegis Security Division\" start_experience_factor = 0.6 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"3rd Aegis Security Division\" division_template = \"Aegis Security Division\" start_experience_factor = 0.4 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"4th Aegis Security Division\" division_template = \"Aegis Security Division\" start_experience_factor = 0.2 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"5th Aegis Security Division\" division_template = \"Aegis Security Division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"6th Aegis Security Division\" division_template = \"Aegis Security Division\" start_experience_factor = 0.4 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+			}
+			AEG = {
+				random_unit_leader = {
+					limit = {
+						has_trait = Aegis_group_trait
+					}
+					set_nationality = ROOT
+				}
+			}
+			add_ideas = Aegis
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 2500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 1500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = artillery_equipment_2
+    			amount = 1500
+    			producer = ROOT
+			}
+			country_event = { id = Mercs.4 days = 365 } 
+		}
+	}
+	GEN_Hire_Canopy = {
+		icon = generic_assassination
+		cost = 50
+		is_good = yes
+		fire_only_once = no
+		days_remove = 45
+		available = { 
+			num_of_civilian_factories > 2
+			NOT = {
+				OR = {
+					has_idea = G4S
+					has_idea = Canopy
+					has_idea = Aegis
+					has_idea = Defion
+					has_idea = Academi
+					has_idea = Wagner
+				}
+			}
+		}
+		visible = {
+			OR = {
+				is_major = no
+				original_tag = HOP
+				original_tag = SIN
+				original_tag = UTA
+			}
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		complete_effect = {
+			division_template = {
+				name = "Triple Canopy Militia"
+				is_locked = yes
+				priority = 3
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+			
+				}
+				support = {
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { 
+					ROOT = { has_full_control_of_state = PREV }  
+				}
+				create_unit = {
+					division = "name = \"1st Triple Canopy Militia\" division_template = \"Triple Canopy Militia\" start_experience_factor = 0.5 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Triple Canopy Militia\" division_template = \"Triple Canopy Militia\" start_experience_factor = 0.6 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"3rd Triple Canopy Militia\" division_template = \"Triple Canopy Militia\" start_experience_factor = 0.4 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"4th Triple Canopy Militia\" division_template = \"Triple Canopy Militia\" start_experience_factor = 0.2 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"5th Triple Canopy Militia\" division_template = \"Triple Canopy Militia\" start_experience_factor = 0.3 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"6th Triple Canopy Militia\" division_template = \"Triple Canopy Militia\" start_experience_factor = 0.4 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+			}
+			TCY = {
+				random_unit_leader = {
+					limit = {
+						has_trait = Triple_Canopy_group_trait
+					}
+					set_nationality = ROOT
+				}
+			}
+			add_ideas = Canopy
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 1000
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 1000
+    			producer = ROOT
+			}
+			country_event = { id = Mercs.3 days = 365 } 
+		}
+	}
+	GEN_Hire_G4S = {
+		icon = generic_assassination
+		cost = 75
+		is_good = yes
+		fire_only_once = no
+		days_remove = 45
+		available = { 
+			num_of_civilian_factories > 3
+			NOT = {
+				OR = {
+					has_idea = G4S
+					has_idea = Canopy
+					has_idea = Aegis
+					has_idea = Defion
+					has_idea = Academi
+					has_idea = Wagner
+				}
+			}
+		}
+		visible = {
+			OR = {
+				is_major = no
+				original_tag = HOP
+				original_tag = SIN
+				original_tag = UTA
+			}
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+			division_template = {
+				name = "G4S Security Forces"
+				is_locked = yes
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 0 y = 4 }
+			
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					military_police = { x = 0 y = 1 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { 
+					ROOT = { has_full_control_of_state = PREV }  
+				}
+				create_unit = {
+					division = "name = \"1st G4S Security Force\" division_template = \"G4S Security Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd G4S Security Force\" division_template = \"G4S Security Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"3rd G4S Security Force\" division_template = \"G4S Security Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"4th G4S Security Force\" division_template = \"G4S Security Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"5th G4S Security Force\" division_template = \"G4S Security Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"6th G4S Security Force\" division_template = \"G4S Security Forces\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+			}
+			GFS = {
+				random_unit_leader = {
+					limit = {
+						has_trait = G4S_group_trait
+					}
+					set_nationality = ROOT
+				}
+			}
+			add_ideas = G4S
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 2500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 1000
+    			producer = ROOT
+			}
+			country_event = { id = Mercs.2 days = 365 } 
+		}
+	}
+	GEN_Hire_Wagner = {
+		icon = generic_assassination
+		cost = 125
+		is_good = yes
+		fire_only_once = no
+		days_remove = 45
+		available = { 
+			num_of_civilian_factories > 3
+			NOT = {
+				OR = {
+					has_idea = G4S
+					has_idea = Canopy
+					has_idea = Aegis
+					has_idea = Defion
+					has_idea = Academi
+					has_idea = Wagner
+				}
+			}
+		}
+		visible = {
+			OR = {
+				is_major = no
+				original_tag = HOP
+			}
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		complete_effect = {
+			division_template = {
+				name = "Wagner Group"
+				is_locked = yes
+				priority = 1
+				regiments = {
+					motorized = { x = 0 y = 0 }
+					motorized = { x = 0 y = 1 }
+					motorized = { x = 0 y = 2 }
+					motorized = { x = 0 y = 3 }
+					motorized = { x = 0 y = 4 }
+
+					light_armor = { x = 1 y = 0 }
+					light_armor = { x = 1 y = 1 }
+					light_armor = { x = 1 y = 2 }
+					light_armor = { x = 1 y = 3 }
+					light_armor = { x = 1 y = 4 }
+			
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					mot_recon = { x = 0 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { 
+					ROOT = { has_full_control_of_state = PREV }  
+				}
+				create_unit = {
+					division = "name = \"1st Wagner Group\" division_template = \"Wagner Group\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"2nd Wagner Group\" division_template = \"Wagner Group\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"3rd Wagner Group\" division_template = \"Wagner Group\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"4th Wagner Group\" division_template = \"Wagner Group\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"5th Wagner Group\" division_template = \"Wagner Group\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+				create_unit = {
+					division = "name = \"6th Wagner Group\" division_template = \"Wagner Group\" start_experience_factor = 0.8 start_equipment_factor = 1.0" 
+					owner = ROOT
+				}
+			}
+			WAG = {
+				random_unit_leader = {
+					limit = {
+						has_trait = wagner_group_trait
+					}
+					set_nationality = ROOT
+				}
+			}
+			add_ideas = Wagner
+			add_equipment_to_stockpile = {
+    			type = mechanized_equipment_1
+    			amount = 2500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = light_tank_equipment_2
+    			amount = 2500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = infantry_equipment
+    			amount = 500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = support_equipment
+    			amount = 500
+    			producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+    			type = artillery_equipment_2
+    			amount = 500
+    			producer = ROOT
+			}
+			country_event = { id = Mercs.1 days = 365 } 
+		}
+	}
+}
+Northern_Expansion = {
+
+	Take_Oklahoma = {
+
+		icon = GFX_decision_NBR_uprising
+
+		available = {
+			has_country_flag = Seize_Oklahoma
+		}
+		visible = {
+			has_country_flag = Seize_Oklahoma
+		}
+		cost = 75
+		
+		days_remove = 25
+
+		is_good = yes
+
+		complete_effect = {
+				transfer_state = 251
+				transfer_state = 252
+				transfer_state = 253
+				transfer_state = 255
+				transfer_state = 256
+				transfer_state = 257
+
+		}
+	}
+}
+Denazify_New_Mexico = {
+
+	Denazify_New_Mexico_Option = {
+
+		icon = GFX_decision_oppression
+		
+		available = {
+			ROOT = {
+				owns_state = 40
+				NOT = { 
+					tag = HOP
+					has_government = autocratic
+				}
+			}
+			HOP = {
+				has_completed_focus = HOP_Raze_Navajo
+			}
+			NOT = {
+				has_global_flag = new_mexico_denazified
+			}
+		}
+
+		visible = {
+			ROOT = {
+				owns_state = 40
+				NOT = { 
+					tag = HOP
+					has_government = autocratic
+				}
+			}
+			HOP = {
+				has_completed_focus = HOP_Raze_Navajo
+			}
+			NOT = {
+				has_global_flag = new_mexico_denazified
+			}
+		}
+		
+		cost = 0
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		fire_only_once = yes
+		
+		days_remove = 25
+
+		complete_effect = {
+			add_stability = 0.03
+			40 = {
+				set_state_name = "Navajo"
+			}
+			add_victory_points = {
+				province = 2939
+				value = -10
+			}
+			set_province_name = {
+			    id = 2939
+			    name = "Gallup"
+			}
+			hidden_effect = {
+				set_global_flag = new_mexico_denazified
+			}
+		}
+	}
+}

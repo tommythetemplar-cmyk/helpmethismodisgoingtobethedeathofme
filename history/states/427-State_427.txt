@@ -1,0 +1,67 @@
+
+state={
+	id=427
+	name="STATE_427"
+	provinces={
+		1868 2477 5040 5709 9433 9463 9496 9510 9547 9584 9589 9615 9651 19598 19599 19600 19601
+	}
+
+	resources={
+		rubber = 7
+	}
+
+		history={
+			buildings = {
+		    infrastructure = 8
+			arms_factory = 1
+			industrial_complex = 7
+			anti_air_building = 1
+			air_base = 3
+			dockyard = 4
+			5040 = {
+				naval_base = 5
+			}
+			5709 = {
+				air_facility = 1 #Ames Research Center
+			}
+		}
+		owner = PRA
+		add_core_of = PRA
+		victory_points = {
+			5040 20 #Oakland
+		}
+		victory_points = {
+			5709 15 #San Jose
+		}
+		victory_points = {
+			9433 10 #Richmond
+		}
+		victory_points = {
+			9496 5 #Pleasanton
+		}
+		victory_points = {
+			1868 5 #Concord
+		}
+		victory_points = {
+			9615 5 #Santa Cruz
+		}
+		victory_points = {
+			9651 2 #Watsonville
+		}
+		victory_points = {
+			19600 5 #Watsonville
+		}
+		victory_points = {
+			19598 5 #Watsonville
+		}
+		victory_points = {
+			9547 20 #Watsonville
+		}
+}
+	
+
+ 
+ state_category=megalopolis
+ manpower=6656405
+	buildings_max_level_factor=1.000
+}

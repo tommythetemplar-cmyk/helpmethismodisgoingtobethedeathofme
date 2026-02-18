@@ -1,0 +1,350 @@
+ideas = {
+	country = {
+		CAS_unpopular_government_war = {
+			picture = HOP_ss_divisions
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			#picture = 
+			modifier = {
+				army_attack_factor = -0.30
+				army_speed_factor = -0.15
+				army_defence_factor = -0.20
+				army_core_defence_factor = 0.05
+				stability_factor = -0.10
+			}
+		}
+
+		CAS_guerilla_warfare_1 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = -0.20
+				dig_in_speed_factor = 0.45
+				max_dig_in_factor = 0.45
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_guerilla_warfare_2 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = -0.15
+				dig_in_speed_factor = 0.45
+				max_dig_in_factor = 0.45
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_guerilla_warfare_3 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = -0.10
+				dig_in_speed_factor = 0.45
+				max_dig_in_factor = 0.45
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_guerilla_warfare_4 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = -0.15
+				dig_in_speed_factor = 0.45
+				max_dig_in_factor = 0.45
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_guerilla_warfare_5 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = -0.10
+				dig_in_speed_factor = 0.50
+				max_dig_in_factor = 0.45
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_guerilla_warfare_6 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = -0.10
+				dig_in_speed_factor = 0.55
+				max_dig_in_factor = 0.50
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_guerilla_warfare_7 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS }
+			available = { has_war = yes }
+			modifier = {
+				army_attack_factor = 0.20
+				army_defence_factor = 0.05
+				dig_in_speed_factor = 0.55
+				max_dig_in_factor = 0.50
+			}
+			rule = {
+    			can_join_factions = no
+			}
+		}
+		CAS_anarcho_fascism = { #locals unneeded
+			#picture = 
+			allowed = { original_tag = CAS }
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = -0.1
+				political_power_factor = 0.15
+				army_defence_factor = 0.10
+			}
+		}
+		CAS_lords_prayer = { #locals unneeded
+			#picture =
+			allowed = { original_tag = CAS}
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = 0.05
+				political_power_factor = -0.15
+				army_morale_factor = 0.1
+			}
+		}
+		CAS_puritanism = { #no local needed
+			#picture =
+			allowed = { original_tag = CAS}
+			modifier = {
+				consumer_goods_factor = -0.15
+				political_power_factor = -0.20
+			}
+		}
+		CAS_militarism = { #no local needed
+			#picture =
+			allowed = { original_tag = CAS }
+			modifier = {
+				political_power_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+		#coup failed
+		CAS_SS_coup_failed_1 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.20
+				political_power_factor = -0.65
+			}
+		}
+		CAS_SS_coup_failed_2 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.15
+				political_power_factor = -0.45
+			}
+		}
+		CAS_SS_coup_failed_3 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.15
+				political_power_factor = -0.15
+			}
+		}
+		CAS_SS_coup_failed_4 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.10
+			}
+		}
+		CAS_SS_coup_failed_5 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = -0.10
+			}
+		}
+		CAS_SS_coup_failed_6 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		#coup succeeds
+		CAS_SS_coup_succeeded_1 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				political_power_factor = -0.20
+			}
+		}
+		CAS_SS_coup_succeeded_2 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.10
+				political_power_factor = -0.15
+			}
+		}
+		CAS_SS_coup_succeeded_3 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.12
+				war_support_factor = -0.10
+				political_power_factor = -0.15
+			}
+		}
+		CAS_SS_coup_succeeded_4 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.08
+				political_power_factor = -0.10
+			}
+		}
+		CAS_SS_coup_succeeded_5 = {
+			picture = generic_guerilla_warfare
+			allowed = { original_tag = CAS}
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+		CAS_speerism = { #no locals needed
+			#picture =
+			allowed = { original_tag = CAS}
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}
+
+		CAS_cheap_mechs = { 
+			#picture =
+			allowed = { original_tag = CAS}
+			equipment_bonus = {
+				mechanized_equipment = {
+					build_cost_ic = -0.15 instant = yes
+				}
+			}
+		}		
+		CAS_heavy_mechs = { 
+			#picture =
+			allowed = { original_tag = CAS}
+			equipment_bonus = {
+				mechanized_equipment = {
+					armor_value = 0.15 instant = yes
+				}
+			}
+		}
+		CAS_air_bases = {
+			#picture =
+			allowed = { original_tag = CAS}
+			modifier = {
+				production_speed_air_base_factor = 0.3
+				production_speed_anti_air_building_factor = 0.3
+			}
+		}
+		CAS_reinforced_factories= { #Nya :3 uwu
+			#picture =
+			allowed = { original_tag = CAS}
+			modifier = {
+				industry_air_damage_factor = -0.15
+			}
+		}
+		CAS_project_wingman = {
+			#picture =
+			allowed = { original_tag = CAS}
+			modifier = {
+				experience_gain_air = 0.05
+				experience_gain_air_factor = 0.2
+				air_ace_bonuses_factor = 0.15
+				air_ace_generation_chance_factor = 0.2
+				consumer_goods_factor = 0.1
+			}
+		}
+		
+		#New stuff
+		CAS_warrior_traditions_idea = {
+			picture = warrior_traditions_idea
+			allowed = { original_tag = CAS}
+			modifier = {
+				army_org_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		CAS_independence_lessons = {
+			picture = generic_license_production
+			allowed = { original_tag = CAS}
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.15
+			}
+		}
+		CAS_braun = {
+			picture = generic_research_bonus
+			allowed = { original_tag = CAS}
+			modifier = {
+				research_speed_factor = 0.1
+			}
+		}
+		CAS_christ_military = {
+			picture = ITA_papal_state_ns
+			allowed = { original_tag = CAS}
+			modifier = {
+				army_morale_factor = 0.1
+				army_org_factor = 0.05
+				army_attack_factor = 0.075
+			}
+		}
+		CAS_valhalla_military = {
+			picture = generic_fascist_workers
+			allowed = { original_tag = CAS}
+			modifier = {
+				experience_loss_factor = 0.2
+				army_morale_factor = 0.3
+			}
+		}
+		CAS_tax_cut = {
+			picture = NOR_printing_money
+			allowed = { original_tag = CAS}
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				research_speed_factor = 0.05
+			}
+		}
+	}
+}

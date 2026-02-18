@@ -1,0 +1,352 @@
+ideas = {
+	country = {
+
+
+		LAS_The_Land_of_Stability = {
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				stability_factor = 0.05
+			}
+		}
+
+		LAS_Manager_Supermacy = {
+			picture = prc_low_popular_support
+			modifier = {
+				recruitable_population = 0.03
+				land_reinforce_rate = 0.05
+			}
+		}
+		LAS_Every_Man_an_Emperor = {
+			picture = generic_monarchist_uprising
+			modifier = {
+				war_support_factor = 0.05
+				autocratic_drift = 0.05
+			}
+		}
+		LAS_Land_of_Endless_Vacations = {
+			picture = eng_steady_as_she_goes
+			modifier = {
+				consumer_goods_factor = -0.15
+			}
+		}
+		LAS_Las_Vegas_Peace = {
+			picture = pp_unity_bonus
+			modifier = {
+				war_support_factor = -0.1
+				stability_factor = 0.02
+			}
+		}
+		LAS_Working_with_Casinos = {
+			picture = spr_seize_the_gold_reserves
+			modifier = {
+				consumer_goods_factor = -0.07
+			}
+		}
+		LAS_PMC_Enlistment = {
+			picture = chi_incompetent_officers
+			modifier = {
+				recruitable_population = 0.05
+			}
+		}
+		LAS_City_state_Fortification = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				production_speed_bunker_factor = 0.15
+				repair_speed_bunker_factor = 0.15
+			}
+		}
+		LAS_Control_over_Casinos = {
+			picture = spr_seize_the_gold_reserves
+			modifier = {
+				consumer_goods_factor = -0.03
+				stability_factor = -0.05
+			}
+		}
+		LAS_Freedom_Coalition = {
+			picture = usa_desegregation_1
+			modifier = {
+				land_reinforce_rate = 0.05
+				stability_factor = 0.05
+			}
+		}
+		LAS_Focused_on_the_People = {
+			picture = prc_low_popular_support3
+			modifier = {
+				stability_factor = 0.15
+			}
+		}
+		LAS_The_City_State = {
+			picture = eng_steady_as_she_goes
+			modifier = {
+				political_power_gain = 0.15
+				army_core_defence_factor = 0.25
+			}
+		}
+
+		#REWORK
+		LAS_tributary_status = {
+			picture = usa_great_depression_3
+			modifier = {
+				cic_to_overlord_factor = 3.0
+			}
+		}
+		LAS_casino_tax_spirit = {
+			#picture =
+			modifier = {
+				consumer_goods_factor = -0.15
+				production_speed_buildings_factor = 0.10
+				stability_factor = -0.15
+			}
+		}
+		LAS_casino_security_levies = {
+			#picture =
+			modifier = {
+				stability_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+		LAS_casino_security_levies_1 = {
+			name = LAS_casino_security_levies 
+			#picture =
+			modifier = {
+				stability_factor = 0.05
+				army_core_defence_factor = 0.05
+				conscription = 0.005
+				conscription_factor = 0.10
+			}
+		}
+		LAS_las_vegas_militiamen = {
+			#picture =
+			modifier = {
+				war_support_factor = 0.05
+				conscription = 0.005
+			}
+		}
+		LAS_casino_corruption = {
+			#picture =
+			modifier = {
+				stability_factor = -0.10
+				consumer_goods_factor = -0.10
+			}
+		}
+		LAS_recognised_loyalists = {
+			#picture =
+			modifier = {
+				war_support_factor = 0.05
+			}
+			targeted_modifier = { tag = PRA attack_bonus_against = 0.075 }
+			targeted_modifier = { tag = PRA defense_bonus_against = 0.075 }
+			targeted_modifier = { tag = FRA attack_bonus_against = 0.075 }
+			targeted_modifier = { tag = FRA defense_bonus_against = 0.075 }
+			targeted_modifier = { tag = HOP attack_bonus_against = 0.075 }
+			targeted_modifier = { tag = HOP defense_bonus_against = 0.075 }
+			targeted_modifier = { tag = USA attack_bonus_against = -0.20 }
+			targeted_modifier = { tag = USA defense_bonus_against = -0.10 }
+		}
+
+		LAS_arms_dealers = {
+			#picture = 
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		LAS_PRA_has_crime_issues = {
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		LAS_orange_order = {
+			modifier = {
+				conscription_factor = 0.12
+				stability_factor = 0.02
+			}
+		}
+		LAS_statue_of_elvis = {
+			modifier = {
+				weekly_manpower = 50
+				war_stability_factor = 0.10
+			}
+		}
+
+		#orange boys
+			
+			LAS_no_surrender = {
+				#picture =
+				modifier = {
+					surrender_limit = 0.15
+					war_support_factor = 0.10
+					max_dig_in_factor = 0.05
+				}
+			}
+			LAS_no_surrender_1 = {
+				name = LAS_no_surrender
+				#picture =
+				modifier = {
+					surrender_limit = 0.15
+					war_support_factor = 0.15
+					max_dig_in_factor = 0.05
+					army_org_factor = 0.10
+					war_stability_factor = 0.30
+				}
+			}
+
+			LAS_billy_boys = {
+				#picture =
+				modifier = {
+					conscription_factor = 0.17
+					army_morale_factor = 0.05
+					militia_attack_factor = 0.075
+				}
+			}
+			LAS_billy_boys_1 = {
+				#picture =
+				name = LAS_billy_boys
+				modifier = {
+					stability_factor = -0.05
+					conscription_factor = 0.17
+					army_morale_factor = 0.075
+					militia_attack_factor = 0.15
+					army_attack_factor = 0.05
+					army_org_factor = -0.05
+				}
+			}
+			LAS_billy_boys_2 = {
+				#picture =
+				name = LAS_billy_boys
+				modifier = {
+					conscription_factor = 0.18
+					army_morale_factor = 0.04
+					militia_attack_factor = 0.15
+					militia_defence_factor = 0.05
+					militia_speed_factor = 0.02
+					army_org_factor = 0.03
+				}
+			}
+
+			LAS_2_qualifications_of_an_orangeman = { #no loc required
+				#picture =
+				modifier = {
+					stability_factor = 0.15
+					conscription = 0.05
+				}
+			}
+
+			LAS_no_popery = {
+				#picture =
+				modifier = {
+					#TOOLTIP HERE SOMEHOW TO SHOW BOP DRIFT
+					stability_factor = 0.02
+					political_power_cost = 0.07
+					operative_slot = 1
+				}
+			}
+			LAS_no_popery_1 = { #PERSECUTING MORMONS TOO!
+				name = LAS_no_popery
+				#picture =
+				modifier = {
+					#TOOLTIP HERE SOMEHOW TO SHOW BOP DRIFT
+					stability_factor = -0.03
+					political_power_cost = 0.07
+					operative_slot = 1
+					war_support_factor = 0.10
+					conscription = -0.005
+					army_org_factor = 0.03
+				}
+			}
+
+			LAS_mormonism_tolerated = {
+				#picture =
+				modifier = { stability_factor = 0.10
+				conscription_factor = 0.20
+				non_core_manpower = 0.05 }
+			}
+
+			LAS_las_vegas_covenant = {
+				modifier = {
+				max_command_power = 25
+				party_popularity_stability_factor = 0.15
+				production_speed_bunker_factor = 0.17
+				production_speed_anti_air_building_factor = 0.15
+				authoritarian_left_drift = -0.03
+				libertarian_left_drift = -0.03
+				democrat_drift = -0.03
+				}
+			}
+			LAS_las_vegas_covenant_1 = {
+				name = LAS_las_vegas_covenant
+				modifier = {
+					max_command_power = 35
+					party_popularity_stability_factor = 0.17
+					production_speed_bunker_factor = 0.20
+					production_speed_anti_air_building_factor = 0.18
+					authoritarian_left_drift = -0.03
+					libertarian_left_drift = -0.03
+					democrat_drift = -0.03
+					stability_factor = -0.05
+				}
+			}
+			
+			LAS_growing_orange_order = {
+				#picture =
+				modifier = {
+					conscription = 0.02
+					training_time_army_factor = -0.15
+				}
+			}
+
+			LAS_holy_beacon_of_light = {
+				#picture =
+				modifier = {
+					stability_factor = 0.10
+					war_support_factor = 0.10
+					consumer_goods_factor = -0.15
+					production_speed_buildings_factor = 0.10
+				}
+			}
+
+			LAS_purged_degeneracy_ORANGE = {
+				#picture =
+				modifier = {
+					stability_factor = -0.10
+					war_support_factor = -0.10
+					consumer_goods_factor = 0.15
+					production_speed_buildings_factor = -0.10
+					political_power_factor = -0.05
+					weekly_manpower = -250
+				}
+			}
+
+			LAS_orange_boys_are_in_area_fifty_one = {
+				#picture =
+				modifier = {
+					research_speed_factor = 0.10
+				}
+			}
+
+		#
+
+		LAS_drought = {
+			#picture =
+			modifier = {
+				stability_factor = -0.10
+				monthly_population = -0.075
+				army_defence_factor = -0.02
+				supply_consumption_factor = 0.05
+			}
+		}
+		
+		LAS_bop_works = {
+			modifier = {
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		LAS_bop_taxes = {
+			modifier = {
+				consumer_goods_factor = -0.10
+			}
+		}
+	}
+}

@@ -1,0 +1,256 @@
+American_reunification = {
+	integrate_state = {
+		allowed = {
+			NOT = {
+				OR = {
+					original_tag = DOM
+					original_tag = HAI
+				}
+			}
+		}
+		state_target = any_owned_state
+		target_array = global.part_of_USA
+		visible = {
+
+			has_country_flag = {
+				flag = reunification_start
+				value = 2
+			}
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+				NOT = {is_core_of = ROOT}
+			}
+		}
+		available = {
+			FROM = {compliance > 25}
+		}
+		cost = 30
+		days_remove = 35
+		ai_will_do = {
+			base = 50
+		}
+		remove_effect = {
+			FROM = {
+				add_core_of = ROOT
+			}
+		}
+		
+	}
+	reunification_wars = {
+		allowed = {
+			NOT = {
+				OR = {
+					original_tag = DOM
+					original_tag = HAI
+				}
+			}
+		}
+		target_trigger = {
+		 	FROM = {
+				any_owned_state = {
+					has_state_flag = part_of_america
+				}
+			}
+		}
+		visible = {
+			has_country_flag = reunification_wars
+			NOT = {	has_war = yes}
+			FROM = {
+				is_neighbor_of = ROOT
+			}
+		}
+		cost = 65
+		days_remove = 45
+		ai_will_do = {
+			base = 35
+		}
+		remove_effect = {
+			declare_war_on = {
+    				target = FROM
+    				type = annex_everything
+			}
+			FROM = {
+				every_owned_state = {
+					limit = {has_state_flag = part_of_america}
+					add_claim_by = ROOT
+				}
+			}			
+		}
+		
+	}
+
+	reunification_ultimatum = {
+		allowed = {
+			NOT = {
+				OR = {
+					original_tag = DOM
+					original_tag = HAI
+				}
+			}
+		}
+		target_array = ROOT.allies
+		visible = {
+			is_faction_leader = yes
+			FROM = {
+				OR = {
+					is_in_faction_with = ROOT
+					is_puppet_of = ROOT
+				}
+			}
+			date > 2025.1.1
+		}
+		available = {
+			FROM = {
+				is_ai = yes
+			}
+		}
+		cost = 200
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				strength_ratio = {
+    					tag = FROM
+    					ratio > 2
+				}
+			}
+		}
+		complete_effect = {
+			FROM = {
+				country_event = {
+    					id = _zzz.1
+    					days = 0
+				}
+			}			
+		}
+		
+	}
+
+	reintegrate_conch_republic_decision = {
+		allowed = {
+			NOT = {
+				OR = {
+					original_tag = DOM
+					original_tag = HAI
+				}
+			}
+		}
+		available = {
+			has_war = no
+			OR = {
+				NOT = {
+					country_exists = FLO
+				}
+				AND = {
+					original_tag = FLO
+					NOT = { RMV = { has_country_flag = conch_has_no_protection } }
+				}
+			}
+			NOT = {
+				owns_state = 345
+			}
+		}
+		visible = {
+			controls_state = 339
+			NOT = {
+				owns_state = 345
+			}
+		}
+		cost = 100
+		ai_will_do = {
+			base = 100
+		}
+		complete_effect = {
+			annex_country = { target = RMV }			
+		}
+		
+	}
+
+	American_reunification = {
+		allowed = {
+			NOT = {
+				OR = {
+					original_tag = DOM
+					original_tag = HAI
+					original_tag = KFC
+				}
+			}
+		}
+		
+		available = {
+
+			custom_trigger_tooltip = {
+				tooltip = generic_we_control_all_american_states_tt
+				all_of_scopes = {
+    					array = global.part_of_USA
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_ally_with = ROOT }
+					}
+				}
+			}
+
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		fire_only_once = yes 
+		ai_will_do = {
+			base = 100
+		}
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = winner_of_the_2ACW
+			}
+			
+			for_each_scope_loop = {
+    				array = global.part_of_USA
+    				add_core_of = ROOT
+    			}
+			custom_effect_tooltip = generic_unification_tt
+
+			if = {
+				limit = {
+					has_variable = super_event
+				}
+				add_ideas = var:super_event
+			}
+			else = {
+				add_stability = 0.10
+				hidden_effect = {
+					set_country_flag = generic_american_unifier
+					country_event = {
+						id = _zzz.2 
+						days = 3
+					}
+				}
+				news_event = {
+    					id = News_events.92
+				}
+			}
+
+
+			#else_if = { 
+			#	limit = {
+			#		original_tag = TEX 
+			#		has_country_leader = {
+			#			character = TEX_ted_cruz
+			#			ruling_only = yes
+			#		}
+			#	}
+			#	country_event = {
+    			#	id = News_events.20
+			#	}
+			#}
+
+			 
+
+		}
+	}
+}

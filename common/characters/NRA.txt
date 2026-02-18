@@ -1,0 +1,628 @@
+characters={
+
+	### Country Leaders ###
+	NRA_board_of_directors = {
+		name = NRA_board_of_directors
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NRA/Corperate_Council.tga"
+			}
+		}
+		country_leader = {
+			traits = { Council_of_Directors }
+			ideology = corporatocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = { Council_of_Directors }
+			ideology = anarcho_capitalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NRA_randy_smith = {
+		name = NRA_randy_smith
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NRA/fegegegeg.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	NRA_tucker_carlson = {
+		name = NRA_tucker_carlson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NRA/tucker.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_TUCKER_CARLSON"
+			traits = {}
+			ideology = juche
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	NRA_william_crane = {
+		name = NRA_william_crane
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NRA/William_Crane_General.dds"
+				large = "gfx/leaders/NRA/William_Crane.tga"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Disaster       
+			}
+		}
+	}
+	NRA_martin_timko = {
+		name = NRA_martin_timko
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NRA/Martin_Timko_General.dds"
+				large = "gfx/leaders/NRA/Martin_Timko.tga"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Disaster       
+			}
+		}
+	}
+	NRA_bryan_preece = {
+		name = NRA_bryan_preece
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NRA/Bryan_Preece_General.dds"
+				large = "gfx/leaders/NRA/Bryan_Preece.tga"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Disaster       
+			}
+		}
+	}
+	NRA_david_stetson = {
+		name = NRA_david_stetson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NRA/David_Stetson_General.dds"
+				large = "gfx/leaders/NRA/David_Stetson.tga"
+			}
+		}
+		field_marshal = {
+			traits = { career_officer politically_connected } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Disaster       
+			}
+		}
+	}
+	NRA_Ri_Pyong_Chol = {
+		name = NRA_Ri_Pyong_Chol
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Ri_Pyong_Chol.dds"
+			}
+		}
+		field_marshal = {
+			traits = { career_officer organizer armor_officer inspirational_leader politically_connected old_guard } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Andrei_Dmitriev = {
+		name = NRA_Andrei_Dmitriev
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Andrei_Dmitriev.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Caleb_Maupin = {
+		name = NRA_Caleb_Maupin
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Caleb_Maupin.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality trait_mountaineer trait_cautious politically_connected } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	Michael_Koth = {
+		name = Michael_Koth
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/Michael_Koth.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Diego_Fusaro = {
+		name = NRA_Diego_Fusaro
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Diego_Fusaro.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Fox_Green = {
+		name = NRA_Fox_Green
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Fox_Green.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Sameera_Khan = {
+		name = NRA_Sameera_Khan
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Sameera_Khan.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Steve_Cortes = {
+		name = NRA_Steve_Cortes
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Steve_Cortes.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality hill_fighter politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Revolution        
+			}
+		}
+	}
+	NRA_Darrold_Peters = {
+		name = NRA_Darrold_Peters
+		portraits = {
+			army = {
+				large = "gfx/leaders/NRA/NRA_Darrold_Peters.dds"
+			}
+		}
+		corps_commander = {
+			traits = { hill_fighter desert_fox } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+                has_completed_focus = NRA_The_Appalachian_Disaster       
+			}
+		}
+		
+	}
+	
+	NRA_Aleksander_Dugin = {
+		name = NRA_Aleksander_Dugin
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Aleksander_Dugin"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Aleksander_Dugin
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+                has_government = authoritarian_left
+            }
+            traits = {
+				NRA_Forth_Political_Theory
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	PA_Caleb_Maupin = {
+		name = PA_Caleb_Maupin
+        portraits = {
+            army = {
+                small = "gfx/interface/ideas/NAR/PA_Caleb_Maupin.dds"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = PA_Caleb_Maupin
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+                has_government = authoritarian_left
+            }
+            traits = {
+				NRA_The_Next_Chairman
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	PA_Michael_Koth = {
+		name = PA_Michael_Koth
+        portraits = {
+            army = {
+                small = "gfx/interface/ideas/NAR/PA_Michael_Koth.dds"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = PA_Michael_Koth
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+                has_government = authoritarian_left
+            }
+            traits = {
+				NRA_The_German_Connection
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Patrick_Forkin = {
+		name = NRA_Patrick_Forkin
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Patrick_Forkin"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Patrick_Forkin
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_CEO_Of_Peabody
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Jamie_Frankcombe = {
+		name = NRA_Jamie_Frankcombe
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Jamie_Frankcombe"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Jamie_Frankcombe
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_Australian_Connection
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Marc_Hathhorn = {
+		name = NRA_Marc_Hathhorn
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Marc_Hathhorn"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Marc_Hathhorn
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_President_Of_American_Operations
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Scott_Jarboe = {
+		name = NRA_Scott_Jarboe
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Scott_Jarboe"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Scott_Jarboe
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_Corporate_Secretary
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Malcolm_Roberts = {
+		name = NRA_Malcolm_Roberts
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Malcolm_Roberts"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Malcolm_Roberts
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_Chief_Marketing_Officer
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Mark_Spurbeck = {
+		name = NRA_Mark_Spurbeck
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Mark_Spurbeck"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Mark_Spurbeck
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_Financial_Officer
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	NRA_Darren_Yeates = {
+		name = NRA_Darren_Yeates
+        portraits = {
+            army = {
+                small = "GFX_idea_NRA_Darren_Yeates"
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = NRA_Darren_Yeates
+            cost = 150
+            allowed = {
+                tag = NRA
+            }
+            visible = { 
+                tag = NRA 
+            }
+            available = { 
+				NOT = {
+					has_government = authoritarian_left
+				}
+            }
+            traits = {
+				NRA_Vice_President
+            }
+            ai_will_do = {
+                factor = 100
+            }
+        }
+    }
+	
+	### military stuff ###
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}

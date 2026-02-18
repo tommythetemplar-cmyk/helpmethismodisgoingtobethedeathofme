@@ -1,0 +1,705 @@
+characters={
+
+	### Country Leaders ###
+	TEX_greg_abbott = {
+		name = TEX_greg_abbott
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/greg_abbott.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_GREG_ABBOTT"
+			ideology = populist_conservatism
+			traits = {
+				cripple_trait
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	TEX_ted_cruz = {
+		name = TEX_ted_cruz
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/ted.dds"
+			}
+			army = {
+				small = "GFX_idea_TEX_Ted_Cruz_General"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_TED_CRUZ"
+			ideology = populist_conservatism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_cruz_pm
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_completed_focus = TEX_appoint_cruz_as_prime_minister 
+			}
+			traits = {
+				TEX_pm_cruz
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_regency_council = {
+		name = TEX_regency_council
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/Texan_Regency_Council.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	TEX_dan_patrick = {
+		name = TEX_dan_patrick
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/Dan_Goeb_Patrick.dds"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	TEX_beto_orourke = {
+		name = TEX_beto_orourke
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/Beto_ORourke.dds"
+			}
+			army = {
+				small = "GFX_idea_TEX_Beto_ORourke_General"
+			}
+		}
+		country_leader = {
+			ideology = progressive
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_beto_pm
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_completed_focus = TEX_Grand_Coalition 
+			}
+			traits = {
+				TEX_pm_beto
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_daniel_miller = {
+		name = TEX_daniel_miller
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/Daniel_Miller.dds"
+			}
+		}
+		country_leader = {
+			ideology = social_nationalism #was set as fascist but I swear Miller was meant to be SocNat? -Merf
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	TEX_george_bush_pm = {
+		name = "George W. Bush"
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_George_W_Bush_General"
+			}
+			civilian = {
+				large = "gfx/leaders/TEX/bush.dds"
+			}
+		}
+		country_leader = {
+			expire = "2060.1.1"
+			ideology = neocon
+			traits = {
+			}
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_george_bush_pm
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_completed_focus = TEX_Grand_Coalition 
+			}
+			traits = {
+				TEX_pm_bush
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_mike_johnson = {
+		name = TEX_mike_johnson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TEX/mike.dds"
+			}
+			army = {
+				small = "GFX_idea_TEX_Mike_Johnson_General"
+			}
+		}
+		country_leader = {
+			#desc = "DESC_LEADER_TED_CRUZ"
+			ideology = conservative
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_mike_johnson
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_completed_focus = TEX_major_positions 
+			}
+			traits = {
+				TEX_mike_johnson_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_Collin_Allred = {
+		name = TEX_Collin_Allred
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_Collin_Allred_General"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_Collin_Allred
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				OR = {
+					has_completed_focus = TEX_underdog_no_more 
+					has_completed_focus = TEX_rise_of_populism 
+				}
+			}
+			traits = {
+				TEX_collin_allred_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_john_cornyn = {
+		name = TEX_john_cornyn
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_John_Cornyn_General"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_john_cornyn
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				OR = {
+					has_completed_focus = TEX_Cruz_Coup
+					has_completed_focus = TEX_the_reluctant_president
+					has_completed_focus = TEX_loyalty_to_trump
+					has_completed_focus = TEX_in_bed_with_ted
+					has_completed_focus = TEX_red_does_not_stain_the_black_gold
+				}
+			}
+			traits = {
+				TEX_john_cornyn_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_dick_cheney = {
+		name = TEX_dick_cheney
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_dick_cheney_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_dick_cheney_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_country_leader = { name = "George W. Bush" ruling_only = yes }
+			}
+			traits = {
+				TEX_cheney_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	TEX_eduard_habsburg = {
+		name = TEX_eduard_habsburg
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_eduard_habsburg_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_eduard_habsburg_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_completed_focus = TEX_embrace_texan_monarchism 
+			}
+			traits = {
+				TEX_habsburg_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_kyle_biedermann = {
+		name = TEX_kyle_biedermann
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_kyle_biedermann_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_kyle_biedermann_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				NOT = { 
+					has_government = democrat 
+				}
+			}
+			traits = {
+				TEX_biedermann_trait
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+	}
+	TEX_jeff_miller = {
+		name = TEX_jeff_miller
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_jeff_miller_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_jeff_miller_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_completed_focus = TEX_haliburton
+			}
+			traits = {
+				TEX_halliburton_trait
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	TEX_neil_bush = {
+		name = TEX_neil_bush
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_neil_bush_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_neil_bush_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				OR = {
+					has_government = republican
+					has_country_leader = { name = "George W. Bush" ruling_only = yes } #This will need to be changed when the characters get full converted
+				}
+			}
+			traits = {
+				TEX_neil_bush_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_dan_crenshaw = {
+		name = TEX_dan_crenshaw
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_dan_crenshaw_advisor"
+				large = "gfx/leaders/TEX/Crenshaw.tga"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_dan_crenshaw_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				
+			}
+			traits = {
+				TEX_dan_crenshaw_trait
+			}
+			ai_will_do = {
+				factor = 2
+			}
+		}
+		corps_commander = {
+			traits = { war_hero media_personality guerilla_fighter } 
+			skill = 3
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 1836
+		}
+	}
+	TEX_meghan_markel = {
+		name = TEX_meghan_markel
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_TEX_meghan_markel_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TEX_meghan_markel_advisor
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+				has_country_leader = { name = "Harold I" ruling_only = yes } #This will need to be changed when the characters get full converted
+			} 
+			traits = {
+				TEX_queen_markel_trait
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	TEX_john_murray = {
+		name = TEX_john_murray
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/John_Murray_General.dds"
+				large = "gfx/leaders/TEX/murray.dds"
+			}
+		}
+		field_marshal  = {
+			traits = { war_hero brilliant_strategist } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 1831
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = TEX_john_murray
+			cost = 150
+			allowed = {
+				tag = TEX
+			}
+			visible = { 
+				tag = TEX 
+			}
+			available = { 
+			} 
+			traits = {
+				army_chief_offensive_3 
+				army_chief_organizational_3 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	TEX_paul_funk_II = {
+		name = TEX_paul_funk_II
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/Paul_Funk_II_General.dds"
+				large = "gfx/leaders/TEX/funk.dds"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 1832
+		}
+	}
+	TEX_john_nichols = {
+		name = TEX_john_nichols
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/John_Nichols_General.dds"
+				large = "gfx/leaders/TEX/nichols.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard paratrooper } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1833
+		}
+	}
+	TEX_tracy_norris = {
+		name = TEX_tracy_norris
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/Tracy_Norris_General.dds"
+				large = "gfx/leaders/TEX/norris.tga"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 1834
+		}
+	}
+	TEX_robert_bodisch = {
+		name = TEX_robert_bodisch
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/Robert_Bodisch_General.dds"
+				large = "gfx/leaders/TEX/bodisch.tga"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero old_guard } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 1835
+		}
+	}
+	TEX_charles_aris = {
+		name = TEX_charles_aris
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/Charles_Aris_General.dds"
+				large = "gfx/leaders/TEX/Charles_Aris.png"
+			}
+		}
+		corps_commander = {
+			traits = {} 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 1837
+		}
+	}
+	TEX_larita_a_aragon = {
+		name = TEX_larita_a_aragon
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/LaRita_A_Aragon_General.dds"
+				large = "gfx/leaders/TEX/LaRita_Aragon.png"
+			}
+		}
+		corps_commander = {
+			traits = { trickster media_personality } 
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 1838
+		}
+	}
+	TEX_annmarie_k_anthony = {
+		name = TEX_annmarie_k_anthony
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TEX/AnnMarie_K_Anthony_General.dds"
+				large = "gfx/leaders/TEX/AnnMarie_Anthony.png"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = 1839
+		}
+	}
+	TEX_patrick_crusius = {
+		name = "Patrick Crusius"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HOP/Patrick_Crusius_General.dds"
+				large = "gfx/leaders/HOP/chudjak.tga"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero brilliant_strategist trickster } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				OR = {
+					original_tag = HOP
+					has_country_leader = {
+						character = FAL_stonetoss
+						ruling_only = yes
+					}
+				}
+			}
+		}
+	}
+	# Navy #
+	TEX_christopher_colvin = {
+		name = TEX_christopher_colvin
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/TEX/Christopher_Colvin_Admiral.dds"
+				large = "gfx/leaders/TEX/Christopher_Colvin.png"
+			}
+		}
+		navy_leader  = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+	}
+}

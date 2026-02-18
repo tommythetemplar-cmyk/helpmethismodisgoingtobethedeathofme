@@ -1,0 +1,220 @@
+characters={
+
+	### Country Leaders ###
+	SAC_eric_clanton = {
+		name = SAC_eric_clanton
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Eric_Clanton.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/PRA/Eric_Clanton_General.dds"
+				large = "gfx/leaders/PRA/Eric_Clanton.tga"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_communism
+			traits = { revolutionary_general anarchist_zeal }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { harsh_leader guerilla_fighter }
+			skill = 2
+			attack_skill = 5
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	SAC_robert_evans = {
+		name = SAC_robert_evans
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Robert_Evans_General.dds"
+				large = "gfx/leaders/PRA/Robert_Evans_Beret.tga"
+			}
+		}
+		field_marshal = {
+			traits = { media_personality guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	SAC_alec_booker = {
+		name = SAC_alec_booker
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	SAC_alayah_owen = {
+		name = SAC_alayah_owen
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_5.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	SAC_jay_atkinson = {
+		name = SAC_jay_atkinson
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_6.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	SAC_ashton_anderson = {
+		name = SAC_ashton_anderson
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_7.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	SAC_jon_stewie = {
+		name = SAC_jon_stewie
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_8.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	SAC_xuzev_foxkin = {
+		name = SAC_xuzev_foxkin
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	SAC_gary_jeffreys = {
+		name = SAC_gary_jeffreys
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_4.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	SAC_axon_mobil = {
+		name = SAC_axon_mobil
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_2.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	SAC_lexx_loother = {
+		name = SAC_lexx_loother
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_3.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	SAC_carson_nonce = {
+		name = SAC_carson_nonce
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Carson_Nonce.tga"
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+}

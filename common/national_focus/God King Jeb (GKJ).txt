@@ -1,0 +1,2789 @@
+focus_tree = {
+	id = gkj
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GKJ
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 100 y = 100 }
+	focus = {
+		id = GKJ_test
+		icon = GFX_goal_GKJ_im_back
+		cost = 2.00
+		x = 15
+		y = -5
+		completion_reward = {
+			add_political_power = 50
+			add_country_leader_trait = JEB_revenge
+			country_event = {
+				id = gkj.1
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_alert_the_people
+		icon = GFX_goal_GKJ_Alert_the_People
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_test
+		prerequisite = {
+			focus = GKJ_test
+		}
+		completion_reward = {
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+			add_stability = 0.05
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_stabilize_the_government
+		icon = GFX_goal_GKJ_Stabilize_the_Government_2
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_alert_the_people
+		prerequisite = {
+			focus = GKJ_alert_the_people
+		}
+		completion_reward = {
+			remove_ideas = GKJ_unstable_gov
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_address_the_military
+		icon = GFX_goal_GKJ_Address_the_Armed_Forces
+		cost = 5.00
+		x = 3
+		y = 1
+		relative_position_id = GKJ_stabilize_the_government
+		prerequisite = {
+			focus = GKJ_stabilize_the_government
+		}
+		completion_reward = {
+			army_experience = 10
+			remove_ideas = GKJ_disorganized_military
+			FLO = {
+				every_unit_leader = {
+					set_nationality = GKJ
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_spur_the_workforce
+		icon = GFX_goal_GKJ_Spur_the_Workforce
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_stabilize_the_government
+		prerequisite = {
+			focus = GKJ_stabilize_the_government
+		}
+		completion_reward = {
+			remove_ideas = GKJ_crippled_industrial_sector
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_motivate_the_people
+		icon = GFX_goal_GKJ_Motivate_the_People
+		cost = 2.00
+		x = -3
+		y = 1
+		relative_position_id = GKJ_stabilize_the_government
+		prerequisite = {
+			focus = GKJ_stabilize_the_government
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_political_power = 100
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_by_his_will
+		icon = GFX_goal_GKJ_by_his_will
+		cost = 3.00
+		x = 3
+		y = 1
+		relative_position_id = GKJ_motivate_the_people
+		prerequisite = {
+			focus = GKJ_motivate_the_people
+		}
+		prerequisite = {
+			focus = GKJ_spur_the_workforce
+		}
+		prerequisite = {
+			focus = GKJ_address_the_military
+		}
+		completion_reward = {
+			add_country_leader_trait = JEB_divine_right
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_the_new_jerusalem_speech
+		icon = GFX_goal_GKJ_new_speech
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_by_his_will
+		prerequisite = {
+			focus = GKJ_by_his_will
+		}
+		completion_reward = {
+			country_event = { id = gkj.7 }			
+		}
+
+	}
+
+
+	### COLLAPSE ###
+	focus = {
+		id = GKJ_my_time_is_done
+		icon = GFX_goal_GKJ_my_time_is_done
+		cost = 2.00
+		x = -8
+		y = 1
+		relative_position_id = GKJ_the_new_jerusalem_speech
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = GKJ_the_new_jerusalem_speech
+		}
+		mutually_exclusive = {  focus = GKJ_my_time_has_just_begun  }
+		completion_reward = {
+			GKJ_vacant_leader = {
+				promote_character = yes
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_wait_he_just_left
+		icon = GFX_goal_GKJ_Oh_Fuck_He_Left
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_my_time_is_done
+		prerequisite = {
+			focus = GKJ_my_time_is_done
+		}
+		completion_reward = {
+			add_stability = -0.25
+			add_political_power = -100
+		}
+
+	}
+	focus = {
+		id = GKJ_everyone_is_going_mad
+		icon = GFX_goal_GKJ_Utter_Chaos
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_wait_he_just_left
+		prerequisite = {
+			focus = GKJ_wait_he_just_left
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_madness
+			}
+		}
+
+	}
+	focus = {
+		id = GKJ_try_to_pacify_the_north
+		icon = GFX_goal_GKJ_pacify_north
+		cost = 5.00
+		x = -4
+		y = 1
+		relative_position_id = GKJ_everyone_is_going_mad
+		prerequisite = {
+			focus = GKJ_everyone_is_going_mad
+		}
+		completion_reward = {
+			country_event = { id = gkj.3 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_try_to_pacify_the_south
+		icon = GFX_goal_GKJ_pacify_south
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = GKJ_everyone_is_going_mad
+		prerequisite = {
+			focus = GKJ_everyone_is_going_mad
+		}
+		completion_reward = {
+			country_event = { id = gkj.4 }
+		}
+
+	}
+	focus = {
+		id = GKJ_try_to_pacify_the_east
+		icon = GFX_goal_GKJ_pacify_west
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_everyone_is_going_mad
+		prerequisite = {
+			focus = GKJ_everyone_is_going_mad
+		}
+		completion_reward = {
+			country_event = { id = gkj.5 }
+		}
+
+	}
+	focus = {
+		id = GKJ_try_to_pacify_the_west
+		icon = GFX_goal_GKJ_pacify_east
+		cost = 5.00
+		x = 4
+		y = 1
+		relative_position_id = GKJ_everyone_is_going_mad
+		prerequisite = {
+			focus = GKJ_everyone_is_going_mad
+		}
+		completion_reward = {
+			country_event = { id = gkj.6 }
+		}
+
+	}
+	focus = {
+		id = GKJ_try_to_hold_a_vote
+		icon = GFX_goal_GKJ_Try_to_Hold_a_Vote_2
+		cost = 3.00
+		x = -4
+		y = 2
+		relative_position_id = GKJ_try_to_pacify_the_west
+		prerequisite = {
+			focus = GKJ_try_to_pacify_the_west
+		}
+		prerequisite = {
+			focus = GKJ_try_to_pacify_the_north
+		}
+		prerequisite = {
+			focus = GKJ_try_to_pacify_the_south
+		}
+		prerequisite = {
+			focus = GKJ_try_to_pacify_the_east
+		}
+		completion_reward = {
+			custom_effect_tooltip = 2_GKJ_tt
+			hidden_effect = {
+				country_event = {
+					id = gkj.2
+					hours = 8
+				}
+			}
+		}
+
+	}
+
+
+
+	### GOD KING JEB ###
+	focus = {
+		id = GKJ_my_time_has_just_begun
+		icon = GFX_goal_GKJ_King_of_the_world
+		cost = 2.00
+		x = 8
+		y = 1
+		relative_position_id = GKJ_the_new_jerusalem_speech
+		available = {
+			always = no
+		}
+		prerequisite = {
+			focus = GKJ_the_new_jerusalem_speech
+		}
+		mutually_exclusive = {  focus = GKJ_my_time_is_done }
+		completion_reward = {
+			set_province_name = { id = 3280 name = "New Jerusalem"}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_begin_buildup
+		icon = GFX_goal_GKJ_Begin_Buildup
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_my_time_has_just_begun
+		prerequisite = {
+			focus = GKJ_my_time_has_just_begun
+		}
+		completion_reward = {
+			add_timed_idea = { idea = GKJ_buildup days = 200 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_army_focus
+		icon = GFX_goal_GKJ_army
+		cost = 3.00
+		x = 4
+		y = 1
+		relative_position_id = GKJ_begin_buildup
+		prerequisite = {
+			focus = GKJ_begin_buildup
+		}
+		completion_reward = {
+			army_experience = 10
+			add_ideas = {
+				limited_conscription
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_cornerstone_of_the_war
+		icon = GFX_goal_GKJ_cornerstone
+		cost = 5.00
+		x = -1
+		y = 1
+		relative_position_id = GKJ_begin_buildup
+		prerequisite = {
+			focus = GKJ_begin_buildup
+		}
+		completion_reward = {
+			add_ideas = {
+				war_economy
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_expand_shipyards
+		icon = GFX_goal_GKJ_dockyards
+		cost = 5.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_begin_buildup
+		prerequisite = {
+			focus = GKJ_begin_buildup
+		}
+		available = {
+			owns_state = 580
+			owns_state = 582
+		}	
+		completion_reward = {
+			580 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			582 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_doctrine_effort
+		icon = GFX_goal_GKJ_Doctrine_Effort
+		cost = 2.00
+		x = -4
+		y = 1
+		relative_position_id = GKJ_begin_buildup
+		prerequisite = {
+			focus = GKJ_begin_buildup
+		}
+		completion_reward = {
+			army_experience = 25
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_new_templars
+		icon = GFX_goal_GKJ_american_templars
+		cost = 2.90
+		x = -1
+		y = 1
+		relative_position_id = GKJ_army_focus
+		prerequisite = {
+			focus = GKJ_army_focus
+		}
+		completion_reward = {
+			custom_effect_tooltip = 6_GKJ_tt
+			division_template = {
+				name = "American Crusaders"
+				is_locked = yes
+				priority = 3
+				regiments = {
+					Crusader = { x = 0 y = 0 }
+					Crusader = { x = 0 y = 1 }
+					Crusader = { x = 0 y = 2 }
+					Crusader = { x = 1 y = 0 }
+					Crusader = { x = 1 y = 1 }
+					Crusader = { x = 1 y = 2 }
+					Crusader = { x = 2 y = 0 }
+					artillery_brigade = { x = 1 y = 3 }
+					artillery_brigade = { x = 0 y = 3 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					logistics_company = { x = 0 y = 2 }
+					mot_recon = { x = 0 y = 3 }
+					signal_company = { x = 0 y = 4 }
+				}
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					
+					create_unit = {
+						division = "name = \"5th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"4th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"3rd ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"2nd ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"1st ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_zeal
+		icon = GFX_goal_GKJ_zeal
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_army_focus
+		prerequisite = {
+			focus = GKJ_army_focus
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_zeal_idea
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_miami_munt
+		icon = GFX_goal_GKJ_miami_munt
+		cost = 3.00
+		x = -1
+		y = 2
+		relative_position_id = GKJ_expand_shipyards
+		prerequisite = {
+			focus = GKJ_cornerstone_of_the_war
+		}
+		prerequisite = {
+			focus = GKJ_expand_shipyards
+		}
+		available = {
+			owns_state = 580
+		}
+		completion_reward = {
+			580 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = arms_factory
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_air
+		icon = GFX_goal_GKJ_Air_Force_Doctrine
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_doctrine_effort
+		prerequisite = {
+			focus = GKJ_doctrine_effort
+		}
+		completion_reward = {
+			air_experience = 50
+			add_doctrine_cost_reduction = {
+				name = air_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = air_doctrine
+			}	
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_sea
+		icon = GFX_goal_GKJ_Naval_Doctrine
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = GKJ_doctrine_effort
+		prerequisite = {
+			focus = GKJ_doctrine_effort
+		}
+		completion_reward = {
+			navy_experience = 50
+			add_doctrine_cost_reduction = {
+				name = naval_doc_bonus
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_school_of_jebs_templars
+		icon = GFX_goal_GKJ_templar_school
+		cost = 2.00
+		x = 4
+		y = 1
+		relative_position_id = GKJ_zeal
+		prerequisite = {
+			focus = GKJ_new_templars
+		}
+		prerequisite = {
+			focus = GKJ_zeal
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_templar_school_idea
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"6th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"7th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"8th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_eng_focused
+		icon = GFX_goal_GKJ_Focus_on_Engineers
+		cost = 2.00
+		x = -4
+		y = 1
+		relative_position_id = GKJ_school_of_jebs_templars
+		mutually_exclusive = {  focus = GKJ_home_focused  }
+		mutually_exclusive = {  focus = GKJ_def_focused  }
+		mutually_exclusive = {  focus = GKJ_off_focused  }
+		mutually_exclusive = {  focus = GKJ_brk_focused  }
+		prerequisite = {
+			focus = GKJ_school_of_jebs_templars
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_eng_idea
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"9th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"10th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_home_focused
+		icon = GFX_goal_GKJ_Focus_on_Home_Guards
+		cost = 2.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_school_of_jebs_templars
+		mutually_exclusive = {  focus = GKJ_eng_focused }
+		mutually_exclusive = {  focus = GKJ_def_focused  }
+		mutually_exclusive = {  focus = GKJ_off_focused  }
+		mutually_exclusive = {  focus = GKJ_brk_focused  }
+		prerequisite = {
+			focus = GKJ_school_of_jebs_templars
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_home_idea
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"9th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"10th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_def_focused
+		icon = GFX_goal_GKJ_Focus_on_Defense
+		cost = 2.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_school_of_jebs_templars
+		mutually_exclusive = {  focus = GKJ_home_focused }
+		mutually_exclusive = {  focus = GKJ_eng_focused  }
+		mutually_exclusive = {  focus = GKJ_off_focused  }
+		mutually_exclusive = {  focus = GKJ_brk_focused  }
+		prerequisite = {
+			focus = GKJ_school_of_jebs_templars
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_def_idea
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"9th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"10th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_off_focused
+		icon = GFX_goal_GKJ_Focus_on_Offense
+		cost = 2.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_school_of_jebs_templars
+		mutually_exclusive = {  focus = GKJ_home_focused  }
+		mutually_exclusive = {  focus = GKJ_def_focused  }
+		mutually_exclusive = {  focus = GKJ_eng_focused }
+		mutually_exclusive = {  focus = GKJ_brk_focused  }
+		prerequisite = {
+			focus = GKJ_school_of_jebs_templars
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_off_idea
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"9th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"10th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_brk_focused
+		icon = GFX_goal_GKJ_Focus_on_Blitzkrieg
+		cost = 2.00
+		x = 4
+		y = 1
+		relative_position_id = GKJ_school_of_jebs_templars
+		mutually_exclusive = {  focus = GKJ_home_focused  }
+		mutually_exclusive = {  focus = GKJ_def_focused  }
+		mutually_exclusive = {  focus = GKJ_off_focused  }
+		mutually_exclusive = {  focus = GKJ_eng_focused }
+		prerequisite = {
+			focus = GKJ_school_of_jebs_templars
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_brk_idea
+			}
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"9th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"10th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_final_steps
+		icon = GFX_goal_GKJ_The_Final_Steps
+		cost = 2.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_miami_munt
+		available = {
+			NOT = {
+				has_idea = GKJ_buildup
+			}
+		}
+		prerequisite = {
+			focus = GKJ_miami_munt
+		}
+		prerequisite = {
+			focus = GKJ_de_maimification
+		}
+		prerequisite = {
+			focus = GKJ_conversion
+			focus = GKJ_christians_only
+			focus = GKJ_pre_reformation_plan
+			focus = GKJ_operation_sodom_and_gomorrah
+		}
+		prerequisite = {
+			focus = GKJ_eng_focused
+			focus = GKJ_home_focused
+			focus = GKJ_def_focused
+			focus = GKJ_off_focused
+			focus = GKJ_brk_focused
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_war_support = 0.15
+			add_political_power = 100
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+					create_unit = {
+						division = "name = \"11th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"12th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"13th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"14th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"15th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_false_profit
+		icon = GFX_goal_GKJ_Take_Down_the_False_Prophet
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_final_steps
+		available = {
+			NOT= {
+				has_global_flag = Dixie_Collapse_Global
+			}
+		}
+		mutually_exclusive = {  focus = GKJ_intervene  }
+		prerequisite = {
+			focus = GKJ_final_steps
+		}
+		will_lead_to_war_with = CSA
+		completion_reward = {
+			declare_war_on = {
+			    target = CSA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_intervene
+		icon = GFX_goal_GKJ_Intervene_in_the_Confederate_Collapse
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_final_steps
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+		}
+		mutually_exclusive = {  focus = GKJ_false_profit  }
+		prerequisite = {
+			focus = GKJ_final_steps
+		}
+		will_lead_to_war_with = CSA
+		will_lead_to_war_with = CSB
+		will_lead_to_war_with = LGB
+		will_lead_to_war_with = KKK
+		will_lead_to_war_with = AFR
+		will_lead_to_war_with = ZIO
+		completion_reward = { 
+			declare_war_on = {
+			    target = CSA
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = CSB
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = LGB
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = KKK
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = AFR
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = ZIO
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_recruit_southern_preachers
+		icon = GFX_goal_GKJ_Recruit_Southern_Preachers_2
+		cost = 2.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_false_profit
+		available = {
+			owns_state = 260
+		}
+		prerequisite = {
+			focus = GKJ_false_profit
+			focus = GKJ_intervene
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.9
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_all_together_or_all_alone
+		icon = GFX_goal_GKJ_Force_Mutual_Cooperation
+		cost = 3.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_false_profit
+		available = {
+			NOT = {
+				country_exists = CSA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_false_profit
+			focus = GKJ_intervene
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = CSA
+						is_core_of = AFR
+						is_core_of = LGB
+						is_core_of = KKK
+						is_core_of = ZIO
+						is_core_of = APA
+					}
+				}
+				add_core_of = GKJ
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_look_west
+		icon = GFX_goal_GKJ_Look_Westward
+		cost = 2.00
+		x = -5
+		y = 1
+		relative_position_id = GKJ_false_profit
+		prerequisite = {
+			focus = GKJ_false_profit
+			focus = GKJ_intervene
+		}
+		available = {
+			owns_state = 609
+		}
+		completion_reward = {
+			add_war_support = 0.15
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_home_of_washington
+		icon = GFX_goal_GKJ_Take_the_House_of_Washington
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_all_together_or_all_alone
+		available = {
+			NOT = {
+				country_exists = CSA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_all_together_or_all_alone
+		}
+		prerequisite = {
+			focus = GKJ_recruit_southern_preachers
+		}
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		completion_reward = {
+			declare_war_on = {
+			    target = VIR
+			    type = annex_everything
+			}
+			declare_war_on = {
+			    target = RVR
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_kentucky
+		icon = GFX_goal_GKJ_Grasp_on_Kentucky
+		cost = 5.00
+		x = -3
+		y = 2
+		relative_position_id = GKJ_all_together_or_all_alone
+		available = {
+			NOT = {
+				country_exists = CSA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_all_together_or_all_alone
+		}
+		prerequisite = {
+			focus = GKJ_recruit_southern_preachers
+		}
+		will_lead_to_war_with = KFC
+		completion_reward = {
+			declare_war_on = {
+			    target = KFC
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_brother
+		icon = GFX_goal_GKJ_Meeting_With_George
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_look_west
+		mutually_exclusive = {  focus = GKJ_revenge_for_george  }
+		available = {
+			TEX = {
+				is_ai = yes
+				has_country_leader = { name = "George Bush" ruling_only = yes }
+			}
+		}
+		prerequisite = {
+			focus = GKJ_look_west
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.14
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_revenge_for_george
+		icon = GFX_goal_GKJ_Revenge_For_George
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_look_west
+		mutually_exclusive = {  focus = GKJ_brother }
+		prerequisite = {
+			focus = GKJ_look_west
+		}
+		will_lead_to_war_with = TEX
+		completion_reward = {
+			declare_war_on = {
+			    target = TEX
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_fate_of_texas
+		icon = GFX_goal_GKJ_Fate_of_Texas
+		cost = 4.40
+		x = -1
+		y = 1
+		relative_position_id = GKJ_revenge_for_george
+		available = {
+			OR = {
+				TEX = { is_puppet = yes }
+				NOT = {
+					country_exists = TEX 
+				}
+			}
+		}
+		prerequisite = {
+			focus = GKJ_revenge_for_george
+			focus = GKJ_brother
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.15
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_wv
+		icon = GFX_goal_GKJ_Pass_Through_the_Appalachian_Mountains
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_home_of_washington
+		available = {
+			NOT = {
+				country_exists = RVR
+			}
+			NOT = {
+				country_exists = VIR
+			}
+		}
+		prerequisite = {
+			focus = GKJ_home_of_washington
+		}
+		will_lead_to_war_with = NRA
+		completion_reward = {
+			declare_war_on = {
+			    target = NRA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_we_take_no_sides
+		icon = GFX_goal_GKJ_We_Go_our_Own_Way
+		cost = 3.00
+		x = -5
+		y = 2
+		relative_position_id = GKJ_wv
+		prerequisite = {
+			focus = GKJ_wv
+		}
+		prerequisite = {
+			focus = GKJ_kentucky
+		}
+		prerequisite = {
+			focus = GKJ_fate_of_texas
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_stability = 0.10
+			create_faction = "Ordained American Front"
+			580 = {
+				if = {
+					limit = { ROOT = { has_full_control_of_state = PREV } }
+				
+					create_unit = {
+						division = "name = \"16th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"17th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"18th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"19th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+					create_unit = {
+						division = "name = \"20th ''American Crusader'' Division\" division_template = \"American Crusaders\" start_experience_factor = 1" 
+						owner = GKJ
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_focus_on_trump
+		icon = GFX_goal_GKJ_Focus_on_Trump
+		cost = 3.00
+		x = -4
+		y = 1
+		relative_position_id = GKJ_we_take_no_sides
+		available = {
+			NOT = {
+				has_idea = GKJ_focus_on_biden_idea
+			}
+		}
+		prerequisite = {
+			focus = GKJ_we_take_no_sides
+		}
+		completion_reward = {
+			add_timed_idea = { idea = GKJ_focus_on_trump_idea days = 365 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_focus_on_biden
+		icon = GFX_goal_GKJ_Focus_on_Biden
+		cost = 3.00
+		x = 4
+		y = 1
+		relative_position_id = GKJ_we_take_no_sides
+		available = {
+			NOT = {
+				has_idea = GKJ_focus_on_trump_idea
+			}
+		}
+		prerequisite = {
+			focus = GKJ_we_take_no_sides
+		}
+		completion_reward = {
+			add_timed_idea = { idea = GKJ_focus_on_biden_idea days = 365 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_ohio
+		icon = GFX_goal_GKJ_Takeover_the_AFS
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_focus_on_trump
+		available = {
+			GKJ = {
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_focus_on_trump
+		}
+		will_lead_to_war_with = AFS
+		completion_reward = {
+			declare_war_on = {
+			    target = AFS
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_godless_libertarians
+		icon = GFX_goal_GKJ_Conquer_the_Godless_Lolberts
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_focus_on_trump
+		available = {
+			GKJ = {
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_focus_on_trump
+		}
+		will_lead_to_war_with = GLA
+		completion_reward = {
+			declare_war_on = {
+			    target = GLA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_backstab_brutus
+		icon = GFX_goal_GKJ_Backstab_the_Backstabber
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_focus_on_trump
+		available = {
+			GKJ = {
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_focus_on_trump
+		}
+		will_lead_to_war_with = NPA
+		completion_reward = {
+			declare_war_on = {
+			    target = NPA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_march_to_denver
+		icon = GFX_goal_GKJ_march_to_denver
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_ohio
+		available = {
+			NOT = {
+				country_exists = NPA
+				country_exists = AFS
+				country_exists = GLA
+			}
+			GKJ = {
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_ohio
+		}
+		prerequisite = {
+			focus = GKJ_godless_libertarians
+		}
+		prerequisite = {
+			focus = GKJ_backstab_brutus
+		}
+		will_lead_to_war_with = USA
+		completion_reward = {
+			declare_war_on = {
+			    target = USA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_prepare_inf
+		icon = GFX_goal_GKJ_Prepare_the_Supply_Lines
+		cost = 3.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_focus_on_biden
+		available = {
+			owns_state = 188
+			owns_state = 169
+			owns_state = 347
+			owns_state = 273
+		}
+		prerequisite = {
+			focus = GKJ_focus_on_biden
+		}
+		completion_reward = {
+		build_railway = {
+			path = { 9222 1498 9184 9140 1813 1237 3829 6219 5029 }
+		}
+			188 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+			169 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+			347 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+			273 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_prepare_air
+		icon = GFX_goal_GKJ_Air_Expansion
+		cost = 4.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_focus_on_biden
+		prerequisite = {
+			focus = GKJ_focus_on_biden
+		}
+		will_lead_to_war_with = TIM
+		completion_reward = {
+			air_experience = 25
+			188 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = air_base 
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = air_base 
+						level = 5
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_invade_the_compound
+		icon = GFX_goal_GKJ_Annex_the_Compound
+		cost = 5.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_focus_on_biden
+		available = {
+			GKJ = {
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_focus_on_biden
+		}
+		will_lead_to_war_with = TIM
+		completion_reward = {
+			declare_war_on = {
+			    target = TIM
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_march_to_dc
+		icon = GFX_goal_GKJ_March_to_DC
+		cost = 5.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_prepare_air
+		available = {
+			NOT = {
+				country_exists = TIM
+			}
+			GKJ = {
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_prepare_air
+		}
+		prerequisite = {
+			focus = GKJ_prepare_inf
+		}
+		prerequisite = {
+			focus = GKJ_invade_the_compound
+		}
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			declare_war_on = {
+			    target = FRA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_nazis
+		icon = GFX_goal_GKJ_Spawns_of_Satan
+		cost = 5.00
+		x = -4
+		y = 1
+		relative_position_id = GKJ_march_to_dc
+		available = {
+			NOT = {
+				country_exists = FRA
+				country_exists = USA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_march_to_dc
+		}
+		prerequisite = {
+			focus = GKJ_march_to_denver
+		}
+		will_lead_to_war_with = HOP
+		completion_reward = {
+			declare_war_on = {
+			    target = HOP
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_misguided_polygamists
+		icon = GFX_goal_GKJ_Misguided_Polygamists
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_nazis
+		available = {
+			NOT = {
+				country_exists = HOP
+			}
+		}
+		prerequisite = {
+			focus = GKJ_nazis
+		}
+		will_lead_to_war_with = UTA
+		completion_reward = {
+			declare_war_on = {
+			    target = UTA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_the_chinese_puppet
+		icon = GFX_goal_GKJ_Target_the_Chinese_Puppet
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_misguided_polygamists
+		available = {
+			NOT = { 
+				country_exists = UTA
+				country_exists = CAS
+			}
+		}
+		prerequisite = {
+			focus = GKJ_misguided_polygamists
+		}
+		prerequisite = {
+			focus = GKJ_guide_shea
+		}
+		prerequisite = {
+			focus = GKJ_cascadia
+		}
+		will_lead_to_war_with = PRA
+		completion_reward = {
+			declare_war_on = {
+			    target = PRA
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_guide_shea
+		icon = GFX_goal_GKJ_Guide_Shea_to_the_Light
+		cost = 2.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_nazis
+		available = {
+			LIB = {
+				is_ai = yes
+			}
+			NOT = {
+				country_exists = USA
+			}
+		}
+		bypass = {
+			OR = {
+				LIB = {
+					is_ai = no
+				}
+				NOT = {
+					country_exists = LIB
+				}
+			}
+		}
+		prerequisite = {
+			focus = GKJ_nazis
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.13
+				hours = 4
+			}
+			hidden_effect = {
+				every_state = {
+				limit = {
+					OR = {
+					is_core_of = LIB
+					is_owned_by = LIB
+					}
+				}
+					add_core_of = GKJ
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_cascadia
+		icon = GFX_goal_GKJ_Secure_Cascadia
+		cost = 5.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_nazis
+		available = {
+			NOT = {
+				country_exists = HOP
+			}
+		}
+		prerequisite = {
+			focus = GKJ_nazis
+		}
+		will_lead_to_war_with = CAS
+		completion_reward = {
+			declare_war_on = {
+			    target = CAS
+			    type = annex_everything
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_the_scraps
+		icon = GFX_goal_Icon_Divine_Intervention_in_America_MAA
+		cost = 3.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_we_take_no_sides
+		prerequisite = {
+			focus = GKJ_we_take_no_sides
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_the_scraps_idea
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_wbb
+		icon = GFX_goal_GJK_wbb
+		cost = 3.00
+		x = 0
+		y = 2
+		relative_position_id = GKJ_the_scraps
+		prerequisite = {
+			focus = GKJ_the_scraps
+		}
+		available = {
+			owns_state = 233
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.17
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_cleanse_cali
+		icon = GFX_goal_GKJ_Cleanse_California
+		cost = 4.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_the_chinese_puppet
+		available = {
+			owns_state = 304
+			owns_state = 493
+			owns_state = 427
+			owns_state = 302
+			owns_state = 297
+			NOT = {
+				country_exists = PRA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_the_chinese_puppet
+		}
+		completion_reward = {
+			304 = {
+				add_manpower = -2000
+				add_extra_state_shared_building_slots = -5
+			}
+			493 = {
+				add_manpower = -2000
+				add_extra_state_shared_building_slots = -5
+			}
+			427 = {
+				add_manpower = -2000
+				add_extra_state_shared_building_slots = -5
+			}
+			302 = {
+				add_manpower = -1000
+				add_extra_state_shared_building_slots = -5
+			}
+			297 = {
+				add_manpower = -2000
+				add_extra_state_shared_building_slots = -5
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_uproot_chinese_control
+		icon = GFX_goal_GKJ_Uproot_Chinese_Control
+		cost = 4.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_the_chinese_puppet
+		available = {
+			owns_state = 304
+			owns_state = 493
+			owns_state = 427
+			owns_state = 302
+			owns_state = 297
+			NOT = {
+				country_exists = PRA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_the_chinese_puppet
+		}
+		completion_reward = {
+			304 = {
+				add_manpower = -1000
+				remove_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			493 = {
+				add_manpower = -1000
+				remove_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			427 = {
+				add_manpower = -1000
+				remove_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			302 = {
+				add_manpower = -1000
+				remove_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			297 = {
+				add_manpower = -1000
+				remove_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_a_ordained_america
+		icon = GFX_goal_GKJ_Ordained_America
+		cost = 10.00
+		x = 0
+		y = 3
+		relative_position_id = GKJ_the_chinese_puppet
+		available = {
+			has_completed_focus = GKJ_burn_portland
+			all_of_scopes = {
+    				array = global.part_of_USA
+				OR = {
+					is_owned_by = ROOT
+					owner = { is_ally_with = ROOT }
+				}
+			}
+			ROOT = {
+				if = {
+					limit = {
+						is_in_faction = yes
+					}
+					is_faction_leader = yes
+				}
+				is_subject = no
+			}
+		}
+		prerequisite = {
+			focus = GKJ_temple
+		}
+		prerequisite = {
+			focus = GKJ_uproot_chinese_control
+		}
+		prerequisite = {
+			focus = GKJ_cleanse_cali	
+		}
+		completion_reward = {
+			core_america = yes
+			hidden_effect = { 
+				add_ideas = var:super_event
+				set_country_flag = winner_of_the_2ACW
+			}
+			custom_effect_tooltip = generic_unification_tt
+			set_cosmetic_tag = GKJ_america_tag
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_expand_mining
+		icon = GFX_goal_GKJ_Digging_Minecraft_Style
+		cost = 4.40
+		x = 1
+		y = 1
+		relative_position_id = GKJ_wv
+		available = {
+			NOT = {
+				country_exists = NPA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_wv
+		}
+		completion_reward = {
+			372 = {
+				add_resource = {
+					type = aluminium
+					amount = 20
+				}
+			}
+			372 = {
+				add_resource = {
+					type = tungsten
+					amount = 20
+				}
+			}
+			372 = {
+				add_resource = {
+					type = steel
+					amount = 25
+				}
+			}
+			372 = {
+				add_resource = {
+					type = chromium
+					amount = 5
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_rely_on_texas_oil
+		icon = GFX_goal_GKJ_Rely_on_Texas_Oil
+		cost = 3.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_fate_of_texas
+		prerequisite = {
+			focus = GKJ_fate_of_texas
+		}
+		mutually_exclusive = {  focus = GKJ_diversify_oil_usage  }
+		completion_reward = {
+			add_ideas = {
+				GKJ_texas_oil_idea
+			}
+			314 = {
+				add_resource = {
+					type = oil
+					amount = 5
+				}
+			}
+			57 = {
+				add_resource = {
+					type = oil
+					amount = 10
+				}
+			}
+			43 = {
+				add_resource = {
+					type = oil
+					amount = 10
+				}
+			}
+			50 = {
+				add_resource = {
+					type = oil
+					amount = 15
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_diversify_oil_usage
+		icon = GFX_goal_GKJ_Diversify_Oil_Usage
+		cost = 3.00
+		x = -1
+		y = 1
+		relative_position_id = GKJ_fate_of_texas
+		prerequisite = {
+			focus = GKJ_fate_of_texas
+		}
+		mutually_exclusive = {  focus = GKJ_rely_on_texas_oil  }
+		completion_reward = {
+			add_ideas = {
+				GKJ_diversified_oil
+			}
+			324 = {
+				add_resource = {
+					type = oil
+					amount = 15
+				}
+			}
+			611 = {
+				add_resource = {
+					type = oil
+					amount = 5
+				}
+			}
+			581 = {
+				add_resource = {
+					type = oil
+					amount = 10
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_revive_the_rust_belt
+		icon = GFX_goal_GKJ_rust_belt
+		cost = 10.00
+		x = -3
+		y = 1
+		relative_position_id = GKJ_ohio
+		available = {
+			NOT = {
+				country_exists = AFS
+				country_exists = GLA
+				country_exists = NPA
+			}
+			owns_state = 399
+			owns_state = 209
+			owns_state = 224
+			owns_state = 190
+			owns_state = 195
+			owns_state = 215
+		}
+		prerequisite = {
+			focus = GKJ_ohio
+		}
+		prerequisite = {
+			focus = GKJ_backstab_brutus
+		}
+		prerequisite = {
+			focus = GKJ_godless_libertarians
+		}
+		completion_reward = {
+			add_political_power = -200
+			399 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			209 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			224 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			190 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			195 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			215 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_gary_steel
+		icon = GFX_goal_SCA_Steel
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_revive_the_rust_belt
+		available = {
+			owns_state = 204
+		}
+		prerequisite = {
+			focus = GKJ_revive_the_rust_belt
+		}
+		completion_reward = {
+			204 = {
+				add_resource = {
+					type = steel
+					amount = 35
+				}
+			}
+			204 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_midwest_mobile
+		icon = GFX_goal_GKJ_A_Trip_Down_Mo_Town
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_gary_steel
+		available = {
+			NOT = {
+				country_exists = DET
+			}
+			owns_state = 153
+		}
+		prerequisite = {
+			focus = GKJ_gary_steel
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = motorized_bonus
+				bonus = 2.0
+				technology = motorised_infantry
+			}
+			153 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+						is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = arms_factory
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_burn_portland
+		icon = GFX_goal_GKJ_Burn_Portland_to_the_Ground
+		cost = 3.00
+		x = -2
+		y = 1
+		relative_position_id = GKJ_cascadia
+		available = {
+			owns_state = 496
+		}
+		prerequisite = {
+			focus = GKJ_cascadia
+		}
+		completion_reward = {
+			496 = {
+				add_manpower = -2566
+				damage_building = {
+					type = infrastructure
+					damage = 5
+				}
+				damage_building = {
+					type = industrial_complex
+					damage = 8
+				}
+				damage_building = {
+					type = arms_factory
+					damage = 5
+				}
+				remove_building = {
+					type = arms_factory
+					level = 5
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 5
+				}
+				add_extra_state_shared_building_slots = -10
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_recruit_off_the_grid
+		icon = GFX_goal_GKJ_Off_Grid_Recruitment
+		cost = 3.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_guide_shea
+		available = {
+			owns_state = 568
+			owns_state = 86
+			NOT = {
+				country_exists = IDA
+				country_exists = MON
+			}
+		}
+		prerequisite = {
+			focus = GKJ_guide_shea
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = MON
+				}
+				add_core_of = GKJ
+			}
+			every_state = {
+				limit = {
+					is_core_of = IDA
+				}
+				add_core_of = GKJ
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_grand_chruch
+		icon = GFX_goal_GKJ_temple
+		cost = 4.40
+		x = -1
+		y = 1
+		relative_position_id = GKJ_zeal
+		prerequisite = {
+			focus = GKJ_zeal
+		}
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.10
+			add_popularity = {
+			    ideology = autocratic
+			    popularity = 0.10
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_mexico_question
+		icon = GFX_goal_GKJ_What_Should_We_Do_with_Mexico
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_diversify_oil_usage
+		prerequisite = {
+			focus = GKJ_diversify_oil_usage
+			focus = GKJ_rely_on_texas_oil
+		}
+		will_lead_to_war_with = CSA
+		completion_reward = {
+			country_event = {
+				id = gkj.11
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_legacy_of_waco
+		icon = GFX_goal_GKJ_waco
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_expand_mining
+		available = {
+			owns_state = 80
+		}
+		prerequisite = {
+			focus = GKJ_expand_mining
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.12
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_absorb_cia
+		icon = GFX_goal_GKJ_cia
+		cost = 3.00
+		x = 2
+		y = 1
+		relative_position_id = GKJ_march_to_dc
+		available = { 
+			has_intelligence_agency = yes
+			owns_state = 188
+			NOT = {
+				country_exists = FRA
+			}
+		}
+		prerequisite = {
+			focus = GKJ_march_to_dc
+		}
+		completion_reward = {
+			add_ideas = {
+				GKJ_cia
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_de_maimification
+		icon = GFX_goal_Burn_and_Pillage
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = GKJ_grand_chruch
+		prerequisite = {
+			focus = GKJ_grand_chruch
+		}
+		available = {
+			owns_state = 580
+		}
+		completion_reward = {
+			news_event = { id = News_Events.101 hours = 4 }
+			580 = {
+				add_manpower = -12563
+				damage_building = {
+					type = infrastructure
+					damage = 5
+				}
+				damage_building = {
+					type = industrial_complex
+					damage = 10
+				}
+				damage_building = {
+					type = arms_factory
+					damage = 10
+				}
+				remove_building = {
+					type = arms_factory
+					level = 2
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 3
+				}
+				add_extra_state_shared_building_slots = -3
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_plan_for_the_nation
+		icon = GFX_goal_Union_Liberalism
+		cost = 3.00
+		x = -2
+		y = 2
+		relative_position_id = GKJ_doctrine_effort
+		prerequisite = {
+			focus = GKJ_doctrine_effort
+		}
+		completion_reward = {
+			add_political_power = 100
+			country_event = { id = gkj.8 hours = 4 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_conversion
+		icon = GFX_goal_GKJ_conversion
+		cost = 2.00
+		x = -3
+		y = 1
+		relative_position_id = GKJ_plan_for_the_nation
+		prerequisite = {
+			focus = GKJ_plan_for_the_nation
+		}
+		mutually_exclusive = { focus = GKJ_christians_only }
+		mutually_exclusive = { focus = GKJ_pre_reformation_plan }
+		mutually_exclusive = { focus = GKJ_operation_sodom_and_gomorrah }
+		completion_reward = {
+			add_ideas = {
+				GKJ_conversion_idea
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_christians_only
+		icon = GFX_goal_GKJ_christians_only
+		cost = 2.00
+		x = -1
+		y = 1
+		relative_position_id = GKJ_plan_for_the_nation
+		prerequisite = {
+			focus = GKJ_plan_for_the_nation
+		}
+		mutually_exclusive = { focus = GKJ_conversion }
+		mutually_exclusive = { focus = GKJ_pre_reformation_plan }
+		mutually_exclusive = { focus = GKJ_operation_sodom_and_gomorrah }
+		completion_reward = {
+			add_ideas = {
+				GKJ_christians_only_idea
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_pre_reformation_plan
+		icon = GFX_goal_GKJ_pre_reformation
+		cost = 2.00
+		x = 1
+		y = 1
+		relative_position_id = GKJ_plan_for_the_nation
+		prerequisite = {
+			focus = GKJ_plan_for_the_nation
+		}
+		mutually_exclusive = { focus = GKJ_conversion }
+		mutually_exclusive = { focus = GKJ_christians_only }
+		mutually_exclusive = { focus = GKJ_operation_sodom_and_gomorrah }
+		completion_reward = {
+			add_ideas = {
+				GKJ_pre_idea
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_operation_sodom_and_gomorrah
+		icon = GFX_goal_GKJ_SG
+		cost = 2.00
+		x = 3
+		y = 1
+		relative_position_id = GKJ_plan_for_the_nation
+		prerequisite = {
+			focus = GKJ_plan_for_the_nation
+		}
+		mutually_exclusive = { focus = GKJ_conversion }
+		mutually_exclusive = { focus = GKJ_pre_reformation_plan }
+		mutually_exclusive = { focus = GKJ_christians_only }
+		completion_reward = {
+			add_ideas = {
+				GKJ_sd_idea
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_contact_the_vatican
+		icon = GFX_goal_GKJ_contact_vatican
+		cost = 3.00
+		x = -5
+		y = -1
+		relative_position_id = GKJ_fate_of_texas
+		prerequisite = {
+			focus = GKJ_recruit_southern_preachers
+		}
+		prerequisite = {
+			focus = GKJ_conversion
+			focus = GKJ_christians_only
+			focus = GKJ_pre_reformation_plan
+			focus = GKJ_operation_sodom_and_gomorrah
+		}
+		completion_reward = {
+			add_political_power = 50
+			country_event = { id = gkj.10 hours = 0 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_ally_with_the_vatican
+		icon = GFX_goal_GKJ_ally_with_vatican
+		cost = 2.90
+		x = -2
+		y = 1
+		relative_position_id = GKJ_contact_the_vatican
+		available = {
+			NOT = {
+				has_completed_focus = GKJ_operation_sodom_and_gomorrah
+			}
+		}
+		prerequisite = {
+			focus = GKJ_contact_the_vatican
+		}
+		mutually_exclusive = { focus = GKJ_the_grey_area }
+		mutually_exclusive = { focus = GKJ_condemn_the_pope }
+		completion_reward = {
+			add_political_power = -200
+			add_stability = -0.10
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_the_grey_area
+		icon = GFX_goal_GKJ_grey_area
+		cost = 2.90
+		x = 0
+		y = 1
+		relative_position_id = GKJ_contact_the_vatican
+		prerequisite = {
+			focus = GKJ_contact_the_vatican
+		}
+		mutually_exclusive = { focus = GKJ_ally_with_the_vatican }
+		mutually_exclusive = { focus = GKJ_condemn_the_pope }
+		completion_reward = {
+			add_political_power = 350
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_condemn_the_pope
+		icon = GFX_goal_GKJ_condemn_pope
+		cost = 2.90
+		x = 2
+		y = 1
+		relative_position_id = GKJ_contact_the_vatican
+		prerequisite = {
+			focus = GKJ_contact_the_vatican
+		}
+		available = {
+			NOT = {
+				has_completed_focus = GKJ_pre_reformation_plan
+				has_completed_focus = GKJ_conversion
+				has_completed_focus = GKJ_christians_only
+			}
+		}
+		mutually_exclusive = { focus = GKJ_the_grey_area}
+		mutually_exclusive = { focus = GKJ_ally_with_the_vatican }
+		completion_reward = {
+			add_political_power = -200
+			add_stability = -0.10
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_operation_holy_fire
+		icon = GFX_goal_GKJ_holy_fire
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_condemn_the_pope
+		prerequisite = {
+			focus = GKJ_condemn_the_pope
+		}
+		completion_reward = {
+			add_stability = -0.20
+			country_event = { id = gkj.19 hours = 4 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_begin_to_infulence_the_pope
+		icon = GFX_goal_GKJ_influence_the_pope
+		cost = 4.40
+		x = 0
+		y = 1
+		relative_position_id = GKJ_ally_with_the_vatican
+		prerequisite = {
+			focus = GKJ_ally_with_the_vatican
+		}
+		completion_reward = {
+			add_timed_idea = { idea = GKJ_inf_pope days = 250 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_a_new_urban_II
+		icon = GFX_goal_GKJ_new_urban
+		cost = 3.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_begin_to_infulence_the_pope
+		prerequisite = {
+			focus = GKJ_begin_to_infulence_the_pope
+		}
+		available = {
+			NOT = {
+				has_idea = GKJ_inf_pope
+			}
+		}
+		completion_reward = {
+			country_event = { id = gkj.18 hours = 4 }
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_our_new_pope
+		icon = GFX_goal_GKJ_new_pope
+		cost = 5.00
+		x = 0
+		y = 1
+		relative_position_id = GKJ_operation_holy_fire
+		prerequisite = {
+			focus = GKJ_operation_holy_fire
+		}
+		available = {
+		}
+		completion_reward = {
+			custom_effect_tooltip = 5_GKJ_tt
+			#greg locke, timothy phelps, shea, steven anderson
+			country_event = gkj.20
+		}
+	}
+	
+	focus = {
+		id = GKJ_root_out_corruption
+		icon = GFX_goal_GKJ_Root_Out_Corruption
+		cost = 3.00
+		x = 6
+		y = 1
+		relative_position_id = GKJ_fate_of_texas
+		prerequisite = {
+			focus = GKJ_fate_of_texas
+		}
+		prerequisite = {
+			focus = GKJ_recruit_southern_preachers
+		}
+		completion_reward = {
+			country_event = {
+				id = gkj.16
+				hours = 4
+			}
+		}
+
+	}
+	
+	focus = {
+		id = GKJ_temple
+		icon = GFX_goal_GKJ_temple_az
+		cost = 4.40
+		x = 0
+		y = 1
+		relative_position_id = GKJ_the_chinese_puppet
+		prerequisite = {
+			focus = GKJ_the_chinese_puppet
+		}
+		available = {
+			owns_state = 495
+		}
+		completion_reward = {
+			country_event = gkj.22
+		}
+
+	}
+}

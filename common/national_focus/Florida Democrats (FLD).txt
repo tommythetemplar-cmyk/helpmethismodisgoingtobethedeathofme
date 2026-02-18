@@ -1,0 +1,3118 @@
+	focus_tree = {
+	id = fld
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FLD
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 200 y = 200 }
+	
+	
+	# Civil War #
+	focus = {
+		id = FLD_floridian_civil_war
+		icon = GFX_goal_florida_civil_war_focus
+		cost = 1.50
+		x = 15
+		y = 0
+		completion_reward = {
+			country_event = {
+				id = fld.1
+			}
+			add_state_core = 346
+			add_state_core = 353
+			add_state_core = 583
+			add_state_core = 584
+			add_state_core = 339
+			add_state_core = 581
+			add_state_core = 580
+			add_state_core = 582
+			add_state_core = 578
+			add_state_core = 397
+			add_state_core = 579
+			add_state_core = 577
+			add_state_core = 345
+			add_state_core = 602
+			add_state_core = 324
+			add_state_core = 603
+			add_state_core = 327
+			add_state_core = 323
+			add_state_core = 322
+		}
+	}
+	focus = {
+		id = FLD_the_state_of_our_nation
+		icon = GFX_goal_FLD_state_of_our_nation_new
+		cost = 2.00
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = FLD_floridian_civil_war
+		}
+		relative_position_id = FLD_floridian_civil_war
+		completion_reward = {
+			add_political_power = 150
+		}
+
+	}
+	focus = {
+		id = FLD_prepare_offensives
+		icon = GFX_goal_FLA_plan_offensives
+		cost = 5.00
+		x = 3
+		y = 1
+		available = {
+			NOT = {
+				has_idea = FLA_florida_civil_war_army
+			}
+		}			
+		prerequisite = {
+			focus = FLD_the_state_of_our_nation
+		}
+		bypass = {
+			has_war = no
+		}
+		relative_position_id = FLD_the_state_of_our_nation
+		completion_reward = {
+			add_command_power = 50
+		}
+	}
+	focus = {
+		id = FLD_attack_anarchists
+		icon = GFX_goal_florida_attack_fla
+		cost = 2.00
+		x = 2
+		y = 1
+		available = {
+			NOT = {
+				has_idea = FLA_attack_nasa_idea
+				has_idea = FLA_attack_seminoles_idea
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = FLA
+				}
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = FLD_prepare_offensives
+		}
+		relative_position_id = FLD_prepare_offensives
+		completion_reward = {
+			add_timed_idea = { idea = FLA_attack_anarchists_idea days = 50 }
+		}
+
+	}
+	focus = {
+		id = FLD_attack_seminoles
+		icon = GFX_goal_FLA_attack_sem
+		cost = 2.00
+		x = 0
+		y = 1
+		available = {
+			NOT = {
+				has_idea = FLA_attack_anarchists_idea
+				has_idea = FLA_attack_nasa_idea
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = SEM
+				}
+				has_war = no
+			}
+		}
+		prerequisite = {
+			focus = FLD_prepare_offensives
+		}
+		relative_position_id = FLD_prepare_offensives
+		completion_reward = {
+			add_timed_idea = { idea = FLA_attack_seminoles_idea days = 50 }
+		}
+
+	}
+	focus = {
+		id = FLD_attack_nasa
+		icon = GFX_goal_FLA_attack_nasa
+		cost = 2.00
+		prerequisite = {
+			focus = FLD_prepare_offensives
+		}
+		relative_position_id = FLD_prepare_offensives
+		x = -2
+		y = 1
+		available = {
+			NOT = {
+				has_idea = FLA_attack_seminoles_idea
+				has_idea = FLA_attack_anarchists_idea
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = {
+					country_exists = NSA
+				}
+				has_war = no
+			}
+		}
+		completion_reward = {
+			add_timed_idea = { idea = FLA_attack_nasa_idea days = 50 }
+		}
+
+	}
+	focus = {
+		id = FLD_one_final_push
+		icon = GFX_goal_FLD_one_final_push
+		cost = 5.00
+		x = 0
+		y = 1
+		available = {
+			NOT = {
+				has_idea = FLA_attack_seminoles_idea
+				has_idea = FLA_attack_anarchists_idea
+				has_idea = FLA_attack_nasa_idea
+			}
+		}
+		bypass = {
+			has_war = no
+		}
+		prerequisite = {
+			focus = FLD_attack_nasa
+		}
+		prerequisite = {
+			focus = FLD_attack_anarchists
+		}
+		prerequisite = {
+			focus = FLD_attack_seminoles
+		}
+		relative_position_id = FLD_attack_seminoles
+		completion_reward = {
+			add_timed_idea = { idea = FLA_final_push_idea days = 100 }
+		}
+
+	}
+	
+	focus = {
+		id = FLD_internal_matters
+		icon = GFX_goal_FLD_internal_matters
+		cost = 5.00
+		prerequisite = {
+			focus = FLD_the_state_of_our_nation
+		}
+		relative_position_id = FLD_the_state_of_our_nation
+		x = -3
+		y = 1
+		available = {
+			
+		}	
+		completion_reward = {
+			add_stability = 0.10
+		}
+
+	}
+	focus = {
+		id = FLD_address_the_military
+		icon = GFX_goal_FLD_army
+		cost = 10.00
+		prerequisite = {
+			focus = FLD_internal_matters
+		}
+		relative_position_id = FLD_internal_matters
+		x = -2
+		y = 1
+		available = {
+			
+		}	
+		completion_reward = {
+			remove_ideas = FLA_florida_civil_war_army
+		}
+
+	}
+	focus = {
+		id = FLD_address_the_economy
+		icon = GFX_goal_FLD_fix_industry
+		cost = 10.00
+		prerequisite = {
+			focus = FLD_internal_matters
+		}
+		relative_position_id = FLD_internal_matters
+		x = 2
+		y = 1
+		available = {
+			
+		}	
+		completion_reward = {
+			remove_ideas = FLA_florida_civil_war_industry
+		}
+
+	}
+	focus = {
+		id = FLD_address_the_government
+		icon = GFX_goal_FLD_fix_power
+		cost = 10.00
+		prerequisite = {
+			focus = FLD_internal_matters
+		}
+		relative_position_id = FLD_internal_matters
+		x = 0
+		y = 1
+		available = {
+			
+		}	
+		completion_reward = {
+			remove_ideas = FLA_florida_civil_war_power
+		}
+
+	}
+	focus = {
+		id = FLD_solidify_nation
+		icon = GFX_goal_FLD_solidify_the_nation
+		cost = 2.00
+		prerequisite = { 
+			focus = FLD_address_the_government  
+		}
+		prerequisite = { 
+			focus = FLD_address_the_economy  
+		}
+		prerequisite = { 
+			focus = FLD_address_the_military  
+		}
+		relative_position_id = FLD_address_the_government
+		x = 0
+		y = 1
+		available = {
+			
+		}	
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 150
+		}
+
+	}
+	
+	focus = {
+		id = FLD_a_new_florida
+		icon = GFX_goal_FLD_our_new_nation
+		cost = 10.00
+		prerequisite = { 
+			focus = FLD_one_final_push 
+		}
+		prerequisite = { 
+			focus = FLD_solidify_nation  
+		}
+		relative_position_id = FLD_solidify_nation
+		x = 3
+		y = 1
+		available = {
+			has_war = no
+		}	
+		completion_reward = {
+			remove_ideas = {
+				FLO_fcw_idea
+			}
+			country_event = {
+				id = fld.2
+			}
+			hidden_effect = {
+				set_stability = 0.4
+				set_war_support = 0.1
+			}
+		}
+
+	}
+
+
+	
+	####### Post Civil War ########
+	
+	
+	#### Military Tree ####
+	focus = {
+		id = FLD_rebuild_military
+		icon = GFX_goal_FLO_invest_in_armed_forces
+		cost = 5
+		prerequisite = { 
+			focus = FLD_a_new_florida 
+		}
+		relative_position_id = FLD_a_new_florida
+		x = -28
+		y = 1
+		completion_reward = {
+			army_experience = 50
+		}
+	}
+	focus = {
+		id = FLD_formal_milita_training
+		icon = GFX_goal_FLO_florida_soldier
+		cost = 5
+		prerequisite = { 
+			focus = FLD_rebuild_military
+		}
+		relative_position_id = FLD_rebuild_military
+		x = -5
+		y = 1
+		completion_reward = {
+			add_ideas = FLD_depoliticized_military_1
+		}
+	}
+	focus = {
+		id = FLD_sea_power
+		icon = GFX_goal_FLO_naval_buildup
+		cost = 5
+		prerequisite = { 
+			focus = FLD_rebuild_military
+		}
+		relative_position_id = FLD_rebuild_military
+		x = 0
+		y = 1
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+	focus = {
+		id = FLD_guardians_in_the_skies
+		icon = GFX_goal_FLO_by_air
+		cost = 5
+		prerequisite = { 
+			focus = FLD_rebuild_military
+		}
+		relative_position_id = FLD_rebuild_military
+		x = 5
+		y = 1
+		completion_reward = {
+			air_experience = 50
+		}
+	}
+	focus = {
+		id = FLD_improved_small_arms
+		icon = GFX_goal_Better_Weapons
+		cost = 5
+		prerequisite = { 
+			focus = FLD_formal_milita_training
+		}
+		relative_position_id = FLD_formal_milita_training
+		x = -1
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	focus = {
+		id = FLD_florida_war_tactics
+		icon = GFX_goal_FLO_attract_immagrants
+		cost = 5
+		prerequisite = { 
+			focus = FLD_improved_small_arms
+		}
+		prerequisite = { 
+			focus = FLD_tank_upgrades
+		}
+		relative_position_id = FLD_improved_small_arms
+		x = 1
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FLD_tank_upgrades
+		icon = GFX_goal_FLO_Trump_Tank
+		cost = 5
+		prerequisite = { 
+			focus = FLD_formal_milita_training
+		}
+		relative_position_id = FLD_formal_milita_training
+		x = 1
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = cat_heavy_armor
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = cat_medium_armor
+			}
+		}
+	}
+	focus = {
+		id = FLD_promote_defense_industry
+		icon = GFX_goal_FLO_miami_defense
+		cost = 5
+		prerequisite = { 
+			focus = FLD_improved_small_arms
+		}
+		relative_position_id = FLD_improved_small_arms
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_synthetic_oil
+		icon = GFX_goal_Generic_Oil_Production
+		cost = 5
+		prerequisite = { 
+			focus = FLD_promote_defense_industry
+		}
+		relative_position_id = FLD_promote_defense_industry
+		x = 0
+		y = 1
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_coastal_patrol_vessels
+		icon = GFX_goal_FLO_Green_Water_Navy
+		cost = 5
+		prerequisite = { 
+			focus = FLD_sea_power
+		}
+		relative_position_id = FLD_sea_power
+		x = -1
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = dd_tech
+			}
+		}
+	}
+	focus = {
+		id = FLD_tampa_bay_naval_yard
+		icon = GFX_goal_FLO_tampa_shipyards
+		cost = 5
+		prerequisite = { 
+			focus = FLD_sea_power
+		}
+		relative_position_id = FLD_sea_power
+		x = 1
+		y = 1
+		available = {
+			controls_state = 353
+		}
+		completion_reward = {
+			353 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = dockyard
+					level = 4
+					instant_build = yes
+				}
+				add_building_construction = {
+				type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_blue_water_navy_capabilities
+		icon = GFX_goal_FLO_Cruisers
+		cost = 5
+		prerequisite = { 
+			focus = FLD_coastal_patrol_vessels
+		}
+		prerequisite = { 
+			focus = FLD_tampa_bay_naval_yard
+		}
+		relative_position_id = FLD_tampa_bay_naval_yard
+		x = -1
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 2
+				category = naval_doctrine
+			}
+			
+		}
+	}
+	focus = {
+		id = FLD_upgrade_existing_airfields
+		icon = GFX_goal_FLD_internal_matters
+		cost = 5
+		prerequisite = { 
+			focus = FLD_guardians_in_the_skies
+		}
+		relative_position_id = FLD_guardians_in_the_skies
+		x = -1
+		y = 1
+		completion_reward = {
+			580 = {
+				add_building_construction = {
+					type = air_base
+					level = 5
+					instant_build = yes
+				}
+			}
+			air_experience = 25
+		}
+	}
+	focus = {
+		id = FLD_floridian_fighters
+		icon = GFX_goal_FLO_air_power
+		cost = 5
+		prerequisite = { 
+			focus = FLD_guardians_in_the_skies
+		}
+		relative_position_id = FLD_guardians_in_the_skies
+		x = 1
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = light_air
+			}
+		}
+	}
+	focus = {
+		id = FLD_bomber_threat
+		icon = GFX_goal_FLO_new_bombers
+		cost = 5
+		prerequisite = { 
+			focus = FLD_upgrade_existing_airfields
+		}
+		prerequisite = {
+			focus = FLD_floridian_fighters
+		}
+		relative_position_id = FLD_guardians_in_the_skies
+		x = 0
+		y = 2
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 1
+				ahead_reduction = 1
+				category = nuclear
+			}
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = cat_strategic_bomber
+			}
+		}
+	}
+	focus = {
+		id = FLD_sunny_skies_over_florida
+		icon = GFX_goal_FLD_internal_matters
+		cost = 5
+		prerequisite = { 
+			focus = FLD_bomber_threat
+		}
+		relative_position_id = FLD_bomber_threat
+		x = 0
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 3
+				category = air_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FLD_army_of_democracy
+		icon = GFX_goal_FLD_internal_matters
+		cost = 5
+		prerequisite = { 
+			focus = FLD_florida_war_tactics
+		}
+		prerequisite = { 
+			focus = FLD_blue_water_navy_capabilities
+		}
+		prerequisite = { 
+			focus = FLD_sunny_skies_over_florida
+		}
+		relative_position_id = FLD_sea_power
+		x = 0
+		y = 4
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_depoliticized_military_1
+				add_idea = FLD_depoliticized_military_2
+			}
+		}
+	}
+	
+	
+	
+	#### Econ Tree ####
+	focus = {
+		id = FLD_what_we_once_had
+		icon = GFX_goal_What_We_Once_Had
+		cost = 3
+		prerequisite = { focus = FLD_a_new_florida }
+		relative_position_id = FLD_a_new_florida
+		x = 28
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 3
+				category = industry
+			}
+		}
+	}
+	
+	focus = {
+		id = FLD_reestablish_international_trade
+		icon = GFX_goal_FLO_trade
+		cost = 5
+		prerequisite = { 
+			focus = FLD_what_we_once_had
+		}
+		relative_position_id = FLD_what_we_once_had
+		x = 4
+		y = 1
+		completion_reward = {
+			add_ideas = FLD_international_economy_1
+		}
+	}
+	focus = {
+		id = FLD_tourist_industry
+		icon = GFX_goal_FLO_expand_entirtainment
+		cost = 5
+		prerequisite = { 
+			focus = FLD_reestablish_international_trade
+		}
+		relative_position_id = FLD_reestablish_international_trade
+		x = 1
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_international_economy_1
+				add_idea = FLD_international_economy_2
+			}
+		}
+	}
+	focus = {
+		id = FLD_rebuild_themeparks
+		icon = GFX_goal_FLO_expand_entirtainment
+		cost = 4
+		prerequisite = { 
+			focus = FLD_reestablish_international_trade
+		}
+		relative_position_id = FLD_reestablish_international_trade
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_regrant_special_tax_zones
+		icon = GFX_goal_FLO_expand_entirtainment
+		cost = 5
+		prerequisite = { 
+			focus = FLD_rebuild_themeparks
+		}
+		prerequisite = { 
+			focus = FLD_tourist_industry
+		}
+		relative_position_id = FLD_tourist_industry
+		x = -1
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_international_economy_2
+				add_idea = FLD_international_economy_3
+			}
+		}
+	}
+	focus = {
+		id = FLD_everglade_protection_act
+		icon = GFX_goal_FLO_protect_the_everglades
+		cost = 5
+		prerequisite = { 
+			focus = FLD_what_we_once_had
+		}
+		relative_position_id = FLD_what_we_once_had
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = FLD_reforestation
+		icon = GFX_goal_FLD_Reforestation
+		cost = 5
+		prerequisite = { 
+			focus = FLD_everglade_protection_act
+		}
+		relative_position_id = FLD_everglade_protection_act
+		x = 1
+		y = 1
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = FLD_clean_up_the_beaches
+		icon = GFX_goal_FLD_Clean_Up_the_Beaches
+		cost = 5
+		prerequisite = { 
+			focus = FLD_everglade_protection_act
+		}
+		relative_position_id = FLD_everglade_protection_act
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = FLD_water_management
+		icon = GFX_goal_FLD_Water_Management
+		cost = 3
+		prerequisite = { 
+			focus = FLD_reforestation
+		}
+		prerequisite = { 
+			focus = FLD_clean_up_the_beaches
+		}
+		relative_position_id = FLD_clean_up_the_beaches
+		x = 1
+		y = 1
+		completion_reward = {
+			every_state = {
+				limit = { OR = { state = 579 state = 346 state = 584 state = 581 } }
+				if = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure 
+							size > 1
+							include_locked = yes
+						}
+						#is_core_of = ROOT
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_internal_florida_infrastructure
+		icon = GFX_goal_FLO_interstate
+		cost = 5
+		prerequisite = { 
+			focus = FLD_what_we_once_had
+		}
+		relative_position_id = FLD_what_we_once_had
+		x = -4
+		y = 1
+		completion_reward = {
+			build_railway = {
+				path = { 5033 11162 11143 880 11157 11144 6018 }
+			}
+			build_railway = {
+				path = { 11108 11114 2182 11144 }
+			}
+			build_railway = {
+				path = { 11242 5209 11236 5431 11229 2937 3260 }
+			}
+			build_railway = {
+				path = { 11236 1792 581 11274 }
+			}
+			build_railway = {
+				path = { 11157 2946 5941 11207 5431 }
+			}
+		}
+
+	}
+	focus = {
+		id = FLD_invest_in_civilian_industries
+		icon = GFX_goal_Confed_House
+		cost = 5
+		prerequisite = { 
+			focus = FLD_internal_florida_infrastructure
+		}
+		relative_position_id = FLD_internal_florida_infrastructure
+		x = 1
+		y = 1
+		completion_reward = {
+			every_state = {
+				limit = { OR = { state = 580 state = 397 state = 353 } }
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+						#is_core_of = ROOT
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+
+			}
+		}
+
+	}
+	focus = {
+		id = FLD_improved_quality_of_life
+		icon = GFX_goal_Univesrty
+		cost = 5
+		prerequisite = { 
+			focus = FLD_internal_florida_infrastructure
+		}
+		relative_position_id = FLD_internal_florida_infrastructure
+		x = -1
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = FLD_invite_foreign_investors
+		icon = GFX_goal_FLO_tax_cuts
+		cost = 5
+		prerequisite = { 
+			focus = FLD_improved_quality_of_life
+		}
+		prerequisite = { 
+			focus = FLD_invest_in_civilian_industries
+		}
+		relative_position_id = FLD_invest_in_civilian_industries
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLD_new_era_for_florida
+		icon = GFX_goal_FLO_open
+		cost = 5
+		prerequisite = { 
+			focus = FLD_water_management
+		}
+		prerequisite = { 
+			focus = FLD_invite_foreign_investors
+		}
+		prerequisite = { 
+			focus = FLD_regrant_special_tax_zones
+		}
+		relative_position_id = FLD_water_management
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_international_economy_3
+				add_idea = FLD_international_economy_4
+			}
+		}
+	}
+	
+	
+	#### Elections ####
+	focus = {
+		id = FLD_florida_election
+		icon = GFX_goal_FLD_florida_election
+		cost = 2
+		prerequisite = { focus = FLD_a_new_florida }
+		relative_position_id = FLD_a_new_florida
+		x = 0
+		y = 1
+		completion_reward = {
+			country_event = {
+				id = fld.3
+			}
+			hidden_effect = {
+				country_event = {
+					id = fld.5
+					days = 10
+				}
+			}
+		}
+
+	}
+	
+	
+	
+	
+	
+
+	### Suarez ###
+	focus = {
+		id = FLD_suarez
+		icon = GFX_goal_FLD_suarez2
+		cost = 1
+		mutually_exclusive = {
+			focus = FLD_demings
+		}
+		prerequisite = { 
+			focus = FLD_florida_election
+		}
+		available = { has_country_leader = {
+			character = FLD_francis_x_suarez
+			ruling_only = yes } }
+		ai_will_do = { 
+			factor = 2
+		}
+		relative_position_id = FLD_florida_election
+		x = -13
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.1
+			}
+			add_dynamic_modifier = { modifier = FLD_libertarian_government }
+		}
+
+	}
+	focus = {
+		id = FLD_digital_democracy
+		icon = GFX_goal_FLD_digital_democracy2
+		cost = 4
+		prerequisite = { 
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_suarez
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = libertarian_right_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_miami_doctrine
+		icon = GFX_goal_FLD_miami_doctrine
+		cost = 2
+		prerequisite = { 
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_suarez
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = libertarian_right_drift_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_reconciliation_with_moderates
+		icon = GFX_goal_FLD_reconciliation_with_moderates
+		cost = 4
+		prerequisite = { 
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_suarez
+		x = 6
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.1
+				tooltip = stability_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = FLD_meet_with_themepark_corporations
+		icon = GFX_goal_FLD_meet_with_themepark_corporations
+		cost = 4
+		prerequisite = { 
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_suarez
+		x = 3
+		y = 1
+		completion_reward = {
+			country_event = fld.6
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_war_support_factor
+				value = 0.1
+				tooltip = war_support_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_move_past_culture_war_poltiics
+		icon = GFX_goal_FLD_move_past_culture_war_poltiics
+		cost = 4
+		prerequisite = { 
+			focus = FLD_reconciliation_with_moderates
+		}
+		prerequisite = { 
+			focus = FLD_meet_with_themepark_corporations
+		}
+		relative_position_id = FLD_meet_with_themepark_corporations
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_popularity = {
+				ideology = democrat
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.15
+			}
+		}
+	}
+
+	focus = {
+		id = FLD_strengthen_the_executive
+		icon = GFX_goal_FLD_strengthen_the_executive
+		cost = 3
+		prerequisite = { 
+			focus = FLD_digital_democracy
+		}
+		relative_position_id = FLD_digital_democracy
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.1
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = FLD_completely_digitize_bureaucracy
+		icon = GFX_goal_FLD_completely_digitize_bureaucracy
+		cost = 4
+		prerequisite = { 
+			focus = FLD_digital_democracy
+		}
+		relative_position_id = FLD_digital_democracy
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_addressing_climate_change
+		icon = GFX_goal_FLD_addressing_climate_change
+		cost = 4
+		prerequisite = { 
+			focus = FLD_completely_digitize_bureaucracy
+		}
+		relative_position_id = FLD_completely_digitize_bureaucracy
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_nuclear_production_factor
+				value = 0.15
+				tooltip = nuclear_production_factor_tt
+			}
+			add_to_variable = {
+				var = var_max_fuel_factor
+				value = 0.15
+				tooltip = max_fuel_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_nuclear_reactor_factor
+				value = 0.15
+				tooltip = production_speed_nuclear_reactor_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_flood_barriers
+		icon = GFX_goal_FLD_flood_barriers
+		cost = 4
+		prerequisite = { 
+			focus = FLD_addressing_climate_change
+		}
+		prerequisite = { 
+			focus = FLD_smart_plan
+		}
+		relative_position_id = FLD_addressing_climate_change
+		x = -1
+		y = 2
+		completion_reward = {
+			random_owned_state = {
+				limit = { is_coastal = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = { is_coastal = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = { is_coastal = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_affordable_sustainable_housing
+		icon = GFX_goal_FLD_affordable_sustainable_housing
+		cost = 4
+		prerequisite = { 
+			focus = FLD_addressing_climate_change
+		}
+		prerequisite = { 
+			focus = FLD_department_of_marketing
+		}
+		relative_position_id = FLD_addressing_climate_change
+		x = 1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_expand_urban_development
+		icon = GFX_goal_FLD_expand_urban_development
+		cost = 4
+		prerequisite = { 
+			focus = FLD_affordable_sustainable_housing
+		}
+		prerequisite = { 
+			focus = FLD_switzerland_of_america
+		}
+		relative_position_id = FLD_affordable_sustainable_housing
+		x = 1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 50000
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 50000
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 50000
+			}
+		}
+	}
+	focus = {
+		id = FLD_strengthen_law_enforcement
+		icon = GFX_goal_FLD_strengthen_law_enforcement
+		cost = 4
+		prerequisite = { 
+			focus = FLD_expand_urban_development
+		}
+		prerequisite = { 
+			focus = FLD_flood_barriers
+		}
+		relative_position_id = FLD_expand_urban_development
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_operative_slot
+				value = 2
+				tooltip = operative_slot_tt
+			}
+			add_to_variable = {
+				var = var_resistance_growth
+				value = -0.2
+				tooltip = resistance_growth_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_department_of_marketing #marketing the nation
+		icon = GFX_goal_FLD_department_of_marketing
+		cost = 4
+		prerequisite = { 
+			focus = FLD_completely_digitize_bureaucracy
+		}
+		prerequisite = { 
+			focus = FLD_strengthen_the_executive
+		}
+		prerequisite = { 
+			focus = FLD_meet_with_themepark_corporations
+		}
+		relative_position_id = FLD_completely_digitize_bureaucracy
+		x = 2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.1
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_switzerland_of_america
+		icon = GFX_goal_FLD_switzerland_of_america
+		cost = 4
+		prerequisite = { 
+			focus = FLD_department_of_marketing
+		}
+		relative_position_id = FLD_department_of_marketing
+		x = 0
+		y = 1
+		completion_reward = {
+			add_political_power = 75
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.1
+				tooltip = libertarian_right_drift_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = FLD_invite_tech_companies
+		icon = GFX_goal_FLD_invite_tech_companies
+		cost = 4
+		prerequisite = { 
+			focus = FLD_digital_democracy
+		}
+		relative_position_id = FLD_digital_democracy
+		x = -3
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.08
+				tooltip = research_speed_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_smart_plan
+		icon = GFX_goal_FLD_smart_plan
+		cost = 4
+		prerequisite = { 
+			focus = FLD_invite_tech_companies
+		}
+		relative_position_id = FLD_invite_tech_companies
+		x = 1
+		y = 2
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_crypto_economy
+		icon = GFX_goal_FLD_crypto_economy
+		cost = 4
+		prerequisite = { 
+			focus = FLD_invite_tech_companies
+		}
+		prerequisite = { 
+			focus = FLD_strengthen_the_executive
+		}
+		relative_position_id = FLD_invite_tech_companies
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.01
+				tooltip = research_speed_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = -0.05
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_miamicoin
+		icon = GFX_goal_FLD_miamicoin2
+		cost = 4
+		prerequisite = { 
+			focus = FLD_invite_tech_companies
+		}
+		relative_position_id = FLD_invite_tech_companies
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.01
+				tooltip = research_speed_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.05
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_abolish_taxes
+		icon = GFX_goal_FLD_abolish_taxes2
+		cost = 4
+		prerequisite = { 
+			focus = FLD_miamicoin
+		}
+		prerequisite = { 
+			focus = FLD_crypto_economy
+		}
+		relative_position_id = FLD_miamicoin
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.01
+				tooltip = research_speed_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = 0.05
+				tooltip = production_factory_efficiency_gain_factor
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.05
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_silicon_valley_of_the_east
+		icon = GFX_goal_FLD_silicon_valley_of_the_east2
+		cost = 4
+		prerequisite = { 
+			focus = FLD_abolish_taxes
+		}
+		relative_position_id = FLD_abolish_taxes
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLD_dominate_the_ai_market
+		icon = GFX_goal_FLD_dominate_the_ai_market
+		cost = 4
+		prerequisite = { 
+			focus = FLD_silicon_valley_of_the_east
+		}
+		relative_position_id = FLD_silicon_valley_of_the_east
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.04
+				tooltip = research_speed_factor_tt
+			}
+		}
+
+	}
+	focus = {
+		id = FLD_an_independent_politician
+		icon = GFX_goal_FLD_an_independent_politician
+		cost = 10.00
+		prerequisite = { 
+			focus = FLD_dominate_the_ai_market
+		}
+		prerequisite = {
+			focus = FLD_strengthen_law_enforcement
+		}
+		relative_position_id = FLD_strengthen_law_enforcement
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_libertarian_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.1
+				tooltip = libertarian_right_drift_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_political_power = 75
+		}
+	}
+
+
+
+
+	### Demings ###
+	focus = {
+		id = FLD_demings
+		icon = GFX_goal_FLD_demings2
+		cost = 1
+		mutually_exclusive = {
+			focus = FLD_suarez
+		}
+		prerequisite = { 
+			focus = FLD_florida_election
+		}
+		available = { 
+			has_country_leader = {
+				character = FLD_val_demings
+				ruling_only = yes 
+			} 
+		}
+		ai_will_do = { 
+			factor = 5
+		}
+		relative_position_id = FLD_florida_election
+		x = 13
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.25
+			}
+			add_dynamic_modifier = { modifier = FLD_democrat_government }
+		}
+
+	}
+	focus = {
+		id = FLD_bastion_of_the_establishment
+		icon = GFX_goal_FLD_bastion_of_the_establishment
+		cost = 4
+		prerequisite = { 
+			focus = FLD_demings
+		}
+		relative_position_id = FLD_demings
+		x = -5
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = democrat_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_focus_on_agriculture
+		icon = GFX_goal_FLD_focus_on_agriculture
+		cost = 4
+		prerequisite = { 
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_bastion_of_the_establishment
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_female_stem_education
+		icon = GFX_goal_FLD_female_stem_education
+		cost = 4
+		prerequisite = { 
+			focus = FLD_focus_on_agriculture
+		}
+		relative_position_id = FLD_focus_on_agriculture
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+
+	}
+	focus = {
+		id = FLD_funding_for_abortion
+		icon = GFX_goal_FLD_funding_for_abortion
+		cost = 3
+		prerequisite = { 
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_bastion_of_the_establishment
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.07
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_woman_of_the_people #LGB protections
+		icon = GFX_goal_FLD_woman_of_the_people
+		cost = 10
+		prerequisite = {
+			focus = FLD_funding_for_abortion
+		}
+		relative_position_id = FLD_funding_for_abortion
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_compliance_growth
+				value = 0.1
+				tooltip = compliance_growth_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = FLD_entrench_the_democrats
+		icon = GFX_goal_FLD_entrench_the_democrats
+		cost = 10
+		prerequisite = {
+			focus = FLD_female_stem_education
+		}
+		prerequisite = {
+			focus = FLD_woman_of_the_people
+		}
+		relative_position_id = FLD_woman_of_the_people
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = democrat_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FLD_progressive_movement
+		icon = GFX_goal_FLD_progressive_movement
+		cost = 10.00
+		prerequisite = { 
+			focus = FLD_demings
+		}
+		relative_position_id = FLD_demings
+		x = 5
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = democrat_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_ban_firearms
+		icon = GFX_goal_FLD_ban_firearms
+		cost = 4
+		prerequisite = { 
+			focus = FLD_progressive_movement
+		}
+		relative_position_id = FLD_progressive_movement
+		x = 0
+		y = 1
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+			}
+			add_political_power = -25
+		}
+	}
+	focus = {
+		id = FLD_defund_the_police
+		icon = GFX_goal_FLD_defund_the_police
+		cost = 4
+		prerequisite = { 
+			focus = FLD_ban_firearms
+		}
+		relative_position_id = FLD_ban_firearms
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.07
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.1
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_universal_healthcare
+		icon = GFX_goal_FLD_universal_healthcare
+		cost = 4
+		prerequisite = { 
+			focus = FLD_progressive_movement
+		}
+		relative_position_id = FLD_progressive_movement
+		x = 2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.1
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_forgive_tuition_debt
+		icon = GFX_goal_FLD_forgive_tuition_debt
+		cost = 4
+		prerequisite = { 
+			focus = FLD_universal_healthcare
+		}
+		relative_position_id = FLD_universal_healthcare
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.08
+				tooltip = research_speed_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_expand_voting_rights
+		icon = GFX_goal_FLD_expand_voting_rights
+		cost = 4
+		prerequisite = { 
+			focus = FLD_forgive_tuition_debt
+		}
+		prerequisite = { 
+			focus = FLD_defund_the_police
+		}
+		relative_position_id = FLD_defund_the_police
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.08
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = FLD_close_the_wage_gap
+		icon = GFX_goal_FLD_close_the_wage_gap
+		cost = 4
+		prerequisite = { 
+			focus = FLD_progressive_movement
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_progressive_movement
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.05
+				tooltip = production_speed_buildings_factor_tt
+			}
+			add_to_variable = {
+				var = var_industrial_capacity_factory
+				value = 0.05
+				tooltip = industrial_capacity_factory_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_enhance_union_protections
+		icon = GFX_goal_FLD_enhance_union_protections
+		cost = 4
+		prerequisite = { 
+			focus = FLD_close_the_wage_gap
+		}
+		prerequisite = { 
+			focus = FLD_ban_corporate_donations
+		}
+		relative_position_id = FLD_close_the_wage_gap
+		x = -1
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = 0.05
+				tooltip = production_factory_efficiency_gain_factor_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = FLD_purge_altright_and_extremists_from_military
+		icon = GFX_goal_FLD_purge_altright_and_extremists_from_military
+		cost = 4
+		prerequisite = { 
+			focus = FLD_progressive_movement
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_bastion_of_the_establishment
+		x = 2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_org_army
+				value = 0.08
+				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				var = var_breakthrough_army
+				value = 0.05
+				tooltip = breakthrough_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_popularity = {
+				ideology = republican
+				popularity = -1
+			}
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = -0.2
+			}
+		}
+	}
+	focus = {
+		id = FLD_woke_propaganda
+		icon = GFX_goal_FLD_woke_propaganda
+		cost = 4
+		prerequisite = { 
+			focus = FLD_purge_altright_and_extremists_from_military
+		}
+		prerequisite = { 
+			focus = FLD_mandatory_corporate_diversity
+		}
+		relative_position_id = FLD_purge_altright_and_extremists_from_military
+		x = 1
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_org_army
+				value = 0.08
+				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.1
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_war_support_factor
+				value = 0.1
+				tooltip = war_support_factor_tt
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = FLD_denounce_corporate_influence
+		icon = GFX_goal_FLD_denounce_corporate_influence
+		cost = 5
+		mutually_exclusive = {
+			focus = FLD_era_of_woke_corporations
+		}
+		prerequisite = {
+			focus = FLD_progressive_movement
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_progressive_movement
+		x = -4
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = -0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.1
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_ban_corporate_donations
+		icon = GFX_goal_FLD_ban_corporate_donations
+		cost = 5
+		prerequisite = { 
+			focus = FLD_denounce_corporate_influence
+		}
+		relative_position_id = FLD_denounce_corporate_influence
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = -0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.1
+				tooltip = political_power_gain_tt
+			}
+			add_to_variable = {
+				var = var_war_support_factor
+				value = 0.1
+				tooltip = war_support_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_era_of_woke_corporations
+		icon = GFX_goal_FLD_era_of_woke_corporations
+		cost = 5
+		mutually_exclusive = {
+			focus = FLD_denounce_corporate_influence
+		}
+		prerequisite = { 
+			focus = FLD_progressive_movement
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_bastion_of_the_establishment
+		x = 4
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.1
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_mandatory_corporate_diversity
+		icon = GFX_goal_FLD_mandatory_corporate_diversity
+		cost = 5
+		prerequisite = { 
+			focus = FLD_era_of_woke_corporations
+		}
+		relative_position_id = FLD_era_of_woke_corporations
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = FLD_limit_offshore_drilling
+		icon = GFX_goal_FLD_limit_offshore_drilling
+		cost = 4
+		prerequisite = { 
+			focus = FLD_progressive_movement
+			focus = FLD_bastion_of_the_establishment
+		}
+		relative_position_id = FLD_demings
+		x = 0
+		y = 4
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_max_fuel_factor
+				value = -0.05
+				tooltip = max_fuel_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.1
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_reduce_carbon_emissions
+		icon = GFX_goal_FLD_reduce_carbon_emissions
+		cost = 2
+		prerequisite = { 
+			focus = FLD_limit_offshore_drilling
+		}
+		relative_position_id = FLD_limit_offshore_drilling
+		x = 1
+		y = 1
+		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = FLD_incentivize_electric_cars
+		icon = GFX_goal_FLD_incentivize_electric_cars
+		cost = 4
+		prerequisite = { 
+			focus = FLD_limit_offshore_drilling
+		}
+		relative_position_id = FLD_limit_offshore_drilling
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_floridian_green_new_deal
+		icon = GFX_goal_FLD_floridian_green_new_deal
+		cost = 4
+		prerequisite = { 
+			focus = FLD_reduce_carbon_emissions
+		}
+		prerequisite = { 
+			focus = FLD_incentivize_electric_cars
+		}
+		relative_position_id = FLD_incentivize_electric_cars
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_democrat_government_modify_tt
+			add_to_variable = {
+				var = var_nuclear_production_factor
+				value = 0.15
+				tooltip = nuclear_production_factor_tt
+			}
+			add_to_variable = {
+				var = var_max_fuel_factor
+				value = 0.15
+				tooltip = max_fuel_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_nuclear_reactor_factor
+				value = 0.15
+				tooltip = production_speed_nuclear_reactor_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+
+
+
+
+
+	#### Mutual Policy ###
+	
+	
+	
+	
+	focus = {
+		id = FLD_expand_anti_hurricane_measures
+		icon = GFX_goal_FLD_expand_anti_hurricane_measures
+		cost = 5
+		prerequisite = { 
+			focus = FLD_demings
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_florida_election
+		x = -3
+		y = 2
+		completion_reward = {
+			unlock_decision_category_tooltip = FLD_hurricane_proofing_cat
+			set_country_flag = FLD_unlocked_hurricane_decisions_flag
+			unlock_decision_tooltip = {
+				decision = FLD_support_education_on_hurricanes_decision
+				show_effect_tooltip = yes
+				show_modifiers = yes
+			}
+		}
+	}
+	focus = {
+		id = FLD_strengthen_relief_programs
+		icon = GFX_goal_FLD_strengthen_relief_programs
+		cost = 5
+		prerequisite = { 
+			focus = FLD_expand_anti_hurricane_measures
+		}
+		relative_position_id = FLD_expand_anti_hurricane_measures
+		x = 1
+		y = 1
+		completion_reward = {
+			set_country_flag = FLD_unlocked_hurricane_decisions_2_flag
+			unlock_decision_tooltip = {
+				decision = FLD_open_department_of_disaster_relief_decision
+				show_effect_tooltip = yes
+				show_modifiers = yes
+			}
+		}
+	}
+	focus = {
+		id = FLD_government_mandated_hurrican_insurance
+		icon = GFX_goal_FLD_government_mandated_hurrican_insurance
+		cost = 5
+		prerequisite = { 
+			focus = FLD_strengthen_relief_programs
+		}
+		relative_position_id = FLD_strengthen_relief_programs
+		x = 0
+		y = 2
+		completion_reward = {
+			set_country_flag = FLD_unlocked_hurricane_decisions_3_flag
+			unlock_decision_tooltip = {
+				decision = FLD_set_up_government_subsidized_hurricane_insurance_decision
+				show_effect_tooltip = yes
+				show_modifiers = yes
+			}
+		}
+	}
+	focus = {
+		id = FLD_expand_hurricane_shelters
+		icon = GFX_goal_FLD_expand_hurricane_shelters
+		cost = 5
+		prerequisite = { 
+			focus = FLD_expand_anti_hurricane_measures
+		}
+		relative_position_id = FLD_expand_anti_hurricane_measures
+		x = -1
+		y = 1
+		completion_reward = {
+			unlock_decision_category_tooltip = FLD_hurricane_proofing_cat_sehlter
+			set_country_flag = FLD_unlocked_hurricane_shelters_decisions_flag
+		}
+	}
+	focus = {
+		id = FLD_invest_in_underground_supply_chains
+		icon = GFX_goal_FLD_invest_in_underground_supply_chains
+		cost = 5
+		prerequisite = { 
+			focus = FLD_expand_hurricane_shelters
+		}
+		relative_position_id = FLD_expand_hurricane_shelters
+		x = 0
+		y = 2
+		completion_reward = {
+			unlock_decision_category_tooltip = FLD_hurricane_proofing_cat_infra
+			set_country_flag = FLD_unlocked_hurricane_infra_decisions_flag
+		}
+	}
+	
+	focus = {
+		id = FLD_slow_normalization_of_drugs
+		icon = GFX_goal_FLD_slow_normalization_of_drugs
+		cost = 5
+		mutually_exclusive = {
+			focus = FLD_take_on_the_cartels
+		}
+		prerequisite = { 
+			focus = FLD_demings
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_florida_election
+		x = 4
+		y = 2
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_drug_crisis
+				add_idea = FLD_drug_crisis_reform_1
+			}
+		}
+	}
+	focus = {
+		id = FLD_legalize_illicit_substances
+		icon = GFX_goal_FLD_legalize_illicit_substances
+		cost = 5
+		prerequisite = { 
+			focus = FLD_slow_normalization_of_drugs
+		}
+		prerequisite = { 
+			focus = FLD_the_root_of_the_problem
+		}
+		relative_position_id = FLD_slow_normalization_of_drugs
+		x = 0
+		y = 2
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_drug_crisis_reform_1
+				add_idea = FLD_drug_crisis_reform_2
+			}
+		}
+	}
+	focus = {
+		id = FLD_regulate_the_trade
+		icon = GFX_goal_FLD_regulate_the_trade
+		cost = 5
+		prerequisite = { 
+			focus = FLD_legalize_illicit_substances
+		}
+		relative_position_id = FLD_legalize_illicit_substances
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_drug_crisis_reform_2
+				add_idea = FLD_drug_crisis_reform_3
+			}
+		}
+	}
+	
+	focus = {
+		id = FLD_take_on_the_cartels
+		icon = GFX_goal_FLD_take_on_the_cartels
+		cost = 5
+		mutually_exclusive = {
+			focus = FLD_slow_normalization_of_drugs
+		}
+		prerequisite = { 
+			focus = FLD_demings
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_florida_election
+		x = 2
+		y = 2
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_drug_crisis
+				add_idea = FLD_drug_crisis_crack_down_1
+			}
+		}
+	}
+	
+	focus = {
+		id = FLD_the_root_of_the_problem
+		icon = GFX_goal_FLD_the_root_of_the_problem
+		cost = 5
+		prerequisite = { 
+			focus = FLD_take_on_the_cartels
+			focus = FLD_slow_normalization_of_drugs
+		}
+		relative_position_id = FLD_take_on_the_cartels
+		x = 1
+		y = 1
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	
+	focus = {
+		id = FLD_crack_down_on_illegal_activities
+		icon = GFX_goal_FLD_crack_down_on_illegal_activities
+		cost = 5
+		prerequisite = { 
+			focus = FLD_take_on_the_cartels
+		}
+		prerequisite = { 
+			focus = FLD_the_root_of_the_problem
+		}
+		relative_position_id = FLD_take_on_the_cartels
+		x = -0
+		y = 2
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FLD_drug_crisis_crack_down_1
+				add_idea = FLD_drug_crisis_crack_down_2
+			}
+		}
+	}
+	focus = {
+		id = FLD_end_the_cartels_for_good
+		icon = GFX_goal_FLD_end_the_cartels_for_good
+		cost = 5
+		prerequisite = { 
+			focus = FLD_crack_down_on_illegal_activities
+		}
+		relative_position_id = FLD_crack_down_on_illegal_activities
+		x = 0
+		y = 1
+		completion_reward = {
+			remove_ideas = FLD_drug_crisis_crack_down_2
+		}
+	}
+	
+	
+	
+	focus = {
+		id = FLD_floridas_place_in_america
+		icon = GFX_goal_FLD_floridas_place_in_america
+		cost = 4
+		prerequisite = {
+			focus = FLD_demings
+			focus = FLD_suarez
+		}
+		relative_position_id = FLD_florida_election
+		x = 0
+		y = 5
+		completion_reward = {
+			add_dynamic_modifier = { modifier = FLD_looking_out_spirit }
+		}
+	}
+
+	focus = {
+		id = FLD_the_libertarian_cause
+		icon = GFX_goal_FLD_the_libertarian_cause
+		cost = 4
+		mutually_exclusive = {
+			focus = FLD_meeting_in_washington
+			focus = FLD_the_florida_way
+		}
+		prerequisite = { 
+			focus = FLD_floridas_place_in_america
+		}
+		prerequisite = { 
+			focus = FLD_move_past_culture_war_poltiics
+		}
+		ai_will_do = { 
+			factor = 2
+		}
+		relative_position_id = FLD_floridas_place_in_america
+		x = -7
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.2
+			}
+		}
+	}
+	focus = {
+		id = FLD_strengthen_the_militia
+		icon = GFX_goal_FLD_strengthen_the_militia
+		cost = 4
+		prerequisite = { 
+			focus = FLD_the_libertarian_cause
+		}
+		relative_position_id = FLD_the_libertarian_cause
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_industrial_capacity_factory_foreign_policy
+				value = 0.05
+				tooltip = industrial_capacity_factory_tt
+			}
+			add_to_variable = {
+				var = var_conscription_foreign_policy
+				value = 0.02
+				tooltip = conscription_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_support_CSB
+		icon = GFX_goal_FLD_support_CSB
+		cost = 4
+		prerequisite = { 
+			focus = FLD_the_libertarian_cause
+		}
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+			country_exists = CSB
+		}
+		bypass = {
+			OR = {
+				has_global_flag = Confederate_Collapse_ended
+				AND = {
+					NOT = { country_exists = CSB }
+					has_global_flag = Dixie_Collapse_Global
+				}
+				has_global_flag = no_crisis
+			}
+		}
+		relative_position_id = FLD_the_libertarian_cause
+		x = 2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_send_volunteer_size_foreign_policy
+				value = 4
+				tooltip = send_volunteer_size_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_secure_corporate_donations
+		icon = GFX_goal_FLD_secure_corporate_donations
+		cost = 4
+		prerequisite = { 
+			focus = FLD_the_libertarian_cause
+		}
+		relative_position_id = FLD_the_libertarian_cause
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_ally_the_gla
+		icon = GFX_goal_FLD_ally_the_gla
+		cost = 4
+		prerequisite = { 
+			focus = FLD_secure_corporate_donations
+		}
+		prerequisite = { 
+			focus = FLD_strengthen_the_militia
+		}
+		prerequisite = { 
+			focus = FLD_support_CSB
+		}
+		relative_position_id = FLD_secure_corporate_donations
+		bypass = {
+			NOT = { country_exists = GLA }
+		}
+		x = 0
+		y = 1
+		completion_reward = {
+			GLA = {
+				country_event = fld.7
+			}
+		}
+	}
+	focus = {
+		id = FLD_for_a_free_america
+		icon = GFX_goal_FLD_for_a_free_america
+		cost = 4
+		prerequisite = { 
+			focus = FLD_ally_the_gla
+		}
+		relative_position_id = FLD_ally_the_gla
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_attack_army_foreign_policy
+				value = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				var = var_defence_army_foreign_policy
+				value = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				var = var_breakthrough_army_foreign_policy
+				value = 0.05
+				tooltip = breakthrough_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = FLD_the_florida_way
+		icon = GFX_goal_FLD_the_florida_way
+		cost = 4
+		mutually_exclusive = {
+			focus = FLD_meeting_in_washington
+			focus = FLD_the_libertarian_cause
+		}
+		prerequisite = { 
+			focus = FLD_floridas_place_in_america
+		}
+		ai_will_do = { 
+			factor = 2
+		}
+		relative_position_id = FLD_floridas_place_in_america
+		x = 0
+		y = 1
+		completion_reward = {
+			add_war_support = 0.25
+		}
+	}
+	focus = {
+		id = FLD_beacon_of_democracy
+		icon = GFX_goal_FLD_beacon_of_democracy
+		cost = 4
+		prerequisite = { 
+			focus = FLD_the_florida_way
+		}
+		relative_position_id = FLD_the_florida_way
+		x = -1
+		y = 1
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = FLD_guarantee_freedoms
+		icon = GFX_goal_FLD_guarantee_freedoms
+		cost = 4
+		prerequisite = { 
+			focus = FLD_the_florida_way
+		}
+		relative_position_id = FLD_the_florida_way
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_industrial_capacity_factory_foreign_policy
+				value = 0.05
+				tooltip = industrial_capacity_factory_tt
+			}
+			add_to_variable = {
+				var = var_conscription_foreign_policy
+				value = 0.02
+				tooltip = conscription_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_welcome_to_florida
+		icon = GFX_goal_FLD_welcome_to_florida
+		cost = 4
+		prerequisite = { 
+			focus = FLD_beacon_of_democracy
+		}
+		prerequisite = {
+			focus = FLD_guarantee_freedoms
+		}
+		relative_position_id = FLD_the_florida_way
+		x = 0
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_attack_army_foreign_policy
+				value = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				var = var_defence_army_foreign_policy
+				value = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				var = var_breakthrough_army_foreign_policy
+				value = 0.05
+				tooltip = breakthrough_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_declare_independence
+		icon = GFX_goal_FLD_declare_independence
+		cost = 4
+		prerequisite = { 
+			focus = FLD_welcome_to_florida
+		}
+		relative_position_id = FLD_welcome_to_florida
+		x = -1
+		y = 1
+		mutually_exclusive = {
+			focus = FLD_leading_america
+		}
+		completion_reward = {
+			for_each_scope_loop = {
+    			array = global.part_of_USA
+				if = {
+					limit = { is_owned_by = FLD }
+					remove_from_array = global.part_of_USA
+				}
+    		}
+			news_event = fld.4
+			hidden_effect = {
+				every_owned_state = {
+					limit = { has_state_flag = part_of_america }
+					clr_state_flag = part_of_america
+				}
+			}
+		}
+	}
+	focus = {
+		id = FLD_leading_america
+		icon = GFX_goal_FLD_leading_america
+		cost = 4
+		prerequisite = { 
+			focus = FLD_welcome_to_florida
+		}
+		relative_position_id = FLD_welcome_to_florida
+		x = 1
+		y = 1
+		mutually_exclusive = {
+			focus = FLD_declare_independence
+		}
+		completion_reward = {
+			hidden_effect = { 
+				set_country_flag = FLD_unlock_unification_cat
+			}
+			
+			unlock_decision_category_tooltip = FLD_american_unification_cat
+			
+		}
+	}
+
+
+	## Dem
+	focus = {
+		id = FLD_meeting_in_washington
+		icon = GFX_goal_FLD_meeting_in_washington
+		cost = 4
+		mutually_exclusive = {
+			focus = FLD_the_libertarian_cause
+			focus = FLD_the_florida_way
+		}
+		prerequisite = { 
+			focus = FLD_floridas_place_in_america
+		}
+		prerequisite = { 
+			focus = FLD_purge_altright_and_extremists_from_military
+		}
+		ai_will_do = { 
+			factor = 10
+		}
+		relative_position_id = FLD_floridas_place_in_america
+		x = 9
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.2
+			}
+		}
+	}
+	focus = {
+		id = FLD_prepare_to_fight
+		icon = GFX_goal_FLD_prepare_to_fight
+		cost = 4
+		prerequisite = { 
+			focus = FLD_meeting_in_washington
+		}
+		relative_position_id = FLD_meeting_in_washington
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_industrial_capacity_factory_foreign_policy
+				value = 0.1
+				tooltip = industrial_capacity_factory_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_funding_from_washington
+		icon = GFX_goal_FLD_funding_from_washington
+		cost = 4
+		prerequisite = { 
+			focus = FLD_meeting_in_washington
+		}
+		relative_position_id = FLD_meeting_in_washington
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_encourage_the_people
+		icon = GFX_goal_FLD_encourage_the_people
+		cost = 4
+		prerequisite = { 
+			focus = FLD_meeting_in_washington
+		}
+		relative_position_id = FLD_meeting_in_washington
+		x = 2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_conscription_foreign_policy
+				value = 0.05
+				tooltip = conscription_tt
+			}
+		}
+	}
+	focus = {
+		id = FLD_join_the_legitimists
+		icon = GFX_goal_FLD_join_the_legitimists
+		cost = 4
+		prerequisite = { 
+			focus = FLD_prepare_to_fight
+		}
+		prerequisite = { 
+			focus = FLD_funding_from_washington
+		}
+		prerequisite = { 
+			focus = FLD_encourage_the_people
+		}
+		relative_position_id = FLD_meeting_in_washington
+		x = 0
+		y = 2
+		completion_reward = {
+			FRA = {
+				country_event = fld.7
+			}
+		}
+	}
+	focus = {
+		id = FLD_loyal_to_dc
+		icon = GFX_goal_FLD_loyal_to_dc
+		cost = 4
+		prerequisite = { 
+			focus = FLD_join_the_legitimists
+		}
+		relative_position_id = FLD_join_the_legitimists
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = FLD_looking_out_spirit_modify_tt
+			add_to_variable = {
+				var = var_attack_army_foreign_policy
+				value = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				var = var_defence_army_foreign_policy
+				value = 0.05
+				tooltip = army_defence_factor_tt
+			}
+			add_to_variable = {
+				var = var_breakthrough_army_foreign_policy
+				value = 0.05
+				tooltip = breakthrough_factor_tt
+			}
+		}
+	}
+}

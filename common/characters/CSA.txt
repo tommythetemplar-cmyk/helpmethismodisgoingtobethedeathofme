@@ -1,0 +1,768 @@
+characters={
+
+	### Country Leaders ###
+	CSA_west = {
+		name = CSA_west
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/west.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_KANYE_WEST_DESC"
+			ideology = fundamentalism
+			traits = {CSA_ye}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+
+	CSA_kanye_west = {
+		name = CSA_kanye_west
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/kanye.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_KANYE_WEST_DESC"
+			ideology = fundamentalism
+			traits = {CSA_ye}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_michelle_tidball = {
+		name = CSA_michelle_tidball
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/tidball.dds"
+			}
+			army = {
+				small = "GFX_idea_CSA_Michelle_Tidball"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CSA_Michelle_Tidball
+			cost = 150
+			allowed = {
+				tag = CSA
+			}
+			traits = {
+				silent_workhorse
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	
+	CSA_brian_kemp = {
+		name = CSA_brian_kemp
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/kemp.tga"
+			}
+			army = {
+				small = "GFX_idea_CSA_brian_kemp_advisor"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { kemp_trait }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+
+		advisor = {
+			slot = political_advisor
+			idea_token = CSA_brian_kemp_advisor
+			cost = 230
+
+			#picture = CSA_lee_model
+			allowed = {
+				tag = CSA
+			}
+			traits = {
+				secretary_of_agriculture
+			}
+			ai_will_do = {
+				factor = 0 
+			}
+		}
+		#country_leader = { ### Remember to change portrait to gfx/leaders/CSA/Republican_Kemp.tga
+		#	ideology = conservative
+		#	traits = {
+		#		father_of_the_state
+		#		Beloved_Politician
+		#	}
+		#	expire = "2060.1.1.1"
+		#	id = -1
+		#}
+	}
+
+	KKK_Gene_Andrews = {
+		name = KKK_Gene_Andrews
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KKK/Nathan (first klan path leader).dds"
+			}
+			army = {
+				small = "GFX_idea_KKK_Andrews_advisor"
+			}
+		}
+		country_leader = {
+			desc = " "
+			ideology = military_dictatorship
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { war_hero infantry_officer}
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 1700
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KKK_Andrews_advisor
+			cost = 150
+			allowed = {
+				tag = CSA
+			}
+			traits = {
+				army_chief_entrenchment_2
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	CSA_shaka_zulu = {
+		name = CSA_shaka_zulu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFR/shaka_zulu.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_SHAKA_ZULU_DESC"
+			ideology = nazbol
+			traits = { afro-maoist legacy_of_shaka_zulu illegitimate_heir_to_the_black_panther_party }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CSA_enrique_tarrio = {
+		name = CSA_enrique_tarrio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Enrique_Tarrio.dds"
+			}
+			army = {
+				small = "GFX_idea_CSA_enrique_Tarrio"
+				large = "gfx/leaders/CSA/Enrique_Tarrio.dds"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CSA_enrique_Tarrio
+			cost = 150
+			allowed = {
+				tag = CSA
+			}
+			traits = {
+				CSA_right_hand_man
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		field_marshal  = {
+			traits = { trait_reckless guerilla_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 1866
+		}
+	}
+	
+	# Dixie #
+	
+	CSA_george_wallace_leader = {
+		name = "George Wallace Jr."
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/George_Wallace_Jr.tga"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {
+				DIX_Dixiecrat
+				hawk
+				DIX_Racist
+				old
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Ricky_Harrington_Jr_leader = {
+		name = "Ricky Harrington Jr."
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Ricky_Harrington_Jr.png"
+			}
+		}
+		country_leader = {
+			ideology = libertarian_ideology
+			traits = {
+				NEW_Libertarian
+				staunch_constitutionalist
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Darryl_Richardson_leader = {
+		name = "Darryl Richardson"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Darryl_Richardson.png"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {
+				ambitious_union_boss
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Pecinovsky_leader = {
+		name = "Tony Pecinovsky"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Pecinovsky.png"
+			}
+		}
+		country_leader = {
+			ideology = communism
+			traits = {
+				assassination_survivor
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Tom_Cotton_leader = {
+		name = "Tom Cotton"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Tom_Cotton.tga"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {
+				headstrong
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Hank_Williams_Jr_leader = {
+		name = "Hank Williams Jr."
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Hank_Williams_Jr.tga"
+			}
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {
+				DIX_Southern_Charm
+				DIX_Hardcore_Patriot
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Paul_R_Thurmond_leader = {
+		name = "Paul Thurmond"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Paul_R_Thurmond.tga"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {
+				DIX_Dixiecrat
+				dealbroker
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = conservative
+			traits = {
+				DIX_Dixiecrat
+				dealbroker
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Davis_leader = {
+		name = "Bertram Hayes-Davis"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Davis.tga"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {
+				DIX_Dixiecrat
+				DIX_Footsteps_of_Davis
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	CSA_Webb_leader = {
+		name = "Jim Webb"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/Webb.tga"
+			}
+		}
+		country_leader = {
+			ideology = establishment
+			traits = {
+				Fair
+				economic_reformer
+			}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	
+	### Military Leaders ###
+	# Army #
+	CSA_elmer_stewart_rhodes = {
+		name = CSA_elmer_stewart_rhodes
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/Elmer_Stewart_Rhodes_General.dds"
+				large = "gfx/leaders/CSA/rhodes.dds"
+			}
+		}
+		field_marshal  = {
+			traits = { paratrooper }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 1862
+		}
+	}
+	CSA_john_johnson = { #63% sure this dude goes by the name "Grandmaster Jay" and leads a group called the "NFAC"
+		name = CSA_john_johnson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/John_Johnson_General.dds"
+				large = "gfx/leaders/CSA/johnson.dds"
+			}
+		}
+		field_marshal  = {
+			traits = { politically_connected }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 1863
+		}
+	}
+	CSA_richard_spencer = {
+		name = CSA_richard_spencer
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/Richard_Spencer_General.dds"
+				large = "gfx/leaders/CSA/Untitled-9.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1861
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CSA_richard_spencer
+			cost = 175
+			allowed = {
+				tag = CSA
+			}
+			traits = {
+				prince_of_terror
+			}
+			on_add = {
+				CSA = {
+					modify_country_flag = {
+							flag = black_strike
+							value = 1
+					}
+					custom_effect_tooltip = CSA_angy_bkl 
+					modify_country_flag = {
+								flag = kkk_strike
+								value = -1
+					}
+					custom_effect_tooltip = CSA_happy_kkk 
+				}
+			}
+			on_remove = {
+				CSA = {
+					modify_country_flag = {
+							flag = kkk_strike
+							value = 1
+					}
+					custom_effect_tooltip = CSA_angy_kkk
+					modify_country_flag = {
+							flag = black_strike
+							value = -1
+					}
+					custom_effect_tooltip = CSA_happy_bkl 
+				}
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	CSA_richard_mack = {
+		name = CSA_richard_mack
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/Richard_Mack_General.dds"
+				large = "gfx/leaders/CSA/mack.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 1864
+		}
+	}
+	CSA_charles_dyer = {
+		name = CSA_charles_dyer
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/Charles_Dyer_General.dds"
+				large = "gfx/leaders/CSA/dyer.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer harsh_leader substance_abuser }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1865
+		}
+	}
+	CSA_jake_botta = {
+		name = CSA_jake_botta
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/CSA/oathkeeper1.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1867
+		}
+	}
+	CSA_henry_macnamara = {
+		name = CSA_henry_macnamara
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/CSA/oathkeeper2.dds"
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1868
+		}
+	}
+	CSA_craig_lang = {
+		name = CSA_craig_lang
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/Craig_Lang_General.dds"
+				large = "gfx/leaders/CSA/lang.dds"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero infantry_officer winter_specialist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 1869
+		}
+	}
+	CSA_der_soldat = {
+		name = CSA_der_soldat
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/CSA/generic_kkk_1.dds"
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist substance_addict }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1871
+		}
+	}
+	CSA_bobbie_goodwin = {
+		name = CSA_bobbie_goodwin
+		portraits = {
+			army = {
+				small = "GFX_idea_africa_generic_1"
+				large = "gfx/leaders/CSA/blackpanther_1.dds"
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader trait_reckless trickster }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1872
+		}
+	}
+	CSA_christopher_s_walker = {
+		name = CSA_christopher_s_walker
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/AFR/Christopher_S_Walker_General.dds"
+				large = "gfx/leaders/AFR/Christopher_S_Walker.dds"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero infantry_officer winter_specialist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 1873
+		}
+	}
+	CSA_darius_paul = {
+		name = CSA_darius_paul
+		portraits = {
+			army = {
+				small = "GFX_idea_africa_generic_1"
+				large = "gfx/leaders/CSA/blackpanther_3.dds"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard trait_cautious }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1874
+		}
+	}
+	CSA_clarence_ervin = {
+		name = CSA_clarence_ervin
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/AFR/Clarence_Ervin_General.dds"
+				large = "gfx/leaders/AFR/Clarence_Ervin.dds"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero swamp_fox inflexible_strategist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = 1876
+		}
+
+		advisor = {
+			slot = army_chief
+			idea_token = CSA_clarence_ervin
+			cost = 150
+			allowed = {
+				tag = CSA
+			}
+			traits = {
+				army_chief_defensive_1
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	CSA_kevin_murphy = {
+		name = CSA_kevin_murphy
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/CSA/oathkeeper3.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1877
+		}
+	}
+	CSA_alastor_dutch = {
+		name = CSA_alastor_dutch
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/CSA/oathkeeper4.dds"
+			}
+		}
+		corps_commander = {
+			traits = { swamp_fox }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 1878
+		}
+	}
+	CSA_h_k_edgerton = {
+		name = CSA_h_k_edgerton
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CSA/H_K_Edgerton_General.dds"
+				large = "gfx/leaders/CSA/edgerton.png"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1879
+		}
+	}
+	# Navy #
+	CSA_wayne_justice = {
+		name = CSA_wayne_justice
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/CSA/Wayne_Justice_Admiral.dds"
+				large = "gfx/leaders/CSA/Wayne_Justice.png"
+			}
+		}
+		navy_leader  = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CSA_arthur_brooks = {
+		name = CSA_arthur_brooks
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/CSA/Arthur_Brooks_Admiral.dds"
+				large = "gfx/leaders/CSA/Arthur_Brooks.png"
+			}
+		}
+		navy_leader  = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+	}
+}

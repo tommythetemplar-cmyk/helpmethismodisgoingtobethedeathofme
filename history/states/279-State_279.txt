@@ -1,0 +1,27 @@
+
+state={
+	id=279
+	name="STATE_279"
+	provinces={
+		186 560 827 1300 1621 2012 2335 2562 3944 4166 4745 4855 5103 6319 6457 10088 10153 10167 10217 10231 10255 10275 10286 10289 10304 10327 10351 10363 
+	}
+
+	resources={
+		steel = 13
+	}
+
+		history={
+			owner = CSA
+			add_core_of = CSA
+			victory_points = {
+				4855 5 #Texarkana
+			}
+		buildings={
+			infrastructure = 6
+		}
+	} 
+ 
+ state_category=town 
+ manpower=337785
+	buildings_max_level_factor=1.000
+}

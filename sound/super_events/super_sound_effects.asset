@@ -1,0 +1,510 @@
+#################################################################
+###################### UI #######################################
+#################################################################
+
+soundeffect =
+{
+	name = mormon_war
+	sounds = {
+		sound = "super_1"
+	}
+}
+soundeffect =
+{
+	name = jeb_revolt
+	sounds = {
+		sound = "super_2"
+	}
+}
+soundeffect =
+{
+	name = bush_crusade
+	sounds = {
+		sound = "super_3"
+	}
+}
+soundeffect = 
+{
+	name = canada_cw
+	sounds = {
+		sound = "super_4"
+	}
+}
+soundeffect = 
+{
+	name = mexico_cw
+	sounds = {
+		sound = "super_5"
+	}
+}
+
+soundeffect = 
+{
+	name = dixie_cw
+	sounds = {
+		sound = "super_6"
+	}
+}
+soundeffect = 
+{
+	name = Yellowstone_cw
+	sounds = {
+		sound = "super_7"
+	}
+}
+
+soundeffect = 
+{
+	name = Pacific_Fleet_RU_cw
+	sounds = {
+		sound = "super_8_1"
+	}
+}
+
+soundeffect = 
+{
+	name = American_Reich_cw
+	sounds = {
+		sound = "super_8_2"
+	}
+}
+
+soundeffect = 
+{
+	name = Heaven
+	sounds = {
+		sound = "super_8_3"
+	}
+}
+
+soundeffect = 
+{
+	name = confederate_america
+	sounds = {
+		sound = "super_8_4"
+	}
+}
+
+soundeffect = 
+{
+	name = Generic_American_Reunification
+	sounds = {
+		sound = "super_8_5"
+	}
+}
+
+soundeffect = 
+{
+	name = Bundy_Reunification
+	sounds = {
+		sound = "super_8_6"
+	}
+}
+
+soundeffect = 
+{
+	name = McInnes_Reunification
+	sounds = {
+		sound = "super_8_7"
+	}
+}
+
+soundeffect = 
+{
+	name = Trump_Jr_Reunification
+	sounds = {
+		sound = "super_8_8"
+	}
+}
+
+
+soundeffect = 
+{
+	name = cruz_unification_audio
+	sounds = {
+		sound = "super_8_13"
+	}
+}
+
+soundeffect = 
+{
+	name = florida_civil_war_sound
+	sounds = {
+		sound = "super_9"
+	}
+}
+soundeffect = 
+{
+	name = Trump_War_Audio_cw
+	sounds = {
+		sound = "super_10"
+	}
+}
+soundeffect = 
+{
+	name = chinese_domination
+	sounds = {
+		sound = "super_11"
+	}
+}
+
+soundeffect = 
+{
+	name = golden_circle
+	sounds = {
+		sound = "super_12"
+	}
+}
+
+soundeffect = 
+{
+	name = king_rubio
+	sounds = {
+		sound = "super_13"
+	}
+}
+
+soundeffect = 
+{
+	name = judd_super_event 
+	sounds = {
+		sound = "super_14"
+	}
+}
+
+soundeffect = 
+{
+	name = fuentes_new_america
+	sounds = {
+		sound = "super_15"
+	}
+}
+
+soundeffect = 
+{
+	name = caesar_desantis
+	sounds = {
+		sound = "super_16"
+	}
+}
+
+soundeffect = 
+{
+	name = texas_collapse_audio
+	sounds = {
+		sound = "super_17"
+	}
+}
+
+soundeffect = 
+{
+	name = rio_guard_audio
+	sounds = {
+		sound = "super_18"
+	}
+}
+
+soundeffect = 
+{
+	name = rio_migrant_audio
+	sounds = {
+		sound = "super_19"
+	}
+}
+
+soundeffect = 
+{
+	name = rio_settler_audio
+	sounds = {
+		sound = "super_20"
+	}
+}
+
+soundeffect = 
+{
+	name = KKK_unification
+	sounds = {
+		sound = "super_21"
+	}
+}
+
+soundeffect = 
+{
+	name = tucker_audio
+	sounds = {
+		sound = "super_22"
+	}
+}
+
+soundeffect = 
+{
+	name = corp_audio
+	sounds = {
+		sound = "super_23"
+	}
+}
+
+soundeffect = 
+{
+	name = nra_audio
+	sounds = {
+		sound = "super_24"
+	}
+}
+
+soundeffect = 
+{
+	name = merc_audio
+	sounds = {
+		sound = "super_25"
+	}
+}
+
+soundeffect = 
+{
+	name = trump_reunification
+	sounds = {
+		sound = "super_26"
+	}
+}
+
+soundeffect = 
+{
+	name = red_war
+	sounds = {
+		sound = "super_27"
+	}
+}
+
+soundeffect = 
+{
+	name = trump_collapse
+	sounds = {
+		sound = "super_28"
+	}
+}
+
+soundeffect = 
+{
+	name = george_bush_unification
+	sounds = {
+		sound = "super_29"
+	}
+}
+
+soundeffect = 
+{
+	name = british_texas_unification
+	sounds = {
+		sound = "super_30"
+	}
+}
+
+soundeffect = 
+{
+	name = lolbert_unification
+	sounds = {
+		sound = "super_31"
+	}
+}
+
+soundeffect = 
+{
+	name = beto_unification
+	sounds = {
+		sound = "super_32"
+	}
+}
+
+soundeffect = 
+{
+	name = two_state_unification
+	sounds = {
+		sound = "super_33"
+	}
+}
+
+soundeffect = 
+{
+	name = beto_insane_unification
+	sounds = {
+		sound = "super_34"
+	}
+}
+
+soundeffect = 
+{
+	name = german_texas_unification
+	sounds = {
+		sound = "super_35"
+	}
+}
+
+soundeffect = 
+{
+	name = good_ending_unification
+	sounds = {
+		sound = "super_36"
+	}
+}
+
+soundeffect = 
+{
+	name = trad_con_unification
+	sounds = {
+		sound = "super_37"
+	}
+}
+
+soundeffect = 
+{
+	name = bidone_collapse_splurg
+	sounds = {
+		sound = "super_38"
+	}
+}
+
+soundeffect = 
+{
+	name = american_mossad_unification
+	sounds = {
+		sound = "super_39"
+	}
+}
+
+soundeffect = 
+{
+	name = roman_pence_unification
+	sounds = {
+		sound = "super_40"
+	}
+}
+
+soundeffect = 
+{
+	name = total_federal_victory_unification
+	sounds = {
+		sound = "super_41"
+	}
+}
+
+soundeffect = 
+{
+	name = ancapistan
+	sounds = {
+		sound = "super_42"
+	}
+}
+
+soundeffect = 
+{
+	name = boogaloo
+	sounds = {
+		sound = "super_43"
+	}
+}
+
+soundeffect = 
+{
+	name = moderate_libertarian
+	sounds = {
+		sound = "super_44"
+	}
+}
+
+soundeffect = 
+{
+	name = yarvin
+	sounds = {
+		sound = "super_45"
+	}
+}
+
+soundeffect = 
+{
+	name = whitebird_unification_track
+	sounds = {
+		sound = "super_46"
+	}
+}
+
+soundeffect = 
+{
+	name = god_king_jeb_unification_track
+	sounds = {
+		sound = "super_48"
+	}
+}
+
+soundeffect = 
+{
+	name = miku_coup_track
+	sounds = {
+		sound = "super_49"
+	}
+}
+
+soundeffect = 
+{
+	name = american_troubles_track
+	sounds = {
+		sound = "super_50"
+	}
+}
+
+
+soundeffect = 
+{
+	name = orange_america_track
+	sounds = {
+		sound = "super_51"
+	}
+}
+
+soundeffect = 
+{
+	name = morrows_america_track
+	sounds = {
+		sound = "super_52"
+	}
+}
+
+soundeffect = 
+{
+	name = AFS_vermin_unification
+	sounds = {
+		sound = "super_52_1"
+	}
+}
+
+soundeffect = 
+{
+	name = AFS_hawkins_unification
+	sounds = {
+		sound = "super_53"
+	}
+}
+
+soundeffect = 
+{
+	name = AFS_green_death_cult
+	sounds = {
+		sound = "super_54"
+	}
+}
+
+soundeffect = 
+{
+	name = AFS_mattis_unification
+	sounds = {
+		sound = "super_55"
+	}
+}
+
+soundeffect = 
+{
+	name = AFS_dark_vance
+	sounds = {
+		sound = "super_56"
+	}
+}

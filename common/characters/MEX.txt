@@ -1,0 +1,35 @@
+characters={
+
+	### Country Leaders ###
+	MEX_andres_obrador = {
+		name = MEX_andres_obrador
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MEX/Obrador.dds"
+			}
+		}
+		country_leader = {
+			desc  = "DESC_LEADER_ANDRES_OBRADOR"
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc  = "DESC_LEADER_ANDRES_OBRADOR"
+			traits = {}
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	#nazi puppet leader
+	MEX_salvador_cienfuegos = {
+		name = MEX_salvador_cienfuegos
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HOP/cienfuegos_SS.tga"
+			}
+		}
+	}
+}

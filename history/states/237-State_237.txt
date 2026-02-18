@@ -1,0 +1,47 @@
+
+state={
+	id=237
+	name="STATE_237"
+	provinces={
+		779 973 1650 1726 2092 2997 3221 3225 3755 3899 4062 4083 4498 4645 4719 4770 4797 5059 5081 5364 6283 6446 9284 9293 9297 9317 9327 9336 9353 9358 9375 9396 9411 9422 9424 9437 9442 9450 9457 9469 9474 9504 9505 9543 9549 
+	}
+
+	resources={
+		rubber = 6
+	}
+
+		history={
+		owner = AFS
+		victory_points = {
+			2092 22 #Lexington
+		}
+		victory_points = {
+			4645 3 #Florence
+		}
+		victory_points = {
+			9336 2 #Ashland
+		}
+		victory_points = {
+			9284 1 #Maysville
+		}
+		victory_points = {
+			5059 1 #Paintsville
+		}
+		victory_points = {
+			9358 4 #Georgetown
+		}
+		add_core_of = AFS
+		add_core_of = KFC
+
+		buildings = {
+			infrastructure = 7
+			industrial_complex = 2
+			arms_factory = 1
+			synthetic_refinery = 2
+		}
+	}
+
+ state_category=metropolis
+ manpower=1614900
+	buildings_max_level_factor=1.000
+}

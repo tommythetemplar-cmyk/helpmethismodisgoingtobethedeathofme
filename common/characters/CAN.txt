@@ -1,0 +1,365 @@
+characters={
+
+	### Country Leaders ###
+	CAN_justin_trudeau = {
+		name = "Justin Trudeau"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Trudeau.dds"
+			}
+			army={
+				small = "gfx/interface/ideas/CAN/Justin_Trudeau_General.dds"
+				large = "gfx/leaders/CAN/generalissimo_trudeau.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JUSTIN_TRUDEAU"
+			ideology = progressive
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_erin_otoole = {
+		name = CAN_erin_otoole
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/O'tool.tga"
+			}
+		}
+		country_leader = {
+			ideology = canadian_conservative 
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_pierre_poilievre = {
+		name = CAN_pierre_poilievre
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ONT/poilievre.png"
+			}
+		}
+		country_leader = {
+			ideology = canadian_conservative 
+			traits = {}
+			expire = "2060.1.1.1"
+		}
+	}
+	CAN_jagmeet_singh = {
+		name = CAN_jagmeet_singh
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VAN/Singh.tga"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_tim_moen = {
+		name = CAN_tim_moen
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Tim_Moen.dds"
+			}
+		}
+		country_leader = {
+			ideology = libertarian_ideology
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_queen_anne = {
+		name = CAN_queen_anne
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Queen_Anne.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_janice_charette = {
+		name = CAN_janice_charette
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Janice_Charette.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_stephen_garvey = {
+		name = CAN_stephen_garvey
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Stephen_Garvey.dds"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CAN_elizabeth_rowley = {
+		name = CAN_elizabeth_rowley
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Elizabeth_Rowley.dds"
+			}
+		}
+		country_leader = {
+			ideology = communism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+
+	#quebecois puppet leader
+	CAN_steve_guilbeault = {
+		name = "Steven Guilbeault"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/steve_guilbeault.tga"
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	CAN_brenda_lucki = {
+		name = CAN_brenda_lucki
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Brenda_Lucki_General.dds"
+				large="gfx/leaders/CAN/lucki.dds"
+			}
+		}
+		field_marshal  = {
+			traits={ cavalry_officer ranger } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = 1991
+		}
+	}
+	CAN_wayne_eyre = {
+		name = CAN_wayne_eyre
+		portraits = {
+			army={
+				small = "GFX_idea_Wayne_Eyre_Chief"
+				large="gfx/leaders/CAN/Wayne_Eyre.png"
+			}
+		}
+		field_marshal  = {
+			traits={ infantry_officer combined_arms_expert } 
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor={
+			slot = army_chief
+			idea_token = CAN_Wayne_Eyre_Chief
+			allowed = {
+				original_tag = CAN
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+	}
+	CAN_andrew_leslie = {
+		name = CAN_andrew_leslie
+		portraits = {
+			army={
+				small = "GFX_idea_Andrew_Leslie_Advisor"
+				large="gfx/leaders/CAN/Andrew_Leslie.png"
+			}
+		}
+		corps_commander  = {
+			traits={ old_guard politically_connected bearer_of_artillery } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = CAN_Andrew_Leslie_Advisor
+			allowed = {
+				original_tag = CAN
+			}
+			traits  = {
+				war_industrialist
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+	CAN_michel_henri_stlouis = {
+		name = CAN_michel_henri_stlouis
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Michel_StLouis_General.dds"
+				large="gfx/leaders/CAN/Michel_Henri_StLouis.png"
+			}
+		}
+		corps_commander  = {
+			traits={ infantry_officer organizer } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_conrad_mialkowski = {
+		name = CAN_conrad_mialkowski
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Conrad_Mialkowski_General.dds"
+				large="gfx/leaders/CAN/Conrad_Mialkowski.png"
+			}
+		}
+		corps_commander  = {
+			traits={ infantry_officer brilliant_strategist } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_josh_major = {
+		name = CAN_josh_major
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Josh_Major_General.dds"
+				large="gfx/leaders/CAN/Josh_Major.png"
+			}
+		}
+		corps_commander  = {
+			traits={ cavalry_officer career_officer } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_chris_ayotte = {
+		name = CAN_chris_ayotte
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Chris_Ayotte_General.dds"
+				large="gfx/leaders/CAN/Chris_Ayotte.png"
+			}
+		}
+		corps_commander  = {
+			traits={ engineer_officer inflexible_strategist } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_nic_stanton = {
+		name = CAN_nic_stanton
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Nic_Stanton_General.dds"
+				large="gfx/leaders/CAN/Nic_Stanton.png"
+			}
+		}
+		corps_commander  = {
+			traits={ armor_officer trait_cautious } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_william_fletcher = {
+		name = CAN_william_fletcher
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/William_Fletcher_General.dds"
+				large="gfx/leaders/CAN/William_Fletcher.png"
+			}
+		}
+		corps_commander  = {
+			traits={ career_officer war_hero infantry_leader } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_peter_scott = {
+		name = CAN_peter_scott
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Peter_Scott_General.dds"
+				large="gfx/leaders/CAN/Peter_Scott.png"
+			}
+		}
+		corps_commander  = {
+			traits={ infantry_officer } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CAN_paul_peyton = {
+		name = CAN_paul_peyton
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/CAN/Paul_Peyton_General.dds"
+				large="gfx/leaders/CAN/Paul_Peyton.png"
+			}
+		}
+		corps_commander  = {
+			traits={ armor_officer panzer_leader } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

@@ -1,0 +1,103 @@
+add_namespace = Hollywood
+
+country_event = {
+	id = Hollywood.1
+	title = Hollywood.1.t
+	desc = Hollywood.1.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Dwayne's reforms begin
+	option = {
+		name = Hollywood.1.a
+		ai_chance = {
+			factor = 100
+		}
+		add_political_power = 75
+	}
+	#Disney stops them
+	option = {
+		name = Hollywood.1.b
+		ai_chance {
+			factor = 0
+		}
+		set_politics = {
+			ruling_party = autocratic
+			elections_allowed = no
+		}
+		kill_country_leader = yes
+		promote_character = HLY_james_gorman
+		set_party_name = {
+			ideology = autocratic
+			long_name = HLY_autocratic_party_dc_long
+			name = HLY_autocratic_party_dc
+		}
+	}
+}
+country_event = {
+	id = Hollywood.2
+	title = Hollywood.2.t
+	desc = Hollywood.2.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Disney cut pay of directors
+	option = {
+		name = Hollywood.2.a
+		ai_chance = {
+			factor = 100
+		}
+		add_ideas = HLY_Temporary_Setbacks
+	}
+	#Directors successfully coup
+	option = {
+		name = Hollywood.2.b
+		ai_chance = {
+			factor = 0
+		}
+		set_politics = {
+			ruling_party = democrat
+			elections_allowed = no
+		}
+		kill_country_leader = yes
+		promote_character = HLY_christopher_nolan
+		set_party_name = {
+			ideology = democrat
+			long_name = HLY_democrat_party_director_long
+			name = HLY_democrat_party_director
+		}
+	}
+}
+country_event = {
+	id = Hollywood.3
+	title = Hollywood.3.t
+	desc = Hollywood.3.d
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Disney illegalise all record companies outside of their own
+	option = {
+		name = Hollywood.3.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+	#Music bloc takes over
+	option = {
+		name = Hollywood.3.b
+		ai_chance = {
+			factor = 0
+		}
+		set_politics = {
+			ruling_party = authoritarian_left
+			elections_allowed = no
+		}
+		kill_country_leader = yes
+		promote_character = HLY_kendrick_lamar
+		set_party_name = {
+			ideology = authoritarian_left
+			long_name = HLY_authoritarian_left_party_music_long
+			name = HLY_authoritarian_left_party_music
+		}
+	}
+}

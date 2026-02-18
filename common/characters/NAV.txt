@@ -1,0 +1,885 @@
+characters={
+
+	### Country Leaders ###
+	NAV_jonathan_nez = {
+		name = NAV_jonathan_nez
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/Nez.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/NAV/Jonathan_Nez_General.dds"
+				large = "gfx/leaders/NAV/Nez.png"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = populist_conservatism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = neocon
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = anarchism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = eco_fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	NAV_julian_bear_runner = {
+		name = "Julian Bear Runner"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/julian_bear_runner.png"
+			}
+		}
+	}
+	NAV_dante_desiderio = {
+		name = "Dante Desiderio"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/Dante_Desiderio.tga"
+			}
+		}
+	}
+	NAV_fawn_sharp = {
+		name = "Fawn Sharp"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/Fawn_Sharp.tga"
+			}
+		}
+	}
+	NAV_jamie_gomez = {
+		name = "Jamie Gomez"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/Jamie_Gomez.tga"
+			}
+		}
+	}
+	NAV_joe_garcia = {
+		name = "Joe Garcia"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/Joe_Garcia.tga"
+			}
+		}
+	}
+	NAV_transitionary_council = {
+		name = "Transitionary Council"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/portrait_native_american_usa_council.dds"
+			}
+		}
+	}
+	NAV_dallas_goldtooth = {
+		name = "Dallas Goldtooth"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/NAV_Dallas_Goldtooth.png"
+			}
+		}
+	}
+	NAV_geronimo_roberts = {
+		name = "Geronimo II"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/NAV_Geronimo_Roberts.png"
+			}
+		}
+	}
+	NAV_wolverines_leader = {
+		name = "The Leader"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAV/wolverines_leader.png"
+			}
+			army = {
+				large = "gfx/leaders/NAV/wolverines_leader.png"
+			}
+		}
+		corps_commander  = { #might use in unit leader events?
+			traits = { } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				always = no
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	NAV_patrick_sorenson = {
+		name = "Patrick Sorensen"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Patrick_Sorenson_General.png"
+				large = "gfx/leaders/NAV/Patrick_Sorenson.png"
+			}
+		}
+		field_marshal  = {
+			traits = { career_officer brave infantry_leader inspirational_leader } 
+			skill = 4
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+			visible = {
+				has_country_flag = united_tribal_front
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = NAV_patrick_sorenson_adviser
+			cost = 100
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				has_country_flag = united_tribal_front
+			}
+			traits = {
+				 army_chief_defensive_1
+			}
+		}
+	}
+	NAV_calvin_osife = {
+		name = NAV_calvin_osife
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Calvin_Osife_General.png"
+				large = "gfx/leaders/NAV/Calvin_Osife.tga"
+			}
+		}
+		corps_commander  = {
+			traits = { politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	NAV_miguel_aguilar = {
+		name = NAV_miguel_aguilar
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Miguel_Aguilar_General.png"
+				large = "gfx/leaders/NAV/Miguel_Aguilar.png"
+			}
+		}
+		corps_commander  = {
+			traits = { infantry_officer career_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+	#come from other tags
+	NAV_wahsayah_whitebird = {
+		name = "Wahsayah Whitebird"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Wahsayah_Whitebird_General.png"
+				large = "gfx/leaders/NAV/Wahsayah_Whitebird.tga"
+			}
+		}
+		corps_commander  = {
+			traits = { politically_connected trickster guerilla_fighter } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			visible = {
+				original_tag = NAV #he comes from Wisconsin
+			}
+		}
+	}
+	NAV_george_tahdooahnippah = {
+		name = "George Tahdooahnippah"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/George_Tahdooahnippah_General.png"
+				large = "gfx/leaders/NAV/george_tahdooahnippah.png"
+			}
+		}
+		corps_commander  = {
+			traits = { media_personality trait_reckless harsh_leader cavalry_leader cavalry_expert } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				has_completed_focus = NAV_enlist_comanche
+			}
+		}
+	}
+	NAV_eddie_dempsey = {
+		name = "Eddie Dempsey"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Eddie_Dempsey_General.png"
+				large = "gfx/leaders/NAV/NAV_eddie_dempsey.png"
+			}
+		}
+		corps_commander  = {
+			traits = { media_personality politically_connected inspirational_leader } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = NAV_international_brigade
+				OR = {
+					has_government = authoritarian_left
+					has_government = libertarian_left
+				}
+			}
+		}
+	}
+	NAV_thomas_cyr = {
+		name = "Thomas Cyr"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Thomas_Cyr_General.png"
+				large = "gfx/leaders/NAV/thomas_cyr.png"
+			}
+		}
+	}
+	NAV_steyn_von_ronge = {
+		name = "Steyn von Rönge"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Steyn_von_Ronge_General.png"
+				large = "gfx/leaders/NAV/steyn_ronge.png"
+			}
+		}
+	}
+	NAV_boris_novikov = {
+		name = "Boris Novikov"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Boris_Novikov_General.png"
+				large = "gfx/leaders/NAV/boris_novikov.png"
+			}
+		}
+	}
+	NAV_gianluca_iannone = {
+		name = "Gianluca Iannone"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Gianluca_Iannone_General.png"
+				large = "gfx/leaders/NAV/gianluca_iannone.png"
+			}
+		}
+	}
+	NAV_yamada_kazunari = {
+		name = "Kazunari Yamada"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Yamada_Kazunari_General.png"
+				large = "gfx/leaders/NAV/yamada_kazunari.png"
+			}
+		}
+	}
+	NAV_chief_nick = { #EASTER EGG GENERAL
+		name = "Chief Nick"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Chief_Nick_General.dds"
+				large = "gfx/leaders/NAV/hoya_heya_fuentes.tga"
+			}
+		}
+		corps_commander  = {
+			traits = { media_personality politically_connected brilliant_strategist brave } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+			visible = {
+				NOT = {
+					country_exists = FLO
+				}
+				owns_state = 580
+				if = {
+					limit = {
+						country_exists = LGB
+					}
+					NOT = {
+						LGB = {
+							has_country_leader = {
+								character = LGB_gay_nick_fuentes
+								ruling_only = yes
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	#NATIONAL GUARD GENERALS
+	NAV_jamison_herrera = {
+		name = "Jamison Herrera"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Jamison_Herrera_General.png"
+				large = "gfx/leaders/NAV/jamison_herrera.png"
+			}
+		}
+	}
+	NAV_daniel_hughes = {
+		name = "Daniel Hughes"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Daniel_Hughes_General.png"
+				large = "gfx/leaders/NAV/daniel_hughes.png"
+			}
+		}
+	}
+	NAV_richard_g_smith = {
+		name = "Richard G Smith"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/Richard_G_Smith_General.png"
+				large = "gfx/leaders/NAV/richard_g_smith.png"
+			}
+		}
+	}
+
+
+	#ADVISERS
+
+	NAV_christalyne_curley = {
+		name = "Christalyne Curley"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_christalyne_curley_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_christalyne_curley_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 popular_figurehead
+			}
+		}
+	}
+	NAV_buu_nygren = {
+		name = "Buu Nygren"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_buu_nygren_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_buu_nygren_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 propaganda_expert
+			}
+			on_add = {
+				NAV = {
+					country_event = hoya_heya.20
+				}
+			}
+		}
+	}
+	NAV_mark_charles = {
+		name = "Mark Charles"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_mark_charles_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_mark_charles_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 editor liberal_journalist
+			}
+		}
+	}
+	NAV_richelle_montoya = {
+		name = "Richelle Montoya"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_richelle_montoya_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_richelle_montoya_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 feminist_ultranationalist
+			}
+		}
+	}
+	NAV_michael_hopp = {
+		name = "Michael Hopp"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_michael_hopp_advisor"
+				large = "gfx/leaders/NAV/michael_hopp.png"
+			}
+			civilian = {
+				large = "gfx/leaders/NAV/michael_hopp.png"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = NAV_michael_hopp
+			cost = 80
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				has_completed_focus = NAV_bring_over_wisconsin_party
+			}
+			traits = {
+				 red_army_organizer
+			}
+		}
+	}
+	NAV_myron_lizer = {
+		name = "Myron Lizer"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_myron_lizer_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_myron_lizer_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 captain_of_industry
+			}
+		}
+	}
+	NAV_joann_jayne = {
+		name = "JoAnn Jayne"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_joann_jayne_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_joann_jayne_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 princess_of_terror
+			}
+		}
+	}
+	NAV_jamescita_peshlakai = {
+		name = "Jamescita Peshlakai"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_jamescita_peshlakai_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_jamescita_peshlakai_advisor
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+
+			}
+			traits = {
+				 war_industrialist
+			}
+		}
+	}
+	NAV_peter_macdonald = {
+		name = "Peter MacDonald Sr."
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_peter_macdonald_sr_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAV_peter_macdonald_advisor
+			cost = 150
+			available  = {
+				has_intelligence_agency  = yes 
+			}
+			allowed  = {
+				has_dlc = "La Resistance"
+			}
+			traits = {
+				 head_of_intelligence
+			}
+		}
+	}
+	#ARMY ADVISORS
+	NAV_chris_deschene = {
+		name = "Chris Deschene"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_chris_deschene_advisor"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = NAV_chris_deschene
+			cost = 50
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 navy_chief_reform_1
+			}
+		}
+	}
+	NAV_matthew_hale = {
+		name = "Matthew Hale"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_matthew_hale_advisor"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = NAV_matthew_hale
+			cost = 150
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_chief_ground_support_3
+			}
+		}
+	}
+	NAV_clayton_j_lonetree = {
+		name = "Clayton J. Lonetree"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_clayton_j_lonetree_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NAV_clayton_j_lonetree
+			cost = 100
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_commando_2
+			}
+		}
+	}
+	NAV_chad_kasmar = {
+		name = "Chad Kasmar"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_chad_kasmar_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NAV_chad_kasmar
+			cost = 50
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_cavalry_1
+			}
+		}
+	}
+	NAV_ronald_silversmith = {
+		name = "Ronald Silversmith"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_ronald_silversmith_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NAV_ronald_silversmith
+			cost = 100
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_regrouping_2
+			}
+		}
+	}
+	NAV_matejka_baumgardner = {
+		name = "Matejka Baumgardner"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_matejka_baumgardner_advisor"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NAV_matejka_baumgardner
+			cost = 50
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_logistics_1
+			}
+		}
+	}
+	NAV_chris_stanek = {
+		name = "Chris Stanek"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NAV/chris_stanek.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = NAV_chris_stanek
+			ledger = army
+			allowed = {
+				original_tag = NAV
+			}
+			available = {
+				has_completed_focus = NAV_return_to_los_alamos
+			}
+			traits = {
+				GER_head_of_experimental_weapons
+			}
+			cost = 100
+			ai_will_do = {
+				base = 1.000
+			}
+		}
+	}
+	NAV_lonnie_j_branum = {
+		name = "Lonnie J. Branum"
+		portraits = {
+			army = {
+				small = "GFX_idea_NAV_lonnie_j_branum_advisor"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = NAV_lonnie_j_branum_theorist
+			cost = 100
+			allowed = {
+				original_tag = NAV
+			}
+			visible = {
+				original_tag = NAV
+			}
+			available = {
+				
+			}
+			traits = {
+				 military_theorist 
+			}
+		}
+	}
+
+	### SCIENTISTS ###
+
+	NAV_aaron_yazzie = {
+		name = "Aaron Yazzie"
+		portraits = {
+			army = {
+				large = "gfx/leaders/NAV/aaron_yazzie.png"
+				#small = GFX_idea_heisenberg #do scientists even use small portraits? idk
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_rocketry_specialist }
+			skills = {
+				specialization_air = 3
+			}
+		}
+	}
+
+	NAV_pennelys_droz = {
+		name = "Pennelys Droz"
+		portraits = {
+			army = {
+				large = "gfx/leaders/NAV/pennelys_droz.png"
+				#small = GFX_idea_heisenberg #do scientists even use small portraits? idk
+			}
+		}
+
+		scientist = {
+			traits = {  }
+			skills = {
+				specialization_land = 1
+			}
+		}
+		gender = female
+	}
+
+	NAV_thomas_mason = {
+		name = "Thomas Mason"
+		portraits = {
+			army = {
+				large = "gfx/leaders/NAV/thomas_mason.png"
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist scientist_trait_brilliant_theorist }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
+}

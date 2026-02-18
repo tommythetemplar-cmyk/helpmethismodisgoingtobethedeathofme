@@ -1,0 +1,30 @@
+
+state={
+	id=4
+	name="STATE_4"
+	resources={
+		oil=5.000
+	}
+
+	history={
+		owner = CAN
+		add_core_of = CAN
+		victory_points = {
+			6758 1 
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+
+		}
+
+	}
+
+	provinces={
+		135 242 258 763 1074 1129 2259 2425 2698 2907 2995 3525 4003 5355 6180 6260 6337 6468 6494 6531 
+	}
+	manpower=163581
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

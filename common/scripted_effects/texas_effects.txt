@@ -1,0 +1,119 @@
+
+
+TEX_end_the_nmx_rebels = {
+	every_state = { 
+		limit = {
+			is_in_array = {
+				array = TEX.rebel_states_nmx
+				value = THIS.id
+			}
+		}
+		remove_dynamic_modifier = { modifier = TEX_nmx_rebels_state_modifier }
+		remove_from_array = {
+			array = TEX.rebel_states_nmx
+			index = THIS.id
+		}
+		add_core_of = TEX
+	}
+	remove_ideas = TEX_New_Mexican_Terrorism
+}
+TEX_end_the_okl_rebels = {
+	every_state = { 
+		limit = {
+			is_in_array = {
+				array = TEX.rebel_states_okl
+				value = THIS.id
+			}
+		}
+		remove_dynamic_modifier = { modifier = TEX_oklahoma_rebels_state_modifier }
+		remove_from_array = {
+			array = TEX.rebel_states_okl
+			index = THIS.id
+		}
+		add_core_of = TEX
+	}
+	remove_ideas = TEX_Oklahoma_Rebels
+}
+
+TEX_great_frost_level_up = {
+	if = {
+		limit = { has_idea = TEX_great_frost_1 }
+		swap_ideas = {
+			remove_idea = TEX_great_frost_1
+			add_idea = TEX_great_frost_2
+		}
+	}
+	else_if = {
+		limit = { has_idea = TEX_great_frost_2 }
+		swap_ideas = {
+			remove_idea = TEX_great_frost_2
+			add_idea = TEX_great_frost_3
+		}
+		set_country_flag = TEX_great_frost_nearing_recovery_flag
+	}
+	else_if = {
+		limit = { has_idea = TEX_great_frost_3 }
+		swap_ideas = {
+			remove_idea = TEX_great_frost_3
+			add_idea = TEX_great_frost_4
+		}
+	}
+	else_if = {
+		limit = { has_idea = TEX_great_frost_4 }
+		remove_ideas = TEX_great_frost_4
+		clr_country_flag = TEX_has_great_frost_flag
+		set_country_flag = TEX_great_frost_over_flag
+	}
+
+}
+TEX_get_rid_of_great_frost = {
+	if = {
+		limit = { has_idea = TEX_great_frost_1 }
+		remove_ideas = TEX_great_frost_1
+	}
+	else_if = {
+		limit = { has_idea = TEX_great_frost_2 }
+		remove_ideas = TEX_great_frost_2
+	}
+	else_if = {
+		limit = { has_idea = TEX_great_frost_3 }
+		remove_ideas = TEX_great_frost_3
+	}
+	else_if = {
+		limit = { has_idea = TEX_great_frost_4 }
+		remove_ideas = TEX_great_frost_4
+	}
+	clr_country_flag = TEX_has_great_frost_flag
+	set_country_flag = TEX_great_frost_over_flag
+}
+TEX_language_tension_level_up = {
+	if = { 
+		limit = { has_idea = TEX_language_tensions }
+		swap_ideas = {
+			remove_idea = TEX_language_tensions
+			add_idea = TEX_language_tensions2
+		}
+	}
+	else_if = { 
+		limit = { has_idea = TEX_language_tensions2 }
+		swap_ideas = {
+			remove_idea = TEX_language_tensions2
+			add_idea = TEX_language_tensions3
+		}
+	}
+	else_if = { 
+		limit = { has_idea = TEX_language_tensions3 }
+		swap_ideas = {
+			remove_idea = TEX_language_tensions3
+			add_idea = TEX_language_tensions4
+		}
+	}
+	else_if = { 
+		limit = { has_idea = TEX_language_tensions4 }
+		swap_ideas = {
+			remove_idea = TEX_language_tensions4
+			add_idea = TEX_language_tensions5
+		}
+	}
+
+}

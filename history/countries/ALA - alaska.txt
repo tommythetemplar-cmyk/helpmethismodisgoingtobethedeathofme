@@ -1,0 +1,92 @@
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+capital = 2
+set_politics = {
+	ruling_party = republican
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 7
+	republican = 45
+	democrat = 18
+	authoritarian_left = 10
+	libertarian_right = 20
+}
+
+### Country Leaders ###
+# Americans #
+recruit_character = ALA_sarah_palin
+recruit_character = ALA_joshua_vo
+recruit_character = ALA_thomas_begich
+recruit_character = ALA_jon_briggs_watts
+recruit_character = ALA_david_a_krumm
+recruit_character = ALA_alaskan_soviet
+recruit_character = ALA_torrence_w_saxe #PRA puppet leader
+recruit_character = ALA_john_root_III #WCZ Uprising Leader
+# Russians #
+recruit_character = ALA_yevgeny_prigozhin
+recruit_character = ALA_dmitry_utkin
+recruit_character = ALA_arkady_rotenberg
+recruit_character = ALA_vladimir_putin
+recruit_character = ALA_aleksandr_lukashenko
+recruit_character = ALA_gennady_zyuganov
+recruit_character = ALA_maria_vladimirovna
+
+### Political Advisors and Military Staff ###
+recruit_character = ALA_valerie_davidson
+recruit_character = ALA_donald_young
+recruit_character = ALA_bill_walker
+recruit_character = ALA_anthime_joseph_gionet
+recruit_character = ALA_brigham_mccown
+
+### Generals ###
+recruit_character = ALA_joe_ewers
+recruit_character = ALA_james_jarrard
+recruit_character = ALA_jeffrey_a_vanantwerp

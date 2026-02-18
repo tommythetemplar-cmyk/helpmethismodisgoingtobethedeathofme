@@ -1,0 +1,47 @@
+capital = 402
+oob = "TIM_2021"
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+}
+
+add_ideas = {
+	TIM_compound 
+	TIM_security_services
+	TIM_unsustainable_industry
+
+	#laws
+	extensive_conscription
+}
+
+set_politics = {
+	ruling_party = libertarian_right
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 16
+	republican = 0
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 72
+	libertarian_left = 12
+}
+
+### Country Leaders ###
+recruit_character = TIM_tim_pool
+recruit_character = TIM_steven_crowder
+recruit_character = TIM_david_pakman
+recruit_character = TIM_seamus_coughlin
+recruit_character = TIM_phil_labonte
+recruit_character = TIM_paul_couderman
+recruit_character = TIM_dave_smith
+recruit_character = TIM_michael_knowles

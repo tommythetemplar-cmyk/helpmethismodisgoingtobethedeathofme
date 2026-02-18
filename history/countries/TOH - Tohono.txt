@@ -1,0 +1,40 @@
+capital = 489
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+oob = "TOH_2021"
+
+
+
+add_ideas = {
+	International_Vaccines
+}
+
+add_timed_idea = {
+	idea = NAV_slow_the_fuck_down
+	days = 75
+}
+
+### Country Leaders ###
+recruit_character = TOH_ned_norris_jr
+
+### Generals ###
+recruit_character = TOH_miguel_aguilar
+
+set_politics = {
+	ruling_party = libertarian_right
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 0
+	republican = 0
+	democrat = 0
+	authoritarian_left = 0
+	libertarian_right = 100
+	libertarian_left = 0
+}

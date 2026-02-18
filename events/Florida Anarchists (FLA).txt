@@ -1,0 +1,209 @@
+add_namespace = fla
+
+country_event = {
+	id = fla.1
+	title = fla.1.t
+	desc = fla.1.d
+	picture = mansons_eyes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fla.1.a
+		#news_event = { id = News_Events.87 hours = 4 }
+	}
+}
+
+country_event = {
+	id = fla.2
+	title = fla.2.t
+	desc = fla.2.d
+	picture = head
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fla.2.a
+		news_event = { id = News_Events.102 hours = 4 }
+	}
+}
+
+country_event = { 
+    id = fla.3
+    title = fla.3.t
+    desc = fla.3.d
+    
+    is_triggered_only = yes
+    
+    hidden = yes
+    
+    fire_only_once = yes
+    
+    immediate = {
+        scoped_sound_effect = "year_zero"
+    }
+    
+    option = {
+        
+    }
+}
+
+#Its invisible, do not localise.
+#turns eyes and red on, and then inmidiatly off.
+country_event = { 
+    id = fla.4
+
+    
+    is_triggered_only = yes
+    
+    hidden = yes
+    
+    #fire_only_once = yes
+    
+    immediate = {
+        set_country_flag = {
+		flag = FLA_eyes
+		value = 6
+	}
+	country_event = {
+    		id = fla.5
+    		hours = 1
+	}
+	set_cosmetic_tag = FLA_FX
+	
+    }
+    
+    option = {
+        
+    }
+}
+
+#Its invisible, do not localise.
+#turns eyes and red off.
+country_event = { 
+    id = fla.5
+
+    
+    is_triggered_only = yes
+    
+    hidden = yes
+    
+    #fire_only_once = yes
+    
+    immediate = {
+        set_country_flag = {
+		flag = FLA_eyes
+		value = 0
+	}
+	drop_cosmetic_tag = yes
+	
+    }
+    
+    option = {
+        
+    }
+}
+
+#Helter skelter, post unification
+#We might move it to a focus, unsure rn
+country_event = {
+	id = fla.6
+	title = fla.6.t
+	desc = fla.6.d
+	picture = mansons_eyes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = fla.6.a
+		set_cosmetic_tag = FLA_FX
+		set_country_flag = {
+			flag = super_event
+			value = 47
+		}
+		
+		hidden_effect = {
+			country_event = {
+    				id = fla.7
+    				days = 1
+			}
+			country_event = {
+    				id = fla.7
+    				days = 2
+			}
+			play_song = "Diving_Station"
+		}
+	}
+}
+
+#Its invisible, do not localise.
+#turns eyes on and then inmidiatly off.
+country_event = { 
+    id = fla.7
+
+    
+    is_triggered_only = yes
+    
+    hidden = yes
+    
+    #fire_only_once = yes
+    
+    immediate = {
+        set_country_flag = {
+		flag = FLA_eyes
+		value = 6
+	}
+	country_event = {
+    		id = fla.8
+    		hours = 2
+	}
+	
+    }
+    
+    option = {
+        
+    }
+}
+
+#Its invisible, do not localise.
+#turns eyes off.
+country_event = { 
+    id = fla.8
+
+    
+    is_triggered_only = yes
+    
+    hidden = yes
+    
+    #fire_only_once = yes
+    
+    immediate = {
+        set_country_flag = {
+		flag = FLA_eyes
+		value = 0
+	}
+	
+    }
+    
+    option = {
+        
+    }
+}
+
+#Silly game crash :3
+country_event = { 
+    id = fla.9
+
+    
+    is_triggered_only = yes
+    
+    hidden = yes
+    
+    #fire_only_once = yes
+    
+    immediate = {
+        
+	
+    }
+    
+    option = {
+        debug_crash = yes
+    }
+}

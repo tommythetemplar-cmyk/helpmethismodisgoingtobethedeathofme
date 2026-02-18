@@ -1,0 +1,25 @@
+
+state={
+	id=372
+	name="STATE_372"
+	provinces={
+		234 1055 4070 4309 4464 4529 5571 9337 9354 9371 9389 9403 9412 9427 9483 9521 
+	}
+	history={
+		owner = NRA
+		add_core_of = NRA
+		victory_points = {
+			9427 1 
+		}
+		victory_points = {
+			9371 1 
+		}
+		buildings = {
+			infrastructure = 5
+			air_base = 1
+		}
+
+	}
+ state_category=rural 
+ manpower=182111
+}

@@ -1,0 +1,289 @@
+capital = 143
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+set_research_slots = 4
+
+every_state = {
+	limit = { has_dynamic_modifier = { modifier = TEX_nmx_rebels_state_modifier } }
+	add_to_array = {
+		array = TEX.rebel_states_nmx
+		value = THIS.id
+	}
+}
+every_state = {
+	limit = { has_dynamic_modifier = { modifier = TEX_oklahoma_rebels_state_modifier } }
+	add_to_array = {
+		array = TEX.rebel_states_okl
+		value = THIS.id
+	}
+}
+
+set_politics = {
+	ruling_party = libertarian_right
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+oob = "TEX_2021"
+set_country_flag = TEX_has_great_frost_flag
+
+set_popularities = {
+	autocratic = 10
+	republican = 9
+	democrat = 40
+	authoritarian_left = 0
+	libertarian_right = 41
+	libertarian_left = 0
+}
+
+add_ideas = {
+	International_Vaccines
+	TEX_great_frost_1
+	TEX_New_Mexican_Terrorism
+	TEX_Oklahoma_Rebels
+	TEX_oil_baron_influence
+	TEX_NRA_moderate
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = TEX.id
+    index = 0
+}
+add_to_array = {
+    array = global.texas_collapse
+    value = BLA.id
+    index = 1
+}
+add_to_array = {
+    array = global.texas_collapse
+    value = CRN.id
+    index = 2
+}
+add_to_array = {
+    array = global.texas_collapse
+    value = FAL.id
+    index = 3
+}
+add_to_array = {
+    array = global.texas_collapse
+    value = RED.id
+    index = 4
+}
+add_to_array = {
+    array = global.texas_collapse
+    value = FTA.id
+    index = 5
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = SAN.id
+    index = 6
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = BET.id
+    index = 7
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = CRU.id
+    index = 8
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = BSH.id
+    index = 9
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = LOU.id
+    index = 10
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = OKL.id
+    index = 11
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = NMX.id
+    index = 12
+}
+
+add_to_array = {
+    array = global.texas_collapse
+    value = TXL.id
+    index = 13
+}
+
+### Country Leaders ###
+recruit_character = TEX_greg_abbott
+recruit_character = TEX_ted_cruz
+#recruit_character = TEX_regency_council
+recruit_character = TEX_dan_patrick
+recruit_character = TEX_mike_johnson
+recruit_character = TEX_beto_orourke
+recruit_character = TEX_daniel_miller
+
+### Political Advisors ###
+recruit_character = TEX_eduard_habsburg
+recruit_character = TEX_dick_cheney
+recruit_character = TEX_kyle_biedermann
+recruit_character = TEX_jeff_miller
+recruit_character = TEX_neil_bush
+recruit_character = TEX_dan_crenshaw
+recruit_character = TEX_meghan_markel
+recruit_character = TEX_george_bush_pm
+recruit_character = TEX_Collin_Allred
+recruit_character = TEX_john_cornyn
+
+### Military Leaders ###
+recruit_character = TEX_john_murray
+
+### Generals ###
+recruit_character = TEX_john_murray
+recruit_character = TEX_paul_funk_II
+recruit_character = TEX_john_nichols
+recruit_character = TEX_tracy_norris
+recruit_character = TEX_robert_bodisch
+recruit_character = TEX_charles_aris
+recruit_character = TEX_larita_a_aragon
+recruit_character = TEX_annmarie_k_anthony
+
+### Admirals ###
+recruit_character = TEX_christopher_colvin
+
+
+recruit_character = TEX_patrick_crusius #transfered to HOP by event very early on.
+
+if = {
+	limit = { has_dlc = "La Resistance" }
+	create_operative_leader = {
+		name = "Brian Johnson"
+		GFX = GFX_portrait_liver_king
+		traits = { operative_commando operative_tough operative_escape_artist substance_abuser }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { TEX }
+	}	
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_secondary_battery = 1
+		basic_fire_control_system = 1
+		ship_hull_coast_1 = 1
+		ship_hull_coast_2 = 1
+
+	}
+
+	create_equipment_variant = { #FREEEEEEEEEEOM 
+		name = "Freedom Class"
+		type = ship_hull_coast_1
+		parent_version = 0
+		modules = {
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = coast_ship_engine_1
+			mid_1_custom_slot = missile_pod_1
+				
+		}
+	}
+
+	create_equipment_variant = {
+		name = "virginia Class" #attack sub
+		type = ship_hull_submarine_1
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+			rear_1_custom_slot = empty
+				
+		}
+	}
+
+	create_equipment_variant = {
+		name = "Arleigh Burke"				
+		type = ship_hull_light_1
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = missile_pod_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = empty
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	set_naval_oob = "TEX_navy_mtg"
+
+}

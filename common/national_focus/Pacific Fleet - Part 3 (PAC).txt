@@ -1,0 +1,1691 @@
+focus_tree = {
+	id = fleet3
+	country = {
+		factor = 0
+		modifier = {
+			add = 10#is 10, will change it for debugging
+			tag = PAC
+		}
+	}
+	default = no
+        continuous_focus_position = { x = 1000 y = 1000}
+	#initial_show_position = {
+	#	focus = PAC_WIP
+	#}
+
+	#expansion branch
+	focus = {
+		id = PAC_operation_midway
+		icon = GFX_goal_Secure_the_border
+		#allow_branch = {
+
+		#}
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+
+		available = {
+			has_army_manpower = {
+    			size > 200000
+			}
+		}
+		x = 17
+		y = 1
+		cost = 10
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			unlock_decision_category_tooltip = American_reunification
+			unlock_decision_tooltip = integrate_state
+			set_country_flag = {
+    			flag = reunification_start
+				value = 2
+			}
+			set_cosmetic_tag = PAC_final
+		}
+	}
+
+	focus = {
+		id = PAC_south_mid
+		icon = GFX_goal_Targeting
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = PAC_operation_midway }
+		
+		x = 21
+		y = 2
+		cost = 4
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAC_mid_south_plan 
+		}
+	}
+
+	focus = {
+		id = PAC_sabotage_HOP
+		icon = GFX_goal_texas_natives
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = PAC_south_mid }
+		bypass = {
+			HOP = { NOT = {exists = yes}}
+		}
+
+		
+		x = 20
+		y = 4
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			HOP = {
+				country_event = {
+    				id = fleet_P.31
+    				days = 10
+				}	
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_operation_alcatraz
+		icon = GFX_goal_kill_james_mason
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = HOP
+		prerequisite = { focus = PAC_sabotage_HOP }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = {
+			HOP = { NOT = {exists = yes}}
+		}
+		
+		x = 20
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.32
+    			days = 15
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = HOP
+    			type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_sabotage_tribes
+		icon = GFX_focus_Navajo_Raid
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = PAC_south_mid }
+		bypass = { 
+			NOT = {
+				NAV = {exists = yes}
+				TOH = {exists = yes}
+			}
+		}
+
+		
+		x = 22
+		y = 4
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_country = {
+				Limit = {OR = {tag = NAV tag = TOH}}
+			
+				country_event = {
+    					id = fleet_P.33
+    					days = 0
+				}	
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_operation_cyprus
+		icon = GFX_goal_Texan_Coup
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = TEX
+		prerequisite = { focus = PAC_operation_aland }
+		prerequisite = { focus = PAC_operation_alcatraz }
+		prerequisite = { focus = PAC_operation_britain }
+		available = {
+			NOT = {has_war = yes}
+		}
+		
+		x = 18
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.35
+    			days = 15
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = TEX
+    			type = annex_everything
+			}
+			unlock_decision_tooltip = reunification_wars
+			set_country_flag = reunification_wars
+		}
+	}
+
+	focus = {
+		id = PAC_operation_aland
+		icon = GFX_goal_Invade_Arizona
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = NAV
+		will_lead_to_war_with = TOH
+		prerequisite = { focus = PAC_sabotage_tribes }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = { 
+			NOT = {
+				NAV = {exists = yes}
+				TOH = {exists = yes}
+			}
+		}
+		
+		x = 22
+		y = 6
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.34
+    			days = 15
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = NAV
+    			type = annex_everything
+			}
+			declare_war_on = {
+    			target = TOH
+    			type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_operation_bermuda
+		icon = GFX_goal_MOL_Birth_of_a_Nation
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = LAS
+		prerequisite = { focus = PAC_operation_midway }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = { 
+			NOT = {
+				MOL = { exists = yes}
+				LAS = { exists = yes}
+			}
+		}
+		
+		x = 16
+		y = 2
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.27
+    			days = 10
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = MOL
+    			type = annex_everything
+			}
+			declare_war_on = {
+    			target = LAS
+    			type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_operation_crete
+		icon = GFX_goal_UTA_Mormon_Fire
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = UTA
+		prerequisite = { focus = PAC_operation_midway }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = {
+			UTA = { NOT = {exists = yes}}
+		}
+		
+		x = 18
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.28
+    			days = 15
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = UTA
+    			type = annex_everything
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_prepare_for_the_desert
+		icon = GFX_focus_TUR_support_the_golden_square
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = PAC_operation_crete }
+		prerequisite = {focus = PAC_operation_bermuda }
+
+		
+		x = 17
+		y = 3
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAC_desert_warfare
+		}
+	}
+
+	focus = {
+		id = PAC_operation_agnes
+		icon = GFX_goal_Salt_Lake_or_War
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = SIN
+		prerequisite = { focus = PAC_prepare_for_the_desert }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = {
+			SIN = { NOT = {exists = yes}}
+		}
+		
+		x = 17
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.29
+    			days = 15
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = SIN
+    			type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_operation_falkans
+		icon = GFX_focus_MON_Intervene_In_Cascadia
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = CAS
+		prerequisite = { focus = PAC_operation_midway }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = {
+			CAS = { NOT = {exists = yes}}
+		}
+		
+		x = 13
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.25
+    			days = 15
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = CAS
+    			type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_operation_bahamas
+		icon = GFX_focus_MON_Father_Of_The_State
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = MON
+		prerequisite = { focus = PAC_operation_falkans }
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = {
+			MON = { NOT = {exists = yes}}
+		}
+		
+		x = 13
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			declare_war_on = {
+    			target = MON
+    			type = annex_everything
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_faith_of_the_hunters
+		icon = GFX_goal_Hunters
+		#allow_branch = {
+
+		#}
+		prerequisite = { focus = PAC_operation_bahamas }
+		available = {
+			owns_state = 86
+		}
+		bypass = {
+			NOT = {
+				MON = {exists = yes}
+				owns_state = 86
+			}
+		}
+		
+		x = 13
+		y = 5
+		cost = 4
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+
+		completion_reward = {
+			country_event = {
+    			id = fleet_P.26
+    			days = 0
+			}			
+		}
+	}
+
+	focus = {
+		id = PAC_operation_britain
+		icon = GFX_goal_Anti_Trump_Flag
+		#allow_branch = {
+
+		#}
+		will_lead_to_war_with = USA
+		prerequisite = { focus = PAC_faith_of_the_hunters }
+		prerequisite = { focus = PAC_operation_agnes}
+		available = {
+			NOT = {has_war = yes}
+		}
+		bypass = {
+			USA = { NOT = {exists = yes}}
+		}
+		
+		x = 15.5
+		y = 6
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+
+		select_effect = {
+			country_event = {
+    			id = fleet_P.30
+    			days = 30
+			}
+		}
+		completion_reward = {
+			declare_war_on = {
+    			target = USA
+    			type = annex_everything
+			}
+		}
+	}
+	#militia_state
+	focus = {
+		id = PAC_militia_satate
+		icon = GFX_goal_pac_society
+		allow_branch = {
+			has_country_flag = militia_state
+		}
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 5
+		y = 1
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		select_effect = {
+			country_event = {
+  				id = fleet_P.36
+    			days = 14
+			}
+		}
+		completion_reward = {
+			add_political_power = 100
+			add_stability = -0.1
+		}
+	}
+
+	focus = {
+		id = PAC_what_we_disagree_on
+		icon = GFX_goal_United_Anarchist_States
+		prerequisite = { focus = PAC_militia_satate }
+		x = 6
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.40
+    			days = 0
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_stablish_the_communes
+		icon = GFX_goal_pac_comunes
+		prerequisite = { focus = PAC_what_we_disagree_on }
+		x = 8
+		y = 3
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_popularity = {
+    			ideology = libertarian_left
+    			popularity = 0.15
+			}
+			add_stability = 0.1
+		}
+	}
+
+	focus = {
+		id = PAC_communal_universities
+		icon = GFX_goal_Pay_Student_Tuitions
+		prerequisite = { focus = PAC_stablish_the_communes }
+		x = 8
+		y = 4
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = PAC_communal_healthcare
+		icon = GFX_goal_Medicare_for_All
+		prerequisite = { focus = PAC_communal_universities }
+		x = 8
+		y = 6
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_health_care 
+		}
+	}
+
+	focus = {
+		id = PAC_local_elections
+		icon = GFX_goal_Generic_Elections
+		prerequisite = { focus = PAC_communal_healthcare }
+		prerequisite = { focus = PAC_deregulation }
+		x = 6
+		y = 7
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_popularity = {
+    			ideology = libertarian_left
+    			popularity = 0.15
+			}
+			add_popularity = {
+    			ideology = libertarian_right
+    			popularity = 0.15
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_economic_liberalisation
+		icon = GFX_goal_Free_Market_Solutions
+		prerequisite = { focus = PAC_what_we_disagree_on }
+		x = 6
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_liberalise_the_economy 
+		}
+	}
+
+	focus = {
+		id = PAC_minimal_taxation
+		icon = GFX_goal_Foundations_of_Economy
+		prerequisite = { focus = PAC_economic_liberalisation }
+		x = 6
+		y = 4
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_minimal_taxation
+		}
+	}
+
+
+	focus = {
+		id = PAC_deregulation
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = PAC_minimal_taxation }
+		x = 6
+		y = 5
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_deregulation 
+		}
+	}
+
+	focus = {
+		id = PAC_what_we_agree_on
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = PAC_militia_satate }
+		x = 4
+		y = 2
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.37
+    			days = 0
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_policeless_society
+		icon = GFX_goal_no_police
+		prerequisite = { focus = PAC_what_we_agree_on }
+		x = 4
+		y = 3
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_police_less_society
+		}
+	}
+
+	focus = {
+		id = PAC_against_opresion
+		icon = GFX_goal_Cut_Down_on_Surveillance
+		prerequisite = { focus = PAC_policeless_society }
+		x = 4
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.38
+    			days = 0
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_small_bussneses
+		icon = GFX_goal_Sell_Pardons
+		prerequisite = { focus = PAC_against_opresion }
+		x = 4
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.39
+    			days = 0
+			}
+		}
+	}
+	focus = {
+		id = PAC_prepare_for_the_war_of_the_free
+		icon = GFX_goal_pac_prep_war_free
+		prerequisite = { focus = PAC_what_we_agree_on }
+		x = 2
+		y = 3
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_war_support = 0.1
+			add_political_power = 45
+		}
+	}
+	focus = {
+		id = PAC_carry_your_gun
+		icon = GFX_goal_Rifle_by_ur_side_no_hand
+		prerequisite = { focus = PAC_prepare_for_the_war_of_the_free }
+		x = 2
+		y = 4
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_civilian_guns
+		}
+	}
+
+	focus = {
+		id = PAC_army_of_the_free
+		icon = GFX_goal_pac_army_free
+		prerequisite = { focus = PAC_carry_your_gun }
+		x = 2
+		y = 6
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_the_army_of_freedom
+		}
+	}
+
+	focus = {
+		id = PAC_war_for_frredom
+		icon = GFX_goal_Fight_for_Freedom
+		prerequisite = { focus = PAC_army_of_the_free }
+		prerequisite = {focus = PAC_small_bussneses }
+		x = 4
+		y = 7
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_war_of_freedom
+		}
+	}
+
+	focus = {
+		id = PAC_down_with_the_statist
+		icon = GFX_goal_dismantlestate
+		prerequisite = { focus = PAC_war_for_frredom }
+		prerequisite = { focus = PAC_local_elections }
+		x = 5
+		y = 8
+		cost = 12
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = PAC_down_with_the_statist
+		}
+	}
+	#democracy_state
+	focus = {
+		id = PAC_militant_republic
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		allow_branch = {
+			has_country_flag = democracy_state
+		}
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 5
+		y = 1
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.41
+    			days = 0
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_consecions_to_the_army
+		icon = GFX_goal_army_national_guard
+
+		prerequisite = { focus = PAC_militant_republic }
+		x = 4
+		y = 2
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_military_industry_first
+		}
+	}
+
+	focus = {
+		id = PAC_expand_military_falicilities
+		icon = GFX_goal_Military_IC
+
+		prerequisite = { focus = PAC_consecions_to_the_army }
+		x = 2
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}	
+	}
+
+	focus = {
+		id = PAC_focus_in_military_industry
+		icon = GFX_goal_Military_Unity
+
+		prerequisite = { focus = PAC_expand_military_falicilities }
+		x = 2
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_military_industry_expansion
+		}	
+	}
+
+	focus = {
+		id = PAC_high_general_wages
+		icon = GFX_focus_mex_privatisation
+
+		prerequisite = { focus = PAC_consecions_to_the_army }
+		x = 4
+		y = 3
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_high_general_wages
+		}	
+	}
+
+
+	focus = {
+		id = PAC_high_soldier_wages
+		icon = GFX_goal_Raise_Taxes
+
+		prerequisite = { focus = PAC_high_general_wages }
+		x = 4
+		y = 4
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_high_army_wages
+		}	
+	}
+
+
+	focus = {
+		id = PAC_sell_our_old_equipment
+		icon = GFX_goal_Repeal_Gun_Laws
+
+		prerequisite = { focus = PAC_high_soldier_wages }
+		prerequisite = { focus = PAC_focus_in_military_industry }
+		x = 4
+		y = 6
+		cost = 11
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    				type = infantry_equipment
+    				amount = -3000
+			}
+			add_offsite_building = { type = industrial_complex level = 3 }
+		}	
+	}
+
+	focus = {
+		id = PAC_maintain_the_image_of_a_democracy
+		icon = GFX_focus_generic_strike_at_democracy3
+
+		prerequisite = { focus = PAC_militant_republic }
+
+		x = 6
+		y = 2
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.42
+    			days = 0
+			}			
+		}	
+	}
+
+
+	focus = {
+		id = PAC_health_care_dem
+		icon = GFX_goal_Medicare_for_All
+
+		prerequisite = { focus = PAC_maintain_the_image_of_a_democracy }
+
+		x = 6
+		y = 3
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_health_care		
+		}	
+	}
+
+	focus = {
+		id = PAC_state_found_universities
+		icon = GFX_goal_Univesrty
+
+		prerequisite = { focus = PAC_health_care_dem }
+
+		x = 6
+		y = 5
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_research_slot = 1		
+		}	
+	}
+
+	focus = {
+		id = PAC_centralise_the_goverment
+		icon = GFX_goal_Consolidate_the_Establishment
+
+		prerequisite = { focus = PAC_maintain_the_image_of_a_democracy }
+
+		x = 8
+		y = 3
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.43
+    			days = 0
+			}	
+		}	
+	}
+
+	focus = {
+		id = PAC_unite_the_state_inisiative
+		icon = GFX_goal_The_Return_of_America
+
+		prerequisite = { focus = PAC_centralise_the_goverment }
+
+		x = 8
+		y = 4
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_unite_america_inisiative	
+		}	
+	}
+
+	focus = {
+		id = PAC_end_state_loyalties
+		icon = GFX_goal_generic_navy_cruiser
+
+		prerequisite = { focus = PAC_unite_the_state_inisiative }
+
+		x = 8
+		y = 5
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.44
+    			days = 0
+			}				
+		}	
+	}
+
+	focus = {
+		id = PAC_build_a_new_america
+		icon = GFX_goal_A_New_America
+
+		prerequisite = { focus = PAC_end_state_loyalties }
+		prerequisite = { focus = PAC_state_found_universities }
+
+		x = 6
+		y = 6
+		cost = 10
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.45
+    				days = 0
+			}				
+		}	
+	}
+
+	focus = {
+		id = PAC_sarcasm_for_a_better_america
+		icon = GFX_goal_American_Flag
+
+		prerequisite = { focus = PAC_build_a_new_america }
+		prerequisite = { focus = PAC_sell_our_old_equipment }
+
+		x = 5
+		y = 7
+		cost = 10
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.46
+    			days = 0
+			}				
+		}	
+	}
+
+	#army_state
+	focus = {
+		id = PAC_our_kolchak
+		icon = GFX_goal_focus_rus_white_guard_shine
+		allow_branch = {
+			has_country_flag = army_state
+		}
+		#prerequisite = { focus = ITA_industrial_effort_2 }
+		x = 5
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.49
+    			days = 0
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_ready_the_mil
+		icon = GFX_goal_focus_army_is_ready_shine
+
+		prerequisite = { focus = PAC_our_kolchak }
+		x = 4
+		y = 2
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_timed_idea = {
+    			idea = PAC_ready_the_army
+    			days = 300
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_elite_army
+		icon = GFX_focus_generic_license_production
+
+		prerequisite = { focus = PAC_ready_the_mil }
+		x = 2
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_profesional_army 
+		}
+	}
+
+
+	focus = {
+		id = PAC_fight_anywhere
+		icon = GFX_focus_generic_manpower
+
+		prerequisite = { focus = PAC_elite_army }
+		x = 2
+		y = 4
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas =  PAC_fight_anywhere_1
+		}
+	}
+
+	focus = {
+		id = PAC_fight_with_anything
+		icon = GFX_focus_prc_infiltration
+
+		prerequisite = { focus = PAC_fight_anywhere }
+		x = 2
+		y = 6
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			swap_ideas = {
+    			remove_idea = PAC_fight_anywhere_1
+    			add_idea = PAC_fight_anywhere_2
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_cease_civilian_trucks
+		icon = GFX_goal_generic_army_motorized
+
+		prerequisite = { focus = PAC_ready_the_mil }
+		x = 4
+		y = 3
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    			type = motorized_equipment
+    			amount = 500
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_buy_tanks
+		icon = GFX_focus_mex_privatisation
+
+		prerequisite = { focus = PAC_cease_civilian_trucks }
+		x = 4
+		y = 4
+		cost = 10
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+    			type = light_tank_chassis
+    			amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_new_tank_units
+		icon = GFX_goal_generic_army_tanks
+
+		prerequisite = { focus = PAC_buy_tanks }
+		x = 4
+		y = 5
+		cost = 11
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			hidden_effect = {
+				division_template = {
+    				name = "Tank Column"
+    				regiments = {
+       					light_armor = { x = 0 y = 0 }
+       					light_armor = { x = 0 y = 1 }
+       					light_armor = { x = 0 y = 2 }
+       					light_armor = { x = 0 y = 3 }
+       					light_armor = { x = 0 y = 4 }
+       					light_armor = { x = 2 y = 0 }
+						motorized = { x = 1 y = 0 }
+						motorized = { x = 1 y = 1 }
+						motorized = { x = 1 y = 2 }
+						motorized = { x = 1 y = 3 }
+    				}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Tank Column\"	start_experience_factor = 0	start_equipment_factor = 0.5"
+					owner = ROOT
+					count = 2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PAC_military_strategy_center #remember this people don't get an extra research slot
+		icon = GFX_goal_focus_planning_bonus
+
+		prerequisite = { focus = PAC_new_tank_units }
+		prerequisite = { focus = PAC_fight_with_anything }
+		x = 4
+		y = 7
+		cost = 12
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_tech_bonus = {
+    			bonus = 1.2
+    			uses = 3
+    			category = land_doctrine
+			}
+			add_tech_bonus = {
+    			bonus = 1.2
+    			uses = 3
+    			category = naval_doctrine
+			}
+			add_tech_bonus = {
+    			bonus = 1.2
+    			uses = 3
+    			category = air_doctrine
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_militarise_the_interior
+		icon = GFX_goal_Military_Unity
+
+		prerequisite = { focus = PAC_our_kolchak }
+		x = 6
+		y = 2
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.50
+    			days = 0
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_martial_law
+		icon = GFX_goal_Military_Government
+
+		prerequisite = { focus = PAC_militarise_the_interior}
+		x = 8
+		y = 3
+		cost = 7
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.52
+    			days = 0
+			}			
+		}
+	}
+
+	focus = {
+		id = PAC_keep_america_safe
+		icon = GFX_goal_generic_military_sphere
+
+		prerequisite = { focus = PAC_martial_law }
+		x = 8
+		y = 4
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_keep_america_safe 			
+		}
+	}
+
+	focus = {
+		id = PAC_keep_the_air_safe
+		icon = GFX_goal_Jet
+
+		prerequisite = { focus = PAC_keep_america_safe }
+		x = 8
+		y = 6
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			swap_ideas = {
+    			remove_idea = PAC_keep_america_safe
+    			add_idea = PAC_keep_america_safe_2
+			}			
+		}
+	}
+
+	focus = {
+		id = PAC_recluit_what_is_left
+		icon = GFX_goal_Secure_the_border
+
+		prerequisite = { focus = PAC_keep_the_air_safe }
+		prerequisite = { focus = PAC_total_mobilisation }
+		x = 6
+		y = 7
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = PAC_recluit_what_is_left		
+		}
+	}
+
+	focus = {
+		id = PAC_expand_the_military_complex
+		icon = GFX_goal_generic_construct_civ_factory
+
+		prerequisite = { focus = PAC_militarise_the_interior }
+		x = 6
+		y = 3
+		cost = 6
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAC_military_industrial_supremecy
+		icon = GFX_goal_generic_construct_mil_factory
+
+		prerequisite = { focus = PAC_expand_the_military_complex}
+		x = 6
+		y = 4
+		cost = 8
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		select_effect = {
+			country_event = {
+  				id = fleet_P.51
+    			days = 30
+			}
+		}
+
+		completion_reward = {
+			add_ideas = PAC_army_above_all
+		}
+	}
+
+	focus = {
+		id = PAC_total_mobilisation
+		icon = GFX_goal_Military_Industrial_Complex
+
+		prerequisite = { focus = PAC_military_industrial_supremecy}
+		x = 6
+		y = 5
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			add_ideas = tot_economic_mobilisation
+		}
+	}
+
+	focus = {
+		id = PAC_the_super_power_rewakens
+		icon = GFX_focus_generic_the_giant_wakes
+
+		prerequisite = { focus = PAC_military_strategy_center }
+		prerequisite = { focus =  PAC_recluit_what_is_left}
+
+		x = 5
+		y = 8
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+
+		completion_reward = {
+			country_event = {
+  				id = fleet_P.53
+    			days = 30
+			}			
+		}
+	}
+}

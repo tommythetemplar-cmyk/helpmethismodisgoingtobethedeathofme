@@ -1,0 +1,776 @@
+characters={
+
+	### Country Leaders ###
+	GKJ_john_ellis_bush = {
+		name = GKJ_john_ellis_bush
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/punished_Jeb.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_JEB_BUSH"
+			ideology = theocracy
+			traits = { trait_terrifying_presence }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	GKJ_vacant_leader = {
+		name = GKJ_vacant_leader
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/your_dad.dds"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = { GKJ_vacant_throne }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+
+	GKJ_charlie_crist = {
+		name = "Charlie Crist"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/charlie_crist.tga"
+			}
+		}
+		country_leader = {
+			ideology = establishment
+			traits = { sharp_tongued_lawyer JUNO_unpopular }
+		}
+	}
+	GKJ_laura_loomer = {
+		name = "Laura Loomer"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/laura_loomer.tga" #this woman is fucking scary
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = { JUNO_unpopular }
+		}
+	}
+	GKJ_alfred_adrian_wyllie = {
+		name = "Adrian Wyllie"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/adrian_wyllie.tga"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_capitalism
+			traits = { }
+		}
+	}
+	GKJ_black_rose_federation = {
+		name = "Black Rose Federation"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BLA/portrait_spr_anarchist_commune.dds"
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { }
+		}
+	}
+	GKJ_josh_leclair = {
+		name = "Josh Leclair"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GKJ/josh_leclair.tga"
+			}
+		}
+		country_leader = {
+			ideology = communism
+			traits = { left_trade_unionist }
+		}
+	}
+	
+	GKJ_greg_locke = {
+		name = GKJ_greg_locke
+		portraits= {
+			army = {
+				small = "GFX_idea_GKJ_greg_locke"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = greg_locke_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				has_completed_focus = GKJ_recruit_southern_preachers 
+			}
+			traits = {
+				greg_locke_trait
+				republican_connections_trait
+			}
+		}
+	}
+	
+	GKJ_matt_shea = {
+		name = GKJ_matt_shea
+		portraits= {
+			army = {
+				small = "GFX_idea_GKJ_matt_shea"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = matt_shea_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				has_completed_focus = GKJ_guide_shea
+			}
+			available = { 
+				has_completed_focus = GKJ_guide_shea
+				owns_state = 80
+			}
+			traits = {
+				matt_shea_prophet_2
+				controversial
+			}
+		}
+	}
+	
+	GKJ_george_bush = {
+		name = GKJ_george_bush
+		portraits= {
+			army = {
+				small = "GFX_idea_GKJ_george_bush"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = george_bush_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				has_completed_focus = GKJ_brother
+			}
+			available = { 
+				has_completed_focus = GKJ_brother
+				owns_state = 143
+			}
+			traits = {
+				george_bush_gkj_trait
+			}
+		}
+	}
+	
+	GKJ_timothy_phelps = {
+		name = GKJ_timothy_phelps
+		portraits= {
+			army = {
+				small = "GFX_idea_GKJ_timothy_phelps"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = timothy_phelps_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				has_completed_focus = GKJ_wbb
+			}
+			traits = {
+				timothy_phelps_trait
+				controversial
+			}
+		}
+	}
+	
+	GKJ_jhg = {
+		name = GKJ_jhg
+		portraits= {
+			army = {
+				small = "GFX_idea_GKJ_jhg"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = jhg_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				has_completed_focus = GKJ_cleanse_cali
+			}
+			available = { 
+				has_completed_focus = GKJ_cleanse_cali
+				NOT = {
+					has_completed_focus = GKJ_operation_sodom_and_gomorrah
+				}
+			}
+			traits = {
+				jhg_trait
+				hispanic_american_leader
+			}
+		}
+	}
+	
+	GKJ_steven_anderson = {
+		name = GKJ_steven_anderson
+		portraits= {
+			army = {
+				small = "GFX_idea_GKJ_steven_anderson"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = steven_anderson_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				has_completed_focus = GKJ_temple
+			}
+			traits = {
+				steven_anderson_trait
+				controversial
+			}
+		}
+	}
+	
+	GKJ_Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes = {
+		name = GKJ_Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes
+		portraits= {
+			army = {
+				small = "GFX_idea_Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes_advisor"
+				large = "gfx/leaders/GKJ/Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes.png"
+			}
+			civilian = {
+				large = "gfx/leaders/GKJ/Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes.png"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes_advisor
+			cost = 100
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				has_completed_focus = GKJ_new_templars
+			}
+			available = {
+				has_completed_focus = GKJ_new_templars
+			}
+			traits = {
+				army_commando_2
+			}
+			on_add = {
+			
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 25065
+			visible = { 
+				has_completed_focus = GKJ_new_templars
+			}
+		}
+	}
+
+	#advisors added by MERF THE GREAT
+	GKJ_james_cloudis_smith = {
+		name = "James C. Smith"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/james_smith_advisor.dds" #only photo of him I can find is in black & white, annoyingly. someone sort this out for me cheers
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_james_smith_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				fortification_engineer
+			}
+		}
+	}
+	GKJ_chase_tramont = {
+		name = "Chase Tramont"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/chase_tramont_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_chase_tramont_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = { #note for future reference- this dude is an unironic theocrat LOL
+				war_industrialist
+			}
+		}
+	}
+	GKJ_paula_dockery = {
+		name = "Paula Dockery"
+		gender = female
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/paula_dockery_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_paula_dockery_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				armaments_organizer
+			}
+		}
+	}
+	GKJ_manny_diaz_jr = {
+		name = "Manny Díaz Jr."
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/manny_diaz_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_manny_diaz_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				technocrat
+			}
+		}
+	}
+	GKJ_joseph_abiodun_ladapo = {
+		name = "Joseph Ladapo"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/joseph_ladapo_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_joseph_ladapo_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				propaganda_expert
+			}
+		}
+	}
+	GKJ_alberto_remigio_cardenas_pardo = {
+		name = "Al Cárdenas"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/alberto_cardenas_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_alberto_cardenas_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				captain_of_industry
+			}
+		}
+	}
+	GKJ_manuel_a_morales = {
+		name = "Manuel Morales"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/manuel_morales_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GKJ_manuel_morales_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+				has_dlc = "La Resistance"
+			}
+			visible = {
+				
+			}
+			available = { 
+				has_intelligence_agency  = yes
+			}
+			traits = {
+				head_of_intelligence
+			}
+		}
+	}
+	#army
+	GKJ_rosie_cordero_stutz = {
+		name = "Rosie Cordero-Stutz"
+		gender = female
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/rosie_stutz_advisor.dds"
+				large = "gfx/leaders/GKJ/rosie_stutz.tga"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GKJ_rosie_stutz_advisor
+			cost = 200
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				army_chief_drill_3
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected brilliant_strategist urban_assault_specialist }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	GKJ_mark_thieme = {
+		name = "Mark Thieme"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/mark_thieme_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GKJ_rosie_stutz_advisor
+			cost = 100
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				army_chief_old_guard
+			}
+		}
+	}
+	GKJ_joe_sanchez = {
+		name = "Joe Sanchez"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/joe_sanchez_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GKJ_joe_sanchez_advisor
+			cost = 100
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				army_infantry_2
+			}
+		}
+	}
+	GKJ_mario_knapp = {
+		name = "Mario Knapp"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/mario_knapp_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GKJ_mario_knapp_advisor
+			cost = 50
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				army_entrenchment_1
+			}
+		}
+	}
+	GKJ_gary_l_howze = {
+		name = "Gary L. Howze"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/gary_howze_advisor.dds"
+				large = "gfx/leaders/GKJ/gary_howze.tga"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GKJ_gary_howze_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				army_CombinedArms_3 
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer cavalry_leader combined_arms_expert }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	GKJ_robert_chandler = {
+		name = "Bob Chandler"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/bob_chandler_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GKJ_bob_chandler_advisor
+			cost = 100
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				army_armored_2
+			}
+		}
+	}
+	GKJ_mark_brown = {
+		name = "Mark Brown"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/mark_brown_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GKJ_mark_brown_advisor
+			cost = 50
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				air_close_air_support_1
+			}
+		}
+	}
+	GKJ_anthony_restaino = {
+		name = "Tony Restaino"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/tony_restaino_advisor.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = GKJ_tony_restaino_advisor
+			cost = 100
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				air_chief_safety_2
+			}
+		}
+	}
+	GKJ_clay_d_mckinney = {
+		name = "Clay D. McKinney"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/clay_mckinney_advisor.dds"
+				large = "gfx/leaders/GKJ/clay_mckinney.tga"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = GKJ_clay_mckinney_advisor
+			cost = 150
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				navy_chief_commerce_raiding_3
+			}
+		}
+		navy_leader = {
+			skill = 4
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 4
+			traits = {
+				chief_engineer blue_water_expert safety_first crisis_magician 
+			}
+		}
+	}
+	GKJ_dennis_j_maher = {
+		name = "Dennis J. Maher"
+		portraits= {
+			army = {
+				small = "gfx/interface/ideas/GKJ/dennis_maher_advisor.dds"
+				large = "gfx/leaders/GKJ/dennis_maher.tga"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = GKJ_dennis_maher_advisor
+			cost = 100
+			allowed = {
+				original_tag = GKJ
+			}
+			visible = {
+				
+			}
+			available = { 
+				
+			}
+			traits = {
+				military_theorist 
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer career_officer inflexible_strategist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+}

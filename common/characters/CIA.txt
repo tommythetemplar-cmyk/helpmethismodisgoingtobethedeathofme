@@ -1,0 +1,29 @@
+characters={
+
+	### Country Leaders ###
+	CIA_william_burns = {
+		name = CIA_william_burns
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CIA/burns.png"
+			}
+			army={
+				small = "gfx/interface/ideas/CIA/William_Burns_General.dds"
+				large = "gfx/leaders/CIA/burns.png"
+			}
+		}
+		country_leader = {
+			ideology = establishment
+			traits = { biden_puppet Military_Governor }
+			expire = "2060.1.1.1"
+		}
+		field_marshal = {
+			traits = { politically_connected guerilla_fighter } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+}

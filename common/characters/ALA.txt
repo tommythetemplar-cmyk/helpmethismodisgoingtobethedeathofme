@@ -1,0 +1,464 @@
+characters={
+
+	### Country Leaders ###
+	# Americans #
+	ALA_sarah_palin = {
+		name = ALA_sarah_palin
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Sarah_Palin.png"
+			}
+			army = {
+				small = "GFX_idea_ALA_Sarah_Palin_Advisor"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = { Annoying_Bitch }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Sarah_Palin
+			cost = 150
+			allowed = {
+				tag = ALA
+			}
+			visible = {
+				has_completed_focus = ALA_Vice_President_Palin
+			}
+			available = {
+			
+			}
+			traits = {
+				Sarah_Palin 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	ALA_joshua_vo = {
+		name = ALA_joshua_vo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Josh_Vo.tga"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			traits = { Inuit_Leader }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_thomas_begich = {
+		name = ALA_thomas_begich
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Tom_Begich.tga"
+			}
+		}
+		country_leader = {
+			ideology = liberal
+			traits = { Democrat_in_Republican_Country }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_jon_briggs_watts = {
+		name = ALA_jon_briggs_watts
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Jon_Briggs_Watts.tga"
+			}
+		}
+		country_leader = {
+			ideology = Jeffersonianism
+			traits = { Frontierist }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_david_a_krumm = {
+		name = ALA_david_a_krumm
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Daavid_Krumm.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { Pacific_Fleet_Revivalist anti_communist }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_alaskan_soviet = { #Placeholder leader to hide Gorbachev
+		name = ALA_alaskan_soviet
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOL/portrait_SOV_supreme_soviet.dds"
+			}
+		}
+		country_leader = {
+			ideology = communism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_torrence_w_saxe = { #PRA puppet leader
+		name = ALA_torrence_w_saxe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAC/Saxe.tga"
+			}
+			army={
+				small = "gfx/interface/ideas/PAC/Torrence_W_Saxe_General.dds"
+				large = "gfx/leaders/PAC/Saxe.tga"
+			}
+		}
+		country_leader = {
+			ideology = establishment
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	ALA_john_root_III = { #WCZ Uprising Leader
+		name = ALA_john_root_III
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/John_Root_III.png"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = { militia_leader }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = libertarian_ideology
+			traits = { militia_leader }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Russians #
+	ALA_yevgeny_prigozhin = {
+		name = ALA_yevgeny_prigozhin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Yevgeny_Prigozhin.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { Russian }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_dmitry_utkin = {
+		name = ALA_dmitry_utkin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Utkin.tga"
+			}
+		}
+		country_leader = {
+			ideology = military_dictatorship
+			traits = { Russian Libyan_Shot_Caller }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = conservative
+			traits = { Russian Fair Libyan_Shot_Caller }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_arkady_rotenberg = {
+		name = ALA_arkady_rotenberg
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Arkady_Rotenberg.tga"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = { Russian Russian_Oil_Man }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_vladimir_putin = {
+		name = ALA_vladimir_putin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Vladimir_Putin.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Russian dictator Strongest_man_in_Eurasia }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_aleksandr_lukashenko = {
+		name = ALA_aleksandr_lukashenko
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/lukashenko.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Russian dictator }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_gennady_zyuganov = {
+		name = ALA_gennady_zyuganov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/zyuganov.png"
+			}
+		}
+		country_leader = {
+			ideology = communism
+			traits = { Russian old }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ALA_maria_vladimirovna = {
+		name = ALA_maria_vladimirovna
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALA/Maria_Vladimirovna.tga"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { Russian Grand_Duchess }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	ALA_valerie_davidson = {
+		name = ALA_valerie_davidson
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_ALA_Valerie_Davidson_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Valerie_Davidson
+			cost = 150
+			allowed = {
+				tag = ALA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				Native_Educator 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	ALA_donald_young = {
+		name = ALA_donald_young
+		portraits = {
+			army = {
+				small = "GFX_idea_ALA_Donald_Young_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Donald_Young
+			cost = 150
+			allowed = {
+				tag = ALA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				conservative_grandee 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	ALA_bill_walker = {
+		name = ALA_bill_walker
+		portraits = {
+			army = {
+				small = "GFX_idea_ALA_Bill_Walker_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Bill_Walker
+			cost = 150
+			allowed = {
+				tag = ALA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				dealbroker 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	ALA_anthime_joseph_gionet = {
+		name = ALA_anthime_joseph_gionet
+		portraits = {
+			army = {
+				small = "GFX_idea_ALA_Baked_Alaska_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Anthime_Joseph_Gionet
+			cost = 150
+			allowed = {
+				tag = ALA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				Baked_Alaska 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	ALA_brigham_mccown = {
+		name = ALA_brigham_mccown
+		portraits = {
+			army = {
+				small = "GFX_idea_ALA_Brighman_McCown_Advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALA_Brigham_McCown
+			cost = 150
+			allowed = {
+				tag = ALA
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				Oil_Baron 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	ALA_joe_ewers = {
+		name = ALA_joe_ewers
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/ALA/Joe_Ewers_General.dds"
+				large = "gfx/leaders/ALA/Ewers.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			visible = { has_completed_focus = ALA_Expand_National_Guard_Outposts }
+		}
+	}
+	ALA_james_jarrard = {
+		name = ALA_james_jarrard
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/ALA/James_Jarrard_General.dds"
+				large = "gfx/leaders/ALA/Jarrard.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			visible = { has_completed_focus = ALA_Expand_National_Guard_Outposts }
+		}
+	}
+	ALA_jeffrey_a_vanantwerp = {
+		name = ALA_jeffrey_a_vanantwerp
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/ALA/Jeffrey_A_VanAntwerp_General.dds"
+				large = "gfx/leaders/ALA/VanAntwerp.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			visible = { has_completed_focus = ALA_Expand_National_Guard_Outposts }
+		}
+	}
+}

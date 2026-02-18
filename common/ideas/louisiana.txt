@@ -1,0 +1,705 @@
+ideas = {
+	country = {
+	
+	
+		################# GENERAL SHARED IDEAS ###########################
+		LOU_neglected_industry = {
+			#picture = 
+			modifier = {
+				consumer_goods_expected_value = 0.4
+				production_speed_buildings_factor = -0.4
+				industrial_capacity_factory = -0.4
+			}
+		}
+		LOU_neglected_industry2 = {
+			#picture = 
+			modifier = {
+				consumer_goods_expected_value = 0.3
+				production_speed_buildings_factor = -0.2
+				industrial_capacity_factory = -0.2
+			}
+		}
+		LOU_neglected_industry_fixed_civ = {
+			#picture = 
+			modifier = {
+				consumer_goods_expected_value = 0.2
+				production_speed_buildings_factor = -0.05
+				industrial_capacity_factory = -0.2
+			}
+		}
+		LOU_neglected_industry_fixed_mil = {
+			#picture = 
+			modifier = {
+				consumer_goods_expected_value = 0.1
+				production_speed_buildings_factor = -0.05
+				industrial_capacity_factory = -0.05
+			}
+		}
+		LOU_black_nationalist_rebels = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.2
+				stability_factor = -0.2
+				production_factory_max_efficiency_factor = -0.2
+			}
+		}
+		LOU_black_nationalist_rebels_weak = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.15
+				production_factory_max_efficiency_factor = -0.15
+			}
+		}
+		LOU_black_nationalist_rebels_weak2 = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = -0.1
+				production_factory_max_efficiency_factor = -0.1
+			}
+		}
+		LOU_black_nationalist_rebels_weak3 = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.05
+				production_factory_max_efficiency_factor = -0.05
+			}
+		}
+		LOU_white_nationalist_rebels = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.2
+				war_support_factor = -0.2
+				consumer_goods_factor = 0.4
+			}
+		}
+		LOU_white_nationalist_rebels_weak = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.15
+				war_support_factor = -0.15
+				consumer_goods_factor = 0.3
+			}
+		}
+		LOU_white_nationalist_rebels_weak2 = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.1
+				war_support_factor = -0.1
+				consumer_goods_factor = 0.2
+			}
+		}
+		LOU_white_nationalist_rebels_weak3 = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.05
+				war_support_factor = -0.05
+				consumer_goods_factor = 0.1
+			}
+		}
+		LOU_hub_of_trade = {
+			#picture = 
+			modifier = {
+			}
+		}
+		
+		
+		
+		
+		
+		#############THEOCRATIC IDEAS###############
+		LOU_confederate_high_command = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_theocracy = {
+			#picture = 
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+		LOU_theocracy2 = {
+			#picture = 
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+			}
+		}
+		LOU_democratization_theocracy = {
+			#picture = 
+			modifier = {
+				republican_drift = 0.02
+				authoritarian_left_drift = 0.02
+				political_power_factor = 0.05
+				stability_weekly = 0.004
+			}
+		}
+		LOU_missionaries = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_missionaries2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_kanye_watching = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_guns_better = {
+			#picture = 
+            equipment_bonus = {
+                infantry_equipment = {
+                    instant = yes
+                    defense = 0.2
+					build_cost_ic = 0.1
+                }
+            }
+		}
+		LOU_guns_more = {
+			#picture = 
+            equipment_bonus = {
+                infantry_equipment = {
+                    instant = yes
+                    build_cost_ic = -0.15
+                }
+            }
+		}
+		LOU_patriarchy_genesis = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_pro_life = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_balanced_budget = { #timed
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_blasphemy_outlawed = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_god_jealous = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_all_powerful_god = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_theocratic_welfare = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_eliminated_corruption = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_compassion = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_sharing_is_caring = {
+			#picture = 
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.1
+			}
+		}
+		LOU_god_loves_you = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_under_gods_care = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_under_god = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_tenth_crusade = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_army = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_army2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_army3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_navy = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_navy2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_navy3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_airforce = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_airforce2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_christian_airforce3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_pearl_of_the_gulf_idea = {
+			#picture = 
+			modifier = {
+			}
+		}
+		
+		#####Confederate Collapse
+		
+		LOU_bringer_of_peace = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_build_supply_hub = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_stabilization = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_integrated_econs = { #Subject  idea
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_american_econ_union = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_american_econ_union_subject = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_new_and_better_army = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_new_and_better_army2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_new_and_better_army3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_dixie_commanders = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_econ = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_econ2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_econ3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_econ4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_econ5 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_army = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_army2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_army3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_army4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_army5 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_politics = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_politics2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_ruined_politics3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_unionist_resistance = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_federalist_resistance = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_libertarian_resistance = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_zionist_resistance = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_klan_resistance = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_afrikan_resistance = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_overextension = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_overextension2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_overextension3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_overextension4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_overextension5 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_internal_divisions = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_internal_divisions2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_internal_divisions3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_internal_divisions4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_csa_internal_divisions5 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		
+		
+		LOU_expanded_internet = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_god_econ_miracle = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_theocratic_army = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_theocratic_army2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_theocratic_army3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_theocratic_army4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_blessed_by_christ = {
+			#picture = 
+			modifier = {
+			}
+		}
+		
+		
+	################ CAJUNS ###############
+		
+		LOU_cajun_isolation = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_isolation2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_neglected_industry3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_neglected_industry4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_neglected_industry5 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_merchantland = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_merchantland2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_merchantland3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_merchantland4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_alligators1 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_alligators2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_alligators3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_french_high_command = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_french_high_command2 = { #french hats!
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_paying_french_investment = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_paying_french_investment2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_paying_french_investment3 = { #unintended dependencies
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_paying_french_investment4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_paying_french_investment5 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_paying_french_investment6 = { #Informal part of france
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_army = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_army2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_army3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_navy = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_navy2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_navy3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_air = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_air2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_air3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_unknown = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_unknown2 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_unknown3 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		LOU_cajun_unknown4 = {
+			#picture = 
+			modifier = {
+			}
+		}
+		
+		
+	}
+}

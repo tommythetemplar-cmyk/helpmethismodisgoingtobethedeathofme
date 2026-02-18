@@ -1,0 +1,24 @@
+state={
+	id=208
+	name="STATE_208"
+	provinces={
+		902 2712  8685 8702 8731 
+	}
+	history={
+		owner = GLA
+		add_core_of = AFS
+		add_core_of = GLA
+
+		victory_points = { #Toledo
+                    	8702 15
+                 }
+		buildings = {
+			infrastructure = 7
+			industrial_complex = 1
+		}
+	}
+
+ state_category=city
+ manpower=507200
+	buildings_max_level_factor=1.000
+}

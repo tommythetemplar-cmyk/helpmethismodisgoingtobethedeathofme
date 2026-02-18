@@ -1,0 +1,87 @@
+#### Vermin ####
+AFS_anarchist_paradise_dynamic_modifier = { #NATIONAL SPIRIT, balls.
+	enable = { always = yes }
+
+	icon = GFX_idea_AFS_anarchist_paradise_dynamic_modifier
+	
+	political_power_gain = AFS.var_pp_level
+	drift_defence_factor = AFS.var_drift_defence_level
+	compliance_growth = AFS.var_compliance_level
+	stability_factor = AFS.var_stability_level
+	war_support_factor = AFS.var_war_support_level
+	libertarian_left_drift = AFS.var_libertarian_left_level
+
+	army_defence_factor = AFS.var_defense_level
+
+	research_speed_factor = AFS.var_research_level
+	monthly_population = AFS.var_monthly_population_level
+}
+
+AFS_autonomous_zone_state_modifier = {
+	icon = "GFX_idea_GLA_just_like_1776"
+	enemy_army_speed_factor = -0.1
+    enemy_attrition = 0.05
+	compliance_gain = 0.1
+	compliance_growth = 0.1
+	local_org_regain = -0.05
+	recruitable_population = 0.1
+}
+
+#### Hawkins ####
+AFS_anything_and_everything_dynamic_modifier = { #NATIONAL SPIRIT, balls.
+	enable = { always = yes }
+
+	icon = GFX_idea_AFS_anything_and_everything_dynamic_modifier
+	
+	political_power_gain = AFS.var_pp_level
+	drift_defence_factor = AFS.var_drift_defence_level
+	stability_factor = AFS.var_stability_level
+	war_support_factor = AFS.var_war_support_level
+	authoritarian_left_drift = AFS.var_authoritarian_left_level
+
+	army_attack_factor = AFS.var_attack_level
+	army_morale_factor = AFS.var_morale_level
+	conscription_factor = AFS.var_conscription_level
+	equipment_capture = AFS.var_equipment_capture_level
+
+	research_speed_factor = AFS.var_research_level
+}
+
+#### Mattis ####
+AFS_renewal_dynamic_modifier = { #NATIONAL SPIRIT, balls.
+	enable = { always = yes }
+
+	icon = GFX_idea_AFS_renewal_dynamic_modifier
+	
+	political_power_gain = AFS.var_pp_level
+	stability_factor = AFS.var_stability_level
+	war_support_factor = AFS.var_war_support_level
+	resistance_growth = AFS.var_resistance_growth_level
+	autocratic_drift = AFS.var_autocratic_level
+
+	army_attack_factor = AFS.var_attack_level
+	army_morale_factor = AFS.var_morale_level
+	conscription_factor = AFS.var_conscription_level
+
+	research_speed_factor = AFS.var_research_level
+}
+
+#### Vance ####
+AFS_the_leviathans_ecclesiasticall_dynamic_modifier = { #NATIONAL SPIRIT, balls.
+	enable = { always = yes }
+
+	icon = GFX_idea_AFS_the_leviathans_ecclesiasticall_dynamic_modifier
+	
+	political_power_gain = AFS.var_pp_level
+	stability_factor = AFS.var_stability_level
+	war_support_factor = AFS.var_war_support_level
+	war_stability_factor = AFS.var_war_stability_level
+	resistance_growth = AFS.var_resistance_growth_level
+	autocratic_drift = AFS.var_autocratic_level
+
+	army_morale_factor = AFS.var_morale_level
+	conscription_factor = AFS.var_conscription_level
+
+	monthly_population = AFS.var_monthly_population_level
+}
+

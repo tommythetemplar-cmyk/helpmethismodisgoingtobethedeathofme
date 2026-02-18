@@ -1,0 +1,1955 @@
+defined_text = {
+	name = GetButton
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 1
+			}
+		}
+		localization_key = button_1
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 2
+			}
+		}
+		localization_key = button_2
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 3
+			}
+		}
+		localization_key = button_3
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 4
+			}
+		}
+		localization_key = button_4
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 5
+			}
+		}
+		localization_key = button_5
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 6
+			}
+		}
+		localization_key = button_6
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 7
+			}
+		}
+		localization_key = button_7
+	}
+	text = {
+		trigger = {
+			PAC = {
+				has_country_flag = winner_of_the_2ACW
+				has_country_flag = army_state					
+			}
+		}
+		localization_key = button_8_1
+	}
+	text = {
+		trigger = {
+			HOP = {
+				has_country_flag = winner_of_the_2ACW
+				has_completed_focus = HOP_The_Jester
+			}
+		}
+		localization_key = button_8_2
+	}
+
+	text = {
+		trigger = {
+			CSA = {
+				has_country_flag = winner_of_the_2ACW
+				has_focus_tree = csa_jesus
+			}
+		}
+		localization_key = button_8_3
+	}
+	text = {
+		trigger = {
+			CSA = {
+				has_country_flag = winner_of_the_2ACW
+				NOT = {has_focus_tree = csa_jesus}
+			}
+		}
+		localization_key = button_8_4
+	}
+	text = {
+		trigger = {
+			ROOT = {
+				has_country_flag = winner_of_the_2ACW
+				has_country_flag = generic_american_unifier
+			}
+		}
+		localization_key = button_8_5
+	}
+	text = {
+		trigger = {
+			IDA = {
+				has_country_flag = winner_of_the_2ACW
+				has_cosmetic_tag = IDA_Nauvoo
+			}
+		}
+		localization_key = button_8_6
+	}
+	text = {
+		trigger = {
+			IDA = {
+				has_country_flag = winner_of_the_2ACW
+				has_cosmetic_tag = IDA_Occidencia
+			}
+		}
+		localization_key = button_8_7
+	}
+	text = {
+		trigger = {
+			OR = {
+				IDA = {
+					has_country_flag = winner_of_the_2ACW
+					has_cosmetic_tag = IDA_Pax_Americana
+				}
+				TEX = {
+					has_completed_focus = TEX_not_perma_defeat
+				}
+				GRL = {
+					has_completed_focus = GRL_father_would_be_finally_proud
+				}
+			}
+		}
+		localization_key = button_8_8
+	}
+	text = {
+		trigger = {
+				OR = {
+					TEX = {
+						has_completed_focus = TEX_Im_Actually_America
+					}
+					CRU = {
+						has_completed_focus = CRU_Im_Actually_America
+					}
+				}
+		}
+		localization_key = button_8_13
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 9
+			}
+		}
+		localization_key = button_9
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 10
+			}
+		}
+		localization_key = button_10
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 11
+			}
+		}
+		localization_key = button_11
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 12
+			}
+		}
+		localization_key = button_12
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 13
+			}
+		}
+		localization_key = button_13
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 14
+			}
+		}
+		localization_key = button_14
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 15
+			}
+		}
+		localization_key = button_15
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 16
+			}
+		}
+		localization_key = button_16
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 17
+			}
+		}
+		localization_key = button_17
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 18
+			}
+		}
+		localization_key = button_18
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 19
+			}
+		}
+		localization_key = button_19
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 20
+			}
+		}
+		localization_key = button_20
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 21
+			}
+		}
+		localization_key = button_21
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 22
+				}
+
+		}
+		localization_key = button_22
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 23
+				}
+
+		}
+		localization_key = button_23
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 24
+				}
+
+		}
+		localization_key = button_24
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 25
+				}
+
+		}
+		localization_key = button_25
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 26
+			}
+		}
+		localization_key = button_26
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 27
+			}
+		}
+		localization_key = button_27
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 28
+			}
+		}
+		localization_key = button_28
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 29
+			}
+		}
+		localization_key = button_29
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 30
+			}
+		}
+		localization_key = button_30
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 31
+			}
+		}
+		localization_key = button_31
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 32
+			}
+		}
+		localization_key = button_32
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 33
+			}
+		}
+		localization_key = button_33
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 34
+			}
+		}
+		localization_key = button_34
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 35
+			}
+		}
+		localization_key = button_35
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 36
+			}
+		}
+		localization_key = button_36
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 37
+			}
+		}
+		localization_key = button_37
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 38
+			}
+		}
+		localization_key = button_38
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 39
+			}
+		}
+		localization_key = button_39
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 40
+			}
+		}
+		localization_key = button_40
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 41
+			}
+		}
+		localization_key = button_41
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 42
+			}
+		}
+		localization_key = button_42
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 43
+			}
+		}
+		localization_key = button_43
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 44
+			}
+		}
+		localization_key = button_44
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 45
+			}
+		}
+		localization_key = button_45
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 46
+			}
+		}
+		localization_key = button_46
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 47
+			}
+		}
+		localization_key = button_47
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 48
+			}
+		}
+		localization_key = button_48
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 49
+			}
+		}
+		localization_key = button_49
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 50
+			}
+		}
+		localization_key = button_50
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 51
+			}
+		}
+		localization_key = button_51
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 52
+			}
+		}
+		localization_key = button_52
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 521
+			}
+		}
+		localization_key = button_52_1
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 53
+			}
+		}
+		localization_key = button_53
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 54
+			}
+		}
+		localization_key = button_54
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 55
+			}
+		}
+		localization_key = button_55
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 56
+			}
+		}
+		localization_key = button_56
+	}
+}
+
+defined_text = {
+	name = Gettittle
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 1
+			}
+		}
+		localization_key = war_super_1
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 2
+			}
+		}
+		localization_key = war_super_2
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 3
+			}
+		}
+		localization_key = war_super_3
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 4
+			}
+		}
+		localization_key = war_super_4
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 5
+			}
+		}
+		localization_key = war_super_5
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 6
+			}
+		}
+		localization_key = war_super_6
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 7
+			}
+		}
+		localization_key = war_super_7
+	}
+	text = {
+		trigger = {
+			PAC = {
+				has_country_flag = winner_of_the_2ACW
+				has_country_flag = army_state					
+			}
+		}
+		localization_key = war_super_8_1
+	}
+	text = {
+		trigger = {
+			HOP = {
+				has_country_flag = winner_of_the_2ACW
+				has_completed_focus = HOP_The_Jester
+			}
+		}
+		localization_key = war_super_8_2
+	}
+	text = {
+		trigger = {
+			CSA = {
+				has_country_flag = winner_of_the_2ACW
+				has_focus_tree = csa_jesus
+			}
+		}
+		localization_key = war_super_8_3
+	}
+	text = {
+		trigger = {
+			CSA = {
+				has_country_flag = winner_of_the_2ACW
+				NOT = {has_focus_tree = csa_jesus}
+			}
+		}
+		localization_key = war_super_8_4
+	}
+	text = {
+		trigger = {
+			ROOT = {
+				has_country_flag = winner_of_the_2ACW
+				has_country_flag = generic_american_unifier
+			}
+		}
+		localization_key = war_super_8_5
+	}
+	text = {
+		trigger = {
+			IDA = {
+				has_country_flag = winner_of_the_2ACW
+				has_cosmetic_tag = IDA_Nauvoo
+			}
+		}
+		localization_key = war_super_8_6
+	}
+	text = {
+		trigger = {
+			IDA = {
+				has_country_flag = winner_of_the_2ACW
+				has_cosmetic_tag = IDA_Occidencia
+			}
+		}
+		localization_key = war_super_8_7
+	}
+	text = {
+		trigger = {
+			OR = {
+				IDA = {
+					has_country_flag = winner_of_the_2ACW
+					has_cosmetic_tag = IDA_Pax_Americana
+				}
+				TEX = {
+					has_completed_focus = TEX_not_perma_defeat
+				}
+				GRL = {
+					has_completed_focus = GRL_father_would_be_finally_proud
+				}
+			}
+		}
+		localization_key = war_super_8_8
+	}
+	text = {
+		trigger = {
+				OR = {
+					TEX = {
+						has_completed_focus = TEX_Im_Actually_America
+					}
+					CRU = {
+						has_completed_focus = CRU_Im_Actually_America
+					}
+				}
+		}
+		localization_key = war_super_8_13
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 9
+			}
+		}
+		localization_key = war_super_9
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 10
+			}
+		}
+		localization_key = war_super_10
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 11
+			}
+		}
+		localization_key = war_super_11
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 12
+			}
+		}
+		localization_key = war_super_12
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 13
+			}
+		}
+		localization_key = war_super_13
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 14
+			}
+		}
+		localization_key = war_super_14
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 15
+			}
+		}
+		localization_key = war_super_15
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 16
+			}
+		}
+		localization_key = war_super_16
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 17
+			}
+		}
+		localization_key = war_super_17
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 18
+			}
+		}
+		localization_key = war_super_18
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 19
+			}
+		}
+		localization_key = war_super_19
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 20
+			}
+		}
+		localization_key = war_super_20
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    				flag = super_event
+    				value = 21
+			}
+		}
+		localization_key = war_super_21
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 22
+				}
+
+		}
+		localization_key = war_super_22
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 23
+				}
+
+		}
+		localization_key = war_super_23
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 24
+				}
+
+		}
+		localization_key = war_super_24
+	}
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 25
+				}
+
+		}
+		localization_key = war_super_25
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    				flag = super_event
+    				value = 26
+			}
+		}
+		localization_key = war_super_26
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    				flag = super_event
+    				value = 27
+			}
+		}
+		localization_key = war_super_27
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    				flag = super_event
+    				value = 28
+			}
+		}
+		localization_key = war_super_28
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 29
+			}
+		}
+		localization_key = war_super_29
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 30
+			}
+		}
+		localization_key = war_super_30
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 31
+			}
+		}
+		localization_key = war_super_31
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 32
+			}
+		}
+		localization_key = war_super_32
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 33
+			}
+		}
+		localization_key = war_super_33
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 34
+			}
+		}
+		localization_key = war_super_34
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 35
+			}
+		}
+		localization_key = war_super_35
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 36
+			}
+		}
+		localization_key = war_super_36
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 37
+			}
+		}
+		localization_key = war_super_37
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 38
+			}
+		}
+		localization_key = war_super_38
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 39
+			}
+		}
+		localization_key = war_super_39
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 40
+			}
+		}
+		localization_key = war_super_40
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 41
+			}
+		}
+		localization_key = war_super_41
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 42
+			}
+		}
+		localization_key = war_super_42
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 43
+			}
+		}
+		localization_key = war_super_43
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 44
+			}
+		}
+		localization_key = war_super_44
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 45
+			}
+		}
+		localization_key = war_super_45
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 46
+			}
+		}
+		localization_key = war_super_46
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 47
+			}
+		}
+		localization_key = war_super_47
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 48
+			}
+		}
+		localization_key = war_super_48
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 49
+			}
+		}
+		localization_key = war_super_49
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 50
+			}
+		}
+		localization_key = war_super_50
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 51
+			}
+		}
+		localization_key = war_super_51
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 52
+			}
+		}
+		localization_key = war_super_52
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 521
+			}
+		}
+		localization_key = war_super_52_1
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 53
+			}
+		}
+		localization_key = war_super_53
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 54
+			}
+		}
+		localization_key = war_super_54
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 55
+			}
+		}
+		localization_key = war_super_55
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 56
+			}
+		}
+		localization_key = war_super_56
+	}
+}
+
+defined_text = {
+	name = Getquote
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 1
+			}
+		}
+		localization_key = quote_1
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 2
+			}
+		}
+		localization_key = quote_2
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 3
+			}
+		}
+		localization_key = quote_3
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 4
+			}
+		}
+		localization_key = quote_4
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 5
+			}
+		}
+		localization_key = quote_5
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 6
+			}
+		}
+		localization_key = quote_6
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 7
+			}
+		}
+		localization_key = quote_7
+	}
+	text = {
+		trigger = {
+			PAC = {
+				has_country_flag = winner_of_the_2ACW
+				has_country_flag = army_state					
+			}
+		}
+		localization_key = quote_8_1
+	}
+	text = {
+		trigger = {
+			HOP = {
+				has_country_flag = winner_of_the_2ACW
+				has_completed_focus = HOP_The_Jester
+			}
+		}
+		localization_key = quote_8_2
+	}
+	text = {
+		trigger = {
+			CSA = {
+				has_country_flag = winner_of_the_2ACW
+				has_focus_tree = csa_jesus
+			}
+		}
+		localization_key = quote_8_3
+	}
+	text = {
+		trigger = {
+			CSA = {
+				has_country_flag = winner_of_the_2ACW
+				NOT = {has_focus_tree = csa_jesus}
+			}
+		}
+		localization_key = quote_8_4
+	}
+	text = {
+		trigger = {
+			ROOT = {
+				has_country_flag = winner_of_the_2ACW
+				has_country_flag = generic_american_unifier
+			}
+		}
+		localization_key = quote_8_5
+	}
+	text = {
+		trigger = {
+			IDA = {
+				has_country_flag = winner_of_the_2ACW
+				has_cosmetic_tag = IDA_Nauvoo
+			}
+		}
+		localization_key = quote_8_6
+	}
+	text = {
+		trigger = {
+			IDA = {
+				has_country_flag = winner_of_the_2ACW
+				has_cosmetic_tag = IDA_Occidencia
+			}
+		}
+		localization_key = quote_8_7
+	}
+	text = {
+		trigger = {
+			OR = {
+				IDA = {
+					has_country_flag = winner_of_the_2ACW
+					has_cosmetic_tag = IDA_Pax_Americana
+				}
+				TEX = {
+					has_completed_focus = TEX_not_perma_defeat
+				}
+				GRL = {
+					has_completed_focus = GRL_father_would_be_finally_proud
+				}
+			}
+		}
+		localization_key = quote_8_8
+	}
+	text = {
+		trigger = {
+				OR = {
+					TEX = {
+						has_completed_focus = TEX_Im_Actually_America
+					}
+					CRU = {
+						has_completed_focus = CRU_Im_Actually_America
+					}
+				}
+		}
+		localization_key = quote_8_13
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 9
+			}
+		}
+		localization_key = quote_9
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 10
+			}
+		}
+		localization_key = quote_10
+	}
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 11
+			}
+		}
+		localization_key = quote_11
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 12
+			}
+		}
+		localization_key = quote_12
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 13
+			}
+		}
+		localization_key = quote_13
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 14
+			}
+		}
+		localization_key = quote_14
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 15
+			}
+		}
+		localization_key = quote_15
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 16
+			}
+		}
+		localization_key = quote_16
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 17
+			}
+		}
+		localization_key = quote_17
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 18
+			}
+		}
+		localization_key = quote_18
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 19
+			}
+		}
+		localization_key = quote_19
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 20
+			}
+		}
+		localization_key = quote_20
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 21
+			}
+		}
+		localization_key = quote_21
+	}
+	
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 22
+				}
+
+		}
+		localization_key = quote_22
+	}
+	
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 23
+				}
+
+		}
+		localization_key = quote_23
+	}
+	
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 24
+				}
+
+		}
+		localization_key = quote_24
+	}
+	
+	text = {
+		trigger = {
+
+				has_country_flag = {
+					flag = super_event
+					value = 25
+				}
+
+		}
+		localization_key = quote_25
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 26
+			}
+		}
+		localization_key = quote_26
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 27
+			}
+		}
+		localization_key = quote_27
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 28
+			}
+		}
+		localization_key = quote_28
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 29
+			}
+		}
+		localization_key = quote_29
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 30
+			}
+		}
+		localization_key = quote_30
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 31
+			}
+		}
+		localization_key = quote_31
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 32
+			}
+		}
+		localization_key = quote_32
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 33
+			}
+		}
+		localization_key = quote_33
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 34
+			}
+		}
+		localization_key = quote_34
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 35
+			}
+		}
+		localization_key = quote_35
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 36
+			}
+		}
+		localization_key = quote_36
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 37
+			}
+		}
+		localization_key = quote_37
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 38
+			}
+		}
+		localization_key = quote_38
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 39
+			}
+		}
+		localization_key = quote_39
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 40
+			}
+		}
+		localization_key = quote_40
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 41
+			}
+		}
+		localization_key = quote_41
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 42
+			}
+		}
+		localization_key = quote_42
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 43
+			}
+		}
+		localization_key = quote_43
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 44
+			}
+		}
+		localization_key = quote_44
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 45
+			}
+		}
+		localization_key = quote_45
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 46
+			}
+		}
+		localization_key = quote_46
+	}
+
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 47
+			}
+		}
+		localization_key = quote_47
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 48
+			}
+		}
+		localization_key = quote_48
+	}
+	
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 49
+			}
+		}
+		localization_key = quote_49
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 50
+			}
+		}
+		localization_key = quote_50
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 51
+			}
+		}
+		localization_key = quote_51
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 52
+			}
+		}
+		localization_key = quote_52
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 521
+			}
+		}
+		localization_key = quote_52_1
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 53
+			}
+		}
+		localization_key = quote_53
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 54
+			}
+		}
+		localization_key = quote_54
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 55
+			}
+		}
+		localization_key = quote_55
+	}
+
+	text = {
+		trigger = {
+			has_country_flag = {
+    			flag = super_event
+    			value = 56
+			}
+		}
+		localization_key = quote_56
+	}
+}

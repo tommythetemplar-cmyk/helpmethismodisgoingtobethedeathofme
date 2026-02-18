@@ -1,0 +1,1705 @@
+characters={
+
+	### Military Leaders ###
+	# Army #
+	WAG_merc_1 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_2 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_3 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_4 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_5 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_6 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_7 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_8 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_9 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_10 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_11 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_12 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_13 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_14 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_15 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_16 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_17 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_18 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_19 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_20 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_21 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_22 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_23 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_24 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_25 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_26 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_27 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_28 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_29 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_30 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_31 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_32 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_33 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_34 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_35 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_36 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_37 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_38 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_39 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_40 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_41 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_42 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_43 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_44 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_45 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_46 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_47 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_48 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_49 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_50 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_51 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_52 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_53 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_54 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_55 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_56 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_57 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_58 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_59 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_60 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_61 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_62 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_63 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_64 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_65 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_66 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_67 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_68 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_69 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_70 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_71 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_72 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_73 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_74 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_75 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_76 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_77 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_78 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_79 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_80 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_81 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_82 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_83 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_84 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_85 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_86 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_87 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_88 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_89 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_90 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_91 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_92 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_93 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_94 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_95 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_96 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_97 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_98 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_99 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits = { wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	WAG_merc_100 = {
+		name = WAG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/wagner.dds"
+			}
+		}
+		corps_commander = {
+			traits={ wagner_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

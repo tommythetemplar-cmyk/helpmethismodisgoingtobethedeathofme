@@ -1,0 +1,566 @@
+add_namespace = w_v
+
+#Second Battle of Blair Mountain
+country_event = {
+	id = w_v.1
+	title = w_v.1.t
+	desc = w_v.1.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.1.a
+		news_event = { id = w_v.2 }
+		CSA = {
+			country_event = {
+    				id = south.82
+    				days = 3
+			}
+		}
+	}
+}
+#News Event for the above
+news_event = {
+	id = w_v.2
+	title = w_v.2.t
+	desc = w_v.2.d
+	picture = event_news_appalachia_01
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = w_v.2.a
+	}
+}
+#West Virginian Civil War
+country_event = {
+	id = w_v.3
+	title = w_v.3.t
+	desc = w_v.3.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.3.a
+		hidden = {
+		    every_neighbor_country = {
+			if = {
+			limit = {
+				has_completed_focus = NRA_Comrade_Tucker_Ideas
+			}
+			
+			uncomplete_national_focus = {
+  				focus = NRA_Comrade_Tucker_Ideas
+  				uncomplete_children = yes
+  				refund_political_power = no
+			}
+			complete_national_focus = NRA_The_West_Virginian_Corporate_State
+			complete_national_focus = NRA_Continue_The_Mining_Operations
+			complete_national_focus = NRA_Investment_For_Trump
+			complete_national_focus = NRA_Sell_Our_Products
+			complete_national_focus = NRA_Growing_Discontent
+			complete_national_focus = NRA_Which_Side_Are_You_On
+			complete_national_focus = NRA_Crackdown_On_Protests
+		    }
+			}
+		}
+		set_politics = {
+	    ruling_party = authoritarian_left
+        elections_allowed = no
+        }
+		start_civil_war = {
+			ruling_party = authoritarian_left
+			ideology = autocratic
+    		size = 0.25
+		    states = { 
+		    	503 500 501 372 403 347
+		    }
+		}
+		if = {
+            limit = {
+			    AND = {
+				  has_country_flag = Left_Militias
+				}
+            }
+			division_template = {
+		    name = "Peoples Miners Unit"
+		#    division_names_group =
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 0 y = 3 }
+				infantry = { x = 0 y = 4 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 1 y = 3 }
+				infantry = { x = 1 y = 4 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+				infantry = { x = 2 y = 3 }
+				infantry = { x = 2 y = 4 }
+				infantry = { x = 3 y = 0 }
+				infantry = { x = 3 y = 1 }
+				infantry = { x = 3 y = 2 }
+				infantry = { x = 3 y = 3 }
+				infantry = { x = 3 y = 4 }
+			}
+		    }
+		    random_owned_controlled_state = {
+			create_unit = {
+				division = "name = \"Peoples Miners Unit\" division_template = \"Peoples Miners Unit\" start_experience_factor = 0.6 start_equipment_factor = 0.5" 
+				owner = NRA
+			}
+			create_unit = {
+				division = "name = \"Peoples Miners Unit\" division_template = \"Peoples Miners Unit\" start_experience_factor = 0.6 start_equipment_factor = 0.5" 
+				owner = NRA
+			}
+			}
+		}
+		news_event = {
+			id = w_v.4
+			hours = 2
+		}
+		
+		complete_national_focus = NRA_The_Appalachian_Revolution
+		
+	}
+}
+#West Virginian Civil War
+country_event = {
+	id = w_v.6
+	title = w_v.6.t
+	desc = w_v.6.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.6.a
+		hidden = {
+		    every_neighbor_country = {
+			if = {
+			limit = {
+				has_completed_focus = NRA_Comrade_Tucker_Ideas
+			}
+			
+			uncomplete_national_focus = {
+  				focus = NRA_Comrade_Tucker_Ideas
+  				uncomplete_children = yes
+  				refund_political_power = no
+			}
+			complete_national_focus = NRA_The_West_Virginian_Corporate_State
+			complete_national_focus = NRA_Continue_The_Mining_Operations
+			complete_national_focus = NRA_Investment_For_Trump
+			complete_national_focus = NRA_Sell_Our_Products
+			complete_national_focus = NRA_Growing_Discontent
+			complete_national_focus = NRA_Which_Side_Are_You_On
+			complete_national_focus = NRA_Crackdown_On_Protests
+		    }
+			}
+		}
+		start_civil_war = {
+			ruling_party = autocratic
+			ideology = authoritarian_left
+    	    size = 0.65
+		    states = { 
+		        368 356 403 273
+		    }
+		}
+		news_event = {
+			id = w_v.4
+			hours = 2
+		}
+		
+		complete_national_focus = NRA_The_Appalachian_Disaster
+		
+	}
+}
+#News Event for the above
+news_event = {
+	id = w_v.4
+	title = w_v.4.t
+	desc = w_v.4.d
+	picture = event_news_appalachia_02
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = w_v.4.a
+	}
+}
+#NRA takes over post-revolution
+#country_event = {
+	#id = w_v.5
+	#title = w_v.5.t
+	#desc = w_v.5.d
+	#picture = 
+	#fire_only_once = yes
+	#trigger = {
+		#original_tag = NRA
+		#date > 2022.01.01
+		#has_civil_war = no
+		#has_government = autocratic
+	#}
+	#option = {
+		#set_politics = {
+			#ruling_party = republican
+			#elections_allowed = yes
+		#}
+		#add_popularity = {
+		    #ideology = republican
+		    #popularity = 0.40
+		#}
+	#}
+#}
+
+#NRA demands sumbission of  utah
+country_event = {
+	id = w_v.8
+	title = w_v.8.t
+	desc = w_v.8.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #ok
+		name = w_v.8.a
+		ai_chance = {
+		base = 50
+			modifier = {
+				add = 50
+				UTA = {
+					OR = {
+						has_completed_focus = UTA_Republicans
+						has_completed_focus = UTA_The_Church_Is_Conservative
+					}
+				}
+			}
+		}
+		NRA = { 
+			annex_country = {
+				target = UTA
+				transfer_troops = yes
+			} 
+		}
+		every_state = { 
+			limit = { is_core_of = UTA }
+			add_core_of = NRA
+		}
+	}
+	option = { #nope
+		name = w_v.8.b
+		ai_chance = {
+			base = 50
+		}
+		NRA = {
+			create_wargoal = {
+				target = UTA
+				type = annex_everything
+			}
+		}
+	}
+}
+#NRA demands sumbission of wcz
+country_event = {
+	id = w_v.7
+	title = w_v.7.t
+	desc = w_v.7.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #ok
+		name = w_v.7.a
+		ai_chance = {
+		base = 50
+			modifier = {
+				add = 50
+				IDA = {
+						has_government = republican
+				}
+			}
+		}
+		NRA = { 
+			annex_country = {
+				target = IDA
+				transfer_troops = yes
+			} 
+		}
+		every_state = { 
+			limit = { is_core_of = IDA }
+			add_core_of = NRA
+		}
+	}
+	option = { #nope
+		name = w_v.7.b
+		ai_chance = {
+			base = 50
+		}
+		NRA = {
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+		}
+	}
+}
+
+#VIRGINIA CIVIL WAR 
+country_event = {
+	id = w_v.99
+	title = w_v.99.t
+	desc = w_v.99.d
+	#picture = 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #dem favored
+		name = w_v.99.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0 
+				has_game_rule = {
+					rule = VIR_civil_war
+					option = VIR_GOP_FAVORED_CW_RULE
+				}
+			}
+        }
+		VIR = { set_country_flag = VIR_stayed_loyal_to_biden_flag }
+		VIR_left_favored_cw = yes
+	}
+	option = { #rep favored
+		name = w_v.99.b
+		VIR = { set_country_flag = VIR_stayed_loyal_to_biden_flag }
+		VIR_right_favored_cw = yes
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0 
+				has_game_rule = {
+					rule = VIR_civil_war
+					option = VIR_DEM_FAVORED_CW_RULE
+				}
+			}
+        }
+	}
+}
+
+#Tucker's Journals and Corporate Memos
+#Tucker Journal 1
+country_event = {
+	id = w_v.9
+	title = w_v.9.t
+	desc = w_v.9.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.9.a
+		hidden_effect = {
+			country_event = { 
+				id = w_v.10 
+				days = 20
+			}
+		}
+	}
+}
+
+#Tucker Journal 2
+country_event = {
+	id = w_v.10
+	title = w_v.10.t
+	desc = w_v.10.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.10.a
+		hidden_effect = {
+			country_event = { 
+				id = w_v.11
+				days = 20
+			}
+		}
+	}
+}
+
+#Tucker Journal 3
+country_event = {
+	id = w_v.11
+	title = w_v.11.t
+	desc = w_v.11.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.11.a
+		hidden_effect = {
+			country_event = { 
+				id = w_v.12
+				days = 20
+			}
+		}
+	}
+}
+
+#Tucker Journal 4
+country_event = {
+	id = w_v.12
+	title = w_v.12.t
+	desc = w_v.12.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.12.a
+	}
+}
+
+#Tucker Journal 5
+country_event = {
+	id = w_v.13
+	title = w_v.13.t
+	desc = w_v.13.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.13.a
+		hidden_effect = {
+			country_event = { 
+				id = w_v.14
+				days = 10
+			}
+		}
+	}
+}
+
+#Tucker Journal 6
+country_event = {
+	id = w_v.14
+	title = w_v.14.t
+	desc = w_v.14.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.14.a
+	}
+}
+
+#Tucker Journal 7
+country_event = {
+	id = w_v.15
+	title = w_v.15.t
+	desc = w_v.15.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.15.a
+	}
+}
+
+#Corpo Memo 1
+country_event = {
+	id = w_v.16
+	title = w_v.16.t
+	desc = w_v.16.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.16.a
+	}
+}
+
+#Corpo Memo 2
+country_event = {
+	id = w_v.17
+	title = w_v.17.t
+	desc = w_v.17.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.17.a
+	}
+}
+
+#Corpo Memo 3
+country_event = {
+	id = w_v.18
+	title = w_v.18.t
+	desc = w_v.18.d
+	#picture =
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = w_v.18.a
+	}
+}
+
+
+
+add_namespace = winter_war
+
+
+#biden preparing to attack
+country_event = {
+	id = winter_war.1
+	title = winter_war.1.t
+	desc = winter_war.1.d
+	#picture = 
+	is_triggered_only = yes
+	#major = yes
+	option = {
+		name = winter_war.1.a
+	}
+}
+
+#winter war
+country_event = {
+	id = winter_war.2
+	title = winter_war.2.t
+	desc = winter_war.2.d
+	#picture = 
+	is_triggered_only = yes
+	#major = yes
+	option = {
+		name = winter_war.2.a
+		set_country_flag = NRA_winter_war
+	}
+}
+#white peace
+country_event = {
+	id = winter_war.3
+	title = winter_war.3.t
+	desc = winter_war.3.d
+	#picture = 
+	is_triggered_only = yes
+	#major = yes
+	option = {
+		name = winter_war.3.a
+		clr_country_flag  = NRA_winter_war
+		white_peace = FRA
+	}
+}
+#dc captured
+country_event = {
+	id = winter_war.4
+	title = winter_war.4.t
+	desc = winter_war.4.d
+	#picture = 
+	is_triggered_only = yes
+	#major = yes
+	option = {
+		name = winter_war.4.a
+		clr_country_flag  = NRA_winter_war
+		white_peace = FRA
+		transfer_state = 277
+		transfer_state = 292
+		transfer_state = 360
+		transfer_state = 361
+		transfer_state = 285
+		transfer_state = 504
+		transfer_state = 402
+	}
+}

@@ -1,0 +1,3422 @@
+focus_tree = {
+	id = south_carolina
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 15
+			tag = SCA
+		}
+	}
+	continuous_focus_position = { x = 100 y = 500 }
+	shared_focus = SCA_FRA_southern_reconstruction
+
+	focus = {
+		id = SCA_Recovering_From_The_War
+		icon = GFX_goal_SCA_Recovering_From_The_War
+		x = 18
+		y = 1
+		cost = 3.5
+		bypass = {
+			always = yes
+		}
+		completion_reward = {
+			set_cosmetic_tag = SCA_csa_tag		
+	    }
+		bypass_effect = {
+			set_cosmetic_tag = SCA_csa_tag		
+	    }
+	}
+	focus = {
+		id = SCA_Repairing_Roads
+		icon = GFX_goal_SCA_Repairing_Roads
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_Recovering_From_The_War
+		}
+		relative_position_id = SCA_Recovering_From_The_War
+		cost = 3.5
+		completion_reward = {
+		    random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		    random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		    random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+	    }
+	}
+	focus = {
+		id = SCA_Rebuild_North_Carolina
+		icon = GFX_goal_SCA_Rebuild_North_Carolina
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Repairing_Roads
+		}
+		relative_position_id = SCA_Repairing_Roads
+		cost = 3.5
+		completion_reward = {	 
+		    266 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			331 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			534 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			263 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			264 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }		
+            308 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }				
+		    266 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			331 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			534 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			263 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+	    }
+	}
+	focus = {
+		id = SCA_Rebuild_Georgia
+		icon = GFX_goal_SCA_Rebuild_Georgia
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_Rebuild_North_Carolina
+		}
+		relative_position_id = SCA_Rebuild_North_Carolina
+		cost = 3.5
+		completion_reward = {
+            300 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			309 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			507 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			309 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			290 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }			
+		    300 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			299 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			507 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			290 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			508 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			509 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+	    }
+	}
+	focus = {
+		id = SCA_Rebuild_Alabama
+		icon = GFX_goal_SCA_Rebuild_Alabama
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Repairing_Roads
+		}
+		relative_position_id = SCA_Repairing_Roads
+		cost = 3.5
+		completion_reward = {	 
+		    289 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			294 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			303 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			291 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			552 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }		
+            320 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }				
+		    289 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			294 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			303 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			291 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+	    }
+	}
+	focus = {
+		id = SCA_Rebuild_Mississipi
+		icon = GFX_goal_SCA_Rebuild_Mississipi
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_Rebuild_Alabama
+		}
+		relative_position_id = SCA_Rebuild_Alabama
+		cost = 3.5
+		completion_reward = {	 
+		    407 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			388 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			287 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }				
+		    407 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			388 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			287 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+	    }
+	}
+	focus = {
+		id = SCA_Rebuild_Arkansas
+		icon = GFX_goal_SCA_Rebuild_Arkansas
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Rebuild_Mississipi
+		}
+		prerequisite = { 
+			focus = SCA_Rebuild_Georgia
+		}
+		relative_position_id = SCA_Rebuild_Mississipi
+		cost = 3.5
+		completion_reward = {	
+            269 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			279 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }
+			536 = {
+                add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			    }	
+            }				
+		    269 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			279 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }
+			536 = {
+			    add_extra_state_shared_building_slots = 2
+		        add_building_construction = {
+					type = industrial_complex  
+					level = 1
+					instant_build = yes
+				}
+	        }		
+	    }
+	}
+	focus = {
+		id = SCA_Arresting_Republicans
+		icon = GFX_goal_SCA_Arresting_Republicans
+		x = 7
+		y = 1
+		prerequisite = { 
+			focus = SCA_Recovering_From_The_War
+		}
+		relative_position_id = SCA_Recovering_From_The_War
+		cost = 3.5
+		completion_reward = {	 
+			add_political_power = 50 
+			add_popularity = {
+				ideology = republican
+				popularity = -0.5
+			}
+			add_popularity = {
+				ideology = autocratic
+				popularity = -0.5
+			}
+			add_to_variable = {
+				var = SCA.influence
+				value = 43
+			}
+			add_to_variable = {
+				var = SCA.influence_expanded
+				value = 1
+				tooltip = SCA_bidenist_influence_increases_tt
+			}
+				clamp_variable = {
+					var = SCA.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence
+					min = 60
+					max = 190
+				}
+	    }
+	}
+	focus = {
+		id = SCA_Restoring_Our_Broken_Economy
+		icon = GFX_goal_SCA_Restoring_Our_Broken_Economy
+		x = 3
+		y = 1
+		prerequisite = { 
+			focus = SCA_Recovering_From_The_War
+		}
+		relative_position_id = SCA_Recovering_From_The_War
+		cost = 3.5
+		completion_reward = {	 
+			swap_ideas = {
+				remove_idea = SCA_War_Recovery
+				add_idea = SCA_War_Recovery0
+			}
+	    }
+	}
+	focus = {
+		id = SCA_Economic_Recovery
+		icon = GFX_goal_SCA_Economic_Recovery
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_Restoring_Our_Broken_Economy
+		}
+		prerequisite = { 
+			focus = SCA_Arresting_Republicans
+		}
+		relative_position_id = SCA_Arresting_Republicans
+		cost = 3.5
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = SCA_War_Recovery0
+				add_idea = SCA_War_Recovery1
+			}		
+	    }
+	}
+	focus = {
+		id = SCA_Reopen_Banks
+		icon = GFX_goal_SCA_Reopen_Banks
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Economic_Recovery
+		}
+		relative_position_id = SCA_Economic_Recovery
+		cost = 3.5
+		completion_reward = {	 
+			swap_ideas = {
+				remove_idea = SCA_War_Recovery1
+				add_idea = SCA_War_Recovery2
+			}
+	    }
+	}
+	focus = {
+		id = SCA_Economic_Reform
+		icon = GFX_goal_SCA_Economic_Reform
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Economic_Recovery
+		}
+		relative_position_id = SCA_Economic_Recovery
+		available = {
+			has_completed_focus = SCA_Reopen_Banks
+		}
+		cost = 3.5
+		completion_reward = {	 
+			swap_ideas = {
+				remove_idea = SCA_War_Recovery2
+				add_idea = SCA_War_Recovery3
+			}
+	    }
+	}
+	focus = {
+		id = SCA_Beginning_A_Full_Recovery
+		icon = GFX_goal_SCA_Beginning_A_Full_Recovery
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Reopen_Banks
+		}
+		prerequisite = { 
+			focus = SCA_Economic_Reform
+		}
+		relative_position_id = SCA_Economic_Reform
+		cost = 3.5
+		completion_reward = {	
+			swap_ideas = {
+				remove_idea = SCA_War_Recovery3
+				add_idea = SCA_War_Recovery4
+			}		
+	    }
+	}
+	focus = {
+		id = SCA_Restoring_Order
+		icon = GFX_goal_SCA_Restoring_Order
+		x = -7
+		y = 1
+		prerequisite = { 
+			focus = SCA_Recovering_From_The_War
+		}
+		relative_position_id = SCA_Recovering_From_The_War
+		cost = 3.5
+		completion_reward = {	
+			add_political_power = -45
+			add_stability = 0.25		
+	    }
+	}
+	focus = {
+		id = SCA_FRA_Weapons_Shipment
+		icon = GFX_goal_SCA_FRA_Weapons_Shipment
+		x = -3
+		y = 1
+		prerequisite = { 
+			focus = SCA_Recovering_From_The_War
+		}
+		relative_position_id = SCA_Recovering_From_The_War
+		cost = 3.5
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = FRA
+			}
+			add_to_variable = {
+				var = SCA.influence
+				value = 43
+			}
+			add_to_variable = {
+				var = SCA.influence_expanded
+				value = 1
+				tooltip = SCA_bidenist_influence_increases_tt
+			}
+				clamp_variable = {
+					var = SCA.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence
+					min = 60
+					max = 190
+				}
+	    }
+	}
+	focus = {
+		id = SCA_FRA_Funds
+		icon = GFX_goal_SCA_FRA_Funds
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = SCA_FRA_Weapons_Shipment
+		}
+		prerequisite = { 
+			focus = SCA_Restoring_Order
+		}
+		relative_position_id = SCA_Restoring_Order
+		cost = 3.5
+		completion_reward = {	
+			add_ideas = SCA_FRA_Economic_Support	
+			add_to_variable = {
+				var = SCA.influence
+				value = 43
+			}
+			add_to_variable = {
+				var = SCA.influence_expanded
+				value = 1
+				tooltip = SCA_bidenist_influence_increases_tt
+			}	
+				clamp_variable = {
+					var = SCA.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence
+					min = 60
+					max = 190
+				}
+	    }
+	}
+	focus = {
+		id = SCA_Rebuilding_Factories
+		icon = GFX_goal_SCA_Rebuilding_Factories
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_FRA_Funds
+		}
+		relative_position_id = SCA_FRA_Funds
+		cost = 3.5
+		completion_reward = {
+            add_ideas = SCA_Rebuilding_Factories		
+	    }
+	}
+	focus = {
+		id = SCA_Restocking_Factories
+		icon = GFX_goal_SCA_Restocking_Factories
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_FRA_Funds
+		}
+		relative_position_id = SCA_FRA_Funds
+		cost = 3.5
+		completion_reward = {	 
+			add_ideas = SCA_Restocking_Factories1
+	    }
+	}
+	focus = {
+		id = SCA_Begin_Exporting_Cash_Crops_To_Biden
+		icon = GFX_goal_SCA_Begin_Exporting_Cash_Crops_To_Biden
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Restocking_Factories
+		}
+		prerequisite = { 
+			focus = SCA_Rebuilding_Factories
+		}
+		relative_position_id = SCA_Restocking_Factories
+		cost = 3.5
+		completion_reward = {	 
+			add_ideas = SCA_Cash_Crop_Exports
+			add_to_variable = {
+				var = SCA.influence
+				value = -43
+			}
+			add_to_variable = {
+				var = SCA.influence_expanded
+				value = -1
+				tooltip = SCA_bidenist_influence_decreases_tt
+			}
+				clamp_variable = {
+					var = SCA.support_level_var
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence_expanded
+					min = 0
+					max = 6
+				}
+				clamp_variable = {
+					var = SCA.influence
+					min = 60
+					max = 190
+				}
+	    }
+	}
+	focus = {
+		id = SCA_Restore_Order_In_Southern_States
+		icon = GFX_goal_SCA_Restore_Order_In_Southern_States
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_Begin_Exporting_Cash_Crops_To_Biden
+		}
+		prerequisite = { 
+			focus = SCA_Rebuild_Arkansas
+		}
+		prerequisite = { 
+			focus = SCA_Beginning_A_Full_Recovery
+		}
+		relative_position_id = SCA_Rebuild_Arkansas
+		cost = 3.5
+		completion_reward = {	
+			remove_ideas = SCA_War_Recovery4
+			remove_ideas = SCA_Southern_Separatism
+			add_research_slot = 1
+	    }
+	}
+	focus = {
+		id = SCA_Annexation
+		icon = GFX_goal_SCA_Annexation
+		mutually_exclusive = { focus = SCA_Puppet }
+		mutually_exclusive = { focus = SCA_Joining_The_Faction }
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_Restore_Order_In_Southern_States
+		}
+		available = {
+			custom_trigger_tooltip = {
+    			tooltip = SCA_biden_influence_strong_tt
+				check_variable = { SCA.influence_expanded > 5 }
+			}
+		}
+		relative_position_id = SCA_Restore_Order_In_Southern_States
+		cost = 3.5
+		completion_reward = {
+			set_global_flag = SCA_has_decided_its_fate_flag
+			FRA = {		
+				annex_country = {
+					target = SCA
+					transfer_troops = yes
+				}		
+			}
+		}
+	}
+	focus = {
+		id = SCA_Puppet
+		icon = GFX_goal_SCA_Puppet
+		mutually_exclusive = { focus = SCA_Annexation }
+		mutually_exclusive = { focus = SCA_Joining_The_Faction }
+		x = 4
+		y = 1
+		prerequisite = { 
+			focus = SCA_Restore_Order_In_Southern_States
+		}
+		relative_position_id = SCA_Restore_Order_In_Southern_States
+		cost = 3.5
+		available = {
+			country_exists = FRA
+			custom_trigger_tooltip = {
+    			tooltip = SCA_biden_influence_moderate_tt
+				check_variable = { SCA.influence_expanded = 5 }
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		completion_reward = {
+			GEO = {
+				transfer_state = 300
+				transfer_state = 299
+				transfer_state = 507
+				transfer_state = 290
+				transfer_state = 508
+				transfer_state = 509
+				transfer_state = 506
+				transfer_state = 328
+				transfer_state = 329
+				transfer_state = 309
+			}	
+			NCA = {
+				transfer_state = 266
+				transfer_state = 331
+				transfer_state = 534
+				transfer_state = 263
+				transfer_state = 264
+				transfer_state = 656
+				transfer_state = 308
+				transfer_state = 275
+			}
+			ABM = {
+				transfer_state = 289
+				transfer_state = 294
+				transfer_state = 303
+				transfer_state = 291
+				transfer_state = 552
+				transfer_state = 320
+				transfer_state = 420
+				transfer_state = 381
+				transfer_state = 551
+				transfer_state = 386
+			}
+			if = {
+				limit = { 327 = { is_owned_by = SCA } }
+				GEO = {
+					transfer_state = 327
+				}
+			}
+			if = {
+				limit = { 324 = { is_owned_by = SCA } }
+				GEO = {
+					transfer_state = 324
+				}
+			}	
+			if = {
+				limit = { 317 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 317
+				}
+			}
+			if = {
+				limit = { 316 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 316
+				}
+			}	
+			if = {
+				limit = { 315 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 315
+				}
+			}
+			if = {
+				limit = { 609 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 609
+				}
+			}
+			if = {
+			 limit = { 612 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 612
+				}
+			}
+			if = {
+				limit = { 307 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 307
+				}
+			}
+			if = {
+				limit = { 312 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 312
+				}
+			}
+			if = {
+				limit = { 611 = { is_owned_by = SCA } }
+				LGB = {
+					transfer_state = 611
+				}
+			}
+			LGB = {
+				set_cosmetic_tag = LGB_louisiana
+			}
+			if = {
+				limit = { 323 = { is_owned_by = SCA } }
+				CSB = {
+					transfer_state = 323
+				}
+			}
+			if = {
+				limit = { 322 = { is_owned_by = SCA } }
+				CSB = {
+					transfer_state = 322
+				}
+			}	
+			if = {
+				limit = { 420 = { is_owned_by = SCA } }
+				CSB = {
+					transfer_state = 420
+				}
+			}		
+			CSB = {
+				set_cosmetic_tag = CSB_west_florida
+			}
+			if = {
+				limit = { 271 = { is_owned_by = SCA } }
+				ZIO = {
+					transfer_state = 271
+				}
+			}	
+			if = {
+				limit = { 592 = { is_owned_by = SCA } }
+				ZIO = {
+					transfer_state = 592
+				}
+			}	
+			if = {
+				limit = { 591 = { is_owned_by = SCA } }
+				ZIO = {
+					transfer_state = 591
+				}
+			}
+			if = {
+				limit = { 593 = { is_owned_by = SCA } }
+				ZIO = {
+					transfer_state = 593
+				}
+			}	
+			if = {
+				limit = { 260 = { is_owned_by = SCA } }
+				ZIO = {
+					transfer_state = 260
+				}
+			}	
+			if = {
+				limit = { 261 = { is_owned_by = SCA } }
+				ZIO = {
+					transfer_state = 261
+				}
+			}
+			if = {
+				limit = { 300 = { is_owned_by = SCA } }
+				APA = {
+					transfer_state = 300
+				}
+			}
+			if = {
+				limit = { 266 = { is_owned_by = SCA } }
+				APA = {
+					transfer_state = 266
+				}
+			}
+			if = {
+				limit = { 280 = { is_owned_by = SCA } }
+				APA = {
+					transfer_state = 280
+				}
+			}	
+			if = {
+				limit = { 262 = { is_owned_by = SCA } }
+				APA = {
+					transfer_state = 262
+				}
+			}
+			if = {
+				limit = { 333 = { is_owned_by = SCA } }
+				APA = {
+					transfer_state = 333
+				}
+			}		
+			APA = {
+				set_cosmetic_tag = DEM_APA
+			}
+			if = {
+				limit = { 303 = { is_owned_by = SCA } }
+				GEO = {
+					transfer_state = 303
+				}
+			}
+			if = {
+				limit = { 302 = { is_owned_by = SCA } }
+				GEO = {
+				transfer_state = 302
+				}
+			}	
+			if = {
+				limit = { 603 = { is_owned_by = SCA } }
+				GEO = {
+					transfer_state = 603
+				}
+			}
+			if = {
+				limit = { 602 = { is_owned_by = SCA } }
+				GEO = {
+					transfer_state = 602
+				}
+			}			
+			ARK = {
+				transfer_state = 269
+				transfer_state = 279
+				transfer_state = 536
+				transfer_state = 535
+				transfer_state = 267
+				transfer_state = 505
+			}
+			MIS = {
+				transfer_state = 407
+				transfer_state = 388
+				transfer_state = 287
+				transfer_state = 604
+				transfer_state = 605
+				transfer_state = 606
+				transfer_state = 607
+				transfer_state = 608
+			}
+			ZIO = {
+				set_cosmetic_tag = ZIO_tennessee
+				set_politics = {
+					ruling_party = democrat
+					elections_allowed = no
+					last_election = "2021.12.17"
+					election_frequency = 48
+				}
+			}
+			ABM = {
+				set_cosmetic_tag = DEM_ABM
+			}
+			GEO = {
+				set_cosmetic_tag = DEM_GEO
+			}
+			NCA = {
+				set_cosmetic_tag = DEM_NCA
+			}
+			MIS = {
+				set_cosmetic_tag = DEM_MIS
+			}
+			ARK = {
+				set_cosmetic_tag = DEM_ARK
+			}
+			every_country = {
+				limit = {
+					OR = {
+						tag = LGB
+						tag = CSB
+						#tag = SCA
+						tag = ARK
+						tag = MIS
+						tag = NCA
+						tag = GEO
+						tag = ZIO
+						tag = ABM
+						tag = APA
+					}
+				}
+				every_owned_state = {
+					every_country = {
+						limit = {
+							OR = {
+								tag = LGB
+								tag = CSB
+								#tag = SCA
+								tag = ARK
+								tag = MIS
+								tag = NCA
+								tag = GEO
+								tag = ZIO
+								tag = ABM
+								tag = APA
+							}
+						}
+						if = {
+							limit = { owns_state = PREV }
+							add_state_core = PREV
+						}
+					}
+				}
+				load_focus_tree = south_generic_focus
+				SCA = {
+					if = {
+						limit = {
+							OR = {
+								has_dlc = "Together for Victory"
+								has_dlc = "Man the Guns"
+							}
+						}
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_colony
+							freedom_level = 0.1
+						}
+					}
+					else = {
+						puppet = PREV 
+					}
+					drop_cosmetic_tag = yes
+				}
+			}
+			#load_focus_tree = generic
+			FRA = { add_to_faction = SCA }
+			set_global_flag = SCA_has_decided_its_fate_flag
+	    }
+	}
+	focus = {
+		id = SCA_Joining_The_Faction
+		icon = GFX_goal_SCA_Joining_The_Faction
+		mutually_exclusive = { focus = SCA_Annexation }
+		mutually_exclusive = { focus = SCA_Puppet }
+		x = -4
+		y = 1
+		prerequisite = { 
+			focus = SCA_Restore_Order_In_Southern_States
+		}
+		relative_position_id = SCA_Restore_Order_In_Southern_States
+		available = {
+			custom_trigger_tooltip = {
+    			tooltip = SCA_biden_influence_weak_tt
+				check_variable = { SCA.influence_expanded < 5 }
+			}
+		}
+		cost = 3.5
+		completion_reward = {
+        	FRA = { add_to_faction = SCA }
+			set_global_flag = SCA_has_decided_its_fate_flag
+	    }
+	}
+	
+	
+	focus = {
+		id = SCA_Reindustrializing_The_South
+		icon = GFX_goal_SCA_Reindustrializing_The_South
+		x = 4
+		y = 1
+		prerequisite = { 
+			focus = SCA_Puppet
+			focus = SCA_Joining_The_Faction
+		}
+		relative_position_id = SCA_Joining_The_Faction
+		cost = 3.5
+		completion_reward = {
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+            random_state = {
+				limit = {
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_subject_of = ROOT }
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+					#is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}	
+	    }
+	}
+	
+	focus = {
+		id = SCA_rural_folk_education
+		icon = GFX_goal_SCA_rural_folk_education
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Reindustrializing_The_South
+		}
+		relative_position_id = SCA_Reindustrializing_The_South
+		cost = 5
+		completion_reward = {
+			add_research_slot = 1
+	    }
+	}
+	
+	focus = { ### Reminder to change this focus to decision stuff!!!!
+		id = SCA_hurricane_proofing
+		icon = GFX_goal_SCA_hurricane_proofing
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_Reindustrializing_The_South
+		}
+		relative_position_id = SCA_Reindustrializing_The_South
+		cost = 5
+		completion_reward = {
+			unlock_decision_category_tooltip = SCA_hurricane_proofing_cat
+			set_country_flag = SCA_unlocked_hurricane_decisions_flag
+	    }
+	}
+	focus = {
+		id = SCA_restore_public_trust
+		icon = GFX_goal_SCA_restore_public_trust
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_hurricane_proofing
+		}
+		prerequisite = { 
+			focus = SCA_rural_folk_education
+		}
+		relative_position_id = SCA_hurricane_proofing
+		cost = 5
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.2
+			add_war_support = 0.2
+	    }
+	}
+	
+	
+	
+	focus = {
+		id = SCA_update_training_standards
+		icon = GFX_goal_SCA_update_training_standards
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_Joining_The_Faction
+		}
+		relative_position_id = SCA_Joining_The_Faction
+		cost = 5
+		completion_reward = {
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+	    }
+	}
+	focus = {
+		id = SCA_expand_the_military_industrial_complex
+		icon = GFX_goal_SCA_expand_the_military_industrial_complex
+		x = 1
+		y = 2
+		prerequisite = { 
+			focus = SCA_Joining_The_Faction
+		}
+		prerequisite = { 
+			focus = SCA_Reindustrializing_The_South
+		}
+		relative_position_id = SCA_Joining_The_Faction
+		cost = 5
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 4 }
+	    }
+	}
+	focus = {
+		id = SCA_governor_of_the_south
+		icon = GFX_goal_SCA_governor_of_the_south
+		x = -5
+		y = 1
+		prerequisite = { 
+			focus = SCA_Joining_The_Faction
+		}
+		relative_position_id = SCA_Joining_The_Faction
+		cost = 5
+		completion_reward = {
+			country_event = south_carolina.2
+	    }
+	}
+	focus = {
+		id = SCA_an_iron_fist_in_the_south
+		icon = GFX_goal_SCA_an_iron_fist_in_the_south
+		x = -4
+		y = 1
+		prerequisite = { 
+			focus = SCA_governor_of_the_south
+		}
+		relative_position_id = SCA_governor_of_the_south
+		cost = 5
+		completion_reward = {
+			add_dynamic_modifier = { modifier = SCA_army_with_a_state_idea }
+	    }
+	}
+	focus = {
+		id = SCA_reintroduce_mandatory_enlistment
+		icon = GFX_goal_SCA_reintroduce_mandatory_enlistment
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_an_iron_fist_in_the_south
+		}
+		relative_position_id = SCA_an_iron_fist_in_the_south
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_conscription
+				value = 0.01
+				tooltip = conscription_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.05
+				tooltip = stability_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_subvert_the_fra
+		icon = GFX_goal_SCA_subvert_the_fra
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = SCA_reintroduce_mandatory_enlistment
+		}
+		prerequisite = { 
+			focus = SCA_suspend_the_bill_of_rights
+			focus = SCA_protect_our_citizens_first
+		}
+		relative_position_id = SCA_reintroduce_mandatory_enlistment
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_org_army
+				value = 0.05
+				tooltip = army_org_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_expanding_surveillance
+		icon = GFX_goal_SCA_expanding_surveillance
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_reintroduce_mandatory_enlistment
+		}
+		relative_position_id = SCA_reintroduce_mandatory_enlistment
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_operative_slot
+				value = 1
+				tooltip = operative_slot_tt
+			}
+			add_to_variable = {
+				var = var_compliance_growth
+				value = 0.02
+				tooltip = compliance_growth_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_isolate_the_legislature
+		icon = GFX_goal_SCA_isolate_the_legislature
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_expanding_surveillance
+		}
+		relative_position_id = SCA_expanding_surveillance
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.05
+				tooltip = political_power_gain_tt
+			}
+			add_popularity = {
+				popularity = -0.1
+				ideology = democrat
+			}
+	    }
+	}
+	focus = {
+		id = SCA_suspend_the_bill_of_rights
+		icon = GFX_goal_SCA_suspend_the_bill_of_rights
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_an_iron_fist_in_the_south
+		}
+		relative_position_id = SCA_an_iron_fist_in_the_south
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_protect_our_citizens_first
+		}
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.1
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.05
+				tooltip = stability_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_protect_our_citizens_first
+		icon = GFX_goal_SCA_protect_our_citizens_first
+		x = 3
+		y = 1
+		prerequisite = { 
+			focus = SCA_an_iron_fist_in_the_south
+		}
+		relative_position_id = SCA_an_iron_fist_in_the_south
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_suspend_the_bill_of_rights
+		}
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = -0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.1
+				tooltip = stability_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_expedite_judicial_processes
+		icon = GFX_goal_SCA_expedite_judicial_processes
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_suspend_the_bill_of_rights
+			focus = SCA_protect_our_citizens_first
+		}
+		relative_position_id = SCA_suspend_the_bill_of_rights
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_purge_the_extremists_and_populists
+		icon = GFX_goal_SCA_purge_the_extremists_and_populists
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_expedite_judicial_processes
+		}
+		prerequisite = { 
+			focus = SCA_subvert_the_fra
+		}
+		relative_position_id = SCA_expedite_judicial_processes
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_morale_army
+				value = 0.05
+				tooltip = army_morale_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_do_what_the_first_reconstruction_couldnt
+		icon = GFX_goal_SCA_do_what_the_first_reconstruction_couldnt
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_a_solid_blue_south_reforged
+		}
+		prerequisite = { 
+			focus = SCA_purge_the_extremists_and_populists
+		}
+		prerequisite = { 
+			focus = SCA_isolate_the_legislature
+		}
+		relative_position_id = SCA_purge_the_extremists_and_populists
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_war_support_factor
+				value = 0.05
+				tooltip = war_support_factor_tt
+			}
+	    }
+	}
+	focus = { #Helldivers 2 reference for the icon please (managed democracy) !!!!!!!!!!
+		id = SCA_supervised_democracy
+		icon = GFX_goal_SCA_supervised_democracy
+		x = -2
+		y = 1
+		cost = 2
+		prerequisite = { 
+			focus = SCA_do_what_the_first_reconstruction_couldnt
+		}
+		relative_position_id = SCA_do_what_the_first_reconstruction_couldnt
+		mutually_exclusive = {
+			focus = SCA_permanent_constitutional_suspension
+		}
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.05
+				tooltip = political_power_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_permanent_constitutional_suspension
+		icon = GFX_goal_SCA_permanent_constitutional_suspension
+		x = 2
+		y = 1
+		cost = 2
+		prerequisite = { 
+			focus = SCA_do_what_the_first_reconstruction_couldnt
+		}
+		relative_position_id = SCA_do_what_the_first_reconstruction_couldnt
+		mutually_exclusive = {
+			focus = SCA_supervised_democracy
+		}
+		completion_reward = {
+			add_popularity = {
+				popularity = -0.1
+				ideology = democrat
+			}
+			set_country_flag = SCA_permanent_military_govt_flag
+			add_stability = -0.1
+			add_political_power = -50
+	    }
+	}
+	focus = {
+		id = SCA_uniting_the_south
+		icon = GFX_goal_SCA_uniting_the_south
+		x = 4
+		y = 1
+		prerequisite = { 
+			focus = SCA_governor_of_the_south
+		}
+		relative_position_id = SCA_governor_of_the_south
+		cost = 5
+		completion_reward = {
+			add_ideas = SCA_uniting_the_south_idea
+	    }
+	}
+	focus = {
+		id = SCA_seize_florida
+		icon = GFX_goal_SCA_seize_florida
+		x = -3
+		y = 1
+		prerequisite = { 
+			focus = SCA_uniting_the_south
+		}
+		relative_position_id = SCA_uniting_the_south
+		cost = 5
+		completion_reward = {
+			create_wargoal = {
+				target = FLO
+				type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = NSA }
+				create_wargoal = {
+					target = NSA
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = GKJ }
+				create_wargoal = {
+					target = GKJ
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FLD }
+				create_wargoal = {
+					target = FLD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FLA }
+				create_wargoal = {
+					target = FLA
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SEM }
+				create_wargoal = {
+					target = SEM
+					type = annex_everything
+				}
+			}
+
+	    }
+	}
+	focus = {
+		id = SCA_integrate_florida
+		icon = GFX_goal_SCA_integrate_florida
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_seize_florida
+		}
+		relative_position_id = SCA_seize_florida
+		cost = 5
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = FLO
+						is_core_of = FLD
+						is_core_of = FLA
+						is_core_of = SEM
+						is_core_of = NSA
+						is_core_of = GKJ
+					}
+				}
+				add_core_of = ROOT
+			}
+	    }
+	}
+	focus = {
+		id = SCA_seize_texas
+		icon = GFX_goal_SCA_seize_texas
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_uniting_the_south
+		}
+		relative_position_id = SCA_uniting_the_south
+		cost = 5
+		will_lead_to_war_with = TEX
+		will_lead_to_war_with = FAL
+		will_lead_to_war_with = BLA
+		will_lead_to_war_with = CRN
+		will_lead_to_war_with = LOU
+		will_lead_to_war_with = BET
+		will_lead_to_war_with = RED
+		will_lead_to_war_with = FTA
+		completion_reward = {
+			War_on_texas_collapse_tags = yes
+	    }
+	}
+	focus = {
+		id = SCA_integrate_texas
+		icon = GFX_goal_SCA_integrate_texas
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_seize_texas
+		}
+		relative_position_id = SCA_seize_texas
+		cost = 5
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = TEX
+				}
+				add_core_of = ROOT
+			}
+	    }
+	}
+	focus = {
+		id = SCA_seize_virginia
+		icon = GFX_goal_SCA_seize_virginia
+		x = 3
+		y = 1
+		prerequisite = { 
+			focus = SCA_uniting_the_south
+		}
+		relative_position_id = SCA_uniting_the_south
+		cost = 5
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		will_lead_to_war_with = OBX
+		completion_reward = {
+			create_wargoal = {
+				target = RVR
+				type = annex_everything
+			}
+			IF = {
+				limit = { VIR = { NOT = { is_in_faction_with = FRA has_government = democrat } } }
+				create_wargoal = {
+					target = VIR
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { VIR = { OR = { is_in_faction_with = FRA  has_government = democrat } } }
+				VIR = {
+					country_event = {
+						id = south_carolina.4
+						days = 1
+					}
+				}
+			}
+			IF = {
+				limit = { country_exists = OBX }
+				create_wargoal = {
+					target = OBX
+					type = annex_everything
+				}
+			}
+	    }
+	}
+	focus = {
+		id = SCA_integrate_virginia
+		icon = GFX_goal_SCA_integrate_virginia
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_seize_virginia
+		}
+		relative_position_id = SCA_seize_virginia
+		cost = 5
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = VIR
+						is_core_of = RVR
+						is_core_of = OBX
+					}
+				}
+				add_core_of = ROOT
+			}
+	    }
+	}
+	focus = {
+		id = SCA_seize_kentucky
+		icon = GFX_goal_SCA_seize_kentucky
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_uniting_the_south
+		}
+		relative_position_id = SCA_uniting_the_south
+		cost = 5
+		will_lead_to_war_with = KFC
+		completion_reward = {
+			every_country = {
+				limit = { original_tag = KFC }
+				ROOT = {
+					create_wargoal = {
+						target = PREV
+						type = annex_everything
+					}
+				}
+			}
+	    }
+	}
+	focus = {
+		id = SCA_integrate_kentucky
+		icon = GFX_goal_SCA_integrate_kentucky
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_seize_kentucky
+		}
+		relative_position_id = SCA_seize_kentucky
+		cost = 5
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = KFC
+				}
+				add_core_of = ROOT
+			}
+	    }
+	}
+	focus = {
+		id = SCA_a_solid_blue_south_reforged
+		icon = GFX_goal_SCA_a_solid_blue_south_reforged
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_integrate_kentucky
+		}
+		prerequisite = { 
+			focus = SCA_integrate_virginia
+		}
+		prerequisite = { 
+			focus = SCA_integrate_texas
+		}
+		prerequisite = { 
+			focus = SCA_integrate_florida
+		}
+		cost = 2
+		available = {
+			NOT = {
+				country_exists = FLO
+				country_exists = FLA
+				country_exists = FLD
+				country_exists = SEM
+				country_exists = NSA
+				hidden_trigger = {
+					country_exists = GKJ
+					country_exists = OBX
+				}
+				country_exists = LOU
+				country_exists = TEX
+				country_exists = OKL
+				country_exists = CRN
+				country_exists = BLA
+				country_exists = FAL
+				country_exists = RED
+				country_exists = FTA
+				country_exists = NMX
+				country_exists = CRU
+				country_exists = BET
+				country_exists = SAN
+				country_exists = VIR
+				country_exists = RVR
+			}
+		}
+		relative_position_id = SCA_integrate_kentucky
+		cost = 5
+		completion_reward = {
+			army_experience = 50
+			add_manpower = 50000
+			add_political_power = 50
+	    }
+	}
+	
+	
+	
+	focus = {
+		id = SCA_expand_civil_engineering
+		icon = GFX_goal_SCA_expand_civil_engineering
+		x = -1
+		y = 2
+		prerequisite = { 
+			focus = SCA_Puppet
+		}
+		prerequisite = { 
+			focus = SCA_Reindustrializing_The_South
+		}
+		relative_position_id = SCA_Puppet
+		cost = 5
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = electronics
+			}
+	    }
+	}
+	focus = {
+		id = SCA_update_school_standards
+		icon = GFX_goal_SCA_update_school_standards
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = SCA_Puppet
+		}
+		relative_position_id = SCA_Puppet
+		cost = 5
+		completion_reward = {
+			add_research_slot = 1	
+	    }
+	}
+	focus = {
+		id = SCA_holding_elections
+		icon = GFX_goal_SCA_holding_elections
+		x = 5
+		y = 1
+		prerequisite = { 
+			focus = SCA_Puppet
+		}
+		relative_position_id = SCA_Puppet
+		cost = 5
+		completion_reward = {
+			country_event = south_carolina.3
+	    }
+	}
+	focus = {
+		id = SCA_organizing_reconstruction
+		icon = GFX_goal_SCA_organizing_reconstruction
+		x = 4
+		y = 1
+		prerequisite = { 
+			focus = SCA_holding_elections
+		}
+		relative_position_id = SCA_holding_elections
+		cost = 5
+		completion_reward = {
+			set_power_balance = {
+				id = SCA_reconstruction_BOP
+			}
+	    }
+	}
+	focus = {
+		id = SCA_political_amnesty
+		icon = GFX_goal_SCA_political_amnesty
+		x = -3
+		y = 1
+		prerequisite = { 
+			focus = SCA_organizing_reconstruction
+		}
+		relative_position_id = SCA_organizing_reconstruction
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_ban_the_gop
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = 0.1
+				tooltip_side = conservative_reconstruction_committee
+			}
+			add_stability = 0.1
+	    }
+	}
+	focus = {
+		id = SCA_ban_the_gop
+		icon = GFX_goal_SCA_ban_the_gop
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_organizing_reconstruction
+		}
+		relative_position_id = SCA_organizing_reconstruction
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_political_amnesty
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = -0.1
+				tooltip_side = radical_reconstruction_committee
+			}
+			add_war_support = 0.1
+	    }
+	}
+	focus = {
+		id = SCA_work_with_southern_leaders
+		icon = GFX_goal_SCA_work_with_southern_leaders
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_political_amnesty
+			focus = SCA_ban_the_gop
+		}
+		relative_position_id = SCA_political_amnesty
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_strip_citizenship_from_traitors
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = 0.1
+				tooltip_side = conservative_reconstruction_committee
+			}
+			add_political_power = 50
+	    }
+	}
+	focus = {
+		id = SCA_strip_citizenship_from_traitors
+		icon = GFX_goal_SCA_strip_citizenship_from_traitors
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_ban_the_gop
+			focus = SCA_political_amnesty
+		}
+		relative_position_id = SCA_ban_the_gop
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_work_with_southern_leaders
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = -0.1
+				tooltip_side = radical_reconstruction_committee
+			}
+			add_political_power = 50
+	    }
+	}
+	focus = {
+		id = SCA_suspend_the_second_amendment
+		icon = GFX_goal_SCA_suspend_the_second_amendment
+		x = 3
+		y = 1
+		prerequisite = { 
+			focus = SCA_organizing_reconstruction
+		}
+		relative_position_id = SCA_organizing_reconstruction
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_incorporate_militia_in_military
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = -0.1
+				tooltip_side = radical_reconstruction_committee
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
+			}
+			add_stability = -0.1
+	    }
+	}
+	focus = {
+		id = SCA_incorporate_militia_in_military
+		icon = GFX_goal_SCA_incorporate_militia_in_military
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_organizing_reconstruction
+		}
+		relative_position_id = SCA_organizing_reconstruction
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_suspend_the_second_amendment
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = 0.1
+				tooltip_side = conservative_reconstruction_committee
+			}
+			add_stability = 0.05
+			add_manpower = 50000
+	    }
+	}
+	focus = {
+		id = SCA_ban_hate_speech
+		icon = GFX_goal_SCA_ban_hate_speech
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_suspend_the_second_amendment
+			focus = SCA_incorporate_militia_in_military
+		}
+		relative_position_id = SCA_suspend_the_second_amendment
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_ensure_right_to_discourse
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = -0.1
+				tooltip_side = radical_reconstruction_committee
+			}
+			if = {
+				limit = { has_dlc = "La Resistance" }
+				if = {
+					limit = { NOT = { has_intelligence_agency = yes } }
+					create_intelligence_agency = yes
+				}
+				add_ideas = SCA_intelligence_idea
+			}
+			else = {
+				add_political_power = 50
+			}
+	    }
+	}
+	focus = {
+		id = SCA_ensure_right_to_discourse
+		icon = GFX_goal_SCA_ensure_right_to_discourse
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_incorporate_militia_in_military
+			focus = SCA_suspend_the_second_amendment
+		}
+		relative_position_id = SCA_incorporate_militia_in_military
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_ban_hate_speech
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = 0.1
+				tooltip_side = conservative_reconstruction_committee
+			}
+			add_political_power = 50
+			add_stability = 0.1
+	    }
+	}
+	focus = {
+		id = SCA_rehabilitation
+		icon = GFX_goal_SCA_rehabilitation
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_ban_hate_speech
+			focus = SCA_ensure_right_to_discourse
+		}
+		relative_position_id = SCA_ensure_right_to_discourse
+		cost = 3
+		mutually_exclusive = {
+			focus = SCA_monitoring_elections
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = 0.1
+				tooltip_side = conservative_reconstruction_committee
+			}
+	    }
+	}
+	focus = {
+		id = SCA_monitoring_elections
+		icon = GFX_goal_SCA_monitoring_elections
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_strip_citizenship_from_traitors
+			focus = SCA_work_with_southern_leaders
+		}
+		relative_position_id = SCA_work_with_southern_leaders
+		cost = 3
+		mutually_exclusive = {
+			focus = SCA_rehabilitation
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = SCA_reconstruction_BOP
+				value = -0.1
+				tooltip_side = radical_reconstruction_committee
+			}
+	    }
+	}
+	focus = {
+		id = SCA_garrison_question
+		icon = GFX_goal_SCA_garrison_question
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = SCA_on_the_right_side_of_history
+		}
+		prerequisite = { 
+			focus = SCA_monitoring_elections
+			focus = SCA_rehabilitation
+		}
+		relative_position_id = SCA_monitoring_elections
+		cost = 5
+		completion_reward = {
+			country_event = south_carolina.7
+	    }
+	}
+	focus = {
+		id = SCA_same_old_south_dot_dot_dot
+		icon = GFX_goal_SCA_same_old_south_dot_dot_dot
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = SCA_garrison_question
+		}
+		relative_position_id = SCA_garrison_question
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_steady_as_she_goes
+			focus = SCA_permanent_reconstruction
+		}
+		available = {
+			is_power_balance_in_range = {
+				id = SCA_reconstruction_BOP
+				range > moderate_reconstruction_comittee
+			}
+		}
+		completion_reward = {
+			remove_power_balance = {
+				id = SCA_reconstruction_BOP
+			}
+			add_ideas = SCA_conservative_reconstructionists_victorious_idea
+	    }
+	}
+	focus = {
+		id = SCA_steady_as_she_goes
+		icon = GFX_goal_SCA_steady_as_she_goes
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_garrison_question
+		}
+		relative_position_id = SCA_garrison_question
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_same_old_south_dot_dot_dot
+			focus = SCA_permanent_reconstruction
+		}
+		available = {
+			is_power_balance_in_range = {
+				id = SCA_reconstruction_BOP
+				range = moderate_reconstruction_comittee
+			}
+		}
+		completion_reward = {
+			remove_power_balance = {
+				id = SCA_reconstruction_BOP
+			}
+			add_ideas = SCA_moderate_reconstructionists_victorious_idea
+	    }
+	}
+	focus = {
+		id = SCA_permanent_reconstruction
+		icon = GFX_goal_SCA_permanent_reconstruction
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_garrison_question
+		}
+		relative_position_id = SCA_garrison_question
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_same_old_south_dot_dot_dot
+			focus = SCA_steady_as_she_goes
+		}
+		available = {
+			is_power_balance_in_range = {
+				id = SCA_reconstruction_BOP
+				range < moderate_reconstruction_comittee
+			}
+		}
+		completion_reward = {
+			remove_power_balance = {
+				id = SCA_reconstruction_BOP
+			}
+			add_ideas = SCA_radical_reconstructionists_victorious_idea
+	    }
+	}
+	focus = {
+		id = SCA_expanding_reconstruction_districts
+		icon = GFX_goal_SCA_expanding_reconstruction_districts
+		x = -4
+		y = 1
+		prerequisite = { 
+			focus = SCA_holding_elections
+		}
+		relative_position_id = SCA_holding_elections
+		cost = 5
+		completion_reward = {
+			add_ideas = SCA_uniting_the_south_idea
+	    }
+	}
+	focus = {
+		id = SCA_march_into_florida
+		icon = GFX_goal_SCA_march_into_florida
+		x = 3
+		y = 1
+		prerequisite = { 
+			focus = SCA_expanding_reconstruction_districts
+		}
+		relative_position_id = SCA_expanding_reconstruction_districts
+		cost = 5
+		will_lead_to_war_with = FLO
+		will_lead_to_war_with = GKJ
+		will_lead_to_war_with = FLD
+		will_lead_to_war_with = FLA
+		will_lead_to_war_with = SEM
+		will_lead_to_war_with = NSA
+		completion_reward = {
+			create_wargoal = {
+				target = FLO
+				type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = NSA }
+				create_wargoal = {
+					target = NSA
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = GKJ }
+				create_wargoal = {
+					target = GKJ
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FLD }
+				create_wargoal = {
+					target = FLD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FLA }
+				create_wargoal = {
+					target = FLA
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SEM }
+				create_wargoal = {
+					target = SEM
+					type = annex_everything
+				}
+			}
+	    }
+	}
+	focus = {
+		id = SCA_military_district_florida
+		icon = GFX_goal_SCA_military_district_florida
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_march_into_florida
+		}
+		relative_position_id = SCA_march_into_florida
+		cost = 5
+		available = {
+			NOT = {
+				country_exists = FLO
+				country_exists = FLA
+				country_exists = FLD
+				country_exists = SEM
+				country_exists = NSA
+				hidden_trigger = {
+					country_exists = GKJ
+				}
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					AND  = {
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_ally_with = ROOT }
+						}
+						is_core_of = FLO
+					}
+				}
+				add_core_of = CSB
+				transfer_state_to = CSB
+			}
+			CSB = { set_cosmetic_tag = CSB_florida }
+	    }
+	}
+	focus = {
+		id = SCA_march_into_texas
+		icon = GFX_goal_SCA_march_into_texas
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_expanding_reconstruction_districts
+		}
+		relative_position_id = SCA_expanding_reconstruction_districts
+		cost = 5
+		will_lead_to_war_with = TEX
+		will_lead_to_war_with = FAL
+		will_lead_to_war_with = BLA
+		will_lead_to_war_with = CRN
+		will_lead_to_war_with = LOU
+		will_lead_to_war_with = BET
+		will_lead_to_war_with = RED
+		will_lead_to_war_with = FTA
+		completion_reward = {
+			War_on_texas_collapse_tags = yes
+	    }
+	}
+	focus = {
+		id = SCA_military_district_texas_louisiana
+		icon = GFX_goal_SCA_military_district_texas_louisiana
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_march_into_texas
+		}
+		relative_position_id = SCA_march_into_texas
+		cost = 5
+		available = {
+			NOT = {
+				country_exists = LOU
+				country_exists = TEX
+				country_exists = OKL
+				country_exists = CRN
+				country_exists = BLA
+				country_exists = FAL
+				country_exists = RED
+				country_exists = FTA
+				country_exists = NMX
+				country_exists = CRU
+				country_exists = BET
+				country_exists = SAN
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					AND  = {
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_ally_with = ROOT }
+						}
+						is_core_of = TEX
+					}
+				}
+				add_core_of = LGB
+				transfer_state_to = LGB
+			}
+	    }
+	}
+	focus = {
+		id = SCA_march_into_virginia
+		icon = GFX_goal_SCA_march_into_virginia
+		x = -3
+		y = 1
+		prerequisite = { 
+			focus = SCA_expanding_reconstruction_districts
+		}
+		relative_position_id = SCA_expanding_reconstruction_districts
+		cost = 5
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = RVR
+		will_lead_to_war_with = OBX
+		completion_reward = {
+			create_wargoal = {
+				target = RVR
+				type = annex_everything
+			}
+			IF = {
+				limit = { VIR = { NOT = { is_in_faction_with = FRA  has_government = democrat } } }
+				create_wargoal = {
+					target = VIR
+					type = annex_everything
+				}
+			}
+			IF = {
+				limit = { VIR = { OR = { is_in_faction_with = FRA  has_government = democrat } } }
+				VIR = {
+					country_event = {
+						id = south_carolina.4
+						days = 1
+					}
+				}
+			}
+			IF = {
+				limit = { country_exists = OBX }
+				create_wargoal = {
+					target = OBX
+					type = annex_everything
+				}
+			}
+	    }
+	}
+	focus = {
+		id = SCA_military_district_greater_carolina
+		icon = GFX_goal_SCA_military_district_greater_carolina
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_march_into_virginia
+		}
+		relative_position_id = SCA_march_into_virginia
+		cost = 5
+		available = {
+			has_completed_focus = SCA_FRA_carolina_unification
+			NOT = {
+				country_exists = VIR
+				country_exists = RVR
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = VIR
+						is_core_of = RVR
+						is_core_of = OBX
+					}
+				}
+				add_core_of = ROOT
+			}
+	    }
+	}
+	focus = {
+		id = SCA_march_into_kentucky
+		icon = GFX_goal_SCA_march_into_kentucky
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_expanding_reconstruction_districts
+		}
+		relative_position_id = SCA_expanding_reconstruction_districts
+		cost = 5
+		completion_reward = {
+			every_country = {
+				limit = { original_tag = KFC }
+				ROOT = {
+					create_wargoal = {
+						target = PREV
+						type = annex_everything
+					}
+				}
+			}
+	    }
+	}
+	focus = {
+		id = SCA_military_district_appalachia
+		icon = GFX_goal_SCA_military_district_appalachia
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_march_into_kentucky
+		}
+		relative_position_id = SCA_march_into_kentucky
+		cost = 5
+		available = {
+			NOT = { country_exists = KFC }
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					AND  = {
+						OR = {
+							is_owned_by = ROOT
+							owner = { is_ally_with = ROOT }
+						}
+						OR = {
+							is_core_of = ZIO
+							is_core_of = APA
+							is_core_of = KFC
+						}
+						NOT = { is_core_of = NCA }
+						NOT = { is_core_of = GEO }
+						NOT = { is_core_of = SCA }
+					}
+				}
+				add_core_of = APA
+				transfer_state_to = APA
+			}
+			APA = {
+				add_state_core = 246
+				add_state_core = 237
+			}
+	    }
+	}
+	focus = {
+		id = SCA_on_the_right_side_of_history
+		icon = GFX_goal_SCA_on_the_right_side_of_history
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_military_district_appalachia
+		}
+		prerequisite = { 
+			focus = SCA_military_district_greater_carolina
+		}
+		prerequisite = { 
+			focus = SCA_military_district_texas_louisiana
+		}
+		prerequisite = { 
+			focus = SCA_military_district_florida
+		}
+		available = {
+			has_completed_focus = SCA_FRA_the_southern_manufacturing_boom
+			has_completed_focus = SCA_FRA_dixie_and_the_yanks_united
+			NOT = {
+				country_exists = FLO
+				country_exists = FLA
+				country_exists = FLD
+				country_exists = SEM
+				country_exists = NSA
+				hidden_trigger = {
+					country_exists = GKJ
+					country_exists = OBX
+				}
+				country_exists = LOU
+				country_exists = TEX
+				country_exists = OKL
+				country_exists = CRN
+				country_exists = BLA
+				country_exists = FAL
+				country_exists = RED
+				country_exists = FTA
+				country_exists = NMX
+				country_exists = CRU
+				country_exists = BET
+				country_exists = SAN
+				country_exists = VIR
+				country_exists = RVR
+				country_exists = KFC
+			}
+		}
+		relative_position_id = SCA_military_district_appalachia
+		cost = 5
+		completion_reward = {
+			set_cosmetic_tag = SCA_csa_tag
+			ever_country = {
+				limit = {
+					OR = {
+						tag = CSB
+						tag = APA
+						tag = GEO
+						tag = LGB
+						tag = MIS
+						tag = ARK
+						tag = ABM
+					}
+				}
+				every_owned_state = {
+					add_core_of = SCA
+				}
+				if = {
+					limit = { is_subject_of = ROOT }
+					ROOT = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}
+					}
+					
+				}
+			}
+	    }
+	}
+	
+	
+	
+	focus = {
+		id = SCA_the_next_step
+		icon = GFX_goal_SCA_the_next_step
+		x = 5
+		y = 1
+		prerequisite = { 
+			focus = SCA_on_the_right_side_of_history
+			focus = SCA_a_solid_blue_south_reforged
+		}
+		relative_position_id = SCA_a_solid_blue_south_reforged
+		cost = 5
+		available = {
+			OR = {
+				has_completed_focus = SCA_permanent_constitutional_suspension
+				has_completed_focus = SCA_supervised_democracy
+				has_completed_focus = SCA_same_old_south_dot_dot_dot
+				has_completed_focus = SCA_steady_as_she_goes
+				has_completed_focus = SCA_permanent_reconstruction
+			}
+		}
+		completion_reward = {
+			army_experience = 25
+			navy_experience = 25
+			air_experience = 25
+	    }
+	}
+	focus = {
+		id = SCA_await_the_call
+		icon = GFX_goal_SCA_await_the_call
+		x = 4
+		y = 1
+		prerequisite = { 
+			focus = SCA_the_next_step
+		}
+		relative_position_id = SCA_the_next_step
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_a_change_in_course
+			focus = SCA_inherit_the_legitimists
+		}
+		completion_reward = {
+			add_stability = 0.1
+	    }
+	}
+	focus = {
+		id = SCA_conduct_army_reforms
+		icon = GFX_goal_SCA_conduct_army_reforms
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_await_the_call
+		}
+		relative_position_id = SCA_await_the_call
+		cost = 5
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 3
+				category = land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 3
+				category = naval_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 3
+				category = air_doctrine
+			}
+	    }
+	}
+	focus = {
+		id = SCA_a_different_red_scare
+		icon = GFX_goal_SCA_a_different_red_scare
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_inherit_the_legitimists
+			focus = SCA_await_the_call
+		}
+		relative_position_id = SCA_await_the_call
+		cost = 5
+		completion_reward = {
+			add_ideas = SCA_different_red_scare_idea
+	    }
+	}
+	focus = {
+		id = SCA_inherit_the_legitimists
+		icon = GFX_goal_SCA_inherit_the_legitimists
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_the_next_step
+		}
+		relative_position_id = SCA_the_next_step
+		cost = 5
+		mutually_exclusive = {
+			focus = SCA_a_change_in_course
+			focus = SCA_await_the_call
+		}
+		available = {
+			FRA = {
+				OR = {
+					exists = no
+					has_capitulated = yes
+					surrender_progress > 0.5
+				}
+			}
+		}
+		completion_reward = {
+			FRA = {
+				country_event = south_carolina.8
+			}
+	    }
+	}
+	focus = {
+		id = SCA_a_change_in_course
+		icon = GFX_goal_SCA_a_change_in_course
+		x = -4
+		y = 1
+		prerequisite = { 
+			focus = SCA_the_next_step
+		}
+		relative_position_id = SCA_the_next_step
+		available = {
+			OR = {
+				FRA = {
+					OR = {
+						has_government = autocratic
+						has_government = libertarian_left
+						has_government = authoritarian_left
+					}
+				}
+				has_completed_focus = SCA_permanent_constitutional_suspension
+			}
+		}
+		mutually_exclusive = {
+			focus = SCA_inherit_the_legitimists
+			focus = SCA_await_the_call
+		}
+		cost = 1
+		completion_reward = {
+			add_stability = -0.1
+			mark_focus_tree_layout_dirty = yes
+	    }
+	}
+	focus = {
+		id = SCA_there_can_only_be_one
+		icon = GFX_goal_SCA_there_can_only_be_one
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_a_change_in_course
+		}
+		relative_position_id = SCA_a_change_in_course
+		cost = 5
+		will_lead_to_war_with = FRA
+		completion_reward = {
+			leave_faction = yes
+			declare_war_on = {
+				target = FRA
+				type = annex_everything
+			}
+	    }
+	}
+	focus = {
+		id = SCA_dominate_the_rustbelt
+		icon = GFX_goal_SCA_dominate_the_rustbelt
+		x = 3
+		y = 1
+		prerequisite = { 
+			focus = SCA_inherit_the_legitimists
+			focus = SCA_there_can_only_be_one
+		}
+		relative_position_id = SCA_there_can_only_be_one
+		cost = 5
+		will_lead_to_war_with = NRA
+		will_lead_to_war_with = USA
+		will_lead_to_war_with = AFS
+		will_lead_to_war_with = NPA
+		completion_reward = {
+			create_wargoal = {
+				target = AFS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = USA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NPA
+				type = annex_everything
+			}
+	    }
+	}
+	focus = {
+		id = SCA_reach_out_to_milley
+		icon = GFX_goal_SCA_reach_out_to_milley
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_dominate_the_rustbelt
+		}
+		relative_position_id = SCA_dominate_the_rustbelt
+		cost = 5
+		bypass = {
+			NOT = { country_exists = MIL }
+		}
+		completion_reward = {
+			MIL = {
+				country_event = south_carolina.11
+			}
+	    }
+	}
+	focus = {
+		id = SCA_sweep_the_great_lakes
+		icon = GFX_goal_SCA_sweep_the_great_lakes
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_reach_out_to_milley
+		}
+		relative_position_id = SCA_reach_out_to_milley
+		cost = 5
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = DET
+		will_lead_to_war_with = GLA
+		completion_reward = {
+			create_wargoal = {
+				target = MIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MNS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KMT
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = DET
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+	    }
+	}
+	focus = {
+		id = SCA_pushing_out_west_rockies
+		icon = GFX_goal_SCA_pushing_out_west_rockies
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_dominate_the_rustbelt
+		}
+		relative_position_id = SCA_dominate_the_rustbelt
+		cost = 5
+		will_lead_to_war_with = MON
+		will_lead_to_war_with = IDA
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = SIN 
+		will_lead_to_war_with = HAM 
+		will_lead_to_war_with = LAS 
+		will_lead_to_war_with = HOP 
+		will_lead_to_war_with = MOL 
+		completion_reward = {
+			create_wargoal = {
+				target = MON
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = AFO
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = UTA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = SIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = HAM
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MOL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = HOP
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAV
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = TOH
+				type = annex_everything
+			}
+	    }
+	}
+	focus = {
+		id = SCA_rush_the_coast
+		icon = GFX_goal_SCA_rush_the_coast
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_pushing_out_west_rockies
+		}
+		relative_position_id = SCA_pushing_out_west_rockies
+		cost = 5
+		will_lead_to_war_with = CAS	
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = LIB
+		completion_reward = {
+			create_wargoal = {
+				target = CAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = PRA
+				type = annex_everything
+			}
+	    }
+	}
+	focus = {
+		id = SCA_alaska_and_hawaii_situation
+		icon = GFX_goal_SCA_alaska_and_hawaii_situation
+		x = -1
+		y = 1
+		prerequisite = { 
+			focus = SCA_pushing_out_west_rockies
+		}
+		relative_position_id = SCA_pushing_out_west_rockies
+		cost = 5
+		completion_reward = {
+			ALA = {
+				country_event = south_carolina.4
+			}
+			PAC = {
+				country_event = south_carolina.4
+			}
+	    }
+	}
+	focus = {
+		id = SCA_the_reconstruction_zone_of_america
+		icon = GFX_goal_SCA_the_reconstruction_zone_of_america
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SCA_alaska_and_hawaii_situation
+		}
+		prerequisite = { 
+			focus = SCA_rush_the_coast
+		}
+		prerequisite = { 
+			focus = SCA_sweep_the_great_lakes
+		}
+		relative_position_id = SCA_alaska_and_hawaii_situation
+		available = {
+			has_country_flag = winner_of_the_2ACW
+		}
+		cost = 5
+		completion_reward = {
+			country_event = south_carolina.10
+			set_cosmetic_tag = SCA_usa_tag
+	    }
+	}
+	
+	
+	focus = {
+		id = SCA_consolidate_the_military_government
+		icon = GFX_goal_SCA_consolidate_the_military_government
+		x = -5
+		y = 1
+		prerequisite = { 
+			focus = SCA_permanent_constitutional_suspension
+		}
+		prerequisite = {
+			focus = SCA_there_can_only_be_one
+		}
+		relative_position_id = SCA_there_can_only_be_one
+		cost = 5
+		allow_branch = {
+			has_country_flag = SCA_permanent_military_govt_flag
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = autocratic
+			}
+			add_popularity = {
+				ideology = autocratic
+				popularity = 1
+			}
+	    }
+	}
+	focus = {
+		id = SCA_drop_the_facade
+		icon = GFX_goal_SCA_drop_the_facade
+		x = -2
+		y = 1
+		prerequisite = { 
+			focus = SCA_consolidate_the_military_government
+		}
+		relative_position_id = SCA_consolidate_the_military_government
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.15
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_org_army
+				value = 0.15
+				tooltip = army_org_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_a_new_military_constitution
+		icon = GFX_goal_SCA_a_new_military_constitution
+		x = 2
+		y = 1
+		prerequisite = { 
+			focus = SCA_consolidate_the_military_government
+		}
+		relative_position_id = SCA_consolidate_the_military_government
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.15
+				tooltip = political_power_factor_tt
+			}
+			add_to_variable = {
+				var = var_war_support_factor
+				value = 0.15
+				tooltip = war_support_factor_tt
+			}
+	    }
+	}
+	focus = {
+		id = SCA_enemy_citizens_are_traitors
+		icon = GFX_goal_SCA_enemy_citizens_are_traitors
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = SCA_consolidate_the_military_government
+		}
+		relative_position_id = SCA_consolidate_the_military_government
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = SCA_army_with_a_state_idea_modify_tt
+			add_to_variable = {
+				var = var_breakthrough_army
+				value = 0.1
+				tooltip = breakthrough_factor_tt
+			}
+			add_to_variable = {
+				var = var_attack_army
+				value = 0.1
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				var = var_defence_army
+				value = 0.1
+				tooltip = army_defence_factor_tt
+			}
+	    }
+	}
+	
+}

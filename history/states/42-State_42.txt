@@ -1,0 +1,36 @@
+
+state={
+	id=42
+	name="STATE_42"
+	provinces={
+		2 435 503 854 1044 1107 1532 1576 1644 1879 2069 2301 2774 2980 2999 3032 3206 3262 3689 3898 4111 4113 4274 4276 4791 4977 5063 5096 5280 5603 5783 5899 5989 6032 6860 6897 6920 6936 6943 6957 6965 6973 6976 6983 6992 6995 7004 7007 7008 7023 7024 7025 7046 7054 7055 7072 7074 7082 7089 7096 7097 7100 7111 7118 7124 7127 7142 7158 12098 19451 19452 19468 
+	}
+	history={
+		owner = CAN
+		add_core_of = CAN
+		add_core_of = ONT
+		
+		victory_points = {
+		 	1107 12 #Thunder Bay
+		}
+
+		buildings = {
+			infrastructure = 6
+			industrial_complex = 3
+			dockyard = 1
+
+			1107 = {
+				naval_base = 4
+			}
+			12098 = {
+				naval_base = 1
+			}
+			2069 = {
+				naval_base = 1
+			}
+		}
+	}
+ state_category=large_town
+ manpower=146048
+	buildings_max_level_factor=1.000
+}

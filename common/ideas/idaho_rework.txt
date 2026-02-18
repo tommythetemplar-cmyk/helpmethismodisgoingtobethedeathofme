@@ -1,0 +1,2376 @@
+ideas = {
+	country = {
+	### National Spirits ###
+		## Starting National Spirits ##
+		IDA_Lawlessness = {
+			allowed = { 
+				OR = { 
+					original_tag = IDA 
+				} 
+			}
+			picture = IDA_Total_Anarchy
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				political_power_factor = -0.5
+				production_speed_buildings_factor = -0.5
+				production_factory_max_efficiency_factor = -0.5
+				research_speed_factor = -0.25
+			}
+		}
+		IDA_American_Redoubt = {
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Redoubt
+			modifier = {
+				monthly_population = 0.01
+				surrender_limit = 0.1
+			}
+		}
+		IDA_Militia_State_1 = { # Good and Bad Buffs
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Army_Reform_1
+			modifier = {
+			#buffs
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				terrain_penalty_reduction = 0.25
+				training_time_factor = -0.2
+				no_supply_grace = 48
+				equipment_capture = 0.1
+				army_speed_factor = 0.05
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				cavalry_attack_factor = 0.05
+				cavalry_defence_factor = 0.05
+			#debuffs
+				conscription = -0.01
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				army_org_factor = -0.1
+				max_planning = -0.3
+				army_armor_attack_factor = -0.8
+				army_armor_defence_factor = -0.8
+				army_artillery_attack_factor = -0.6
+				army_artillery_defence_factor = -0.6
+				mechanized_attack_factor = -0.25
+				mechanized_defence_factor = -0.25
+				air_agility_factor = -0.5
+				air_attack_factor = -0.5
+				air_defence_factor = -0.5
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.8
+				air_intercept_efficiency = -0.8
+				air_mission_efficiency = -0.8
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.8
+			}
+		}
+		IDA_Economic_Dependence_1 = {
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Dependent_Industry_1
+			modifier = {
+				consumer_goods_factor = 0.2
+				production_factory_efficiency_gain_factor = -0.25
+				production_factory_max_efficiency_factor = -0.25
+				conversion_cost_civ_to_mil_factor = 0.3
+				conversion_cost_mil_to_civ_factor = 0.3
+				global_building_slots_factor = -0.1
+				industrial_capacity_dockyard = -0.5
+				industrial_capacity_factory = -0.5
+				industry_repair_factor = -0.5
+				line_change_production_efficiency_factor = -0.25
+				production_speed_buildings_factor = -0.15
+				research_speed_factor = -0.15
+				economy_cost_factor = 10
+			}
+		}
+		## Gained National Spirits ##
+		# Lawlessness Fix #
+		IDA_Restoring_Order = { #Lasts for 30 days most, replaces Lawlessness
+			allowed = { 
+				OR = { 
+					original_tag = IDA 
+				} 
+			}
+			picture = PAC_let_hunters
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				political_power_factor = 0.25
+				production_speed_buildings_factor = -0.25
+				production_factory_max_efficiency_factor = -0.25
+				research_speed_factor = -0.15
+				stability_weekly = 0.01
+				war_support_weekly = 0.01
+			}
+		}
+		# Militia State Fix #
+		IDA_Militia_State_2 = { # Good and Bad Buffs, Veteran Fix
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Army_Reform_1
+			modifier = {
+			#buffs
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				terrain_penalty_reduction = 0.20
+				training_time_factor = -0.15
+				no_supply_grace = 48
+				equipment_capture = 0.05
+				army_speed_factor = 0.05
+			#debuffs
+				conscription = -0.012
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				max_planning = -0.1
+				army_armor_attack_factor = -0.6
+				army_armor_defence_factor = -0.6
+				army_artillery_attack_factor = -0.3
+				army_artillery_defence_factor = -0.3
+				mechanized_attack_factor = -0.15
+				mechanized_defence_factor = -0.15
+				air_agility_factor = -0.5
+				air_attack_factor = -0.5
+				air_defence_factor = -0.5
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.8
+				air_intercept_efficiency = -0.8
+				air_mission_efficiency = -0.8
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.8
+			}
+		}
+		IDA_Militia_State_3 = { # Good and Bad Buffs, Conscription Fix
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Army_Reform_1
+			modifier = {
+			#buffs
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				terrain_penalty_reduction = 0.25
+				training_time_factor = -0.2
+				no_supply_grace = 48
+				equipment_capture = 0.1
+				army_speed_factor = 0.05
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				cavalry_attack_factor = 0.05
+				cavalry_defence_factor = 0.05
+			#debuffs
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				army_org_factor = -0.1
+				max_planning = -0.3
+				army_armor_attack_factor = -0.8
+				army_armor_defence_factor = -0.8
+				army_artillery_attack_factor = -0.6
+				army_artillery_defence_factor = -0.6
+				mechanized_attack_factor = -0.25
+				mechanized_defence_factor = -0.25
+				air_agility_factor = -0.5
+				air_attack_factor = -0.5
+				air_defence_factor = -0.5
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.8
+				air_intercept_efficiency = -0.8
+				air_mission_efficiency = -0.8
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.8
+			}
+		}
+		IDA_Militia_State_4 = { # Good and Bad Buffs, Beat Utah or Montana (replace previous two, having this bypasses small reform)
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Army_Reform_1
+			modifier = {
+			#buffs
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				terrain_penalty_reduction = 0.20
+				training_time_factor = -0.15
+				no_supply_grace = 48
+				equipment_capture = 0.05
+				army_speed_factor = 0.05
+			#debuffs
+				max_planning = -0.05
+				army_armor_attack_factor = -0.25
+				army_armor_defence_factor = -0.25
+				army_artillery_attack_factor = -0.15
+				army_artillery_defence_factor = -0.15
+				mechanized_attack_factor = -0.05
+				mechanized_defence_factor = -0.05
+				air_agility_factor = -0.5
+				air_attack_factor = -0.5
+				air_defence_factor = -0.5
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.8
+				air_intercept_efficiency = -0.8
+				air_mission_efficiency = -0.8
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.8
+			}
+		}
+		IDA_Militia_State_5 = { # Good and Bad Buffs, Beat both Utah and Montana (almost fixed)
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Army_Reform_1
+			modifier = {
+			#buffs
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+				terrain_penalty_reduction = 0.15
+				training_time_factor = -0.1
+				no_supply_grace = 48
+				army_speed_factor = 0.05
+			#debuffs
+				army_armor_attack_factor = -0.1
+				army_armor_defence_factor = -0.1
+				army_artillery_attack_factor = -0.05
+				army_artillery_defence_factor = -0.05
+				air_agility_factor = -0.5
+				air_attack_factor = -0.5
+				air_defence_factor = -0.5
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.8
+				air_intercept_efficiency = -0.8
+				air_mission_efficiency = -0.8
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.8
+			}
+		}
+		IDA_Army_Of_The_Redoubt = { #Full Militia Reform, (doesn't fix air and navy though)  
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = Army_Of_The_Redoubt
+			modifier = {
+			#buffs
+				army_attack_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_core_defence_factor = 0.05
+				terrain_penalty_reduction = 0.1
+				supply_consumption_factor = -0.15
+				no_supply_grace = 48
+			}
+		}
+		IDA_Army_Of_The_Redoubt_2 = { #Full Militia Reform, meant for defensive WCZ, gives 2% recruitable population
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = Army_Of_The_Redoubt
+			modifier = {
+			#buffs
+				conscription = 0.02
+				army_attack_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_core_defence_factor = 0.05
+				army_org_factor = 0.05
+				terrain_penalty_reduction = 0.1
+				supply_consumption_factor = -0.15
+				no_supply_grace = 48
+			}
+		}
+		# Dependent Industry Fix #
+		IDA_Economic_Dependence_2 = { #Taxes, A Lot Less Consumer Goods, Stability or Political Power hit
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Dependent_Industry_1
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_factory_efficiency_gain_factor = -0.25
+				production_factory_max_efficiency_factor = -0.25
+				conversion_cost_civ_to_mil_factor = 0.3
+				conversion_cost_mil_to_civ_factor = 0.3
+				global_building_slots_factor = -0.1
+				industrial_capacity_dockyard = -0.5
+				industrial_capacity_factory = -0.5
+				industry_repair_factor = -0.5
+				line_change_production_efficiency_factor = -0.25
+				production_speed_buildings_factor = -0.15
+				research_speed_factor = -0.15
+				economy_cost_factor = 10
+			}
+		}
+		IDA_Economic_Dependence_3 = { #Gear people for war, Removes cost factor, slight reduction in consumer goods 
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Dependent_Industry_1
+			modifier = {
+				consumer_goods_factor = 0.2
+				production_factory_efficiency_gain_factor = -0.25
+				production_factory_max_efficiency_factor = -0.25
+				conversion_cost_civ_to_mil_factor = 0.3
+				conversion_cost_mil_to_civ_factor = 0.3
+				global_building_slots_factor = -0.1
+				industrial_capacity_dockyard = -0.5
+				industrial_capacity_factory = -0.5
+				industry_repair_factor = -0.5
+				line_change_production_efficiency_factor = -0.25
+				production_speed_buildings_factor = -0.15
+				research_speed_factor = -0.15
+			}
+		}
+		IDA_Economic_Dependence_4 = { #Almost fixed industry, Gain territory from Utah (Annex all of Utah) or Montana (Regained Idaho and Wyoming)
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Dependent_Industry_1
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				industrial_capacity_dockyard = -0.1
+				industrial_capacity_factory = -0.1
+				industry_repair_factor = -0.1
+				line_change_production_efficiency_factor = -0.05
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		IDA_Economic_Miracle = { #Buffs, Gained after dealing with Utah and Montana, 5 year timed focus
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_economic_increase
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.1
+				industry_free_repair_factor = 0.2
+			}
+		}
+		# Air Force Issues #
+		IDA_Lackluster_Air_Force = { #WCZ has fully reformed its army, but now must reform its air force
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = SOV_ground_based_training
+			modifier = {
+			#buffs
+				air_agility_factor = -0.5
+				air_attack_factor = -0.5
+				air_defence_factor = -0.5
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.8
+				air_intercept_efficiency = -0.8
+				air_mission_efficiency = -0.8
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.8
+			}
+		}
+		IDA_Lackluster_Air_Force_2 = { #Partial Reform, WCZ has taken the second focus in it's air reform tree
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_research
+			modifier = {
+			#buffs
+				air_agility_factor = -0.25
+				air_attack_factor = -0.25
+				air_defence_factor = -0.25
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.6
+				air_intercept_efficiency = -0.6
+				air_mission_efficiency = -0.6
+				air_night_penalty = 0.8
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.8
+				air_wing_xp_loss_when_killed_factor = 0.8
+				army_bonus_air_superiority_factor = -0.7
+			}
+		}
+		IDA_Lackluster_Air_Force_3 = { #More Reform, WCZ has chosen strategic destruction doctrine
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_research
+			modifier = {
+			#buffs
+				air_agility_factor = -0.15
+				air_attack_factor = -0.15
+				air_defence_factor = -0.15
+				air_cas_efficiency = -0.8
+				air_cas_present_factor = -0.8
+				air_escort_efficiency = -0.6
+				air_intercept_efficiency = -0.6
+				air_mission_efficiency = -0.4
+				air_night_penalty = 0.6
+				air_strategic_bomber_bombing_factor = -0.4
+				air_strategic_bomber_night_penalty -0.4
+				air_weather_penalty = 0.6
+				air_wing_xp_loss_when_killed_factor = 0.7
+				army_bonus_air_superiority_factor = -0.7
+			}
+		}
+		IDA_Lackluster_Air_Force_4 = { #Partial Reform, WCZ has chosen battlefield support
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_research
+			modifier = {
+			#buffs
+				air_agility_factor = -0.15
+				air_attack_factor = -0.15
+				air_defence_factor = -0.15
+				air_cas_efficiency = -0.4
+				air_cas_present_factor = -0.4
+				air_escort_efficiency = -0.6
+				air_intercept_efficiency = -0.4
+				air_mission_efficiency = -0.4
+				air_night_penalty = 0.6
+				air_strategic_bomber_bombing_factor = -0.8
+				air_strategic_bomber_night_penalty -0.8
+				air_weather_penalty = 0.6
+				air_wing_xp_loss_when_killed_factor = 0.7
+				army_bonus_air_superiority_factor = -0.5
+			}
+		}
+		IDA_Lackluster_Air_Force_5 = { #Partial Reform, WCZ has chosen operational integrity
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_research
+			modifier = {
+			#buffs
+				air_agility_factor = -0.15
+				air_attack_factor = -0.15
+				air_defence_factor = -0.15
+				air_cas_efficiency = -0.6
+				air_cas_present_factor = -0.6
+				air_escort_efficiency = -0.6
+				air_intercept_efficiency = -0.5
+				air_mission_efficiency = -0.4
+				air_night_penalty = 0.6
+				air_strategic_bomber_bombing_factor = -0.6
+				air_strategic_bomber_night_penalty -0.6
+				air_weather_penalty = 0.6
+				air_wing_xp_loss_when_killed_factor = 0.7
+				army_bonus_air_superiority_factor = -0.6
+			}
+		}
+		IDA_Lackluster_Air_Force_6 = { #More Reform
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_research
+			modifier = {
+			#buffs
+				air_agility_factor = -0.05
+				air_attack_factor = -0.05
+				air_defence_factor = -0.05
+				air_cas_efficiency = -0.25
+				air_cas_present_factor = -0.25
+				air_escort_efficiency = -0.25
+				air_intercept_efficiency = -0.25
+				air_mission_efficiency = -0.2
+				air_night_penalty = 0.3
+				air_strategic_bomber_bombing_factor = -0.25
+				air_strategic_bomber_night_penalty -0.25
+				air_weather_penalty = 0.3
+				air_wing_xp_loss_when_killed_factor = 0.5
+				army_bonus_air_superiority_factor = -0.3
+			}
+		}
+		IDA_Lackluster_Air_Force_7 = { #Second to last Reform
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_research
+			modifier = {
+			#buffs
+				air_cas_efficiency = -0.05
+				air_cas_present_factor = -0.05
+				air_escort_efficiency = -0.05
+				air_intercept_efficiency = -0.05
+				air_mission_efficiency = -0.15
+				air_night_penalty = 0.1
+				air_strategic_bomber_bombing_factor = -0.05
+				air_strategic_bomber_night_penalty -0.05
+				air_weather_penalty = 0.1
+				air_wing_xp_loss_when_killed_factor = 0.2
+				army_bonus_air_superiority_factor = -0.15
+			}
+		}
+		IDA_Eagles_Of_The_West_Spirit = { #Last Reform
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = air_support_focus
+			modifier = {
+			#buffs
+				air_agility_factor = 0.1
+				air_mission_efficiency = 0.1
+				air_ace_generation_chance_factor = 0.3
+			}
+		}
+		IDA_Eagles_Of_The_West_Strategic_Destruction_Spirit = { #Last Reform, Chose Strategic Destruction Doctrine
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = air_support_focus
+			modifier = {
+			#buffs
+				air_agility_factor = 0.1
+				air_mission_efficiency = 0.1
+				air_strategic_bomber_bombing_factor = 0.1
+				air_strategic_bomber_night_penalty = -0.2
+				strategic_bomb_visibility = -0.05
+				air_ace_generation_chance_factor = 0.3
+			}
+		}
+		IDA_Eagles_Of_The_West_Battlefield_Support_Spirit = { #Last Reform, Chose Battlefield Support Doctrine
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = air_support_focus
+			modifier = {
+			#buffs
+				air_agility_factor = 0.1
+				air_mission_efficiency = 0.1
+				ground_attack_factor = 0.1
+				air_ace_generation_chance_factor = 0.3
+			}
+		}
+		IDA_Eagles_Of_The_West_Operational_Integrity_Spirit = { #Last Reform, Chose Operational Integrity Doctrine
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = air_support_focus
+			modifier = {
+			#buffs
+				air_agility_factor = 0.1
+				air_mission_efficiency = 0.1
+				air_strategic_bomber_bombing_factor = 0.05
+				air_strategic_bomber_night_penalty = -0.15
+				strategic_bomb_visibility = -0.05
+				ground_attack_factor = 0.05
+				air_ace_generation_chance_factor = 0.3
+			}
+		}
+		IDA_Interstate_Construction_Scheme_Spirit = { #Bonus to infrastructure and railway construction
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Interstate_Construction
+			modifier = {
+			#buffs
+				production_speed_infrastructure_factor = 0.15
+				production_speed_rail_way_factor = 0.15
+			}
+		}
+		IDA_Improved_Air_Production_1 = { #Bonus to fighter and strategic bomber production
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_payment
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+				strategic_bomber = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+		IDA_Improved_Air_Production_2 = { #Bonus to fighter and CAS production
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_payment
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+				cas = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+		IDA_Improved_Air_Production_3 = { #Bonus to fighter and tactical bomber production
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_air_payment
+			equipment_bonus = {
+				fighter = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+		# War Plans #
+		IDA_War_Plan_Brown_Spirit = { #Small buffs against Montana tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Brown
+			targeted_modifier = {
+				tag = MON
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = LYM
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = BKF
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_Yellow_Spirit = { #Small buffs against Mormon War tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Yellow
+			targeted_modifier = {
+				tag = UTA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = SIN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = MOL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = LAS
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = HOP
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_Orange_Spirit = { #Small buffs against Cascadian tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Orange
+			targeted_modifier = {
+				tag = CAS
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = LIB
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_White_Spirit = { #Small buffs against Californian tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_White
+			targeted_modifier = {
+				tag = PRA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = FIR
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = JFR
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ACF
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = HLY
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = CST
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = PRC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = NVD
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ABG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = BKR
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = FSN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = MNT
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = MOJ
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = RWD
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = SAC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = SBB
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = THO
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ORO
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_Indigo_Spirit = { #Small buffs against PAC and Alaska
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Indigo
+			targeted_modifier = {
+				tag = PAC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ALA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_Crimson_Spirit = { #Small buffs against Canadian tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Crimson
+			targeted_modifier = {
+				tag = CAN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = PTR
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = QUE
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = MRT
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ONT
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = NUN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ALT
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ARY
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = WPC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = VAN
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = BRC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = TEM
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ANA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_Green_Spirit = { #Small buffs against Mexican tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Green
+			targeted_modifier = {
+				tag = MEX
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = BJC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ZAP
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = RMX
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = WMX
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = CAR
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = YUC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ADF
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = PVB
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		IDA_War_Plan_Violet_Spirit = { #Small buffs against Central American, South American, and Caribbean tags
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Violet
+			targeted_modifier = {
+				tag = GUA
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = ELS
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HON
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = NIC
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = COS
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = PAN
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = CHI
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = COL
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = VEN
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = CUB
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = CUC
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = GTB
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HAI
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HBI
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = DOM
+				attack_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = CAY
+				attack_bonus_against = 0.1
+			}
+		}
+		IDA_Small_Strikes = { #War plan idea, gets removed after 30 days.
+		allowed = { 
+				original_tag = MON
+				original_tag = UTA
+				original_tag = CAS
+				original_tag = PRA
+				original_tag = PAC
+				original_tag = ALA
+			}
+			picture = FRA_factory_strikes
+			modifier = {
+				industrial_capacity_factory = -0.05
+				production_speed_buildings_factor = -0.05
+				industry_repair_factor = -0.05
+			}
+		}
+		IDA_Medium_Strikes = { #War plan idea, gets removed after 30 days.
+		allowed = { 
+				original_tag = MON
+				original_tag = UTA
+				original_tag = CAS
+				original_tag = PRA
+				original_tag = PAC
+				original_tag = ALA
+			}
+			picture = FRA_factory_strikes
+			modifier = {
+				industrial_capacity_factory = -0.1
+				production_speed_buildings_factor = -0.1
+				industry_repair_factor = -0.1
+			}
+		}
+		IDA_Large_Strikes = { #War plan idea, gets removed after 30 days.
+		allowed = { 
+				original_tag = MON
+				original_tag = UTA
+				original_tag = CAS
+				original_tag = PRA
+				original_tag = PAC
+				original_tag = ALA
+			}
+			picture = FRA_factory_strikes
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.15
+				industry_repair_factor = -0.15
+			}
+		}
+		IDA_Roads_Blown = { #War plan idea, gets removed after 30 days.
+		allowed = { 
+				original_tag = MON
+				original_tag = UTA
+				original_tag = CAS
+				original_tag = PRA
+				original_tag = PAC
+				original_tag = ALA
+			}
+			picture = FRA_motorized_focus
+			modifier = {
+				army_speed_factor = -0.1
+				supply_consumption_factor = 0.15
+			}
+		}
+		IDA_Communications_Cut = { #War plan idea, gets removed after 30 days.
+		allowed = { 
+				original_tag = MON
+				original_tag = UTA
+				original_tag = CAS
+				original_tag = PRA
+				original_tag = PAC
+				original_tag = ALA
+			}
+			picture = chi_incompetent_officers
+			modifier = {
+				army_org_factor = -0.05
+				army_morale_factor = -0.1
+				army_org_regain = -0.15
+			}
+		}
+		IDA_Montana_Profits_Spirit = { #Gained at final focus of Montana, Reduces consumer goods
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Montana_Profits
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}
+		IDA_Utah_Profits_Spirit = { #Gained at final focus of Utah, Reduces consumer goods
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Utah_Profits
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}
+		IDA_Volunteer_Corps = { #Gained at final focus of Utah, Reduces consumer goods
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				send_volunteer_divisions_required = -0.8
+				send_volunteers_tension = -0.8
+				send_volunteer_size = 2
+			}
+		}
+		IDA_Naval_Buildup = { #Buffs naval production by 10%
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = liberty_ships_focus
+			equipment_bonus = {
+				convoy = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				capital_ship = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				#battlecruiser = { #Commented out until Paradox realizes this isn't capitalized in their localization
+				#	instant = yes
+				#	build_cost_ic = -0.10
+				#}
+				carrier = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				#heavy_cruiser = {
+				#	instant = yes
+				#	build_cost_ic = -0.10
+				#}
+				light_cruiser = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				destroyer = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				submarine = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+			}
+		}
+		IDA_Naval_Buildup_MTG = { #For MTG players, Buffs naval production by 10%
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = liberty_ships_focus
+			equipment_bonus = {
+				convoy = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				ship_hull_carrier = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				ship_hull_cruiser = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				ship_hull_heavy = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				ship_hull_light = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+				ship_hull_submarine = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+			}
+		}
+		IDA_Dedicated_Marine_Corps = { #Buffs naval invasion attack, defense
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = gre_political_instability_republican
+			modifier = {
+				extra_marine_supply_grace = 96
+				amphibious_invasion = 0.3
+				invasion_preparation = -0.3
+				naval_invasion_penalty = -0.1
+			}
+		}
+		# Post-Conquest Spirits #
+		IDA_Masters_Of_The_West = { #Drops justify war goal tension limit to 0, drops justify war goal time by 50%
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Masters_Of_The_West_Spirit
+			modifier = {
+				generate_wargoal_tension = -1.0
+				justify_war_goal_time = -0.5
+			}
+		}
+		IDA_Bastion_Of_Democracy = { #Raises justify war goal time by 50%, increase research speed by 50%, increase entrenchment speed by 25%, increase max entrenchment by 10%, lower fort build speed by 100%, increase economy law cost by factor of 10 
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Bastion_Of_Democracy_Spirit
+			modifier = {
+				defensive_war_stability_factor = 0.3
+				justify_war_goal_time = 0.5
+				research_speed_factor = 0.5
+				production_speed_bunker_factor = 1.0
+				economy_cost_factor = 10
+			}
+		}
+		# RMLF Spirits # 
+		IDA_Increased_Military_Budget = { #Army buffs, and increased consumer goods
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.07
+				army_org_factor = 0.08
+				army_org_regain = 0.08
+				army_fuel_capacity_factor = 0.15
+			}
+		}
+		IDA_Fortress_In_The_Mountains = { #Army buffs, and increased consumer goods
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_fortify_the_borders
+			modifier = {
+				defensive_war_stability_factor = 0.3
+				justify_war_goal_time = 0.3
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.15
+				production_speed_bunker_factor = 1.0
+			}
+		}
+		IDA_Prepped_For_War = { #Army buffs, and decreased political power gain
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = usa_desegregation_1
+			modifier = {
+				political_power_cost = 0.25
+				defensive_war_stability_factor = 0.15
+				offensive_war_stability_factor = 0.15
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_morale_factor = 0.1
+			}
+		}
+		IDA_Export_The_Revolution_Spirit = { #Army buffs, and decreased political power gain
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = FRA_scw_intervention_republicans_focus
+			modifier = {
+				generate_wargoal_tension = -1.0
+				justify_war_goal_time = -0.5
+			}
+		}
+		# Bundy Spirits # 
+		IDA_Beheading_The_Leviathan = { #Political power buffs and various other things 
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.05
+				libertarian_right_drift = 0.05
+				libertarian_right_acceptance = 10
+			}
+		}
+		IDA_Beheading_The_Leviathan_2 = { #Gained after taking "IDA_Enshrine_Consitutional_Values,", further improves buffs
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.05
+				libertarian_right_drift = 0.05
+				libertarian_right_acceptance = 20
+			}
+		}
+		IDA_Beheading_The_Leviathan_3 = { #Gained after taking "IDA_Enshrine_Juedo_Chirstian_Values,", further improves buffs
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.08
+				war_support_factor = 0.05
+				libertarian_right_drift = 0.05
+				libertarian_right_acceptance = 20
+				republican_acceptance = 20
+			}
+		}
+		IDA_One_Nation_Under_God_Spirit = { #Gained after taking "IDA_One_Nation_Under_God,", further improves buffs
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.08
+				libertarian_right_drift = 0.1
+				libertarian_right_acceptance = 30
+				republican_acceptance = 20
+			}
+		}
+		IDA_President_Nelson = { #Gained after taking "IDA_Work_With_The_Leadership,", stability buff
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = Russel_Nelson
+			modifier = {
+				stability_factor = 0.15
+			}
+		}
+		IDA_Saints_Ride_Out_Spirit = { #Reduces world tension requirement, and makes justification quicker
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Saints_Ride_Out
+			modifier = {
+				generate_wargoal_tension = -1.0
+				justify_war_goal_time = -0.5
+			}
+		}
+		# Trumpist Exile Spirits #
+		IDA_The_Duumvirate = { #Stability increase, war support increase, slight political power decrease, defense drift, increase political advisor cost
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_The_Duumvirate
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.05
+				war_support_factor = 0.15
+				drift_defence_factor = 0.15
+				political_advisor_cost_factor = 0.75
+			}
+		}
+		IDA_Unity_Shattered = { #Basically almost the exact opposite of the Duumvirate focus
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_The_Duumvirate_Collapse
+			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.25
+				war_support_factor = -0.25
+				political_advisor_cost_factor = 1.0
+			}
+		}
+		IDA_Defenders_Of_Western_Civilization_1 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Proud_Boys
+			modifier = {
+				autocratic_drift = 0.05
+				drift_defence_factor = 0.1
+				dig_in_speed_factor = 0.05
+				max_dig_in_factor = 0.05
+			}
+		}
+		IDA_Defenders_Of_Western_Civilization_2 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Proud_Boys
+			modifier = {
+				autocratic_drift = 0.08
+				drift_defence_factor = 0.15
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.05
+				army_org_regain = 0.08
+				army_morale_factor = 0.1
+			}
+		}
+		IDA_Defenders_Of_Western_Civilization_3 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Proud_Boys
+			modifier = {
+				political_power_gain = 0.03
+				autocratic_drift = 0.1
+				drift_defence_factor = 0.2
+				command_power_gain_mult = 0.05
+				army_org_factor = 0.05
+				army_org_regain = 0.08
+				army_morale_factor = 0.1
+			}
+		}
+		IDA_Defenders_Of_Western_Civilization_4 = { #Final variation of the spirit, Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Proud_Boys
+			modifier = {
+				political_power_gain = 0.05
+				autocratic_drift = 0.12
+				drift_defence_factor = 0.25
+				command_power_gain_mult = 0.1
+				army_org_factor = 0.05
+				army_org_regain = 0.08
+				army_morale_factor = 0.1
+			}
+		}
+		IDA_Making_America_Great_Again_1 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_MAGA_Hat
+			modifier = {
+				republican_drift = 0.05
+				drift_defence_factor = 0.15
+				production_oil_factor = 0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		IDA_Making_America_Great_Again_2 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_MAGA_Hat
+			modifier = {
+				republican_drift = 0.05
+				drift_defence_factor = 0.15
+				production_oil_factor = 0.1
+				production_speed_buildings_factor = 0.05
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.07
+				army_org_regain = 0.07
+			}
+		}
+		IDA_Making_America_Great_Again_3 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_MAGA_Hat
+			modifier = {
+				republican_drift = 0.08
+				drift_defence_factor = 0.15
+				consumer_goods_factor = -0.02
+				industrial_capacity_factory = 0.1
+				industry_free_repair_factor = 0.1
+				production_oil_factor = 0.15
+				production_speed_buildings_factor = 0.08
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.07
+				army_org_regain = 0.07
+			}
+		}
+		IDA_Making_America_Great_Again_4 = { #Final version of this spirit, Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_MAGA_Hat
+			modifier = {
+				republican_drift = 0.08
+				drift_defence_factor = 0.15
+				consumer_goods_factor = -0.02
+				research_speed_factor = 0.05
+				research_sharing_per_country_bonus_factor = 0.15
+				industrial_capacity_factory = 0.1
+				industry_free_repair_factor = 0.1
+				production_oil_factor = 0.15
+				production_speed_buildings_factor = 0.08
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.07
+				army_org_regain = 0.07
+			}
+		}
+		IDA_Pax_Americana_Spirit_1 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Pax_Americana
+			modifier = {
+				autocratic_drift = 0.05
+				drift_defence_factor = 0.1
+				compliance_growth_on_our_occupied_states = -0.1
+				required_garrison_factor = -0.1
+				minimum_training_level = -0.05
+			}
+		}
+		IDA_Pax_Americana_Spirit_2 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Pax_Americana
+			modifier = {
+				autocratic_drift = 0.08
+				drift_defence_factor = 0.2
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				compliance_growth_on_our_occupied_states = -0.1
+				required_garrison_factor = -0.1
+				minimum_training_level = -0.05
+			}
+		}
+		IDA_Pax_Americana_Spirit_3 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Pax_Americana
+			modifier = {
+				autocratic_drift = 0.08
+				drift_defence_factor = 0.2
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				compliance_growth_on_our_occupied_states = -0.1
+				required_garrison_factor = -0.1
+				offence = 0.05
+				defence = 0.05
+				minimum_training_level = -0.1
+				army_org_factor = 0.08
+				army_org_regain = 0.1
+				army_leader_start_attack_level = 1
+				army_leader_start_defense_level = 1
+				army_leader_start_logistics_level = 1
+				army_leader_start_planning_level = 1
+			}
+		}
+		IDA_Pax_Americana_Spirit_4 = { #Final version of this, Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_Pax_Americana
+			modifier = {
+				autocratic_drift = 0.1
+				drift_defence_factor = 0.2
+				political_power_factor = -0.1
+				consumer_goods_factor = 0.08
+				stability_factor = 0.1
+				war_support_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				defensive_war_stability_factor = 0.25
+				offensive_war_stability_factor = 0.25
+				compliance_growth_on_our_occupied_states = -0.1
+				required_garrison_factor = -0.1
+				offence = 0.05
+				defence = 0.05
+				minimum_training_level = -0.1
+				army_org_factor = 0.08
+				army_org_regain = 0.1
+				army_leader_start_attack_level = 2
+				army_leader_start_defense_level = 1
+				army_leader_start_logistics_level = 1
+				army_leader_start_planning_level = 2
+				political_advisor_cost_factor = -0.1
+			}
+		}
+		IDA_Constitutional_Originalism = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+				republican_acceptance = 30
+				libertarian_right_acceptance = 30
+			}
+		}
+		IDA_Constitutional_Originalism_Conservative_1 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.08
+				war_support_factor = 0.08
+				republican_drift = 0.05
+				monthly_population = 0.08
+				production_factory_max_efficiency_factor = 0.08
+				republican_acceptance = 50
+				libertarian_right_acceptance = 10
+			}
+		}
+		IDA_Constitutional_Originalism_Conservative_2 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.1
+				war_support_factor = 0.08
+				republican_drift = 0.08
+				monthly_population = 0.08
+				production_factory_max_efficiency_factor = 0.08
+				republican_acceptance = 50
+				libertarian_right_acceptance = 10
+			}
+		}
+		IDA_Constitutional_Originalism_Conservative_3 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				republican_drift = 0.08
+				monthly_population = 0.08
+				production_factory_max_efficiency_factor = 0.08
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.1
+				army_org_regain = 0.1
+				republican_acceptance = 50
+				libertarian_right_acceptance = 10
+			}
+		}
+		IDA_Constitutional_Originalism_Conservative_4 = { #FInal version of this spirit, Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				republican_drift = 0.1
+				monthly_population = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.1
+				army_org_regain = 0.1
+				republican_acceptance = 50
+				libertarian_right_acceptance = 10
+				nuclear_production_factor = 0.5
+			}
+		}
+		IDA_Constitutional_Originalism_Libertarian_1 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.1
+				libertarian_right_drift = 0.05
+				research_speed_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				required_garrison_factor = -0.1
+				libertarian_right_acceptance = 50
+				republican_acceptance = 15
+				democrat_acceptance = 15
+			}
+		}
+		IDA_Constitutional_Originalism_Libertarian_2 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.15
+				war_support_factor = 0.05
+				libertarian_right_drift = 0.08
+				research_speed_factor = 0.08
+				production_factory_efficiency_gain_factor = 0.08
+				required_garrison_factor = -0.1
+				libertarian_right_acceptance = 50
+				republican_acceptance = 15
+				democrat_acceptance = 15
+			}
+		}
+		IDA_Constitutional_Originalism_Libertarian_3 = { #Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.08
+				stability_factor = 0.15
+				libertarian_right_drift = 0.08
+				research_speed_factor = 0.08
+				production_factory_efficiency_gain_factor = 0.08
+				required_garrison_factor = -0.1
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.1
+				army_org_regain = 0.1
+				libertarian_right_acceptance = 50
+				republican_acceptance = 15
+				democrat_acceptance = 15
+			}
+		}
+		IDA_Constitutional_Originalism_Libertarian_4 = { #Final version of this spirit, Small buffs, improves as more focuses are taken
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.15
+				libertarian_right_drift = 0.1
+				research_speed_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				required_garrison_factor = -0.1
+				offence = 0.05
+				defence = 0.05
+				army_org_factor = 0.1
+				army_org_regain = 0.1
+				libertarian_right_acceptance = 50
+				republican_acceptance = 15
+				democrat_acceptance = 15
+				nuclear_production_factor = 0.5
+			}
+		}
+		IDA_War_Plan_Black_Spirit = { #Gives planning bonus and buffs against the NPA
+			allowed = { 
+				original_tag = IDA 
+			}
+			picture = IDA_War_Plan_Black
+			modifier = {
+				max_planning_factor = 0.1
+				planning_speed = 0.15
+				supply_consumption_factor = -0.1 
+			}
+			targeted_modifier = {
+				tag = NPA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+	}
+	
+	### Tech Companies ###
+	# Tank Manufacturer #
+	tank_manufacturer = { 
+		
+		designer = yes
+		
+		international_armoring_corporation = { #International Armoring Corporation
+		
+			picture = International_Armoring_Corporation_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country	= {
+						controls_state = 411
+					}
+				}
+			}
+			research_bonus = {
+				armor = 0.1
+				motorized_equipment = 0.1
+			}
+			traits = { 
+				armored_car_manufacturer 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+
+		}
+		
+		american_honda_motor_company = { #American Honda Motor Company
+		
+			picture = American_Honda_Motor_Company_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 302
+					any_allied_country	= {
+						controls_state = 302
+					}
+				}
+			}
+			research_bonus = {
+				armor = 0.1
+				motorized_equipment = 0.1
+			}
+			traits = { 
+				infantry_tank_manufacturer 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+
+		}
+	}
+	# Naval Manufacturer #
+	naval_manufacturer = { 
+		
+		designer = yes
+		
+		safe_boats_international = { #SAFE Boats International
+		
+			picture = SAFE_Boats_International_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 107
+					any_allied_country	= {
+						controls_state = 107
+					}
+				}
+			}
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			equipment_bonus = {
+				
+			}
+			traits = { 
+				coastal_defence_naval_manufacturer 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+			
+		}
+		
+		vigor_industrial = { #Vigor Industrial
+		
+			picture = Vigor_Industrial_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 496
+					any_allied_country	= {
+						controls_state = 496
+					}
+				}
+			}
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			equipment_bonus = {
+				
+			}
+			traits = { 
+				convoy_escort_naval_manufacturer 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+			
+		}
+		
+		nassco = { #National Steel and Shipbuilding Company
+		
+			picture = NASSCO_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 297
+					any_allied_country	= {
+						controls_state = 297
+					}
+				}
+			}
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			equipment_bonus = {
+				
+			}
+			traits = { 
+				pacific_fleet_naval_manufacturer 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+			
+		}
+	}
+	# Air Manufacturer #
+	aircraft_manufacturer = { 
+			
+		designer = yes
+		
+		aviat_aircraft = { #Aviat Aircraft
+			
+			picture = Aviat_Aircraft_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 412
+					any_allied_country	= {
+						controls_state = 412
+					}
+				}
+			}
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			traits = { 
+				civilian_aircraft_manufacturer 
+			}
+			equipment_bonus = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		sierra_nevada_corporation = { #Sierra Nevada Corporation
+			
+			picture = Sierra_Nevada_Corporation_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 394
+					any_allied_country	= {
+						controls_state = 394
+					}
+				}
+			}
+			research_bonus = {
+				air_equipment = 0.1
+				rocketry = 0.1
+			}
+			traits = { 
+				CAS_manufacturer 
+			}
+			equipment_bonus = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		aerojet_rocketdyne = { #Aerojet Rocketdyne
+			
+			picture = Aerojet_Rocketdyne_Company
+			
+			cost = 120
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 302
+					any_allied_country	= {
+						controls_state = 302
+					}
+				}
+			}
+			research_bonus = {
+				air_equipment = 0.1
+				rocketry = 0.1
+			}
+			traits = { 
+				heavy_aircraft_manufacturer 
+			}
+			equipment_bonus = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		ducommun = { #Ducommun
+			
+			picture = Ducommun_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 493
+					any_allied_country	= {
+						controls_state = 493
+					}
+				}
+			}
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			traits = { 
+				light_aircraft_manufacturer 
+			}
+			equipment_bonus = {
+				
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Weapons Designer #
+	materiel_manufacturer = {
+		
+		designer = yes
+
+		cascade_cartridge_inc = { #Cascade Cartridge Inc.	
+		
+			picture = Cascade_Cartridge_Inc_Company
+			
+			cost = 100
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 99
+					any_allied_country	= {
+						controls_state = 99
+					}
+				}
+			}
+			research_bonus = {
+				infantry_weapons = 0.05
+			}
+			traits = { 
+				ammunition_manufacturer 
+			}
+		}
+		browning_arms_company = { #Browning Arms Company	
+		
+			picture = Browning_Arms_Company_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country	= {
+						controls_state = 411
+					}
+				}
+			}
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+			traits = { 
+				small_arms_manufactuerer_1 
+			}
+		}
+		us_ordnance_inc = { #U.S. Ordnance, Inc.	
+		
+			picture = US_Ordnance_Inc_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 394
+					any_allied_country	= {
+						controls_state = 394
+					}
+				}
+			}
+			research_bonus = {
+				infantry_weapons = 0.1
+			}
+			traits = { 
+				support_equipment_manufactuerer 
+			}
+		}
+		black_rifle_cofee_company = { #Black Rifle Coffee Company
+		
+			picture = Black_Rifle_Coffee_Company_Company
+			
+			cost = 80
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country	= {
+						controls_state = 411
+					}
+				}
+			}
+			research_bonus = {
+				
+			}
+			traits = { 
+				guns_and_coffee 
+			}
+		}
+		
+		armalite = { #ArmaLite
+		
+			picture = Armalite_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 495
+					any_allied_country	= {
+						controls_state = 495
+					}
+				}
+			}
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+			traits = { 
+				small_arms_manufactuerer_2
+			}
+		}
+	}
+	# Industrial Concern #
+	industrial_concern = {
+		
+		idaho_national_laboratory = { #Idaho National Laboratory
+			
+			picture = Idaho_National_Laboratory_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 568
+					any_allied_country	= {
+						controls_state = 568
+					}
+				}
+			}
+			research_bonus = {
+				nuclear = 0.1
+				electronics = 0.05
+			}
+			traits = { 
+				nuclear_research_facility 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}	
+		
+		micron_technology = { #Micron Technology
+			
+			picture = Micron_Technology_Company
+			
+			cost = 100
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 65
+					any_allied_country	= {
+						controls_state = 65
+					}
+				}
+			}
+			research_bonus = {
+				electronics = 0.15
+			}
+			traits = { 
+				electronics_concern 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		
+		ww_clyde_company = { #W.W. Clyde Company
+			
+			picture = WW_Clyde_Company_Company
+			
+			cost = 100
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 411
+					any_allied_country	= {
+						controls_state = 411
+					}
+				}
+			}
+			research_bonus = {
+				industry = 0.15
+			}
+			traits = { 
+				construction_company 
+			}
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		
+		google = { #Google
+			
+			picture = Google_Company
+			
+			cost = 500
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 427
+					any_allied_country	= {
+						controls_state = 427
+					}
+				}
+			}
+			research_bonus = {
+				electronics = 0.25
+			}
+			traits = { 
+				 the_singularity
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		chevron_corporation = { #Chevron Corporation
+			
+			picture = Chevron_Corporation_Company
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 427
+					any_allied_country	= {
+						controls_state = 427
+					}
+				}
+			}
+			research_bonus = {
+				industry = 0.1
+				synth_resources = 0.1
+			}
+			traits = { 
+				 energy_company
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		granite_construction = { #Granite Construction
+			
+			picture = Granite_Construction_Company
+			
+			cost = 100
+			
+			allowed = {
+				original_tag = IDA
+			}
+			available = {
+				OR = {
+					controls_state = 427
+					any_allied_country	= {
+						controls_state = 427
+					}
+				}
+			}
+			research_bonus = {
+				industry = 0.15
+			}
+			traits = { 
+				 general_construction_company
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+}

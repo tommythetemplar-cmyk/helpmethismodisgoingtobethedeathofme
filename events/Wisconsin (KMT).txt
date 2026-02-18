@@ -1,0 +1,2094 @@
+add_namespace = wisconsin
+
+#!localisation:localisation/KMT_focus_l_english.yml
+
+# The State of Wisconsin focus event
+country_event = {
+	id = wisconsin.1
+	title = wisconsin.1.t
+	desc = wisconsin.1.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.1.a
+		ai_chance = {
+			factor = 1
+		}
+
+		add_political_power = 50
+		add_stability = 0.10
+	}
+
+	option = {
+		name = wisconsin.1.b
+		ai_chance = {
+			factor = 1
+		}
+		add_war_support = 0.05
+		add_stability = -0.05
+		custom_effect_tooltip = KMT_lead_from_the_front_tt
+		set_country_flag = KMT_lead_from_the_front_flag
+	}
+
+}
+
+
+# Meeting with Detroit focus event (DET prespective)
+country_event = {
+	id = wisconsin.2
+	title = wisconsin.2.t
+	desc = wisconsin.2.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.2.a
+		ai_chance = {
+			factor = 100
+		}
+		KMT = {
+            country_event = { id = wisconsin.3 hours = 12 }
+        }
+	}
+
+	option = {
+		name = wisconsin.2.b
+		ai_chance = {
+			factor = 0
+		}
+		KMT = {
+            country_event = { id = wisconsin.4 days = 1}
+        }
+	}
+
+}
+
+
+# Detroit Accepts Meeting
+country_event = {
+	id = wisconsin.3
+	title = wisconsin.3.t
+	desc = wisconsin.3.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.3.a
+		ai_chance = {
+			factor = 60
+		}
+		DET = {
+            country_event = { id = wisconsin.5 hours = 12}
+        }
+
+	}
+
+	option = {
+		name = wisconsin.3.b
+		ai_chance = {
+			factor = 40
+		}
+		
+		#if = { limit = { 155 = { is_owned_by = GLA } } 155 = { add_dynamic_modifier = { modifier = kmt_claimed_state } } }
+		#if = { limit = { 124 = { is_owned_by = GLA } } 124 = { add_dynamic_modifier = { modifier = kmt_claimed_state } } }
+		#if = { limit = { 195 = { is_owned_by = GLA } } 195 = { add_dynamic_modifier = { modifier = kmt_claimed_state } } }
+		#if = { limit = { 197 = { is_owned_by = GLA } } 197 = { add_dynamic_modifier = { modifier = kmt_claimed_state } } }
+		#if = { limit = { 198 = { is_owned_by = GLA } } 198 = { add_dynamic_modifier = { modifier = kmt_claimed_state } } }
+		#if = { limit = { 209 = { is_owned_by = GLA } } 209 = { add_dynamic_modifier = { modifier = kmt_claimed_state } } }
+		#I said not to do this. Very messy, spaghetti code! -Merf
+
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 155
+						state = 124
+						state = 195
+						state = 197
+						state = 198
+						state = 209
+					}
+				}
+				add_dynamic_modifier = { modifier = kmt_claimed_state }
+			}
+		}
+		#do this instead!
+
+		#if = { limit = { 152 = { is_owned_by = GLA } } 152 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 160 = { is_owned_by = GLA } } 160 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 161 = { is_owned_by = GLA } } 161 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 162 = { is_owned_by = GLA } } 162 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 190 = { is_owned_by = GLA } } 190 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 157 = { is_owned_by = GLA } } 157 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 208 = { is_owned_by = GLA } } 208 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 206 = { is_owned_by = GLA } } 206 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 204 = { is_owned_by = GLA } } 204 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+		#if = { limit = { 560 = { is_owned_by = GLA } } 560 = { add_dynamic_modifier = { modifier = det_claimed_state } } }
+
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 152
+						state = 160
+						state = 161
+						state = 162
+						state = 190
+						state = 157
+						state = 208
+						state = 206
+						state = 204
+						state = 560
+					}
+				}
+				add_dynamic_modifier = { modifier = det_claimed_state }
+			}
+		}
+
+
+    	DET = {
+            country_event = { id = wisconsin.7 hours = 12 }
+        }
+		create_faction = "Tomah Pact"
+		add_ideas = KMT_treaty_with_det
+	}
+
+}
+
+
+# Detroit Rejects Meeting
+country_event = {
+	id = wisconsin.4
+	title = wisconsin.4.t
+	desc = wisconsin.4.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.4.a
+		ai_chance = {
+		}
+		add_opinion_modifier = {
+			target = DET
+    		modifier = kmt_rejected_meeting
+		}
+	}
+
+}
+
+# Wisconsin wants Yoop
+country_event = {
+	id = wisconsin.5
+	title = wisconsin.5.t
+	desc = wisconsin.5.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.5.a
+		ai_chance = {
+			factor = 40
+		}
+		KMT = {
+            country_event = { id = wisconsin.6 hours = 12 }
+        }
+
+	}
+
+	option = {
+		name = wisconsin.5.b
+			ai_chance = {
+				factor = 40
+				modifier = {
+					factor = 90
+						NOT = {
+							OR = {
+								197 = { owner = GLA }
+								198 = { owner = GLA }
+								209 = { owner = GLA }
+							}
+						}
+				}
+		}
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 155
+						state = 124
+						state = 195
+						state = 197
+						state = 198
+						state = 209
+					}
+				}
+				add_dynamic_modifier = { modifier = kmt_claimed_state }
+			}
+		}
+		
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 160
+						state = 161
+						state = 162
+						state = 190
+						state = 157
+						state = 208
+						state = 206
+						state = 204
+						state = 560
+					}
+				}
+				add_dynamic_modifier = { modifier = det_claimed_state }
+			}
+		}
+		KMT = {
+            country_event = { id = wisconsin.8 hours = 12 }
+			create_faction = "Tomah Pact"
+        }
+		add_ideas = KMT_treaty_with_det
+	}
+
+}
+
+# DET refuses the Yoop deal
+country_event = {
+	id = wisconsin.6
+	title = wisconsin.6.t
+	desc = wisconsin.6.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.6.a
+		ai_chance = {
+			factor = 80
+		}
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 155
+						state = 124
+						state = 195
+						state = 197
+						state = 198
+						state = 209
+					}
+				}
+				add_dynamic_modifier = { modifier = kmt_claimed_state }
+			}
+		}
+		
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 152
+						state = 160
+						state = 161
+						state = 162
+						state = 190
+						state = 157
+						state = 208
+						state = 206
+						state = 204
+						state = 560
+					}
+				}
+				add_dynamic_modifier = { modifier = det_claimed_state }
+			}
+		}
+		DET = {
+            country_event = { id = wisconsin.9 hours = 12 }
+        }
+		create_faction = "Tomah Pact"
+		add_ideas = KMT_treaty_with_det
+	}
+
+	option = {
+		name = wisconsin.6.b
+		ai_chance = {
+			factor = 20
+		}
+		DET = {
+            country_event = { id = wisconsin.10 hours = 12 }
+        }	
+
+	}
+
+}
+
+# Glorious Negotiations
+country_event = {
+	id = wisconsin.7
+	title = wisconsin.7.t
+	desc = wisconsin.7.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.7.a
+		ai_chance = {
+		}
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 155
+						state = 124
+						state = 195
+						state = 197
+						state = 198
+						state = 209
+					}
+				}
+				add_dynamic_modifier = { modifier = kmt_claimed_state }
+			}
+		}
+
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 152
+						state = 160
+						state = 161
+						state = 162
+						state = 190
+						state = 157
+						state = 208
+						state = 206
+						state = 204
+						state = 560
+					}
+				}
+				add_dynamic_modifier = { modifier = det_claimed_state }
+			}
+		}
+		KMT = { add_to_faction = DET }
+		add_ideas = KMT_treaty_with_det
+	}
+
+}
+
+# DET accepts Yoop deal
+country_event = {
+	id = wisconsin.8
+	title = wisconsin.8.t
+	desc = wisconsin.8.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.8.a
+		ai_chance = {
+		}
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 155
+						state = 124
+						state = 195
+						state = 197
+						state = 198
+						state = 209
+						state = 152
+					}
+				}
+				add_dynamic_modifier = { modifier = kmt_claimed_state }
+			}
+		}
+		
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 160
+						state = 161
+						state = 162
+						state = 190
+						state = 157
+						state = 208
+						state = 206
+						state = 204
+						state = 560
+					}
+				}
+				add_dynamic_modifier = { modifier = det_claimed_state }
+			}
+		}
+		KMT = { add_to_faction = DET }
+		add_ideas = KMT_treaty_with_det
+	}
+
+}
+
+# KMT backs down
+country_event = {
+	id = wisconsin.9
+	title = wisconsin.9.t
+	desc = wisconsin.9.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.9.a
+		ai_chance = {
+		}
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 155
+						state = 124
+						state = 195
+						state = 197
+						state = 198
+						state = 209
+					}
+				}
+				add_dynamic_modifier = { modifier = kmt_claimed_state }
+			}
+		}
+		GLA = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 152
+						state = 160
+						state = 161
+						state = 162
+						state = 190
+						state = 157
+						state = 208
+						state = 206
+						state = 204
+						state = 560
+					}
+				}
+				add_dynamic_modifier = { modifier = det_claimed_state }
+			}
+		}
+		KMT = { add_to_faction = DET }
+		add_ideas = KMT_treaty_with_det
+	}
+
+}
+
+# KMT kills negotiations
+country_event = {
+	id = wisconsin.10
+	title = wisconsin.10.t
+	desc = wisconsin.10.d
+	picture = TBD 
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.10.a
+		ai_chance = {
+		}
+	}
+
+}
+
+# KMT transfer states to DET
+country_event = {
+    id = wisconsin.11
+    title = wisconsin.11.t
+    desc = wisconsin.11.d
+    picture = TBD 
+    is_triggered_only = yes
+	
+	option = {
+		name = wisconsin.11.a
+		ai_chance = {
+		}
+		KMT = {
+			every_owned_state = {
+				limit = {
+					has_dynamic_modifier = { modifier = det_claimed_state }
+				}
+				transfer_state_to = DET
+			}
+		}
+	}
+
+}
+
+# DET transfer states to KMT
+country_event = {
+    id = wisconsin.12
+    title = wisconsin.12.t
+    desc = wisconsin.12.d
+    picture = TBD 
+    is_triggered_only = yes
+
+	option = {
+		name = wisconsin.12.a
+		ai_chance = {
+		}
+		DET = {
+			every_owned_state = {
+				limit = {
+					has_dynamic_modifier = { modifier = kmt_claimed_state }
+				}
+				transfer_state_to = KMT
+			}
+		}
+	}
+
+}
+
+# Raid GLA
+country_event = {
+	id = wisconsin.13
+	title = wisconsin.13.t
+	desc = wisconsin.13.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.13.a
+		ai_chance = {
+			factor = 50
+		}
+		add_political_power = 50
+		add_stability = 0.05
+	}
+
+	option = {
+		name = wisconsin.13.b
+		ai_chance = {
+			factor = 20
+		}
+		custom_effect_tooltip = KMT_could_go_either_way_tt
+		add_political_power = -50
+		add_command_power = -25
+		add_manpower = -1000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -250
+			producer = KMT
+		}
+		hidden_effect = {
+			random_list = {
+				50 = { country_event = { id = wisconsin.14 days = 20 } }
+				50 = { country_event = { id = wisconsin.15 days = 20 } }
+			}
+		}
+	}
+
+	option = {
+		name = wisconsin.13.c
+		ai_chance = {
+			factor = 30
+		}
+		custom_effect_tooltip = KMT_better_chances_tt
+		add_political_power = -75
+		add_command_power = -50
+		add_stability = -0.05
+		add_war_support = 0.05
+		add_manpower = -2500
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -1000
+			producer = KMT
+		}
+		hidden_effect = {
+			random_list = {
+				75 = { country_event = { id = wisconsin.14 days = 20 } }
+				25 = { country_event = { id = wisconsin.15 days = 20 } }
+			}
+		}
+	}
+
+}
+
+# Succesfull raid
+country_event = {
+	id = wisconsin.14
+	title = wisconsin.14.t
+	desc = wisconsin.14.d
+	picture = TBD 
+	is_triggered_only = yes	
+	mean_time_to_happen = {
+		days = 20
+	}
+
+	option = {
+		name = wisconsin.14.a
+		ai_chance = {
+		}
+		add_stability = 0.05
+		add_war_support = 0.05
+		add_manpower = 750
+		army_experience = 50
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+			producer = GLA
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 250
+			producer = GLA
+		}
+		GLA = { country_event = wisconsin.16 }
+
+	}
+
+}
+
+# Unsiccesfull Raid
+country_event = {
+	id = wisconsin.15
+	title = wisconsin.15.t
+	desc = wisconsin.15.d
+	picture = TBD 
+	is_triggered_only = yes	
+	mean_time_to_happen = {
+		days = 20
+	}
+
+	option = {
+		name = wisconsin.15.a
+		ai_chance = {
+		}
+		add_stability = -0.05
+		add_political_power = -50
+		add_manpower = 200
+		army_experience = 5
+		GLA = { country_event = wisconsin.17 }
+
+	}
+
+}
+
+# Succesfull Raid (GLA prespective)
+country_event = {
+	id = wisconsin.16
+	title = wisconsin.16.t
+	desc = wisconsin.16.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.16.a
+		add_stability = -0.05
+		add_manpower = -2000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -2000
+			producer = GLA
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = -250
+			producer = GLA
+		}
+
+	}
+
+}
+
+# Unsuccesfull Raid (GLA prespective)
+country_event = {
+	id = wisconsin.17
+	title = wisconsin.17.t
+	desc = wisconsin.17.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.17.a
+		ai_chance = {
+		}
+		add_stability = 0.05
+		add_political_power = 25
+		add_manpower = -300
+		army_experience = 5
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 100
+			producer = KMT
+		}
+
+	}
+
+}
+
+# What to do with militant militia
+country_event = {
+	id = wisconsin.18
+	title = wisconsin.18.t
+	desc = wisconsin.18.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.18.a
+		ai_chance = {
+			factor = 7
+		}
+		swap_ideas = {
+			remove_idea = KMT_weather_underground_militia
+			add_idea = KMT_weather_underground_militia_1
+		}
+		106 = {
+			create_unit = {
+    			division = "name = \"'Commune' Unit\" division_template = \"Weathermen Militia\" start_experience_factor = 0"
+    			owner = KMT
+			}
+			create_unit = {
+    			division = "name = \"'Jailbreak' Unit\" division_template = \"Weathermen Militia\" start_experience_factor = 0"
+    			owner = KMT
+			}
+			create_unit = {
+    			division = "name = \"'Utopia' Unit\" division_template = \"Weathermen Militia\" start_experience_factor = 0"
+    			owner = KMT
+			}
+		}
+		add_units_to_division_template = {
+    		template_name = "Weathermen Militia"
+   			regiments = {
+     			militia = 0
+        		militia = 1
+				militia = 1
+    		}
+	
+		}
+
+	}
+
+	option = {
+		name = wisconsin.18.b
+		ai_chance = {
+			factor = 3
+		}
+		add_political_power = 100
+		add_stability = 0.05
+	}
+
+}
+
+# Assessing the future
+country_event = {
+	id = wisconsin.19
+	title = wisconsin.19.t
+	desc = wisconsin.19.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.19.a
+		ai_chance = {
+		}
+		swap_ideas = {
+			remove_idea = KMT_coalition_of_the_willing
+			add_idea = KMT_coalition_of_the_willing_1
+		}
+
+	}
+
+}
+
+# disband the militia (if you didnt empower earlier)
+country_event = {
+	id = wisconsin.20
+	title = wisconsin.20.t
+	desc = wisconsin.20.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.20.a
+		ai_chance = {
+		}
+		remove_ideas = {
+			idea = KMT_weather_underground_militia
+		}
+		delete_unit_template_and_units = {
+			division_template = "Weathermen Militia"
+			disband = yes
+		}
+		add_stability = -0.05
+		retire_character = KMT_Bill_Ayers
+		retire_character = KMT_Bernardine_Dohrn
+	}
+}
+
+# disband the militia (if you empowered them earlier - causes small civil war)
+country_event = {
+	id = wisconsin.21
+	title = wisconsin.21.t
+	desc = wisconsin.21.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.21.a
+		ai_chance = {
+		}
+		if = {
+			limit = {
+				owns_state = 195
+			}
+			start_civil_war = {
+	    		ideology = authoritarian_left
+	    		#size = 0.1
+				capital = 195
+				states = all
+				#keep_unit_leaders = TODO
+				army_ratio = 0
+				states_filter = {
+					OR = {
+					   	state = 195
+					   	state = 197
+					   	state = 198
+					   	state = 209
+					}
+					is_controlled_by = ROOT
+				}
+				hidden_effect = { country_event = wisconsin.22 }
+				PREV = {
+					KMT_Bill_Ayers = {
+					    set_nationality = PREV.PREV			# Transfers to breakaway
+					}
+				}
+				PREV = {
+					KMT_Bernardine_Dohrn = {
+					    set_nationality = PREV.PREV			# Transfers to breakaway
+					}
+				}
+				PREV = {
+					KMT_Brandon_Johnson = {
+				    	set_nationality = PREV.PREV			# Transfers to breakaway
+					}
+				}		
+			}
+
+			hidden_effect = {
+				random_other_country = {
+					limit = {
+						original_tag = KMT
+						has_government = authoritarian_left
+					}
+					set_stability = 0.9
+					set_war_support = 0.9
+					load_oob = "KMT_civil_war"
+					unlock_national_focus = KMT_weathermen_coup					
+				}
+				
+
+			}
+
+			remove_ideas = {
+				idea = KMT_weather_underground_militia_1
+			}
+
+			delete_unit_template_and_units = {
+				division_template = "Weathermen Militia"
+				disband = no
+			}	
+		}
+
+		else = {
+			add_stability = -0.15
+			delete_unit_template_and_units = {
+				division_template = "Weathermen Militia"
+				disband = no
+			}
+			remove_ideas = {
+				idea = KMT_weather_underground_militia_1
+			}
+		}
+		
+	}
+
+}
+
+# random event so the breakaway tag in civil war gets cores on its territory (it was not working in main event, so did it separated)
+country_event = {
+	id = wisconsin.22
+	title = wisconsin.22.t
+	desc = wisconsin.22.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.22.a
+		ai_chance = {
+		}
+		every_owned_state = {
+			add_core_of = ROOT
+		}
+	}
+}
+
+
+# election
+country_event = {
+	id = wisconsin.23
+	title = wisconsin.23.t
+	desc = wisconsin.23.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.23.a
+		ai_chance = {
+			factor = 1
+		}
+		hidden_effect = { 
+			KMT_Ron_Johnson = { 
+				promote_character = yes
+			}
+		}
+		set_politics = {
+    		ruling_party = republican
+			elections_allowed = no
+		}
+	}
+		
+	option = {
+		name = wisconsin.23.b
+		ai_chance = {
+			factor = 1
+		}
+		hidden_effect = { 
+			KMT_Ron_Johnson = { 
+				promote_character = yes
+			}
+		}
+		set_politics = {
+			ruling_party = democrat
+    		elections_allowed = no
+		}
+	}
+}
+
+# election: trump interferes
+country_event = {
+	id = wisconsin.24
+	title = wisconsin.24.t
+	desc = wisconsin.24.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.24.a
+		ai_chance = {
+		}
+		KMT_Ron_Johnson = { 
+			promote_character = yes
+		}
+		set_politics = {
+			ruling_party = republican
+    		elections_allowed = no
+		}
+		
+	}
+}
+
+# join big bois (Big Bois prespective)
+country_event = {
+	id = wisconsin.25
+	title = wisconsin.25.t
+	desc = wisconsin.25.d
+	picture = TBD 
+	is_triggered_only = yes	
+
+	option = {
+		name = wisconsin.25.a
+		ai_chance = { factor = 200 }
+		add_to_faction = FROM
+		puppet = KMT
+		FROM = { country_event = { id = wisconsin.26 } }
+
+	}
+}
+
+# big bois accept us in faction
+country_event = {
+	id = wisconsin.26
+	title = wisconsin.26.t
+	desc = wisconsin.26.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.26.a
+	}
+}
+
+# ask for northen counties (trump / biden prespective)
+country_event = {
+	id = wisconsin.27
+	title = wisconsin.27.t
+	desc = wisconsin.27.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.27.a
+		KMT = {
+			transfer_state = 104
+			transfer_state = 676
+		}
+	}
+}
+
+# rust belt mandate (trump / biden prespective)
+country_event = {
+	id = wisconsin.28
+	title = wisconsin.28.t
+	desc = wisconsin.28.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.28.a
+		KMT = {
+			add_state_core = 152
+			add_state_core = 160
+			add_state_core = 161
+			add_state_core = 162
+			add_state_core = 130
+			add_state_core = 153
+			add_state_core = 165
+			add_state_core = 157
+			add_state_core = 190
+			add_state_core = 208
+			add_state_core = 206
+			add_state_core = 161
+			add_state_core = 559
+			add_state_core = 204
+			add_state_core = 209
+			add_state_core = 198
+			add_state_core = 197
+			country_event = wisconsin.29
+		}
+	}
+}
+
+# rust belt mandate
+country_event = {
+	id = wisconsin.29
+	title = wisconsin.29.t
+	desc = wisconsin.29.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.29.a
+		set_cosmetic_tag = KMT_rust_belt_mandate
+		custom_effect_tooltip = KMT_gained_cores_rust_belt_tt
+	}
+}
+
+# abortion ban
+country_event = {
+	id = wisconsin.30
+	title = wisconsin.30.t
+	desc = wisconsin.30.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.30.a
+		ai_chance = {
+			factor = 6
+		}
+		add_ideas = KMT_abortion_complete_ban
+	}
+
+	option = {
+		name = wisconsin.30.b
+		ai_chance = {
+			factor = 4
+		}
+		add_ideas = KMT_abortion_partial_ban
+	}
+}
+
+# lumber
+country_event = {
+	id = wisconsin.31
+	title = wisconsin.31.t
+	desc = wisconsin.31.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.31.a
+		ai_chance = {
+			factor = 2
+		}
+		add_stability = 0.05
+		add_political_power = -75
+	}
+
+	option = {
+		name = wisconsin.31.b
+		ai_chance = {
+			factor = 6
+		}
+		random_owned_state = {
+			limit = { is_core_of = KMT }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+			    type = industrial_complex
+			    level = 1
+			    instant_build = yes
+			}
+		}
+	}
+
+	option = {
+		name = wisconsin.31.c
+		ai_chance = {
+			factor = 2
+		}
+		add_stability = -0.05
+		add_political_power = 75
+		random_owned_state = {
+			limit = { is_core_of = KMT }
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+			    type = industrial_complex
+			    level = 3
+			    instant_build = yes
+			}
+		}
+	}
+}
+
+# flop fair
+country_event = {
+	id = wisconsin.32
+	title = wisconsin.32.t
+	desc = wisconsin.32.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.32.a
+		add_stability = -0.05
+		add_political_power = 50
+		add_tech_bonus = {
+    		bonus = 0.5
+		    uses = 2
+ 	 	    category = electronics
+		}
+		add_tech_bonus = {
+    		bonus = 0.75
+		    uses = 1
+ 	 	    category = industry
+		}
+	}
+}
+
+# normal fair
+country_event = {
+	id = wisconsin.33
+	title = wisconsin.33.t
+	desc = wisconsin.33.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.33.a
+		add_stability = 0.05
+		add_political_power = 100
+		add_tech_bonus = {
+    		bonus = 0.75
+		    uses = 3
+ 	 	    category = electronics
+		}
+		add_tech_bonus = {
+    		bonus = 2
+		    uses = 2
+ 	 	    category = industry
+		}
+		add_tech_bonus = {
+    		bonus = 1
+		    uses = 3
+ 	 	    category = infantry_equipment
+		}
+	}
+}
+
+# great fair
+country_event = {
+	id = wisconsin.34
+	title = wisconsin.34.t
+	desc = wisconsin.34.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.34.a
+		add_stability = 0.1
+		add_political_power = 200
+		add_tech_bonus = {
+    		bonus = 1
+		    uses = 4
+ 	 	    category = electronics
+		}
+		add_tech_bonus = {
+    		bonus = 2.5
+		    uses = 3
+ 	 	    category = industry
+		}
+		add_tech_bonus = {
+    		bonus = 1.5
+		    uses = 4
+ 	 	    category = infantry_weapons
+		}
+		add_tech_bonus = {
+    		bonus = 0.5
+		    uses = 2
+ 	 	    category = artillery
+		}
+		add_tech_bonus = {
+    		bonus = 1
+		    uses = 1
+ 	 	    category = excavation_tech
+		}
+	}
+}
+
+# counter-revolution
+country_event = {
+	id = wisconsin.35
+	title = wisconsin.35.t
+	desc = wisconsin.35.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.35.a
+		ai_chance = {
+			factor = 1
+		}
+		custom_effect_tooltip = KMT_play_as_revolution_tt
+		hidden_effect = {
+			start_civil_war = {
+				ideology = autocratic
+				#size = 0.1
+				capital = 106
+				states = all
+				#keep_unit_leaders = TODO
+				army_ratio = 0
+				states_filter = {
+					OR = {
+						state = 106
+						state = 676
+					}
+					is_controlled_by = ROOT
+				}
+				
+				#load_focus_tree = generic_focus
+
+				PREV = {  # Original country
+					KMT_steven_m_anderson = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway	
+					}
+					KMT_micheal_hagee = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_hope_skibitsky = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Mark_E_Anderson = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Sandra_A_Gregory = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Robert_Neller = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_James_Cartwright = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Daniel_P_Leaf = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+				}		
+			}
+
+			hidden_effect = {
+				random_other_country = {
+					limit = {
+						original_tag = KMT
+						has_government = autocratic
+					}
+					set_stability = 0.4
+					set_war_support = 0.6
+					load_oob = "KMT_counter_revolution"
+					delete_unit_template_and_units = {
+						division_template = "Weathermen Militia"
+						disband = no
+					}
+					delete_unit_template_and_units = {
+						division_template = "Brigade of the Willing"
+						disband = no
+					}
+					delete_unit_template_and_units = {
+						division_template = "Interforce Rapid Division"
+						disband = no
+					}
+					complete_national_focus = KMT_start_the_counter_revolution
+					
+					set_popularities = {
+						autocratic = 45
+						libertarian_right = 30
+						republican = 15
+						democrat = 10
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = wisconsin.35.b
+		ai_chance = {
+			factor = 0
+		}
+		custom_effect_tooltip = KMT_play_as_counter_revolution_tt
+		custom_effect_tooltip = unfinished_content_warning_tooltip
+		hidden_effect = {
+			set_capital = {
+				state = 106
+				remember_old_capital = yes
+			}
+			set_politics = {
+				ruling_party = autocratic
+				elections_allowed = no
+			}
+			#load_focus_tree = generic_focus
+			start_civil_war = {
+				ideology = authoritarian_left
+				#size = 0.1
+				#capital = 195
+				states = all
+				#keep_unit_leaders = TODO
+				army_ratio = 0
+				states_filter = {
+					NOT = {
+						state = 106
+						state = 676
+					}
+					is_controlled_by = ROOT
+				}
+				
+				PREV = {  # Original country
+					KMT_Satya_Rhodes_Conway = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway	
+					}
+					KMT_Brandon_Johnson = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Bill_Ayers = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Bernardine_Dohrn = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Gwen_Moore = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Bob_Dylan = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+					KMT_Mark_Ruffalo = { # Character
+						set_nationality = PREV.PREV
+						# Transfers to breakaway
+					}
+				}		
+			}
+
+			set_popularities = {
+				autocratic = 45
+				libertarian_right = 30
+				republican = 15
+				democrat = 10
+			}
+
+			complete_national_focus = KMT_start_the_counter_revolution
+			set_stability = 0.4
+			set_war_support = 0.6	
+			load_oob = "KMT_counter_revolution"
+			delete_unit_template_and_units = {
+				division_template = "Weathermen Militia"
+				disband = no
+			}
+			delete_unit_template_and_units = {
+				division_template = "Brigade of the Willing"
+				disband = no
+			}
+			delete_unit_template_and_units = {
+				division_template = "Interforce Rapid Division"
+				disband = no
+			}
+
+			random_other_country = {
+				limit = {
+					original_tag = KMT
+					has_government = authoritarian_left
+				}
+				set_stability = 0.4
+				set_war_support = 0.6
+				load_oob = "KMT_revolution"
+			}
+		}
+	}
+}
+
+# new capital
+country_event = {
+	id = wisconsin.36
+	title = wisconsin.36.t
+	desc = wisconsin.36.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.36.a
+		ai_chance = {
+			factor = 40
+		}
+		add_stability = 0.05
+	}
+
+	option = {
+		name = wisconsin.36.b
+		ai_chance = {
+			factor = 40
+		}
+		trigger = {
+			owns_state = 195
+		}
+		set_capital = {
+			state = 195
+			remember_old_capital = no
+		}
+		add_political_power = 50
+	}
+
+	option = {
+		name = wisconsin.36.c
+		ai_chance = {
+			factor = 60
+		}
+		trigger = {
+			owns_state = 198
+		}
+		set_capital = {
+			state = 198
+			remember_old_capital = no
+		}
+		add_war_support = 0.05
+	}
+}
+
+
+# annex DET (DET prespective)
+country_event = {
+	id = wisconsin.37
+	title = wisconsin.37.t
+	desc = wisconsin.37.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.37.a
+		ai_chance = {
+			factor = 500
+			modifier = {
+                factor = 0
+                has_government = authoritarian_left
+            }
+		}
+		KMT = { 
+			create_wargoal = {
+				type = annex_everything
+				target = DET
+			}
+			country_event = wisconsin.38
+		}
+	}
+
+	option = {
+		name = wisconsin.37.b
+		ai_chance = {
+			factor = 1
+		}
+		KMT = {
+			annex_country = {
+    			target = DET
+			}
+			country_event = wisconsin.39
+		}		
+	}
+}
+
+# DET rejects aneexation
+country_event = {
+	id = wisconsin.38
+	title = wisconsin.38.t
+	desc = wisconsin.38.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.38.a
+		ai_chance = {
+			factor = 1
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = DET
+		}
+	}
+}
+
+# DET acepts aneexation
+country_event = {
+	id = wisconsin.39
+	title = wisconsin.39.t
+	desc = wisconsin.39.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.39.a
+		ai_chance = {
+			factor = 1
+		}
+		add_stability = 0.05
+	}
+}
+
+# KMT wants to join bern (bern prespective)
+country_event = {
+	id = wisconsin.40
+	title = wisconsin.40.t
+	desc = wisconsin.40.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.40.a
+		ai_chance = {
+			factor = 200
+		}
+		add_to_faction = FROM
+		FROM = { country_event = { id = wisconsin.41 } }
+		FROM = {
+			add_ai_strategy = {
+				type = alliance
+				id = "PRA"
+				value = 200
+			}
+		}
+
+	}
+	option = {
+		name = wisconsin.40.b
+		ai_chance = {
+			factor = 1
+		}
+		FROM = { country_event = { id = wisconsin.42 } }
+	}
+}
+
+# bern wants us
+country_event = {
+	id = wisconsin.41
+	title = wisconsin.41.t
+	desc = wisconsin.41.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.41.a
+		ai_chance = {
+			factor = 1
+		}
+		FROM = {
+			add_ai_strategy = {
+				type = alliance
+				id = "KMT"
+				value = 200
+			}
+		}
+	}
+}
+
+# bern dont wants us
+country_event = {
+	id = wisconsin.42
+	title = wisconsin.42.t
+	desc = wisconsin.42.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.42.a
+		ai_chance = {
+			factor = 1
+		}
+		add_war_support = 0.1
+	}
+}
+
+# Ice Legion ultimatum
+country_event = {
+	id = wisconsin.43
+	title = wisconsin.43.t
+	desc = wisconsin.43.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = { days = 2 }
+
+	option = {
+		name = wisconsin.43.a
+		ai_chance = {
+			factor = 1
+		}
+		KMT = { country_event = { id = wisconsin.44 days = 1 } }
+	}
+	option = {
+		name = wisconsin.43.b
+		ai_chance = {
+			factor = 50
+		}
+		676 = { transfer_state_to = KMT }
+		KMT = { country_event = { id = wisconsin.45 days = 1 } }
+	}
+}
+
+# mil rejects ultimatum
+country_event = {
+	id = wisconsin.44
+	title = wisconsin.44.t
+	desc = wisconsin.44.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = wisconsin.44.a
+		ai_chance = {
+			factor = 1
+		}
+		start_border_war = {
+			change_state_after_war = yes
+			attacker = {
+				state = 106
+				num_provinces = 1
+				on_win = wisconsin.45
+				on_lose = wisconsin.46
+				modifier = 0.1
+			}	
+			defender = {
+				state = 676
+				num_provinces = 1
+				on_win = wisconsin.46
+				on_lose = wisconsin.45
+			}
+		}
+	}
+	option = {
+		name = wisconsin.44.b
+		ai_chance = {
+			factor = 1
+		}
+		add_stability = -0.05
+	}
+}
+
+# mil accepts ultimatum
+country_event = {
+	id = wisconsin.45
+	title = wisconsin.45.t
+	desc = wisconsin.45.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = wisconsin.45.a
+		ai_chance = {
+			factor = 1
+		}
+		
+	}
+}
+
+# wisconsin vicorry
+country_event = {
+	id = wisconsin.46
+	title = wisconsin.46.t
+	desc = wisconsin.46.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = wisconsin.46.a
+		ai_chance = {
+			factor = 1
+		}
+		
+	}
+}
+
+# wisconsin defeat
+country_event = {
+	id = wisconsin.47
+	title = wisconsin.47.t
+	desc = wisconsin.47.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = wisconsin.47.a
+		ai_chance = {
+			factor = 1
+		}
+		
+	}
+}
+
+# join trump?
+country_event = {
+	id = wisconsin.48
+	title = wisconsin.48.t
+	desc = wisconsin.48.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.48.a
+		ai_chance = {
+			factor = 200
+		}
+		add_to_faction = FROM
+		FROM = { country_event = { id = wisconsin.49 } }
+		FROM = {
+			add_ai_strategy = {
+				type = alliance
+				id = "USA"
+				value = 200
+			}
+		}
+
+	}
+	option = {
+		name = wisconsin.48.b
+		ai_chance = {
+			factor = 1
+		}
+		FROM = { country_event = { id = wisconsin.50 } }
+	}
+}
+
+# pb wants us
+country_event = {
+	id = wisconsin.49
+	title = wisconsin.49.t
+	desc = wisconsin.49.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.49.a
+		ai_chance = {
+			factor = 1
+		}
+		FROM = {
+			add_ai_strategy = {
+				type = alliance
+				id = "KMT"
+				value = 200
+			}
+		}
+	}
+}
+
+# pb dont wants us
+country_event = {
+	id = wisconsin.50
+	title = wisconsin.50.t
+	desc = wisconsin.50.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.50.a
+		ai_chance = {
+			factor = 1
+		}
+		add_war_support = 0.1
+	}
+}
+
+# join fra?
+country_event = {
+	id = wisconsin.51
+	title = wisconsin.51.t
+	desc = wisconsin.51.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.51.a
+		ai_chance = {
+			factor = 200
+		}
+		add_to_faction = FROM
+		FROM = { country_event = { id = wisconsin.52 } }
+		FROM = {
+			add_ai_strategy = {
+				type = alliance
+				id = "FRA"
+				value = 200
+			}
+		}
+
+	}
+	option = {
+		name = wisconsin.51.b
+		ai_chance = {
+			factor = 1
+		}
+		FROM = { country_event = { id = wisconsin.53 } }
+	}
+}
+
+# fra wants us
+country_event = {
+	id = wisconsin.52
+	title = wisconsin.52.t
+	desc = wisconsin.52.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.52.a
+		ai_chance = {
+			factor = 1
+		}
+		FROM = {
+			add_ai_strategy = {
+				type = alliance
+				id = "KMT"
+				value = 200
+			}
+		}
+	}
+}
+
+# fra dont wants us
+country_event = {
+	id = wisconsin.53
+	title = wisconsin.53.t
+	desc = wisconsin.53.d
+	picture = TBD
+
+	is_triggered_only = yes
+
+	option = {
+		name = wisconsin.53.a
+		ai_chance = {
+			factor = 1
+		}
+		add_war_support = 0.1
+		uncomplete_national_focus = {
+			focus = KMT_join_fra
+			refund_political_power = no
+		}
+		complete_national_focus = KMT_cinematic_states_of_america
+	}
+}
+
+# pope visit
+country_event = {
+	id = wisconsin.54
+	title = wisconsin.54.t
+	desc = wisconsin.54.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.54.a
+		ai_chance = {
+			factor = 200
+		}
+		add_political_power = 25
+		add_stability = 0.15
+	}
+}
+
+# popal plan
+country_event = {
+	id = wisconsin.55
+	title = wisconsin.55.t
+	desc = wisconsin.55.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.55.a
+		trigger = {
+			NOT = {
+				has_completed_focus = KMT_president_ryan
+				has_completed_focus = KMT_wsc_coup
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+		set_country_flag = KMT_papal_plan_accepted
+		add_stability = -0.05
+	}
+	option = {
+		name = wisconsin.55.b
+		ai_chance = {
+			factor = 1
+		}
+		add_political_power = 25
+		if = {
+			limit = {
+				has_completed_focus = KMT_wsc_coup
+			}
+			add_stability = 0.1
+		}
+		else = {
+			add_power_balance_value = {
+				id = KMT_judicial_bop
+				value = -0.1
+				tooltip_side = executive_authority
+			}
+		}		
+	}
+}
+
+# papal leadership
+country_event = {
+	id = wisconsin.56
+	title = wisconsin.56.t
+	desc = wisconsin.56.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.56.a
+		KMT_Raymond_Leo_Burke = { 
+					promote_character = yes
+				}
+		set_politics = {
+    		ruling_party = autocratic
+			elections_allowed = no
+		}
+	}
+	option = {
+		name = wisconsin.56.b
+		ai_chance = {
+			factor = 1
+		}
+		KMT_Robert_Prevost = { 
+					promote_character = yes
+				}
+		set_politics = {
+    		ruling_party = autocratic
+			elections_allowed = no
+		}
+		hidden_effect = {
+			country_event = { id = wisconsin.57 days = 220 }
+		}
+	}
+}
+
+# prevost someone else
+country_event = {
+	id = wisconsin.57
+	title = wisconsin.57.t
+	desc = wisconsin.57.d
+	picture = TBD
+
+	is_triggered_only = yes
+	mean_time_to_happen = {
+    	days = 2
+	}
+	option = {
+		name = wisconsin.57.a
+		add_country_leader_trait = KMT_meant_for_something_greater
+	}
+}

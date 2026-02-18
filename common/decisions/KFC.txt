@@ -1,0 +1,1044 @@
+KFC_resistance_category = {
+
+	KFC_uprising_mission = {
+
+		icon = GFX_Colonel_Sanders_Decisions
+
+		allowed = {
+			always = no
+		}
+		available = {
+			has_completed_focus = KFC_time_is_right
+		}
+		visible = {
+			original_tag = KFC
+			has_completed_focus = KFC_state_beneath_his_feet
+		}
+
+
+		is_good = no
+
+		days_mission_timeout = 264
+
+		timeout_effect = {
+			add_stability = -0.10
+			country_event = { id = kentucky.1 }
+		}
+
+		complete_effect = {
+			add_stability = 0.10
+		}
+
+
+	}
+
+}
+KFC_colonel_category = {
+
+	KFC_uprising_mission2 = {
+
+		icon = GFX_Colonel_Sanders_Decisions
+
+		allowed = {
+			always = no
+		}
+		available = {
+			has_completed_focus = KFC_annihilate_resistance
+		}
+		visible = {
+			original_tag = KFC
+			has_completed_focus = KFC_a_state_untamed
+		}
+
+
+		is_good = no
+
+		days_mission_timeout = 264
+
+		timeout_effect = {
+			add_stability = -0.10
+			country_event = { id = kentucky.20 }
+		}
+
+		complete_effect = {
+			add_stability = 0.10
+		}
+
+
+	}
+
+}
+KFC_heimbachs_raids_category = {
+
+	KFC_heimbach_raid_mission = {
+
+		icon = generic_civil_support
+
+		allowed = {
+			always = no
+		}
+		available = {
+			has_war = yes
+		}
+		visible = {
+		    AND = {
+			original_tag = KFC
+			has_country_flag = KFC_Heimbach_Raiding_Look_Out
+			}
+		}
+		
+		activation = {
+		    always = no #triggered by event
+		}
+
+		is_good = no
+
+		days_mission_timeout = 35
+
+		timeout_effect = {
+			every_state = {
+				limit = {
+					is_owned_by = KFC
+				}
+				damage_building = {
+				    type = infrastructure
+				    damage = 1
+				}
+			}
+			activate_mission = KFC_heimbach_raid_mission
+		}
+
+		complete_effect = {
+			add_stability = 0.25
+			add_political_power = 70
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = -0.30
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.30
+			}
+			clr_country_flag = KFC_Heimbach_Raiding_Look_Out
+		}
+
+
+	}
+	KFC_Increase_Patrols = {
+
+		icon = generic_ignite_civil_war
+		
+        available = {
+            original_tag = KFC
+		}
+		visible = {
+			has_country_flag = KFC_Heimbach_Raiding_Look_Out
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		days_remove = 25
+		
+		cost = 20
+		
+		is_good = no
+
+		complete_effect = {
+		    add_days_mission_timeout = {
+			    mission = KFC_heimbach_raid_mission
+			    days = 10
+			}
+		}
+
+		
+	}
+	KFC_Raid_Homes_of_Suspected_Partisans = {
+
+		icon = generic_ignite_civil_war
+		
+        available = {
+            original_tag = KFC
+		}
+		visible = {
+			has_country_flag = KFC_Heimbach_Raiding_Look_Out
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		days_remove = 20
+		
+		cost = 35
+		
+		is_good = no
+
+		complete_effect = {
+		    add_stability = -0.05
+			add_war_support = -0.08
+		    add_days_mission_timeout = {
+			    mission = KFC_heimbach_raid_mission
+			    days = 15
+			}
+		}
+
+		
+	}
+	KFC_Raid_Partisan_Bases = {
+
+		icon = generic_ignite_civil_war
+		
+        available = {
+            original_tag = KFC
+		}
+		visible = {
+			has_country_flag = KFC_Heimbach_Raiding_Look_Out
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		days_remove = 30
+		
+		cost = 75
+		
+		is_good = no
+
+		complete_effect = {
+		    add_political_power = 20
+		    add_days_mission_timeout = {
+			    mission = KFC_heimbach_raid_mission
+			    days = 20
+			}
+		}
+	}
+}
+
+#########################COMMIE KENTUCKY##########################
+KFC_Communist_decisions = {
+
+	KFC_Raise_Popular_Support = {
+	
+	    priority = 50
+
+		icon = GFX_Raise_Popular_Support
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 80
+		
+		cost = 20
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_timed_idea = {
+			    idea = KFC_Support
+				days = 42
+			}
+		}
+	}
+	KFC_Mobilize_Volunteers = {
+	    
+		priority = 50
+
+		icon = GFX_Mobilize_Volunteers
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 31
+		
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		remove_effect = {
+			575 = {
+				create_unit = {
+					division = "name = \"Kentucky Peoples Volunteers\" division_template = \"Kentucky Peoples Volunteers\" start_experience_factor = 0.0" 
+					owner = PREV
+				}
+			}
+			575 = {
+				create_unit = {
+					division = "name = \"Kentucky Peoples Volunteers\" division_template = \"Kentucky Peoples Volunteers\" start_experience_factor = 0.0" 
+					owner = PREV
+				}
+			}
+			custom_effect_tooltip = sky_disband_loc
+		}
+	}
+	KFC_Saboteur_Operations = {
+	
+	    priority = 50
+
+		icon = GFX_Saboteur_Operations
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 31
+		
+		cost = 20
+		
+		#remove effect and complete effect
+		
+		remove_effect = {
+		    every_country = {
+			    limit = {
+					AND = {
+					    original_tag = KFC
+						NOT = {
+						    has_cosmetic_tag = SKY
+						}
+					}
+				}
+				country_event = { 
+				    id = kentucky.37
+					days = 7 
+				}
+			}
+		}
+	}
+	KFC_Supply_Raids = {
+	
+	    priority = 50
+
+		icon = GFX_Supply_Raids
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 21
+		
+		cost = 15
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    every_country = {
+			    limit = {
+					AND = {
+					    original_tag = KFC
+						NOT = {
+						    has_cosmetic_tag = SKY
+						}
+					}
+				}
+				country_event = { 
+				    id = kentucky.35 
+					days = 7 
+				}
+			}
+		}
+	}
+	Black_Market_Dealings = {
+	
+	    priority = 50
+
+		icon = GFX_Black_Market_Dealings
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 21
+		
+		cost = 30
+		
+		#remove effect and complete effect
+		
+		remove_effect = {
+		    country_event = { 
+				id = kentucky.38
+				days = 0 
+			}
+		   
+		}
+	}
+	KFC_Digging_In = {
+	
+	    priority = 50
+
+		icon = GFX_Digging_In
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 120
+		
+		cost = 15
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_timed_idea = {
+				idea = KFC_Trench_Battle
+				days = 75
+		    }
+		}
+	}
+	KFC_Guerrilla_WarfareSKY = {
+	
+	    priority = 50
+
+		icon = GFX_Book_of_Guerilla_Warfare
+		
+        available = {
+		    AND = {
+                original_tag = KFC
+				has_war = yes
+			}
+		}
+		visible = {
+			has_country_flag = KFC_Commies
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#days until can take decision again // days_remove = 2
+		
+		#days until decision returns to view? // days_re_enable = 2
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 120
+		
+		cost = 15
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_timed_idea = {
+				idea = KFC_Guerrilla_Warfare
+				days = 93
+		    }
+		}
+	}
+}
+
+KFC_Economic_Council_decisions = {
+
+	KFC_Establish_Market_Socialism = {
+	
+	    priority = 50
+
+		icon = GFX_Market_Socialism
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Create_Peoples_Economic_Council
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		#days_remove = 70
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_ideas = KFC_market_socialism
+		}
+	}
+	KFC_Reopening_the_mines = {
+	
+	    priority = 50
+
+		icon = GFX_reopen_the_mines
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Create_Peoples_Economic_Council
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 125
+				
+		cost = 250
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_stability = -0.15
+		}
+		
+		remove_effect = {
+		    country_event = { id = kentucky.40 }
+			
+		}
+	}
+	KFC_institute_production_quotas = {
+	
+	    priority = 50
+
+		icon = GFX_Production_Quotas
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Create_Peoples_Economic_Council
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		days_remove = 180
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_timed_idea = {
+				idea = KFC_production_quotas
+				days = 75
+			}
+		}
+	}
+	KFC_full_labor_force_employment = {
+	
+	    priority = 50
+
+		icon = GFX_Full_Employment
+		
+        available = {
+            has_idea = KFC_Volunteers_to_Workers
+		}
+		visible = {
+			has_completed_focus = SKY_Create_Peoples_Economic_Council
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		#days_remove = 75
+				
+		cost = 30
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    swap_ideas = {
+				remove_idea = KFC_Volunteers_to_Workers
+				add_idea = KFC_Full_Employment
+			}
+		}
+	}
+	KFC_Free_Education = {
+	
+	    priority = 50
+
+		icon = GFX_Universal_Education
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Create_Peoples_Economic_Council
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		#days_remove = 70
+				
+		cost = 150
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_research_slot = 1
+		}
+	}
+	
+	KFC_Seize_the_Colonels_Mansions = {
+	
+	    priority = 50
+
+		icon = GFX_Mad_Colonels_Assets
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Land_Reforms
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		#days_remove = 70
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_ideas = KFC_land_reforms_spirit
+		}
+	}
+	KFC_Redistribute_the_Colonels_farms = {
+	
+	    priority = 50
+
+		icon = GFX_Redistribute_KFC_Farmland
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Land_Reforms
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+		
+		#days_remove = 70
+				
+		cost = 50
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex 
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex 
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex 
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	KFC_Build_Infrastructure_focus = {
+	
+	    priority = 50
+
+		icon = GFX_Infrastructure_Directive
+		
+        available = {
+            NOT = {
+			    has_idea = KFC_railway_focus
+			}
+		}
+		visible = {
+			has_completed_focus = SKY_Highway_Repair
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 130
+		
+		days_remove = 175
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_timed_idea = {
+				idea = KFC_infrastructure_focus
+				days = 125
+			}
+		}
+	}
+	KFC_Build_Railways_focus = {
+	
+	    priority = 50
+
+		icon = GFX_Railway_Directive
+		
+        available = {
+		    NOT = {
+			    has_idea = KFC_infrastructure_focus
+			}
+		}
+		visible = {
+			has_completed_focus = SKY_Highway_Repair
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#fire_only_once = yes
+		
+		#days_re_enable = 130
+		
+		days_remove = 175
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_timed_idea = {
+				idea = KFC_railway_focus
+				days = 125
+			}
+		}
+	}
+	KFC_Build_infrastructure_kentucky = {
+	
+	    priority = 50
+
+		icon = GFX_Nationwide_Infrastructure
+		
+		
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Highway_Repair
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#fire_only_once = no
+		
+		#days_re_enable = 5
+		
+		days_remove = 50
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    
+		}
+		remove_effect = {
+		    random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure 
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure 
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure 
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure 
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	KFC_Civilian_dev_industry = {
+	
+	    priority = 50
+
+		icon = GFX_Government_Business
+		
+	
+		
+        available = {
+
+		}
+		visible = {
+			has_completed_focus = SKY_Civilian_Development
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		#fire_only_once = no
+		
+		#days_re_enable = 5
+		
+		days_remove = 525
+				
+		cost = 30
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    
+		}
+		remove_effect = {
+		    random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex 
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = industrial_complex 
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.1
+		}
+	}
+}
+
+KFC_Capital_Changes = {
+
+	KFC_Capital_Lexington = {
+	
+	    priority = 50
+
+		icon = generic_fortification
+		
+        available = {
+
+		}
+		visible = {
+			owns_state = 237
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    set_capital = {state = 237}
+		}
+	}
+	KFC_Capital_Union_SC = {
+	
+	    priority = 50
+
+		icon = generic_fortification
+		
+        available = {
+            
+		}
+		visible = {
+			owns_state = 282
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		fire_only_once = yes
+		
+		#days_re_enable = 5
+				
+		cost = 25
+		
+		#remove effect and complete effect
+		
+		complete_effect = {
+		    add_victory_points = {
+				province = 10130
+				value = 10
+			}
+			set_capital = {state = 282}
+		}
+	}
+}

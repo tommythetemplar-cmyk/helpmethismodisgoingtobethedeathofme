@@ -1,0 +1,85 @@
+characters={
+
+	### Country Leaders ###
+	ARK_rick_crawford = {
+		name = ARK_rick_crawford
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARK/Rick_Crawford.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	ARK_larry_teague = {
+		name = ARK_larry_teague
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARK/teague.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Bourbon_Democrat
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	ARK_scott_megason = {
+		name = ARK_scott_megason
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/ARK/Scott_Megason_General.dds"
+				large = "gfx/leaders/ARK/megason.tga"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer guerilla_fighter substance_abuser } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	ARK_case_baker = {
+		name = ARK_case_baker
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/KFC/Nicholas_Perry_General.dds"
+				large = "gfx/leaders/ARK/caseoh.dds"
+			}
+		}
+		corps_commander = {
+			traits = { glutton media_personality } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	ARK_rick_cockrell = {
+		name = ARK_rick_cockrell
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/ARK/Rick_Cockrell_General.dds"
+				large = "gfx/leaders/ARK/cockrell.tga"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer guerilla_fighter } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+}

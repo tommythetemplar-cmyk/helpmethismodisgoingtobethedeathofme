@@ -1,0 +1,1705 @@
+characters={
+
+	### Military Leaders ###
+	# Army #
+	AEG_merc_1 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_2 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_3 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_4 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_5 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_6 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_7 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_8 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_9 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_10 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_11 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_12 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_13 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_14 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_15 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_16 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_17 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_18 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_19 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_20 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_21 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_22 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_23 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_24 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_25 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_26 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_27 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_28 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_29 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_30 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_31 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_32 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_33 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_34 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_35 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_36 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_37 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_38 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_39 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_40 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_41 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_42 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_43 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_44 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_45 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_46 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_47 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_48 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_49 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_50 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_51 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_52 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_53 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_54 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_55 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_56 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_57 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_58 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_59 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_60 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_61 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_62 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_63 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_64 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_65 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_66 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_67 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_68 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_69 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_70 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_71 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_72 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_73 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_74 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_75 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_76 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_77 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_78 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_79 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_80 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_81 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_82 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_83 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_84 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_85 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_86 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_87 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_88 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_89 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_90 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_91 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_92 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_93 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_94 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_95 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_96 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_97 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_98 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_99 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_1.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	AEG_merc_100 = {
+		name = AEG_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Aegis_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Aegis_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

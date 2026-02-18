@@ -1,0 +1,37 @@
+state={
+	id=655
+	name="STATE_655"
+	provinces={
+		5752 6065 9222 9291 
+	}
+	manpower=2398182
+	buildings_max_level_factor=1.000
+	state_category=megalopolis
+	local_supplies=0.000
+
+	history={
+		owner = VIR
+		add_core_of = VIR
+		victory_points = {
+			6065 10 
+		}
+		victory_points = {
+			9291 10 
+		}
+		victory_points = {
+			5752 20 
+		}
+		victory_points = {
+			9222 7 
+		}
+		buildings = {
+			infrastructure = 8
+			industrial_complex = 9
+			arms_factory = 2
+			anti_air_building = 5
+			air_base = 6
+			
+
+		}
+	}
+}

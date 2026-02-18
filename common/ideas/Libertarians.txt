@@ -1,0 +1,1583 @@
+ideas = {
+	country = {
+		#Starting Ideas
+		Unpopolar_Libertarian_Administration = {
+			picture = Burning_Gadsden
+			modifier = {
+				stability_factor = -0.2
+				political_power_gain = -0.15
+				libertarian_right_drift = -0.04
+				surrender_limit = -0.5
+				compliance_gain = -0.1
+				non_core_manpower = -0.1
+				conscription = -0.005
+			}
+		}
+		Unpopolar_Libertarian_Administration_2 = {
+			picture = Burning_Gadsden
+			modifier = {
+				stability_factor = -0.15
+				political_power_gain = -0.1
+				libertarian_right_drift = -0.02
+				surrender_limit = -0.35
+				compliance_gain = -0.05
+				non_core_manpower = -0.05
+				conscription = -0.005
+			}
+		}
+		Unpopolar_Libertarian_Administration_3 = {
+			picture = Burning_Gadsden
+			modifier = {
+				stability_factor = -0.1
+				political_power_gain = -0.05
+				surrender_limit = -0.15
+				non_core_manpower = -0.05
+				conscription = -0.005
+			}
+		}
+		Unorganized_Boogaloo = {
+			picture = Boogaloo
+			modifier = {
+				max_command_power = -75
+				training_time_factor = 0.50
+				army_speed_factor = -0.5
+				army_attack_factor = -0.35
+				army_defence_factor = -0.35
+				army_org_factor = -0.15
+			}
+		}
+		Unorganized_Boogaloo_2 = {
+			picture = Boogaloo
+			modifier = {
+				max_command_power = -35
+				training_time_factor = 0.35
+				army_speed_factor = -0.35
+				army_attack_factor = -0.15
+				army_defence_factor = -0.15
+				army_org_factor = -0.05
+			}
+		}
+		Unorganized_Boogaloo_3 = {
+			picture = Boogaloo
+			modifier = {
+				max_command_power = -15
+				training_time_factor = 0.15
+				army_speed_factor = -0.15
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_org_factor = -0.05
+			}
+		}
+		boogaloo_militias = {
+			picture = Boogaloo
+			modifier = {
+				training_time_factor = -0.15
+				army_speed_factor = 0.05
+				modifier_army_sub_unit_militia_max_org_factor = 0.05
+				army_org_factor = -0.05
+				army_core_defence_factor = 0.1
+                army_core_attack_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+		boogaloo_militias_2 = {
+			picture = Boogaloo
+			modifier = {
+				training_time_factor = -0.2
+				army_speed_factor = 0.1
+				modifier_army_sub_unit_militia_max_org_factor = 0.1
+				army_org_factor = -0.05
+				army_core_defence_factor = 0.15
+				army_core_attack_factor = 0.15
+				army_morale_factor = 0.1
+				army_breakthrough_against_major_factor = 0.05
+			}
+		}
+		boogaloo_militias_3 = {
+			picture = Boogaloo
+			modifier = {
+				training_time_factor = -0.3
+				army_speed_factor = 0.15
+				modifier_army_sub_unit_militia_max_org_factor = 0.15
+				army_core_defence_factor = 0.2
+				army_core_attack_factor = 0.2
+				army_morale_factor = 0.15
+				army_breakthrough_against_major_factor = 0.1
+			}
+		}
+		weakened_boogaloo_militias = {
+			picture = Boogaloo
+			modifier = {
+				max_command_power = -35
+				training_time_factor = 0.35
+				army_speed_factor = -0.35
+				army_attack_factor = -0.15
+				army_defence_factor = -0.15
+				army_org_factor = -0.05
+			}
+		}
+		weakened_boogaloo_militias_2 = {
+			picture = Boogaloo
+			modifier = {
+				max_command_power = -15
+				training_time_factor = 0.15
+				army_speed_factor = -0.15
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				army_org_factor = -0.05
+			}
+		}
+		Inneffective_Government = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.3
+				political_power_gain = -0.35
+			}
+		}
+		Inneffective_Government_2 = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.2
+				political_power_gain = -0.15
+			}
+		}
+		Inneffective_Government_3 = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.1
+				political_power_gain = -0.05
+			}
+		}
+		Ruins_of_the_Rust_Belt = {
+			picture = haha_no_industry
+			modifier = {
+				industrial_capacity_factory = -0.35
+				industrial_capacity_dockyard = -0.25
+				production_speed_buildings_factor = -0.35
+				research_speed_factor = -0.35
+				global_building_slots_factor = -0.15
+				consumer_goods_factor = 0.95
+			}
+		}
+		Ruins_of_the_Rust_Belt_2 = {
+			picture = haha_no_industry
+			modifier = {
+				industrial_capacity_factory = -0.3
+				industrial_capacity_dockyard = -0.2
+				production_speed_buildings_factor = -0.3
+				research_speed_factor = -0.3
+				global_building_slots_factor = -0.1
+				consumer_goods_factor = 0.75
+			}
+		}
+		Ruins_of_the_Rust_Belt_3 = {
+			picture = haha_no_industry
+			modifier = {
+				industrial_capacity_factory = -0.25
+				industrial_capacity_dockyard = -0.15
+				production_speed_buildings_factor = -0.25
+				research_speed_factor = -0.25
+				global_building_slots_factor = -0.05
+				consumer_goods_factor = 0.50
+			}
+		}
+		Ruins_of_the_Rust_Belt_4 = {
+			picture = haha_no_industry
+			modifier = {
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.1
+				production_speed_buildings_factor = -0.2
+				research_speed_factor = -0.2
+				consumer_goods_factor = 0.25
+			}
+		}
+		
+		#Libertarian Policies
+		GLA_a_constitutionality_accurate_government = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+				compliance_gain = 0.05
+				global_building_slots = 1
+			}
+		}
+		GLA_a_constitutionality_accurate_government_2 = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.08
+				political_power_gain = -0.05
+				compliance_gain = 0.08
+				global_building_slots = 1
+			}
+		}
+		GLA_a_constitutionality_accurate_government_3 = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.1
+				political_power_gain = -0.05
+				compliance_gain = 0.1
+				global_building_slots = 2
+			}
+		}
+		GLA_a_constitutionality_accurate_government_4 = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = -0.05
+				compliance_gain = 0.15
+				global_building_slots = 3
+			}
+		}
+		GLA_a_constitutionality_accurate_government_5 = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = -0.05
+				compliance_gain = 0.25
+				global_building_slots = 3
+			}
+		}
+		GLA_a_constitutionality_accurate_government_6a = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.2
+				political_power_gain = -0.15
+				compliance_gain = 0.35
+				global_building_slots = 3
+			}
+		}
+		GLA_a_constitutionality_accurate_government_6b = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.1
+				compliance_gain = 0.25
+				global_building_slots = 3
+			}
+		}
+		GLA_a_constitutionality_accurate_government_6c = {
+			picture = GLA_a_constitutionality_accurate_government
+			modifier = {
+				stability_factor = 0.1
+				political_power_gain = 0.1
+				compliance_gain = 0.2
+				global_building_slots = 3
+			}
+		}
+		GLA_libertarian_propaganda = {
+			picture = GLA_libertarian_propaganda
+			modifier = {
+				political_power_gain = -0.05
+				libertarian_right_drift = 0.05
+			}
+		}
+		GLA_libertarian_progressivism = {
+			picture = GLA_libertarian_progressivism
+			modifier = {
+				monthly_population = -0.04
+				research_speed_factor = 0.03
+				stability_factor = 0.03
+				democrat_acceptance = 10
+			}
+		}
+		GLA_libertarian_progressivism_2 = {
+			picture = GLA_libertarian_progressivism
+			modifier = {
+				monthly_population = -0.04
+				research_speed_factor = 0.06
+				stability_factor = 0.06
+				democrat_acceptance = 25
+			}
+		}
+		GLA_libertarian_progressivism_3 = {
+			picture = GLA_libertarian_progressivism
+			modifier = {
+				monthly_population = -0.05
+				research_speed_factor = 0.08
+				stability_factor = 0.06
+				democrat_acceptance = 35
+			}
+		}
+		GLA_libertarian_conservatism = {
+			picture = GLA_libertarian_conservatism
+			modifier = {
+				monthly_population = 0.03
+				research_speed_factor = -0.04
+				war_stability_factor = 0.03
+				republican_acceptance = 10
+			}
+		}
+		GLA_libertarian_conservatism_2 = {
+			picture = GLA_libertarian_conservatism
+			modifier = {
+				monthly_population = 0.04
+				research_speed_factor = -0.06
+				war_stability_factor = 0.06
+				republican_acceptance = 25
+			}
+		}
+		GLA_libertarian_conservatism_3 = {
+			picture = GLA_libertarian_conservatism
+			modifier = {
+				monthly_population = 0.08
+				research_speed_factor = -0.05
+				war_stability_factor = 0.08
+				republican_acceptance = 35
+			}
+		}
+		GLA_our_second_amendment_rights = {
+			picture = GLA_our_second_amendment_rights
+			modifier = {
+				political_power_gain = -0.05
+                army_core_defence_factor = 0.02
+			    army_core_attack_factor = 0.02
+			}
+		}
+		GLA_our_second_amendment_rights_2 = {
+			picture = GLA_our_second_amendment_rights
+			modifier = {
+				political_power_gain = -0.05
+                army_core_defence_factor = 0.05
+			    army_core_attack_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		GLA_our_second_amendment_rights_3 = {
+			picture = GLA_our_second_amendment_rights
+			modifier = {
+				political_power_gain = -0.05
+                army_core_defence_factor = 0.1
+			    army_core_attack_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.07
+			}
+		}
+		GLA_no_gun_restrictions = {
+			picture = GLA_our_second_amendment_rights
+			modifier = {
+				stability_factor = -0.05
+				monthly_population = -0.02
+				political_power_gain = -0.05
+                army_core_defence_factor = 0.1
+			    army_core_attack_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		GLA_no_gun_restrictions_2 = {
+			picture = GLA_our_second_amendment_rights
+			modifier = {
+				stability_factor = -0.05
+				monthly_population = -0.03
+				political_power_gain = -0.05
+                army_core_defence_factor = 0.15
+			    army_core_attack_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+		GLA_press_freedom = {
+			picture = GLA_press_freedom
+			modifier = {
+				stability_weekly = 0.005
+				libertarian_left_drift = 0.03
+				republican_drift = 0.03
+				democrat_drift = 0.03
+			}
+		}
+		GLA_recreational_drugs_legalized = {
+			picture = GLA_recreational_drugs_legalized
+			modifier = {
+				monthly_population = -0.02
+				stability_factor = -0.02
+				research_speed_factor = 0.07
+			}
+		}
+		GLA_democrat_support = {
+			picture = GLA_democrat_support
+			modifier = {
+				political_power_gain = 0.05
+				democrat_drift = 0.05
+				libertarian_right_drift = 0.05
+			}
+		}
+		GLA_republican_support = {
+			picture = GLA_republican_support
+			modifier = {
+				political_power_gain = 0.05
+				republican_drift = 0.05
+				libertarian_right_drift = 0.05
+			}
+		}
+		GLA_cryptocurrency = {
+			picture = GLA_cryptocurrency
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.05
+				consumer_goods_expected_value = 0.15
+				industrial_capacity_factory = -0.1
+				production_cost_industrial_complex_factor = -0.05
+			}
+		}
+		GLA_anti_communism = {
+			picture = GLA_anti_communism
+			modifier = {
+				political_power_gain = 0.05
+				authoritarian_left_drift = -0.05
+				libertarian_left_drift = -0.05
+				war_support_weekly = 0.008
+			}
+		}
+		GLA_a_capitalist_socitey = {
+			picture = GLA_a_capitalist_socitey
+			modifier = {
+				stability_factor = -0.05
+				production_oil_factor = 0.05
+				local_resources_factor = 0.05
+			}
+		}
+		GLA_a_capitalist_socitey_2 = {
+			picture = GLA_a_capitalist_socitey
+			modifier = {
+				stability_factor = -0.05
+				production_oil_factor = 0.1
+				local_resources_factor = 0.1
+				consumer_goods_expected_value = 0.25
+			}
+		}
+		GLA_no_government = {
+			picture = GLA_no_government
+			modifier = {
+				stability_factor = -0.15
+				political_power_gain = -0.45
+			}
+		}
+		GLA_a_capitalist_anarchy = {
+			picture = GLA_a_capitalist_anarchy
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = -0.1
+				resistance_activity = -0.25
+				trade_opinion_factor = 0.35
+				global_building_slots_factor = 0.1
+			}
+		}
+		GLA_free_market_environmentalism = {
+			picture = GLA_free_market_environmentalism
+			modifier = {
+				stability_factor = 0.05
+				monthly_population = 0.05
+				production_oil_factor = -0.1
+				consumer_goods_factor = -0.1
+				research_speed_factor = 0.05
+			}
+		}
+		GLA_migrants_allowed = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.05
+				monthly_population = 0.08
+			    production_speed_buildings_factor = 0.08
+			}
+		}
+		GLA_border_control = {
+			picture = shit_government
+			modifier = {
+				stability_factor = 0.05
+				monthly_population = -0.05
+				consumer_goods_factor = -0.1
+			}
+		}
+		GLA_mic_cooporation = {
+			picture = GLA_mic_cooporation
+			modifier = {
+				production_speed_arms_factory_factor = 0.1
+				#production_cost_arms_factory_factor = -0.15
+				production_factory_efficiency_gain_factor = 0.1
+				consumer_goods_factor = 0.25
+			}
+		}
+		GLA_free_market_healthcare = {
+			picture = GLA_free_market_healthcare
+			modifier = {
+				monthly_population = 0.05
+			}
+		}
+		GLA_the_gold_standard = {
+			picture = GLA_the_gold_standard
+			modifier = {
+				consumer_goods_factor = -0.25
+				consumer_goods_expected_value = -0.25
+			}
+		}
+		GLA_the_gold_standard_2 = {
+			picture = GLA_the_gold_standard
+			modifier = {
+				consumer_goods_factor = -0.45
+				consumer_goods_expected_value = -0.45
+			}
+		}
+		GLA_cypertech_acceleration = {
+			picture = GLA_cypertech_acceleration
+			modifier = {
+				research_speed_factor = 0.1
+			}
+		}
+		GLA_libertarianism_united_once_more = {
+			picture = GLA_no_government
+			modifier = {
+				political_power_gain = 0.05
+				army_morale_factor = 0.15
+				war_support_factor = 0.15
+			}
+		}
+		#Libertarian Economic Ideas
+		GLA_ancapistan = {
+			picture = GLA_ancapistan
+			modifier = {
+				political_power_gain = -0.2
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.05
+				global_building_slots_factor = 0.05
+			}
+		}
+		GLA_ancapistan_2 = {
+			picture = GLA_ancapistan
+			modifier = {
+				political_power_gain = -0.2
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.1
+				global_building_slots_factor = 0.1
+			}
+		}
+		GLA_ancapistan_3 = {
+			picture = GLA_ancapistan
+			modifier = {
+				political_power_gain = -0.2
+				production_speed_buildings_factor = 0.15
+				research_speed_factor = 0.15
+				global_building_slots_factor = 0.15
+				production_oil_factor = 0.05
+				local_resources_factor = 0.05
+			}
+		}
+		GLA_ancapistan_4 = {
+			picture = GLA_ancapistan
+			modifier = {
+				political_power_gain = -0.2
+				production_speed_buildings_factor = 0.2
+				research_speed_factor = 0.15
+				global_building_slots_factor = 0.15
+				production_oil_factor = 0.1
+				local_resources_factor = 0.1
+			}
+		}
+		GLA_libertarian_education = {
+			picture = GLA_libertarian_education
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		GLA_libertarian_education_2 = {
+			picture = GLA_libertarian_education
+			modifier = {
+				research_speed_factor = 0.1
+				monthly_population = 0.05
+			}
+		}
+		GLA_libertarian_education_3 = {
+			picture = GLA_libertarian_education
+			modifier = {
+				research_speed_factor = 0.15
+				monthly_population = 0.1
+			}
+		}
+		GLA_the_great_lakes_economy = {
+			picture = GLA_the_great_lakes_economy
+			modifier = {
+			industrial_capacity_factory = 0.05
+			industrial_capacity_dockyard = 0.05
+			production_speed_buildings_factor = 0.05
+			}
+		}
+		GLA_the_great_lakes_economy_2 = {
+			picture = GLA_the_great_lakes_economy
+			modifier = {
+			industrial_capacity_factory = 0.1
+			industrial_capacity_dockyard = 0.1
+			production_speed_buildings_factor = 0.1
+			}
+		}
+		GLA_the_great_lakes_economy_3 = {
+			picture = GLA_the_great_lakes_economy
+			modifier = {
+			industrial_capacity_factory = 0.15
+			industrial_capacity_dockyard = 0.15
+			production_speed_buildings_factor = 0.15
+			monthly_population = 0.05
+			}
+		}
+		GLA_cooporation_with_farmers = {
+			picture = GLA_cooporation_with_farmer
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				monthly_population = 0.1
+				consumer_goods_factor = -0.1
+			}
+		}
+		GLA_cooporation_with_small_businesses = {
+			picture = GLA_cooporation_with_small_businesses
+			modifier = {
+			    stability_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.1
+				monthly_population = 0.05
+			}
+		}
+		GLA_cooporation_with_big_businesses = {
+			picture = GLA_cooporation_with_big_businesses
+			modifier = {
+			    political_power_gain = 0.05
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		GLA_privateized_police = {
+			picture = GLA_privateized_police
+			modifier = {
+				political_power_gain = -0.05
+				resistance_activity = -0.1
+				required_garrison_factor = -0.45
+			}
+		}
+		GLA_privateized_education = {
+			picture = GLA_privateized_education
+			modifier = {
+				research_speed_factor = 0.05
+				monthly_population = 0.05
+			}
+		}
+		GLA_a_tax_free_nation = {
+			picture = GLA_a_tax_free_nation
+			modifier = {
+				political_power_gain = -0.05
+				industrial_capacity_factory = 0.05
+			    industrial_capacity_dockyard = 0.05
+			    production_speed_buildings_factor = 0.1
+				consumer_goods_factor = 0.15
+				global_building_slots_factor = 1
+			}
+		}
+		GLA_loan = {
+			picture = GLA_loan
+			modifier = {
+				political_power_gain = -0.05
+			    production_speed_buildings_factor = 0.35
+				consumer_goods_factor = 0.1
+			}
+		}
+		GLA_corporate_projects = {
+			picture = GLA_corporate_projects
+			modifier = {
+				political_power_gain = -0.1
+			    production_speed_buildings_factor = 0.4
+				global_building_slots_factor = 0.15
+				local_resources_factor = 0.25
+				civilian_factory_use = 35
+			}
+		}
+		#Libertarian Military Ideas
+		GLA_recruitment_ads = {
+			picture = GLA_recruitment_ads
+			modifier = {
+				conscription_factor = 0.1
+				weekly_manpower = 800
+			}
+		}
+		GLA_for_peterson = {
+			picture = GLA_for_peterson
+			allowed = {
+				tag = GLA
+				country_exists = PTR
+			}
+
+			available = {
+			    country_exists = PTR
+			}
+			modifier = {
+				send_volunteer_size = 2
+				send_volunteers_tension = -1
+			}
+		}
+		GLA_defend_our_land = {
+			available = { country_exists = USA }
+			picture = GLA_defend_our_land
+			targeted_modifier = {
+				tag = USA
+				defense_bonus_against = 0.1
+			}
+			modifier = {
+				army_morale_factor = 0.05
+				production_speed_bunker_factor = 0.3
+			}
+		}
+		GLA_defend_our_land_2 = {
+			available = { country_exists = USA }
+			picture = GLA_defend_our_land
+			targeted_modifier = {
+				tag = USA
+				defense_bonus_against = 0.2
+			}
+			modifier = {
+				army_morale_factor = 0.1
+				production_speed_bunker_factor = 0.3
+			}
+		}
+		GLA_the_attack_on_the_feds = {
+			available = { country_exists = FRA }
+			picture = GLA_the_attack_on_the_feds
+			targeted_modifier = {
+				tag = FRA
+				attack_bonus_against = 0.1
+			}
+			modifier = {
+				army_morale_factor = 0.05
+			}
+		}
+		GLA_the_attack_on_the_feds_2 = {
+			available = { country_exists = FRA }
+			picture = GLA_the_attack_on_the_feds
+			targeted_modifier = {
+				tag = FRA
+				attack_bonus_against = 0.2
+			}
+			modifier = {
+				army_morale_factor = 0.1
+			}
+		}
+		GLA_a_merc_army = {
+			picture = GLA_a_merc_army
+			modifier = {
+				army_speed_factor = 0.05
+				army_morale_factor = -0.1
+				army_attack_factor = 0.05
+				army_defence_factor = -0.1
+				army_org_factor = 0.05
+				army_strength_factor = 0.05
+				breakthrough_factor = 0.05
+				planning_speed = -0.1
+				dig_in_speed_factor = -0.05
+				acclimatization_cold_climate_gain_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.05
+				civilian_factory_use = 3
+			}
+		}
+		GLA_a_merc_army_2 = {
+			picture = GLA_a_merc_army
+			modifier = {
+				army_speed_factor = 0.1
+				army_morale_factor = -0.05
+				army_attack_factor = 0.1
+				army_defence_factor = -0.1
+				army_org_factor = 0.1
+				army_strength_factor = 0.05
+				breakthrough_factor = 0.05
+				planning_speed = -0.1
+				dig_in_speed_factor = -0.05
+				acclimatization_cold_climate_gain_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.05
+				civilian_factory_use = 5
+			}
+		}
+		GLA_a_merc_army_3 = {
+			picture = GLA_a_merc_army
+			modifier = {
+				army_speed_factor = 0.1
+				army_morale_factor = -0.05
+				army_attack_factor = 0.15
+				army_defence_factor = -0.05
+				army_org_factor = 0.1
+				army_strength_factor = 0.05
+				breakthrough_factor = 0.1
+				planning_speed = -0.05
+				dig_in_speed_factor = -0.05
+				acclimatization_cold_climate_gain_factor = 0.1
+				acclimatization_hot_climate_gain_factor = 0.1
+				civilian_factory_use = 8
+			}
+		}
+		GLA_a_merc_army_4 = {
+			picture = GLA_a_merc_army
+			modifier = {
+				army_speed_factor = 0.15
+				army_attack_factor = 0.2
+				army_org_factor = 0.1
+				army_strength_factor = 0.1
+				breakthrough_factor = 0.1
+				acclimatization_cold_climate_gain_factor = 0.15
+				acclimatization_hot_climate_gain_factor = 0.15
+				civilian_factory_use = 12
+			}
+		}
+		GLA_national_guard_army = {
+			picture = GLA_national_guard_army
+			modifier = {
+				army_speed_factor = 0.05
+				army_attack_factor = -0.05
+				army_defence_factor = 0.05
+				army_org_factor = 0.05
+				army_strength_factor = 0.05
+				planning_speed = 0.05
+				dig_in_speed_factor = 0.05
+				army_morale_factor = 0.05
+			}
+		}
+		GLA_national_guard_army_2 = {
+			picture = GLA_national_guard_army
+			modifier = {
+				army_speed_factor = 0.05
+				army_attack_factor = -0.05
+				army_defence_factor = 0.1
+				army_org_factor = 0.05
+				army_strength_factor = 0.05
+				planning_speed = 0.1
+				dig_in_speed_factor = 0.05
+				army_morale_factor = 0.1
+				experience_gain_army_unit = 0.05
+			}
+		}
+		GLA_national_guard_army_3 = {
+			picture = GLA_national_guard_army
+			modifier = {
+				army_speed_factor = 0.1
+				army_attack_factor = -0.05
+				army_defence_factor = 0.15
+				army_org_factor = 0.1
+				army_strength_factor = 0.05
+				planning_speed = 0.15
+				dig_in_speed_factor = 0.1
+				army_morale_factor = 0.1
+				experience_gain_army_unit = 0.1
+			}
+		}
+		GLA_national_guard_army_4 = {
+			picture = GLA_national_guard_army
+			modifier = {
+				army_speed_factor = 0.1
+				army_defence_factor = 0.2
+				army_org_factor = 0.1
+				army_strength_factor = 0.1
+				planning_speed = 0.2
+				dig_in_speed_factor = 0.15
+				army_morale_factor = 0.15
+				experience_gain_army_unit = 0.15
+			}
+		}
+		#Boogaloo Ideas
+		GLA_rising_tensions = {
+			picture = GLA_rising_tensions
+			modifier = {
+				political_power_gain = -0.1
+				stability_weekly = -0.05
+				libertarian_left_drift = 0.08
+                authoritarian_left_drift = 0.03
+			}
+		}
+		GLA_rising_tensions_2 = {
+			picture = GLA_rising_tensions
+			modifier = {
+				political_power_gain = -0.05
+				stability_weekly = -0.03
+				libertarian_left_drift = 0.05
+                authoritarian_left_drift = 0.02
+			}
+		}
+		GLA_rising_tensions_3 = {
+			picture = GLA_rising_tensions
+			modifier = {
+				political_power_gain = -0.05
+				stability_weekly = -0.02
+				libertarian_left_drift = 0.03
+                authoritarian_left_drift = 0.01
+			}
+		}
+		GLA_a_broken_government = {
+			picture = GLA_no_government
+			modifier = {
+				political_power_gain = -0.35
+				stability_factor = -0.35
+			}
+		}
+		GLA_a_broken_government_2 = {
+			picture = GLA_no_government
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = -0.2
+			}
+		}
+		GLA_a_broken_government_3 = {
+			picture = GLA_no_government
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = -0.1
+			}
+		}
+		GLA_the_economy_in_shambles = {
+			picture = GLA_the_economy_in_shambles
+			modifier = {
+				industrial_capacity_factory = -0.45
+				industrial_capacity_dockyard = -0.35
+				production_speed_buildings_factor = -0.45
+				research_speed_factor = -0.45
+				global_building_slots_factor = -0.3
+				consumer_goods_factor = 0.80
+			}
+		}
+		GLA_the_economy_in_shambles_2 = {
+			picture = GLA_the_economy_in_shambles
+			modifier = {
+				industrial_capacity_factory = -0.3
+				industrial_capacity_dockyard = -0.15
+				production_speed_buildings_factor = -0.25
+				research_speed_factor = -0.25
+				global_building_slots_factor = -0.15
+				consumer_goods_factor = 0.45
+			}
+		}
+		GLA_the_economy_in_shambles_3 = {
+			picture = GLA_the_economy_in_shambles
+			modifier = {
+				industrial_capacity_factory = -0.15
+				industrial_capacity_dockyard = -0.05
+				production_speed_buildings_factor = -0.1
+				research_speed_factor = -0.1
+				global_building_slots_factor = -0.05
+				consumer_goods_factor = 0.15
+			}
+		}
+		GLA_patriotic_libertarianism = {
+			picture = GLA_patriotic_libertarianism
+			modifier = {
+				political_power_gain = -0.2
+				party_popularity_stability_factor = 0.05
+				defensive_war_stability_factor = 0.1
+			}
+		}
+		GLA_patriotic_libertarianism_2 = {
+			picture = GLA_patriotic_libertarianism
+			modifier = {
+				political_power_gain = -0.2
+				party_popularity_stability_factor = 0.15
+				defensive_war_stability_factor = 0.2
+			}
+		}
+		GLA_patriotic_libertarianism_3 = {
+			picture = GLA_patriotic_libertarianism
+			modifier = {
+				political_power_gain = -0.2
+				party_popularity_stability_factor = 0.2
+				defensive_war_stability_factor = 0.25
+			}
+		}
+		GLA_boogaloo_liberty = {
+			picture = GLA_boogaloo_liberty
+			modifier = {
+				surrender_limit = 0.05
+				stability_factor = 0.1
+				war_support_factor = 0.05
+			}
+		}
+		GLA_boogaloo_liberty_2 = {
+			picture = GLA_boogaloo_liberty
+			modifier = {
+				surrender_limit = 0.1
+				stability_factor = 0.15
+				war_support_factor = 0.15
+			}
+		}
+		GLA_boogaloo_liberty_3 = {
+			picture = GLA_boogaloo_liberty
+			modifier = {
+				surrender_limit = 0.25
+				stability_factor = 0.2
+				war_support_factor = 0.2
+			}
+		}
+		GLA_a_boogaloo_dictatorship = {
+			picture = GLA_a_boogaloo_dictatorship
+			modifier = {
+				political_power_gain = 0.05
+				trade_opinion_factor = -0.1
+				party_popularity_stability_factor = 0.1
+			}
+		}
+		GLA_a_boogaloo_dictatorship_2 = {
+			picture = GLA_a_boogaloo_dictatorship
+			modifier = {
+				political_power_gain = 0.1
+				trade_opinion_factor = -0.15
+				party_popularity_stability_factor = 0.2
+			}
+		}
+		GLA_a_boogaloo_dictatorship_3 = {
+			picture = GLA_a_boogaloo_dictatorship
+			modifier = {
+				political_power_gain = 0.15
+				trade_opinion_factor = -0.2
+				party_popularity_stability_factor = 0.25
+			}
+		}
+		GLA_boogaloo_secret_police = {
+			picture = GLA_boogaloo_secret_police
+			modifier = {
+				political_power_gain = 0.05
+				drift_defence_factor = 0.1
+			}
+		}
+		GLA_boogaloo_secret_police_2 = {
+			picture = GLA_boogaloo_secret_police
+			modifier = {
+				political_power_gain = 0.1
+				drift_defence_factor = 0.2
+			}
+		}
+		GLA_media_control = {
+			picture = GLA_media_control
+			modifier = {
+				political_power_gain = 0.05
+				autocratic_drift = 0.05
+			}
+		}
+		GLA_just_like_1776 = {
+			picture = GLA_just_like_1776
+			modifier = {
+				equipment_capture = 0.1
+				enemy_army_bonus_air_superiority_factor = -0.1
+				supply_factor = 0.05
+				resistance_growth_on_our_occupied_states = 0.1
+				army_leader_start_defense_level = 1
+			}
+		}
+		GLA_just_like_1776_2 = {
+			picture = GLA_just_like_1776
+			modifier = {
+				equipment_capture = 0.15
+				enemy_army_bonus_air_superiority_factor = -0.15
+				supply_factor = 0.1
+				resistance_growth_on_our_occupied_states = 0.2
+				army_leader_start_defense_level = 1
+			}
+		}
+		GLA_just_like_1776_3 = {
+			picture = GLA_just_like_1776
+			modifier = {
+				equipment_capture = 0.2
+				enemy_army_bonus_air_superiority_factor = -0.2
+				supply_factor = 0.15
+				resistance_growth_on_our_occupied_states = 0.35
+				army_leader_start_defense_level = 1
+			}
+		}
+		#Boogaloo Economic Ideas
+		GLA_minarchist_economics = {
+			picture = GLA_minarchist_economics
+			modifier = {
+				production_speed_buildings_factor = -0.05
+				consumer_goods_factor = -0.05
+				industry_repair_factor = 0.05
+				monthly_population = 0.05
+				local_resources_factor = 0.05
+			}
+		}
+		GLA_minarchist_economics_2 = {
+			picture = GLA_minarchist_economics
+			modifier = {
+				production_speed_buildings_factor = -0.05
+				consumer_goods_factor = -0.15
+				industry_repair_factor = 0.1
+				monthly_population = 0.1
+				local_resources_factor = 0.1
+			}
+		}
+		GLA_american_corporatism = {
+			picture = GLA_american_corporatism
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = -0.05
+				local_resources_factor = 0.05
+				industrial_capacity_factory = 0.05
+			}
+		}
+		GLA_american_corporatism_2 = {
+			picture = GLA_american_corporatism
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.15
+				local_resources_factor = 0.1
+				industrial_capacity_factory = 0.15
+			}
+		}
+		#Yarvin Ideas
+		GLA_boogaloo_rebels = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				stability_factor = -0.15
+				political_power_gain = -0.15
+			}
+		}
+		GLA_boogaloo_rebels_2 = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				stability_factor = -0.1
+				political_power_gain = -0.1
+			}
+		}
+		GLA_boogaloo_rebels_3 = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.1
+			}
+		}
+		GLA_unpopolar_government = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.15
+				political_power_gain = -0.25
+				drift_defence_factor = -0.25
+			}
+		}
+		GLA_unpopolar_government_2 = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.1
+				political_power_gain = -0.15
+				drift_defence_factor = -0.15
+			}
+		}
+		GLA_unpopolar_government_3 = {
+			picture = shit_government
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.05
+				drift_defence_factor = -0.05
+			}
+		}
+		GLA_ceo_freedom = {
+			picture = GLA_ceo_freedom
+			modifier = {
+				political_power_gain = -0.05
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = -0.1
+				local_resources_factor = 0.05
+				libertarian_right_acceptance = 50.0
+			}
+		}
+		GLA_ceo_freedom_2 = {
+			picture = GLA_ceo_freedom
+			modifier = {
+				political_power_gain = -0.05
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = -0.15
+				local_resources_factor = 0.1
+				libertarian_right_acceptance = 75.0
+			}
+		}
+		GLA_ceo_control = {
+			picture = GLA_ceo_control
+			modifier = {
+				political_power_gain = -0.15
+				production_speed_buildings_factor = 0.2
+				consumer_goods_factor = -0.25
+				local_resources_factor = 0.2
+				libertarian_right_acceptance = 85.0
+			}
+		}
+		GLA_ceos_under_control = {
+			picture = GLA_ceos_under_control
+			modifier = {
+				political_power_gain = 0.15
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.2
+				local_resources_factor = 0.2
+				libertarian_right_acceptance = 75.0
+			}
+		}
+		GLA_cameralism = {
+			picture = GLA_cameralism
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = 0.05
+				resistance_activity = -0.05
+			}
+		}
+		GLA_cameralism_2 = {
+			picture = GLA_cameralism
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.1
+				resistance_activity = -0.05
+			}
+		}
+		GLA_cameralism_3 = {
+			picture = GLA_cameralism
+			modifier = {
+				stability_factor = 0.1
+				political_power_gain = 0.1
+				resistance_activity = -0.1
+			}
+		}
+		GLA_cameralism_4 = {
+			picture = GLA_cameralism
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = 0.1
+				resistance_activity = -0.15
+			}
+		}
+		GLA_cameralism_5 = {
+			picture = GLA_cameralism
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = 0.15
+				resistance_activity = -0.25
+			}
+		}
+		GLA_a_perfect_society = {
+			picture = GLA_a_perfect_society
+			modifier = {
+				stability_factor = 0.05
+				monthly_population = 0.05
+				drift_defence_factor = 0.1
+				autocratic_drift = 0.01
+			}
+		}
+		GLA_a_perfect_society_2 = {
+			picture = GLA_a_perfect_society
+			modifier = {
+				stability_factor = 0.1
+				monthly_population = 0.1
+				drift_defence_factor = 0.15
+				autocratic_drift = 0.03
+			}
+		}
+		GLA_a_perfect_society_3 = {
+			picture = GLA_a_perfect_society
+			modifier = {
+				stability_factor = 0.1
+				monthly_population = 0.15
+				drift_defence_factor = 0.2
+				autocratic_drift = 0.05
+			}
+		}
+		GLA_a_perfect_society_4 = {
+			picture = GLA_a_perfect_society
+			modifier = {
+				stability_factor = 0.15
+				monthly_population = 0.2
+				drift_defence_factor = 0.25
+				autocratic_drift = 0.05
+			}
+		}
+		GLA_a_perfect_society_5 = {
+			picture = GLA_a_perfect_society
+			modifier = {
+				stability_factor = 0.15
+				monthly_population = 0.25
+				drift_defence_factor = 0.35
+				autocratic_drift = 0.05
+			}
+		}
+		GLA_a_perfect_society_6 = {
+			picture = GLA_a_perfect_society
+			modifier = {
+				stability_factor = 0.2
+				monthly_population = 0.3
+				drift_defence_factor = 0.4
+				autocratic_drift = 0.08
+			}
+		}
+		GLA_the_yarvin_economy = {
+			picture = GLA_the_yarvin_economy
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
+				global_building_slots_factor = 0.1
+				consumer_goods_factor = -0.1
+			}
+		}
+		GLA_the_yarvin_economy_2 = {
+			picture = GLA_the_yarvin_economy
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.1
+				global_building_slots_factor = 0.15
+				consumer_goods_factor = -0.25
+			}
+		}
+		GLA_the_yarvin_economy_3 = {
+			picture = GLA_the_yarvin_economy
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.15
+				global_building_slots_factor = 0.2
+				consumer_goods_factor = -0.35
+			}
+		}
+		GLA_forming_a_military = {
+			picture = GLA_forming_a_military
+			modifier = {
+				political_power_gain = -0.1
+				army_org_factor = -0.05
+			}
+		}
+		GLA_the_royal_military = {
+			picture = GLA_the_royal_military
+			modifier = {
+				army_attack_factor = 0.1
+				army_speed_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.05
+				planning_speed = 0.1
+				max_dig_in_factor = 0.05
+			}
+		}
+		GLA_the_royal_military_2 = {
+			picture = GLA_the_royal_military
+			modifier = {
+				army_attack_factor = 0.2
+				army_speed_factor = 0.2
+				army_defence_factor = 0.2
+				army_org_factor = 0.1
+				planning_speed = 0.15
+				max_dig_in_factor = 0.1
+			}
+		}
+		#Post Unification Ideas
+		GLA_america_sleeps = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = 0.1
+				war_support_factor = -0.25
+				industry_repair_factor = 0.35
+				offensive_war_stability_factor = -0.25
+				guarantee_cost = 0.99
+				justify_war_goal_time = 0.99
+				send_volunteers_tension = 0.99
+			}
+			rule = {
+				can_not_declare_war = yes
+			}
+		}
+		GLA_russian_coop = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = -0.05
+				base_fuel_gain_factor = 0.2
+				production_speed_buildings_factor = 0.05
+                autocratic_drift = 0.05
+			}
+		}
+		GLA_chinese_coop = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = -0.05
+				research_speed_factor = 0.1
+				trade_opinion_factor = 0.25
+				production_speed_buildings_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+			}
+		}
+	}
+	hidden_ideas = {
+		GLA_paleolibertarians_low_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = -0.05
+				monthly_population = -0.1
+				stability_weekly = -0.001
+				war_support_weekly = -0.001
+				drift_defence_factor = -0.1
+			}
+		}
+		GLA_paleolibertarians_medium_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+			}
+		}
+		GLA_paleolibertarians_high_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = 0.05
+				monthly_population = 0.1
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				drift_defence_factor = 0.1
+			}
+		}
+
+		GLA_moderate_libertarians_low_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = -0.15
+				stability_weekly = -0.001
+				drift_defence_factor = -0.15
+			}
+		}
+		GLA_moderate_libertarians_medium_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+			}
+		}
+		GLA_moderate_libertarians_high_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = 0.1
+				stability_weekly = 0.001
+				drift_defence_factor = 0.1
+			}
+		}
+
+		GLA_minarchists_low_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				war_support_weekly = -0.001
+				drift_defence_factor = -0.1
+				army_core_attack_factor = -0.05
+				army_core_defence_factor = -0.05
+				army_morale_factor = -0.05
+			}
+		}
+		GLA_minarchists_medium_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+			}
+		}
+		GLA_minarchists_high_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				war_support_weekly = 0.001
+				drift_defence_factor = 0.1
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+				army_morale_factor = 0.05
+			}
+		}
+
+		GLA_ancaps_low_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = -0.05
+				drift_defence_factor = -0.05
+                consumer_goods_factor = 0.15
+				consumer_goods_expected_value = 0.15
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		GLA_ancaps_medium_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+			}
+		}
+		GLA_ancaps_high_happiness = {
+			picture = GLA_boogaloo_rebels
+			modifier = {
+				political_power_gain = 0.05
+				drift_defence_factor = 0.05
+                consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				production_speed_buildings_factor = 0.1
+			}
+		}
+	}
+
+	industrial_concern = {
+	
+		mcdonalds = {
+			
+			picture = mcdonalds
+
+			allowed = {
+				original_tag = GLA
+			}
+
+			available = {
+			    NOT = { country_exists = ISA }
+			}
+			
+			cost = 150
+			removal_cost = 10
+			
+			research_bonus = {
+				industry = 0.15
+			}
+			
+			traits = { industrial_concern }
+		}
+
+		rockwell_automation = {
+			
+			picture = rockwell_automation
+
+			allowed = {
+				original_tag = GLA
+			}
+			
+			cost = 150
+			removal_cost = 10
+			
+			research_bonus = {
+				industry = 0.1
+				electronics = 0.1
+			}
+			
+			traits = { industrial_concern }
+		}
+
+		caterpillar = {
+			
+			picture = caterpillar
+
+			allowed = {
+				original_tag = GLA
+			}
+
+			available = {
+			    NOT = { country_exists = ISA }
+			}
+			
+			cost = 150
+			removal_cost = 10
+			
+			research_bonus = {
+				industry = 0.15
+			}
+			
+			traits = { industrial_concern }
+		}
+	}
+
+	aircraft_manufacturer = { 
+
+	    united_airlines = {
+			
+			picture = united_airlines
+
+			allowed = {
+				tag = GLA
+			}
+
+			available = {
+			    NOT = { country_exists = ISA }
+			}
+			
+			cost = 150
+			removal_cost = 10
+			
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { heavy_aircraft_manufacturer medium_aircraft_manufacturer }
+		}
+	}
+}

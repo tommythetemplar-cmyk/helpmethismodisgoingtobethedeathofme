@@ -1,0 +1,762 @@
+add_namespace = Las_Vegas
+
+country_event = {
+	id = Las_Vegas.1
+	title = Las_Vegas.1.t
+	desc = Las_Vegas.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#let them in
+	option = {
+		name = Las_Vegas.1.a
+		ai_chance = {
+			factor = 100
+		}
+		add_stability = 0.02
+		add_political_power = 25
+	}
+}
+country_event = {
+	id = Las_Vegas.2
+	title = Las_Vegas.2.t
+	desc = Las_Vegas.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#let them in
+	option = {
+		name = Las_Vegas.2.a
+		ai_chance = {
+			factor = 50
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_CASINO
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_CASINO_MGM
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_CASINO_ROMAN
+          			}
+      			}
+   			}
+		}
+		add_ideas = PRA_People_Wins
+		set_country_flag = People_Control_Vegas
+		division_template = {
+			name = "Casino Security"
+			is_locked = no
+			priority = 2
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+			}
+			support = {
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { ROOT = { is_controlled_by = LAS } }
+			create_unit = {
+				division = "name = \"Caesars Palace Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Bellagio Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"MGM Grand Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Mandalay Bay Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Sunset Station Hotel & Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Wynn Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+
+		}
+	}
+	option = {
+		name = Las_Vegas.2.b
+		ai_chance = {
+			factor = 50
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_FREE
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_BIDEN
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_TRUMP
+          			}
+      			}
+   			}
+		}
+		add_ideas = PRA_Casino_Wins
+		set_country_flag = Companies_Control_Vegas
+		division_template = {
+			name = "Casino Security"
+			is_locked = no
+			priority = 2
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+			}
+			support = {
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { ROOT = { is_controlled_by = LAS } }
+			create_unit = {
+				division = "name = \"Caesars Palace Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Bellagio Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"MGM Grand Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Mandalay Bay Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Sunset Station Hotel & Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+			create_unit = {
+				division = "name = \"Wynn Casino Security\" division_template = \"Casino Security\" start_experience_factor = 0.6" 
+				owner = LAS
+			}
+
+		}
+	}
+}
+country_event = {
+	id = Las_Vegas.3
+	title = Las_Vegas.3.t
+	desc = Las_Vegas.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#let them in
+	option = {
+		name = Las_Vegas.3.a
+		ai_chance = {
+			factor = 50
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_CASINO_ROMAN
+          			}
+      			}
+   			}
+		}
+		set_country_flag = MGM_Supremacy
+	}
+	option = {
+		name = Las_Vegas.3.b
+		ai_chance = {
+			factor = 50
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_CASINO_MGM
+          			}
+      			}
+   			}
+		}
+		set_country_flag = Caesar_Supremacy
+	}
+}
+country_event = {
+	id = Las_Vegas.4
+	title = Las_Vegas.4.t
+	desc = Las_Vegas.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#let them in
+	option = {
+		name = Las_Vegas.4.a
+		ai_chance = {
+			factor = 33
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_FREE
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_BIDEN
+          			}
+      			}
+   			}
+		}
+		set_politics = {
+			ruling_party = republican
+		}
+		add_stability = 0.05
+	}
+	option = {
+		name = Las_Vegas.4.b
+		ai_chance = {
+			factor = 34
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_FREE
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_TRUMP
+          			}
+      			}
+   			}
+		}
+		add_stability = 0.05
+		LAS_judith_whitmer = {
+			promote_character = yes
+		}
+	}
+	option = {
+		name = Las_Vegas.4.c
+		ai_chance = {
+			factor = 33
+			modifier = {
+      			factor = 0
+      			OR = {
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_BIDEN
+          			}
+					has_game_rule = {
+              			rule = LAS_path
+             			option = LAS_PATH_DEM_TRUMP
+          			}
+      			}
+   			}
+		}
+		set_country_flag = Goodman_reelected
+		add_stability = 0.15
+	}
+}
+
+###REWORK SHIT GOES HERE###
+add_namespace = viva_las_vegas
+#Stavros sends troops to Trump
+country_event = {
+	id = viva_las_vegas.1
+	title = viva_las_vegas.1.t
+	desc = viva_las_vegas.1.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#integreate into the army
+	option = {
+		name = viva_las_vegas.1.a
+		add_manpower = 2875
+		add_equipment_to_stockpile = {
+		    type = infantry_equipment
+		    amount = 1140
+		    producer = LAS
+		}
+	}
+	#create a new division
+	option = {
+		name = viva_las_vegas.1.b
+		load_oob = "USA_LAS_volunteers"
+	}
+}
+
+#Harry Reid is assassinated
+news_event = {
+	id = viva_las_vegas.2
+	title = viva_las_vegas.2.t
+	desc = viva_las_vegas.2.d
+	picture = news_event_las_vegas_news_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = no #is this necessary? idk actually.
+	option = {
+		name = viva_las_vegas.2.a
+		trigger = { original_tag = LAS } #just in case
+		retire_character = LAS_harry_reid_jr
+		add_stability = -0.20
+		add_popularity = {
+			ideology = libertarian_left
+			popularity = 0.10
+		}
+	}
+}
+
+#PRA is notified they have arms dealers
+country_event = {
+	id = viva_las_vegas.3
+	title = viva_las_vegas.3.t
+	desc = viva_las_vegas.3.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.3.a
+		effect_tooltip = {
+			add_timed_idea = {
+				idea = LAS_PRA_has_crime_issues
+				days = 170
+			}
+		}
+	}
+}
+
+#Orange Vegas 12th July event (I'm sure there's a better way to do this but fuck it)
+country_event = {
+	id = viva_las_vegas.4
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		country_event = {
+			id = viva_las_vegas.4
+			days = 365
+		}
+		if = {
+			limit = {
+				has_completed_focus = LAS_sixteen_ninety
+				is_subject = no
+			}
+			country_event = viva_las_vegas.5
+		}
+	}
+}
+country_event = {
+	id = viva_las_vegas.5
+	title = viva_las_vegas.5.t
+	desc = viva_las_vegas.5.d
+	is_triggered_only = yes
+	picture = event_las_vegas_02
+	option = {
+		name = viva_las_vegas.5.a
+		add_political_power = 15
+	}
+}
+
+#Orange Order tries to annex Hawaii
+country_event = {
+	id = viva_las_vegas.6
+	title = viva_las_vegas.6.t
+	desc = viva_las_vegas.6.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	picture = event_las_vegas_02
+	option = {
+		name = viva_las_vegas.6.a
+		ai_chance = {
+			factor = 100
+		}
+		LAS = {
+			annex_country = {
+			    target = ROOT
+			    transfer_troops = yes
+			}
+		}
+	}
+	option = {
+		name = viva_las_vegas.6.b
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#mad dog coup
+country_event = {
+	id = viva_las_vegas.7
+	title = viva_las_vegas.7.t
+	desc = viva_las_vegas.7.d
+	picture = event_las_vegas_02
+	is_triggered_only = yes
+	fire_only_once = yes
+	#fuck outta here gayboy
+	option = {
+		name = viva_las_vegas.7.a
+		retire_character = LAS_mad_dog_adair
+	}
+	#success
+	option = {
+		name = viva_las_vegas.7.b
+		if = {
+			limit = {
+				has_completed_focus = LAS_2_protector_of_the_realm
+			}
+			add_country_leader_role = {
+			    character = LAS_mad_dog_adair
+			    promote_leader = yes
+			    country_leader = {
+			        ideology = military_dictatorship
+			        traits = { LAS_mad_dog LAS_protector_of_the_realm }
+			    }
+			}
+			else = {
+				add_country_leader_role = {
+				    character = LAS_mad_dog_adair
+				    promote_leader = yes
+				    country_leader = {
+				        ideology = military_dictatorship
+				        traits = { LAS_mad_dog }
+				    }
+				}
+			}
+		}
+		set_country_flag = uda_controls_vegas
+		country_event = viva_las_vegas.8
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						country_exists = HOP
+					}
+				}
+				country_event = {
+					id = viva_las_vegas.9
+					days = 390
+				}
+			}
+		}
+		activate_mission = LAS_tristan_morrow_world_conquest
+	}
+}
+#style of Mad Dog Land?
+country_event = {
+	id = viva_las_vegas.8
+	title = viva_las_vegas.8.t
+	desc = viva_las_vegas.8.d
+	picture = event_las_vegas_02
+	is_triggered_only = yes
+	fire_only_once = yes
+	#UDA
+	option = {
+		name = viva_las_vegas.8.a
+		set_cosmetic_tag = LAS_american_defence_association
+		set_party_name = {
+		    ideology = autocratic
+		    long_name = LAS_ada_party_long
+		    name = LAS_ada_party
+		}
+	}
+	#UFF
+	option = {
+		name = viva_las_vegas.8.b
+		set_cosmetic_tag = LAS_america_freedom_fighters
+		set_party_name = {
+		    ideology = autocratic
+		    long_name = LAS_aff_party_long
+		    name = LAS_aff_party
+		}
+	}
+	#Keep it as the Kingdom
+	option = {
+		name = viva_las_vegas.8.c
+		set_party_name = {
+		    ideology = autocratic
+		    long_name = LAS_mad_dog_party
+		    name = LAS_mad_dog_party
+		}
+	}
+}
+#Johnny Adair embraces his Nazi roots!
+country_event = {
+	id = viva_las_vegas.9
+	title = viva_las_vegas.9.t
+	desc = viva_las_vegas.9.d
+	picture = event_fascists_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#probably a bad idea
+	option = {
+		name = viva_las_vegas.9.a
+		add_stability = 0.05
+	}
+	#FUCK YEAH! WE HEIL HITLER NIGGA
+	option = {
+		name = viva_las_vegas.9.b
+		add_stability = -0.30
+		set_country_leader_ideology = neonazism
+		HOP = {
+			HOP_brandon_russell = {
+				set_nationality = LAS
+			}
+			if = {
+				limit = {
+					HOP_michail_chkhikvishvili = {
+						is_unit_leader = yes
+					}
+				}
+				HOP_michail_chkhikvishvili = {
+					set_nationality = LAS
+				}
+			}
+		}
+		load_oob = "LAS_skinheads"
+	}
+}
+
+#Ryann Juden accused of corruption
+country_event = {
+	id = viva_las_vegas.10
+	title = viva_las_vegas.10.t
+	desc = viva_las_vegas.10.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	#he must go
+	option = {
+		name = viva_las_vegas.10.a
+		add_stability = -0.02
+		retire_character = LAS_ryann_juden
+	}
+	#this is naught but accusation and lies
+	option = {
+		name = viva_las_vegas.10.b
+		add_political_power = -90
+	}
+}
+
+#Lake Mead water shortage
+country_event = {
+	id = viva_las_vegas.11
+	title = viva_las_vegas.11.t
+	desc = viva_las_vegas.11.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes #history file
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.11.a
+		add_stability = -0.05
+		add_timed_idea = {
+			idea = LAS_drought
+			days = 265
+		}
+		hidden_effect = {
+			country_event = {
+				id = viva_las_vegas.12
+				days = 234
+			}
+		}
+	}
+}
+#the drought gets worse...
+country_event = {
+	id = viva_las_vegas.12
+	title = viva_las_vegas.12.t
+	desc = viva_las_vegas.12.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.12.a
+		modify_timed_idea = {
+		    idea = LAS_drought
+		    months = 8
+		}
+	}
+}
+
+#Robert Telles exposed
+country_event = {
+	id = viva_las_vegas.13
+	title = viva_las_vegas.13.t
+	desc = viva_las_vegas.13.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.13.a
+		add_political_power = -25
+		retire_character = LAS_robert_telles
+	}
+}
+#Robert Telles murders the Journo who exposed him
+country_event = {
+	id = viva_las_vegas.14
+	title = viva_las_vegas.14.t
+	desc = viva_las_vegas.14.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.14.a
+		add_stability = -0.05
+		retire_character = LAS_jeff_german
+	}
+}
+
+#Hottest day on record
+country_event = {
+	id = viva_las_vegas.15
+	title = viva_las_vegas.15.t
+	desc = viva_las_vegas.15.d
+	picture = event_las_vegas_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.15.a
+		add_stability = -0.01
+	}
+}
+
+#Warned about impending attack
+country_event = {
+	id = viva_las_vegas.16
+	title = viva_las_vegas.16.t
+	desc = viva_las_vegas.16.d
+	picture = event_las_vegas_02
+	is_triggered_only = yes
+	#this must fire multiple times
+	option = {
+		name = viva_las_vegas.16.a
+		add_war_support = 0.01
+		custom_effect_tooltip = LAS_orange_boys_are_coming_for_dat_ass_tt
+	}
+}
+
+#Johnny Adair Unification
+news_event = {
+	id = viva_las_vegas.17
+	title = viva_las_vegas.17.t
+	desc = viva_las_vegas.17.d
+	picture = event_news_Generic_American_Reunification #provisional
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = viva_las_vegas.17.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 50
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"american_troubles_track"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}	
+	}
+}
+
+#Regular Orange Unification
+news_event = {
+	id = viva_las_vegas.18
+	title = viva_las_vegas.18.t
+	desc = viva_las_vegas.18.d
+	picture = event_news_Generic_American_Reunification #provisional
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = viva_las_vegas.18.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 51
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"orange_america_track"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}	
+	}
+}
+
+#Tristan Morrow Coup (Easter Egg)
+country_event = {
+	id = viva_las_vegas.19
+	title = viva_las_vegas.19.t
+	desc = viva_las_vegas.19.d
+	picture = event_las_vegas_02
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = viva_las_vegas.19.a
+		add_popularity = {
+			ideology = autocratic
+			popularity = -0.33
+		}
+		add_popularity = {
+			ideology = libertarian_left
+			popularity = 0.25
+		}
+		set_politics = {
+		    ruling_party = libertarian_left
+		    elections_allowed = no
+		}
+	}
+}
+
+#Tristan Morrow unification
+news_event = {
+	id = viva_las_vegas.20
+	title = viva_las_vegas.20.t
+	desc = viva_las_vegas.20.d
+	picture = event_news_Generic_American_Reunification #provisional
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = viva_las_vegas.20.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 52
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = 	"morrows_america_track"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}	
+	}
+}

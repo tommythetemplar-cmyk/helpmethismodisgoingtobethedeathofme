@@ -1,0 +1,35 @@
+
+state={
+	id=326
+	name="STATE_326"
+	resources={
+		oil=19.000
+		rubber=11.000
+	}
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+		victory_points = {
+			2265 11 
+		}
+		victory_points = {
+			3530 14 
+		}
+		buildings = {
+			infrastructure = 1
+			3530 = {
+				naval_base = 4
+			}
+		}
+
+	}
+
+	provinces={
+		136 760 2265 2569 2661 3530 5317 
+	}
+	manpower=504729
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

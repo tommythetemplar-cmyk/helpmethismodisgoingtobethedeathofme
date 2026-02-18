@@ -1,0 +1,595 @@
+capital = 304
+
+oob = "PRA_2021"
+
+declare_war_on = {
+	target = CAS
+	type = annex_everything
+}
+
+declare_war_on = {
+	target = ORO
+	type = civil_war
+}
+add_civil_war_target = ORO
+
+create_faction = united_workers_of_america
+
+#Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	basic_train = 1
+	 
+	 
+	naval_bomber1 = 1
+	
+	synth_oil_experiments = 1
+	fuel_silos = 1
+
+	experimental_rockets = 1
+	cruise_missile_equipment_0 = 1
+	cruise_missile_equipment_1 = 1
+	anti_ship_missile_equipment_1 = 1
+
+ #custom
+ #water_desalination_tech = 1
+}
+add_dynamic_modifier = {
+    modifier = PRA_water_management_consequences
+}
+
+set_variable = {
+  	var = water_per_pop
+ 	value = 500
+}
+add_to_variable = {
+	var = base_water
+    	value = 10
+}
+PRA_water_update = yes
+
+#Missile ammo stockpile.
+add_equipment_to_stockpile = {
+    type = anti_ship_missile_equipment
+    amount = 35
+}
+add_equipment_to_stockpile = {
+    type = cruise_missile_equipment
+    amount = 50
+}
+
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		early_submarine = 1
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		early_heavy_cruiser = 1
+		early_battleship = 1
+		early_battlecruiser = 1
+		early_carrier = 1
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		improved_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		improved_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_secondary_battery = 1
+		basic_fire_control_system = 1
+		ship_hull_coast_1 = 1
+		ship_hull_coast_2 = 1		
+	}
+}
+add_timed_idea = {
+    idea = PRA_organising_red_army_starting_spirit
+    days = 75
+}
+
+add_opinion_modifier = {
+    target = CSA
+    modifier = illegitimate_successor_opinion
+}
+add_opinion_modifier = {
+    target = USA
+    modifier = illegitimate_successor_opinion
+}
+
+add_ideas = {
+	International_Vaccines
+	Class_Conflict_Cali
+	HappyChinese
+	HappyAnarchists
+	Generic_Vacant_Vice_President
+}
+set_stability = 0.10
+set_war_support = 0.10
+set_convoys = 547
+set_politics = {
+	ruling_party = libertarian_left
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 0
+	republican = 5
+	democrat = 20
+	authoritarian_left = 35
+	libertarian_right = 0
+	libertarian_left = 40
+}
+
+
+	set_autonomy = {
+		target = LAS
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.8
+	}
+
+LAS = { #I believe I need to do this or LAS will start LibLeft?
+
+	set_politics = {
+		ruling_party = democrat
+		last_election = "2019.4.2"
+		election_frequency = 60
+		elections_allowed = yes
+	}
+	set_popularities = {
+		autocratic = 2
+		republican = 5
+		democrat = 83
+		authoritarian_left = 3
+		libertarian_right = 4
+		libertarian_left = 3
+	}
+
+}
+
+set_research_slots = 4
+
+### Country Leaders ###
+# Communists #
+recruit_character = PRA_authleft_bernie_sanders
+recruit_character = PRA_american_politburo
+recruit_character = PRA_joe_sims
+recruit_character = PRA_jason_unruhe
+recruit_character = PRA_lobotomized_jason_unruhe
+recruit_character = PRA_gennady_stolyarov_II
+recruit_character = PRA_anthony_fauci
+# Democratic #
+recruit_character = PRA_bernie_sanders
+recruit_character = PRA_californian_congress
+recruit_character = PRA_andrew_yang
+recruit_character = PRA_gavin_newsom
+recruit_character = PRA_eleni_kounalakis
+recruit_character = PRA_karren_bass #Post-Democratic Bernie leader
+recruit_character = PRA_duf_sundheim
+recruit_character = PRA_arnold_schwarzenegger
+recruit_character = PRA_adam_laxalt
+#recruit_character = PRA_caitlyn_jenner #moved to LGB
+recruit_character = PRA_scott_schmidt
+# Anarchists #
+recruit_character = PRA_peter_lamborn_wilson
+recruit_character = PRA_robert_evans
+recruit_character = PRA_shanta_driver
+recruit_character = PRA_debbie_bookchin
+# Miscellaneous #
+recruit_character = PRA_patrick_henry_jones #WCZ Uprising Leader
+
+### Political Advisors ###
+recruit_character = PRA_vancant_vice_president
+recruit_character = PRA_fatima_iqbal_zubair
+recruit_character = PRA_starchild
+recruit_character = PRA_shawn_steel
+recruit_character = PRA_ian_kochinski
+recruit_character = PRA_rossana_cambron
+recruit_character = PRA_john_becker
+recruit_character = PRA_jane_sanders
+recruit_character = PRA_bob_wieckowski
+recruit_character = PRA_dwayne_johnson
+recruit_character = PRA_kristi_johnson
+
+### Generals ###
+## Communists ##
+recruit_character = PRA_zhang_youxia
+recruit_character = PRA_li_zuocheng
+recruit_character = PRA_jarvis_tyner
+recruit_character = PRA_angela_davis
+recruit_character = PRA_jonah_deocampo
+recruit_character = PRA_fang_fenghui
+recruit_character = PRA_wang_ning
+recruit_character = PRA_wei_fenghe
+recruit_character = PRA_xu_qiling
+recruit_character = PRA_wang_haijiang
+recruit_character = PRA_lin_xiangyang
+recruit_character = PRA_li_qiaoming
+## Democratic ##
+# California (will remain loyal during Californian Collapse) #
+recruit_character = PRA_laura_yeager
+recruit_character = PRA_louis_antonetti
+# Jefferson #
+recruit_character = PRA_scott_m_witt
+# Alta California #
+recruit_character = PRA_angela_salinas
+recruit_character = PRA_joseph_medina
+recruit_character = PRA_juan_ayala
+# Nevada #
+recruit_character = PRA_ondra_berry
+recruit_character = PRA_david_baldwin
+recruit_character = PRA_evan_l_morrison
+recruit_character = PRA_jason_soto
+recruit_character = PRA_michael_hanifan
+recruit_character = PRA_troy_armstrong
+# Arizona #
+recruit_character = PRA_sheryl_dickinson
+recruit_character = PRA_rodney_scott
+recruit_character = PRA_carla_provost
+recruit_character = PRA_vicente_paco
+recruit_character = PRA_joesph_r_baldwin
+recruit_character = PRA_scott_flint
+## Anarchists ##
+recruit_character = PRA_eric_clanton
+recruit_character = PRA_alec_booker
+recruit_character = PRA_alayah_owen
+recruit_character = PRA_jay_atkinson
+recruit_character = PRA_ashton_anderson
+recruit_character = PRA_jon_stewie
+recruit_character = PRA_xuzev_foxkin
+recruit_character = PRA_gary_jeffreys
+recruit_character = PRA_axon_mobil
+recruit_character = PRA_lexx_loother
+recruit_character = PRA_carson_nonce
+
+### Admirals ###
+recruit_character = PRA_jody_a_breckenridge
+recruit_character = PRA_sun_jianguo
+
+if = {
+	limit = { has_dlc = "La Resistance" }
+	create_operative_leader = {
+		name = "Anna Kendrick"
+		GFX = GFX_portrait_Anna_Kendrick
+		traits = { operative_well_groomed operative_seducer }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		female = yes
+		nationalities = { FRA USA PRA NEW }
+	}	
+	create_operative_leader = {
+		name = "Nicole Alvarado Sanchez"
+		GFX = GFX_portrait_Neekolul
+		traits = { operative_linguist }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		female = yes
+		nationalities = { FRA USA PRA MEX TEX }
+	}
+	create_operative_leader = {
+		name = "Drew Durnil"
+		GFX = GFX_portrait_Drew_Drunil
+		traits = { operative_natural_orator }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		female = no
+		nationalities = { FRA USA PRA }
+	}
+}
+if = {
+	limit = {
+		NOT = {
+			has_dlc = "Man the Guns"
+		}
+	}
+	create_equipment_variant = {
+		name = "China Destroyer Design"
+		type = destroyer_1
+		parent_version = 0
+		upgrades = {
+			ship_torpedo_upgrade = 1
+			destroyer_engine_upgrade = 1
+			ship_ASW_upgrade = 1
+			ship_anti_air_upgrade = 1
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "China Cruiser Design"
+		type = light_cruiser_1
+		parent_version = 0
+		upgrades = {
+			ship_reliability_upgrade = 1
+			ship_engine_upgrade = 1
+			ship_gun_upgrade = 1
+			ship_anti_air_upgrade = 1
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "China Carrier Class"
+		type = carrier_1
+		parent_version = 0
+		upgrades = {
+			ship_deckspace_upgrade = 2
+			carrier_armor_upgrade = 1
+			ship_engine_upgrade = 1
+			ship_reliability_upgrade = 1
+		}
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	create_equipment_variant = {
+		name = "China Destroyer Design"				
+		type = ship_hull_light_3
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = missile_pod_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_3
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = missile_pod_1
+			rear_1_custom_slot = ship_depth_charge_2
+		}
+	}	
+	create_equipment_variant = {
+		name = "China Cruiser Design"
+		type = ship_hull_cruiser_3
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = missile_pod_2
+			rear_1_custom_slot = ship_airplane_launcher_1
+		}
+	}	
+	create_equipment_variant = {
+		name = "China Carrier Class"
+		type = ship_hull_carrier_1
+		parent_version = 0
+		modules = {
+			fixed_ship_deck_slot_1 = ship_deck_space
+			fixed_ship_deck_slot_2 = ship_deck_space
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = carrier_ship_engine_1
+			fixed_ship_secondaries_slot = empty
+			front_1_custom_slot = ship_deck_space
+				
+		}
+	}
+
+	create_equipment_variant = {
+		name = "Arleigh Burke"				
+		type = ship_hull_light_1
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = missile_pod_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = empty
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}	
+	create_equipment_variant = {
+		name = "Ticonderoga class Cruiser"
+		type = ship_hull_cruiser_1
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_2
+			fixed_ship_anti_air_slot = AA_missile_pod_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = missile_pod_1
+			rear_1_custom_slot = ship_airplane_launcher_1
+		}
+	}
+	create_equipment_variant = {
+		name = "virginia Class" #attack sub
+		type = ship_hull_submarine_1
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+			rear_1_custom_slot = empty
+				
+		}
+	}
+
+	create_equipment_variant = { #Omg if Ohio was a submarine (I am pretty sure it can carry enough nukes to destroy every major city in Russia)
+		name = "Ohio Class" #Missile sub
+		type = ship_hull_submarine_1
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = sub_missile_launcher
+			fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+			rear_1_custom_slot = empty
+				
+		}
+	}
+
+
+	create_equipment_variant = { #FREEEEEEEEEEOM 
+		name = "Freedom Class"
+		type = ship_hull_coast_1
+		parent_version = 0
+		modules = {
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = coast_ship_engine_1
+			mid_1_custom_slot = missile_pod_1
+				
+		}
+	}
+	set_naval_oob = "PRA_navy_mtg"
+}
+
+
+# CALI COLLAPSE ARRAY
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = PRA.id
+    index = 0
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = JFR.id
+    index = 1
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = HLY.id
+    index = 2
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = CST.id
+    index = 3
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = ACF.id
+    index = 4
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = SAC.id
+    index = 5
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = ABG.id
+    index = 6
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = NVD.id
+    index = 7
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = SIL.id
+    index = 8
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = FIR.id
+    index = 9
+}
+add_to_array = {
+    array = global.cali_normal_collapse
+    value = ORO.id
+    index = 10
+}
+
+
+## ANARCHIST COLLAPSE ARRAY - NOTE THAT SOME OF THE NORMAL COLLAPSE TAGS ARE USED IN THE ANARCHIST COLLAPSE BUT ARE NOT INCLUDED HERE YET
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = PRA.id
+    index = 0
+}
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = THO.id
+    index = 1
+}
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = SBB.id
+    index = 2
+}
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = BKR.id
+    index = 3
+}
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = MOJ.id
+    index = 4
+}
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = MNT.id
+    index = 5
+}
+add_to_array = {
+    array = global.cali_anarchist_collapse
+    value = RWD.id
+    index = 6
+}
+

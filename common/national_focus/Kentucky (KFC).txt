@@ -1,0 +1,5070 @@
+focus_tree = {
+	id = kentucky
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = KFC
+		}
+	}
+	
+	shared_focus = KFC_NRA_VIR_joint_nazbol
+	shared_focus = KFC_FRA_VIR_legitimists_in_kentucky
+	
+	
+	default = no
+
+
+	continuous_focus_position = { x = 50 y = 5000 }
+	focus = {
+		id = KFC_a_state_untamed
+		icon = GFX_goal_Icon_A_State_Untamed_MAA
+		mutually_exclusive = { focus = KFC_state_beneath_his_feet }
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		bypass_effect = { mark_focus_tree_layout_dirty = yes}
+		cost = 4.40
+		x = 30
+		y = 0
+		available = {
+			#always = no 
+			hidden_trigger = { is_ai = no }
+		}
+		allow_branch = {			
+			NOT = { has_completed_focus = KFC_state_beneath_his_feet }
+			NOT = { has_country_flag = KFC_nazbol_coup_flag }
+			always = no
+		}
+		completion_reward = {
+			activate_mission = KFC_uprising_mission2
+			mark_focus_tree_layout_dirty = yes
+			swap_ideas = {
+			    remove_idea = KFC_divided_resistance
+			    add_idea = KFC_growing_resistance
+			}
+			hidden_effect = {
+			    KFC = {
+					country_event = {
+						id = kentucky.24
+						days = 10
+					}
+	            }
+			}
+			custom_effect_tooltip = unfinished_content_warning_tooltip
+		}
+	}
+	focus = {
+		id = KFC_infiltrate_resistance_groups
+		icon = GFX_goal_Icon_Infiltrate_Resistance_Groups_MAA
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_a_state_untamed
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		allow_branch = {
+				#has_completed_focus = KFC_a_state_untamed
+
+		}
+		relative_position_id = KFC_a_state_untamed
+		x = -3
+		y = 1
+		completion_reward = {
+			add_days_mission_timeout = {
+			    mission = KFC_uprising_mission2
+			    days = 30
+			}
+		}
+	}
+	focus = {
+		id = KFC_hunt_the_partisans
+		icon = GFX_goal_Icon_Hunt_the_Partisans_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_infiltrate_resistance_groups
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_infiltrate_resistance_groups
+		x = -1
+		y = 1
+		completion_reward = {
+		    country_event = {
+    		    id = kentucky.25
+    			days = 5
+		    }
+		}
+	}
+	focus = {
+		id = KFC_anti_partisan_measures
+		icon = GFX_goal_Icon_Anti_Partisan_Measures_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_hunt_the_partisans
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_hunt_the_partisans
+		x = 0
+		y = 1
+		completion_reward = {
+		    set_country_flag = Did_Anti_Partisan_Focus
+			swap_ideas = {
+			    remove_idea = KFC_growing_resistance
+			    add_idea = KFC_growing_resistance2
+			}
+		}
+	}
+	focus = {
+		id = KFC_track_the_rat
+		icon = GFX_goal_Icon_Track_the_Rat_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_infiltrate_resistance_groups
+		}
+		available = {
+		    has_country_flag = Did_Anti_Partisan_Focus
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_infiltrate_resistance_groups
+		x = 1
+		y = 1
+		completion_reward = {
+			country_event = {
+    		    id = kentucky.26
+    			days = 0
+		    }
+		}
+	}
+	focus = {
+		id = KFC_expand_the_coal_mines
+		icon = GFX_goal_Icon_Expand_the_Coal_Mines_MAA
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_a_state_untamed
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		allow_branch = {
+				#has_completed_focus = KFC_a_state_untamed
+
+		}
+		relative_position_id = KFC_a_state_untamed
+		x = 0
+		y = 1
+		completion_reward = {
+		    add_ideas = KFC_Coal_Fields
+		}
+	}
+	focus = {
+		id = KFC_mirror_wva_operations
+		icon = GFX_goal_Icon_Mirror_West_Virginias_Operations_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_expand_the_coal_mines
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		relative_position_id = KFC_expand_the_coal_mines
+		x = 0
+		y = 1
+		completion_reward = {
+			add_political_power = 50
+			add_timed_idea = {
+    	        idea = KFC_Anti_Commie_Propaganda
+    	        days = 125
+		    }
+		}
+	}
+	focus = {
+		id = KFC_the_colonels_secret_enforcers
+		icon = GFX_goal_Icon_The_Colonels_Secret_Enforcers_MAA
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_a_state_untamed
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		allow_branch = {
+				#has_completed_focus = KFC_a_state_untamed
+
+		}
+		relative_position_id = KFC_a_state_untamed
+		x = 3
+		y = 1
+		completion_reward = {
+		    add_stability = 0.09
+			add_timed_idea = {
+    	        idea = KFC_Political_Disappearances
+    	        days = 180
+		    }
+		}
+	}
+	focus = {
+		id = KFC_hire_more_mercenaries
+		icon = GFX_goal_Icon_Hire_More_Mercenaries_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_the_colonels_secret_enforcers
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		relative_position_id = KFC_the_colonels_secret_enforcers
+		x = 1
+		y = 1
+		completion_reward = {
+			set_country_flag = KFC_Mercenaries
+			custom_effect_tooltip = KFC_mercenaries_cw_tt
+		}
+	}
+	focus = {
+		id = KFC_increase_arms_deliveries
+		icon = GFX_goal_Icon_Increase_Arm_Deliveries_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_hire_more_mercenaries
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		relative_position_id = KFC_hire_more_mercenaries
+		x = 0
+		y = 1
+		completion_reward = {
+			set_country_flag = KFC_Foreign_Arms
+			custom_effect_tooltip = KFC_arms_deleveries_cw_tt
+		}
+	}
+	focus = {
+		id = KFC_secure_our_supply_lines
+		icon = GFX_goal_Icon_Secure_Our_Supply_Line_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_the_colonels_secret_enforcers
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		relative_position_id = KFC_the_colonels_secret_enforcers
+		x = -1
+		y = 1
+		completion_reward = {
+			build_railway = {
+				level = 2
+				start_province = 1294
+				target_province = 3507
+			}
+			build_railway = {
+				level = 2
+				start_province = 6275
+				target_province = 3507
+			}
+			build_railway = {
+				level = 2
+				start_province = 3507
+				target_province = 4675
+			}
+			custom_effect_tooltip = KFC_gain_logistics_generals_cw_tt
+			set_country_flag = KFC_Logistics_Division
+			set_country_flag = KFC_Logistics_Division2
+			set_country_flag = KFC_Logistics_Division3
+			set_country_flag = KFC_Logistics_Division4
+		}
+	}
+	focus = {
+		id = KFC_a_bucket_of_fried_chicken
+		icon = GFX_goal_Icon_A_Bucket_of_Chicken
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_mirror_wva_operations
+		}
+		prerequisite = {
+			focus = KFC_track_the_rat
+		}
+		prerequisite = {
+			focus = KFC_secure_our_supply_lines
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		relative_position_id = KFC_mirror_wva_operations
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_Fried_Chicken_Provisions
+		}
+	}
+	focus = {
+		id = KFC_annihilate_resistance
+		icon = GFX_goal_Icon_Annihilate_Resistance_MAA
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_anti_partisan_measures
+		}
+		prerequisite = {
+			focus = KFC_increase_arms_deliveries
+		}
+		prerequisite = {
+			focus = KFC_a_bucket_of_fried_chicken
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right
+		}
+		relative_position_id = KFC_a_bucket_of_fried_chicken
+		x = 0
+		y = 1
+		completion_reward = {
+			country_event = { id = kentucky.20 }
+		}
+	}
+	
+	
+	
+	
+	
+	
+	focus = {
+		id = KFC_state_beneath_his_feet
+		icon = GFX_goal_KFC_state_beneath_his_feet
+		mutually_exclusive = { focus = KFC_a_state_untamed }
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		bypass_effect = { mark_focus_tree_layout_dirty = yes }
+		cost = 4.40
+		x = 8
+		y = 0
+		allow_branch = {
+			#NOT = { has_completed_focus = KFC_a_state_untamed }
+			NOT = { has_country_flag = KFC_nazbol_coup_flag }
+		}
+		completion_reward = {
+			activate_mission = KFC_uprising_mission
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	focus = {
+		id = KFC_face_of_kentucky
+		icon = GFX_goal_RebelsAmongUs
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_state_beneath_his_feet
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_state_beneath_his_feet
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = KFC_divided_resistance
+			    add_idea = KFC_united_resistance
+			}
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = republican
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = KFC_organising_dissidence
+		icon = GFX_goal_AllyWithHoway
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_face_of_kentucky
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_face_of_kentucky
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tooltip_resistance_organising
+		}
+	}
+	focus = {
+		id = KFC_the_mayor
+		icon = GFX_goal_AllyWithGregFischer
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_organising_dissidence
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		mutually_exclusive = {
+			focus = KFC_the_governor
+		}
+		relative_position_id = KFC_organising_dissidence
+		x = -3
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = KFC_louisville_pd
+		icon = GFX_goal_KFC_secure_police
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_the_mayor
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_the_mayor
+		x = 0
+		y = 2
+		completion_reward = {
+			set_country_flag = KFC_louisville_police_flag
+			custom_effect_tooltip = KFC_louisville_police_flag
+		}
+	}
+	focus = {
+		id = KFC_utilise_connections
+		icon = GFX_goal_USMC_Connections
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_louisville_pd
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_louisville_pd
+		x = 0
+		y = 2
+		completion_reward = {
+			set_country_flag = KFC_uscm_connections
+			custom_effect_tooltip = KFC_uscm_connections
+		}
+	}
+	focus = {
+		id = KFC_the_governor
+		icon = GFX_goal_KFC_The_Governor
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_organising_dissidence
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		mutually_exclusive = {
+			focus = KFC_the_mayor
+		}
+		relative_position_id = KFC_organising_dissidence
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = KFC_sway_the_national_guard
+		icon = GFX_goal_KFC_Sway_the_National_Guards
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_the_governor
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_the_governor
+		x = 0
+		y = 2
+		completion_reward = {
+			set_country_flag = KFC_nationalguard_beshear_flag
+			custom_effect_tooltip = KFC_nationalguard_beshear_flag
+		}
+	}
+	focus = {
+		id = KFC_donors_from_fra
+		icon = GFX_goal_KFC_FRA_Donations
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_sway_the_national_guard
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_sway_the_national_guard
+		x = 0
+		y = 2
+		completion_reward = {
+			set_country_flag = KFC_fra_connections_flag
+			custom_effect_tooltip = KFC_fra_connections_flag
+		}
+	}
+	focus = {
+		id = KFC_the_traditionalist
+		icon = GFX_goal_KFC_The_Traditionalist
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_organising_dissidence
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_organising_dissidence
+		x = 1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = KFC_harass_merc_supplies
+		icon = GFX_goal_KFC_harass_supply
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_the_traditionalist
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_the_traditionalist
+		x = 0
+		y = 2
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_owned_by = KFC
+				}
+				damage_building = {
+				    type = infrastructure
+				    damage = 1
+				}
+			}
+			add_days_mission_timeout = {
+			    mission = KFC_uprising_mission
+			    days = 30
+			}
+		}
+	}
+	focus = {
+		id = KFC_buy_time
+		icon = GFX_goal_Buy_Time
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_harass_merc_supplies
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_harass_merc_supplies
+		x = 0
+		y = 2
+		completion_reward = {
+			add_days_mission_timeout = {
+			    mission = KFC_uprising_mission
+			    days = 80
+			}
+		}
+	}
+	focus = {
+		id = KFC_the_populist
+		icon = GFX_goal_AllyWithMattBevin
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_organising_dissidence
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_organising_dissidence
+		x = 3
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = republican
+				popularity = 0.10
+			}
+		}
+	}
+	focus = {
+		id = KFC_meet_tea_party
+		icon = GFX_goal_KFC_tea_party
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_the_populist
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_the_populist
+		x = 0
+		y = 2
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.05
+			}
+			set_country_flag = KFC_tea_party_allies
+			custom_effect_tooltip = KFC_tea_party_allies
+		}
+	}
+	focus = {
+		id = KFC_1776
+		icon = GFX_goal_1776_Division
+		cost = 6.00
+		prerequisite = {
+			focus = KFC_meet_tea_party
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_meet_tea_party
+		x = 0
+		y = 2
+		completion_reward = {
+			set_country_flag = KFC_1776_division
+			custom_effect_tooltip = KFC_1776_division
+		}
+	}
+	focus = {
+		id = KFC_time_is_right
+		icon = GFX_goal_Time_Is_Right
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_donors_from_fra
+			focus = KFC_utilise_connections
+		}
+		prerequisite = {
+			focus = KFC_buy_time
+		}
+		prerequisite = {
+			focus = KFC_1776
+		}
+		bypass = {
+			NOT = {tag = KFC}
+			has_government = libertarian_right 
+		}
+		relative_position_id = KFC_buy_time
+		x = -1
+		y = 2
+		completion_reward = {
+			country_event = { id = kentucky.1 }
+		}
+	}
+	focus = {
+		id = KFC_second_constitutional_convention
+		icon = GFX_goal_Second_Constitutional_Convention
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_time_is_right
+		}
+		relative_position_id = KFC_time_is_right
+		x = 0
+		y = 1
+		available = {
+			has_war = no
+		}
+		select_effect = {
+			country_event = { id = kentucky.2 days = 5 }
+			country_event = { id = kentucky.3 days = 10 }
+			country_event = { id = kentucky.4 days = 20 }
+			country_event = { id = kentucky.5 days = 30 }
+			country_event = { id = kentucky.6 days = 35 }
+			country_event = { id = kentucky.7 days = 40 }
+			country_event = { id = kentucky.8 days = 45 }
+			country_event = { id = kentucky.9 days = 50 }
+			country_event = { id = kentucky.10 days = 55 }
+			hidden_effect = {
+				set_variable = {
+					var = KFC.var_stability_factor
+					value = 0.0
+				}
+				set_variable = {
+					var = KFC.var_pp_factor
+					value = 0.0
+				}
+				set_variable = {
+					var = KFC.var_resistance_growth
+					value = 0.0
+				}
+				set_variable = {
+					var = KFC.var_war_support_factor
+					value = 0.0
+				}
+				set_variable = {
+					var = KFC.var_conscription
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_operative_slot
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_compliance_growth
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_pp_gain
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_cg_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_org_army
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_morale_army
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_breakthrough_army
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_attack_army
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_defence_army
+					value = 0
+				}
+
+				set_variable = {
+					var = KFC.var_ideology_drift
+					value = 0.05
+				}
+				set_variable = {
+					var = KFC.var_research_speed_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_resistance_growth_on_our_occupied_states
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_production_speed_buildings_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_industrial_capacity_factory
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_production_factory_max_efficiency_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_production_factory_efficiency_gain_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_max_fuel_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_production_speed_nuclear_reactor_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_nuclear_production_factor
+					value = 0
+				}
+				set_variable = {
+					var = KFC.var_ideology_drift_l
+					value = 0
+				}
+			}
+		}
+		cancel = {
+			has_country_flag = KFC_nazbol_coup_flag
+		}
+		cancel_if_invalid = yes
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_country_flag = KFC_nazbol_coup_flag } }
+				country_event = { id = kentucky.11 }
+			}
+			remove_ideas = KFC_Proxy_War
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_rise_of_evil
+		icon = GFX_goal_KFC_rise_of_evil2
+		cost = 1.00
+		prerequisite = {
+			#focus = KFC_second_constitutional_convention
+		}
+		#relative_position_id = KFC_second_constitutional_convention
+		x = -25
+		y = 0
+		available = {
+			has_country_leader = { name = "Matthew Parrott" ruling_only = yes }
+		}
+		bypass = {
+			has_country_leader = { name = "Matthew Parrott" ruling_only = yes }
+		}
+		allow_branch = {
+			has_country_flag = KFC_nazbol_coup_flag
+		}
+		bypass_effect = {
+			set_country_flag = KFC_nazbol_coup_flag
+			add_dynamic_modifier = {
+				modifier = KFC_nazbol_government
+			}
+			mark_focus_tree_layout_dirty = yes
+		}
+		completion_reward = {
+			set_country_flag = KFC_nazbol_coup_flag
+			add_dynamic_modifier = {
+				modifier = KFC_nazbol_government
+			}
+			remove_ideas = KFC_Proxy_War
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	
+	focus = {
+		id = KFC_kentucky_stormtroopers
+		icon = GFX_goal_KFC_kentucky_stormtroopers2
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_rise_of_evil
+		}
+		relative_position_id = KFC_rise_of_evil
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_storm_troopers
+		}
+	}
+	
+	focus = {
+		id = KFC_groundwork_for_a_navy
+		icon = GFX_goal_KFC_groundwork_for_a_navy
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_kentucky_stormtroopers
+		}
+		relative_position_id = KFC_kentucky_stormtroopers
+		x = -4
+		y = 1
+		available = {
+			any_owned_state = {
+				is_coastal = yes
+			}
+		}
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+	focus = {
+		id = KFC_our_own_gestapo
+		icon = GFX_goal_KFC_our_own_gestapo
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_kentucky_stormtroopers
+		}
+		relative_position_id = KFC_kentucky_stormtroopers
+		x = 4
+		y = 1
+		available = {
+			has_intelligence_agency = yes
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_operative_slot
+				value = 1
+				tooltip = operative_slot_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_awaken_white_working_class
+		icon = GFX_goal_KFC_awaken_white_working_class
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_kentucky_stormtroopers
+		}
+		relative_position_id = KFC_kentucky_stormtroopers
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+				    type = arms_factory
+				    level = 3
+				    instant_build = yes
+				}
+			}
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = KFC_integrate_nationalist_militias
+		icon = GFX_goal_KFC_integrate_nationalist_militias
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_awaken_white_working_class
+		}
+		relative_position_id = KFC_awaken_white_working_class
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_conscription
+				value = 0.03
+				tooltip = conscription_tt
+			}
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = KFC_conscript_coloureds
+		icon = GFX_goal_KFC_conscript_coloureds
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_awaken_white_working_class
+		}
+		relative_position_id = KFC_awaken_white_working_class
+		x = -2
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_conscript_coloureds
+		}
+	}
+	focus = {
+		id = KFC_adapting_from_the_cw
+		icon = GFX_goal_KFC_adapting_from_the_cw
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_integrate_nationalist_militias
+		}
+		prerequisite = {
+			focus = KFC_conscript_coloureds
+		}
+		relative_position_id = KFC_integrate_nationalist_militias
+		x = -1
+		y = 1
+		completion_reward = {
+			army_experience = 50
+		}
+	}
+	focus = {
+		id = KFC_follow_guderians_doctrine
+		icon = GFX_goal_KFC_follow_guderians_doctrine
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_adapting_from_the_cw
+		}
+		relative_position_id = KFC_adapting_from_the_cw
+		x = 0
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 3
+				category = land_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_dominate_the_skies
+		icon = GFX_goal_KFC_dominate_the_skies
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_kentucky_stormtroopers
+		}
+		relative_position_id = KFC_kentucky_stormtroopers
+		x = 1
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_airforce_idea
+		}
+	}
+	focus = {
+		id = KFC_accelerate_fighter_research
+		icon = GFX_goal_KFC_accelerate_fighter_research
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_dominate_the_skies
+		}
+		relative_position_id = KFC_dominate_the_skies
+		x = 0
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = light_fighter
+			}
+		}
+	}
+	focus = {
+		id = KFC_drone_innovations
+		icon = GFX_goal_KFC_drone_innovations
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_dominate_the_skies
+		}
+		relative_position_id = KFC_dominate_the_skies
+		x = 2
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = drones
+			}
+		}
+	}
+	focus = {
+		id = KFC_enhancing_flight_doctrine
+		icon = GFX_goal_KFC_enhancing_flight_doctrine
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_drone_innovations
+		}
+		prerequisite = {
+			focus = KFC_accelerate_fighter_research
+		}
+		relative_position_id = KFC_drone_innovations
+		x = -1
+		y = 1
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 3
+				category = air_doctrine
+			}
+		}
+	}
+	focus = {
+		id = KFC_pride_of_the_white_race_the_airforce
+		icon = GFX_goal_KFC_pride_of_the_white_race_the_airforce
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_enhancing_flight_doctrine
+		}
+		relative_position_id = KFC_enhancing_flight_doctrine
+		x = 0
+		y = 1
+		completion_reward = {
+			air_experience = 50
+			add_war_support = 0.05
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_american_legion
+		icon = GFX_goal_KFC_american_legion
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_rise_of_evil
+		}
+		relative_position_id = KFC_rise_of_evil
+		x = -10
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_american_legion
+		}
+	}
+	focus = {
+		id = KFC_invade_appalachia
+		icon = GFX_goal_KFC_invade_appalachia
+		cost = 5.00
+		prerequisite = {
+			#focus = KFC_kentucky_stormtroopers
+			focus = KFC_american_legion
+		}
+		mutually_exclusive = {
+			focus = KFC_a_possible_ally
+		}
+		relative_position_id = KFC_american_legion
+		x = -2
+		y = 1
+		available = {
+			NRA = {
+				has_war = no
+			}
+		}
+		will_lead_to_war_with = NRA
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = NRA
+				}
+				add_claim_by = KFC
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = NRA
+			}
+		}
+	}
+	focus = {
+		id = KFC_a_possible_ally
+		icon = GFX_goal_KFC_a_possible_ally2
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_american_legion
+			#focus = KFC_kentucky_stormtroopers
+		}
+		mutually_exclusive = {
+			focus = KFC_invade_appalachia
+		}
+		relative_position_id = KFC_american_legion
+		x = 2
+		y = 1
+		available = {
+			NRA = {
+				has_government = authoritarian_left
+				has_war = no
+			}
+		}
+		completion_reward = {
+			create_faction = KFC_national_front
+			NRA = {
+				country_event = {
+					id = kentucky.15
+				}
+			}
+			custom_effect_tooltip = generic_joint_focus_unlock
+		}
+	}
+	focus = {
+		id = KFC_we_are_appalachia
+		icon = GFX_goal_KFC_we_are_appalachia
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_invade_appalachia
+		}
+		mutually_exclusive = {
+			focus = KFC_the_empire_of_kentucky
+			focus = KFC_hegemony
+		}
+		available = {
+			NOT = { country_exists = NRA }
+		}
+		relative_position_id = KFC_invade_appalachia
+		x = -1
+		y = 1
+		completion_reward = {
+			add_threat = 1
+			every_state = {
+				limit = {
+					is_core_of = NRA
+				}
+				add_core_of = KFC
+			}
+			set_cosmetic_tag = KFC_appalachia_cosmetic_tag
+		}
+	}
+	focus = {
+		id = KFC_the_empire_of_kentucky
+		icon = GFX_goal_KFC_the_empire_of_kentucky
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_invade_appalachia
+		}
+		mutually_exclusive = {
+			focus = KFC_we_are_appalachia
+			focus = KFC_hegemony
+		}
+		available = {
+			NOT = { country_exists = NRA }
+		}
+		relative_position_id = KFC_invade_appalachia
+		x = 1
+		y = 1
+		completion_reward = {
+			add_threat = 3
+			every_state = {
+				limit = {
+					is_core_of = AFS
+					any_neighbor_state = { is_core_of = KFC }
+				}
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = {
+					is_core_of = NRA
+					any_neighbor_state = { is_core_of = KFC }
+				}
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = APA
+						state = 260
+						state = 593
+						state = 591
+						state = 271
+						state = 592
+					}
+				}
+				add_core_of = KFC
+			}
+			set_cosmetic_tag = KFC_kentucky_empire_cosmetic
+		}
+	}
+	focus = {
+		id = KFC_hegemony
+		icon = GFX_goal_KFC_hegemony
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_a_possible_ally
+			focus = KFC_invade_appalachia
+		}
+		mutually_exclusive = {
+			focus = KFC_the_empire_of_kentucky
+			focus = KFC_we_are_appalachia
+			focus = KFC_nazbol_confederacy
+		}
+		relative_position_id = KFC_a_possible_ally
+		x = -1
+		y = 1
+		available = {
+			NOT = { country_exists = NRA }
+		}
+		completion_reward = {
+			add_threat = 10
+			every_state = {
+				limit = {
+					is_core_of = AFS
+				}
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = {
+					is_core_of = VIR
+				}
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = {
+					is_core_of = NRA
+				}
+				add_core_of = KFC
+			}
+			set_cosmetic_tag = KFC_american_empire_cosmetic
+		}
+	}
+	focus = {
+		id = KFC_nazbol_confederacy
+		icon = GFX_goal_KFC_nazbol_confederacy
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_a_possible_ally
+		}
+		mutually_exclusive = {
+			focus = KFC_hegemony
+		}
+		relative_position_id = KFC_a_possible_ally
+		x = 1
+		y = 1
+		available = {
+			OR = {
+				is_in_faction_with = NRA
+				NOT = { country_exists = NRA }
+			}
+		}
+		completion_reward = {
+			add_threat = 6
+			every_state = {
+				limit = {
+					is_core_of = CSA
+				}
+				add_claim_by = KFC
+			}
+			every_state = {
+				limit = {
+					is_core_of = NRA
+					#any_neighbor_state = { is_core_of = KFC }
+				}
+				add_core_of = KFC
+			}
+			set_cosmetic_tag = KFC_nazBOL_confed_cosmetic
+		}
+	}
+	
+	focus = {
+		id = KFC_crush_free_state
+		icon = GFX_goal_KFC_crush_free_state
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_hegemony
+			focus = KFC_the_empire_of_kentucky
+			focus = KFC_we_are_appalachia
+			focus = KFC_nazbol_confederacy
+		}
+		relative_position_id = KFC_hegemony
+		x = 1
+		y = 1
+		will_lead_to_war_with = AFS
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = AFS
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_crush_virginia
+		icon = GFX_goal_KFC_crush_virginia
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_hegemony
+			focus = KFC_the_empire_of_kentucky
+			focus = KFC_we_are_appalachia
+			focus = KFC_nazbol_confederacy
+		}
+		relative_position_id = KFC_hegemony
+		x = -3
+		y = 1
+		will_lead_to_war_with = VIR
+		will_lead_to_war_with = OBX
+		will_lead_to_war_with = RVR
+		completion_reward = {
+			if = {
+				limit = { country_exists = VIR }
+				create_wargoal = {
+					type = annex_everything
+					target = VIR
+				}
+			}
+			if = {
+				limit = { country_exists = RVR }
+				create_wargoal = {
+					type = annex_everything
+					target = RVR
+				}
+			}
+			if = {
+				limit = { country_exists = OBX }
+				create_wargoal = {
+					type = annex_everything
+					target = OBX
+				}
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = VIR
+						is_owned_by = RVR
+						is_owned_by = OBX
+					}
+				}
+				add_claim_by = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_another_ally
+		icon = GFX_goal_KFC_another_ally
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_hegemony
+			focus = KFC_the_empire_of_kentucky
+			focus = KFC_we_are_appalachia
+			focus = KFC_nazbol_confederacy
+		}
+		relative_position_id = KFC_hegemony
+		x = -1
+		y = 1
+		available = {
+			VIR = {
+				has_government = authoritarian_left
+			}
+			always = no
+			has_completed_focus = KFC_nazbol_confederacy
+		}
+		completion_reward = {
+			VIR = {
+				country_event = {
+					id = kentucky.15
+					days = 1
+				}
+			}
+			custom_effect_tooltip = KFC_future_content_tt
+		}
+	}
+	focus = {
+		id = KFC_intervene_in_tennesee
+		icon = GFX_goal_KFC_intervene_in_tennesee
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_hegemony
+			focus = KFC_the_empire_of_kentucky
+			focus = KFC_we_are_appalachia
+			focus = KFC_nazbol_confederacy
+		}
+		relative_position_id = KFC_we_are_appalachia
+		x = -1
+		y = 1
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+		}
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = APA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ZIO
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = APA
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = ZIO
+						is_owned_by = APA
+					}
+				}
+				add_claim_by = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_a_stranglehold_over_appalachia
+		icon = GFX_goal_KFC_a_stranglehold_over_appalachia
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_another_ally
+			focus = KFC_crush_virginia
+		}
+		prerequisite = {
+			focus = KFC_crush_free_state
+		}
+		prerequisite = {
+			focus = KFC_intervene_in_tennesee
+		}
+		relative_position_id = KFC_another_ally
+		x = -1
+		y = 1
+		available = {
+			OR = {
+				is_in_faction_with = VIR
+				NOT = {
+					country_exists = VIR
+				}
+			}
+			OR = {
+				is_in_faction_with = NRA
+				NOT = {
+					country_exists = NRA
+				}
+			}
+			NOT = {
+				country_exists = AFS
+				country_exists = RVR
+				country_exists = ZIO
+				country_exists = APA
+			}
+		}
+		completion_reward = {
+			hidden_effect = {
+				every_state = {
+					limit = {
+						is_claimed_by = KFC
+					}
+					add_core_of = KFC
+				}
+			}
+			custom_effect_tooltip = KFC_core_appalachia_tt
+		}
+	}
+	
+	focus = {
+		id = KFC_on_the_road_to_reunification
+		icon = GFX_goal_KFC_on_the_road_to_reunification
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_hegemony
+			focus = KFC_nazbol_confederacy
+		}
+		relative_position_id = KFC_nazbol_confederacy
+		available = {
+			OR = {
+				is_in_faction_with = NRA
+				NOT = {
+					country_exists = NRA
+				}
+			}
+		}
+		x = 1
+		y = 1
+		completion_reward = {
+			add_war_support = 0.1
+		}
+	}
+	
+	focus = {
+		id = KFC_utilize_new_resources
+		icon = GFX_goal_KFC_utilize_new_resources
+		cost = 6.00
+		prerequisite = {
+			focus = KFC_on_the_road_to_reunification
+		}
+		prerequisite = {
+			focus = KFC_a_stranglehold_over_appalachia
+		}
+		relative_position_id = KFC_on_the_road_to_reunification
+		x = -1
+		y = 2
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	
+	focus = {
+		id = KFC_turn_our_attention_northeast
+		icon = GFX_goal_KFC_turn_our_attention_northeast
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_utilize_new_resources
+		}
+		relative_position_id = KFC_utilize_new_resources
+		x = 1
+		y = 2
+		bypass = {
+			NOT = {
+				country_exists = FRA
+				country_exists = WBK
+				country_exists = NEW
+				country_exists = NAB
+			}
+		}
+		will_lead_to_war_with = FRA
+		will_lead_to_war_with = NEW
+		will_lead_to_war_with = NAB
+		will_lead_to_war_with = WBK
+		completion_reward = {
+			create_wargoal = {
+				target = FRA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NEW
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = WBK
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = KFC_end_the_great_replacement
+		icon = GFX_goal_KFC_end_the_great_replacement
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_turn_our_attention_northeast
+		}
+		prerequisite = {
+			focus = KFC_save_florida_from_illegals
+		}
+		relative_position_id = KFC_turn_our_attention_northeast
+		x = -1
+		y = 2
+		will_lead_to_war_with = GLA
+		will_lead_to_war_with = KMT
+		will_lead_to_war_with = MIL
+		will_lead_to_war_with = MNS
+		will_lead_to_war_with = MIN
+		will_lead_to_war_with = DET
+		completion_reward = {
+			create_wargoal = {
+				target = GLA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = KMT
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MNS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = MIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ISA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = DET
+				type = annex_everything
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_the_true_maga_movement
+		icon = GFX_goal_KFC_the_true_maga_movement
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_utilize_new_resources
+		}
+		relative_position_id = KFC_utilize_new_resources
+		x = -5
+		y = 1
+		will_lead_to_war_with = NPA
+		will_lead_to_war_with = USA
+		completion_reward = {
+			create_wargoal = {
+				target = USA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NPA
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = KFC_reign_in_north_rockies
+		icon = GFX_goal_KFC_reign_in_north_rockies
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_the_true_maga_movement
+		}
+		relative_position_id = KFC_the_true_maga_movement
+		x = 0
+		y = 1
+		will_lead_to_war_with = IDA
+		will_lead_to_war_with = MON
+		completion_reward = {
+			create_wargoal = {
+				target = IDA
+				type = annex_everything
+			}
+			IF = {
+				limit = { 
+					MON = {
+						has_completed_focus = MON_Northwest_Front_Initiative
+						NOT = {
+							is_in_faction_with = KFC
+						}
+					}
+				}
+				create_wargoal = {
+					target = MON
+					type = annex_everything
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					MON = { NOT = { has_completed_focus = MON_Northwest_Front_Initiative } }
+				}
+				create_wargoal = {
+					target = MON
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_ally_awd
+		icon = GFX_goal_KFC_ally_awd
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_reign_in_north_rockies
+			focus = KFC_save_the_border_texas
+		}
+		available = {
+			country_exists = HOP
+		}
+		relative_position_id = KFC_reign_in_north_rockies
+		x = 1
+		y = 1
+		completion_reward = {
+			HOP = {
+				country_event = {
+					id = kentucky.15
+					days = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_support_the_northwest_front_initiative
+		icon = GFX_goal_KFC_support_the_northwest_front_initiative
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_the_true_maga_movement
+		}
+		relative_position_id = KFC_the_true_maga_movement
+		available = {
+			MON = { has_completed_focus = MON_Northwest_Front_Initiative }
+			country_exists = MON
+		}
+		x = -2
+		y = 1
+		completion_reward = {
+			MON = {
+				country_event = {
+					id = kentucky.15
+					days = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_crush_suth_rocky_degenerates
+		icon = GFX_goal_KFC_crush_suth_rocky_degenerates
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_support_the_northwest_front_initiative
+			focus = KFC_save_the_border_texas
+		}
+		available = {
+			OR = {
+				has_completed_focus = KFC_ally_awd
+				NOT = { country_exists = HOP }
+			}
+		}
+		relative_position_id = KFC_support_the_northwest_front_initiative
+		x = 1
+		y = 1
+		will_lead_to_war_with = MOL
+		will_lead_to_war_with = AFO
+		will_lead_to_war_with = NAV
+		will_lead_to_war_with = SIN
+		will_lead_to_war_with = UTA
+		will_lead_to_war_with = HAM
+		will_lead_to_war_with = LAS
+		completion_reward = {
+			create_wargoal = {
+				target = MOL
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = AFO
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = NAV
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = UTA
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = SIN
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = HAM
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LAS
+				type = annex_everything
+			}
+			IF = {
+				limit = { 
+					HOP = {
+						NOT = {
+							is_in_faction_with = KFC
+						}
+					}
+				}
+				create_wargoal = {
+					target = HOP
+					type = annex_everything
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_reject_the_social_revolution_invade_west_coast
+		icon = GFX_goal_KFC_reject_the_social_revolution_invade_west_coast
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_crush_suth_rocky_degenerates
+			focus = KFC_ally_awd
+		}
+		relative_position_id = KFC_crush_suth_rocky_degenerates
+		x = 1
+		y = 1
+		will_lead_to_war_with = PRA
+		will_lead_to_war_with = JFR
+		will_lead_to_war_with = CAS
+		will_lead_to_war_with = LIB
+		will_lead_to_war_with = PAC
+		will_lead_to_war_with = ALA
+		will_lead_to_war_with = PRC
+		will_lead_to_war_with = HOL
+		completion_reward = {
+			effect_kill_the_PRA = yes
+			create_wargoal = {
+				target = CAS
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = PAC
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = LIB
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = ALA	
+				type = annex_everything
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_finish_the_confederacy
+		icon = GFX_goal_KFC_finish_the_confederacy
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_utilize_new_resources
+		}
+		relative_position_id = KFC_utilize_new_resources
+		x = -2
+		y = 1
+		completion_reward = {
+			RVR_kill_the_CSA = yes
+		}
+	}
+	focus = {
+		id = KFC_save_the_border_texas
+		icon = GFX_goal_KFC_save_the_border_texas
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_the_true_maga_movement
+			focus = KFC_finish_the_confederacy
+		}
+		relative_position_id = KFC_finish_the_confederacy
+		x = -1
+		y = 1
+		completion_reward = {
+			War_on_texas_collapse_tags = yes
+		}
+	}
+	focus = {
+		id = KFC_save_florida_from_illegals
+		icon = GFX_goal_KFC_save_florida_from_illegals
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_finish_the_confederacy
+		}
+		relative_position_id = KFC_finish_the_confederacy
+		x = 0
+		y = 2
+		will_lead_to_war_with = FLO
+		will_lead_to_war_with = GKJ
+		completion_reward = {
+			create_wargoal = {
+				target = FLO
+				type = annex_everything
+			}
+			if = { 
+				limit = { country_exists = NSA }
+				create_wargoal = {
+					target = NSA
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = GKJ }
+				create_wargoal = {
+					target = GKJ
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FLD }
+				create_wargoal = {
+					target = FLD
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = FLA }
+				create_wargoal = {
+					target = FLA
+					type = annex_everything
+				}
+			}
+			if = { 
+				limit = { country_exists = SEM }
+				create_wargoal = {
+					target = SEM
+					type = annex_everything
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_traditional_america_for_the_white_working_class
+		icon = GFX_goal_KFC_traditional_america_for_the_white_working_class
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_end_the_great_replacement
+		}
+		prerequisite = {
+			focus = KFC_reject_the_social_revolution_invade_west_coast
+		}
+		relative_position_id = KFC_end_the_great_replacement
+		x = -2
+		y = 1
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = generic_we_control_all_american_states_tt
+				all_of_scopes = {
+    					array = global.part_of_USA
+					OR = {
+						is_owned_by = ROOT
+						owner = { is_ally_with = ROOT }
+					}
+				}
+			}
+			if = {
+				limit = {
+					is_in_faction = yes
+				}
+				is_faction_leader = yes
+			}
+			is_subject = no
+			OR = {
+				has_completed_focus = KFC_NRA_VIR_reunification
+				has_completed_focus = KFC_hegemony
+			}
+		}
+		completion_reward = {
+			set_cosmetic_tag = NRA_Nazbol_America
+			for_each_scope_loop = {
+    				array = global.part_of_USA
+    				add_core_of = ROOT
+    		}
+			custom_effect_tooltip = generic_unification_tt
+
+			add_stability = 0.10
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_country_flag = winner_of_the_2ACW } }
+					set_country_flag = winner_of_the_2ACW
+				}
+				if = {
+					limit = { NOT = { has_country_flag = generic_american_unifier } }
+					set_country_flag = generic_american_unifier
+				}
+			}
+			news_event = {
+    			id = News_events.92
+			}
+
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_peace_socialism
+		icon = GFX_goal_KFC_peace_socialism
+		cost = 6.00
+		prerequisite = {
+			focus = KFC_rise_of_evil
+		}
+		relative_position_id = KFC_rise_of_evil
+		x = 10
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_warriors_for_peace
+		}
+	}
+	focus = {
+		id = KFC_the_future_is_now
+		icon = GFX_goal_KFC_the_future_is_now2
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_peace_socialism
+		}
+		relative_position_id = KFC_peace_socialism
+		x = 1
+		y = 2
+		available = {
+			NOT = {
+				OR = {
+					has_completed_focus = KFC_code_kentucky
+					has_completed_focus = KFC_right_to_exist
+				}
+			}
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = KFC_state_orthodoxy
+		icon = GFX_goal_KFC_state_orthodoxy
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_peace_socialism
+		}
+		relative_position_id = KFC_peace_socialism
+		x = -3
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.10
+		}
+	}
+	focus = {
+		id = KFC_protect_christian_identity
+		icon = GFX_goal_KFC_protect_christian_identity
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_state_orthodoxy
+		}
+		relative_position_id = KFC_state_orthodoxy
+		x = -1
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_morale_army
+				value = 0.03
+				tooltip = army_morale_factor_tt
+			}
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = KFC_the_west_has_fallen
+		icon = GFX_goal_KFC_the_west_has_fallen
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_protect_christian_identity
+		}
+		prerequisite = {
+			focus = KFC_white_welfare
+		}
+		relative_position_id = KFC_protect_christian_identity
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_war_support_factor
+				value = 0.1
+				tooltip = war_support_factor_tt
+			}
+			country_event = fried_chicken.1
+		}
+	}
+	focus = {
+		id = KFC_seize_the_means
+		icon = GFX_goal_KFC_seize_the_means
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_peace_socialism
+		}
+		relative_position_id = KFC_peace_socialism
+		x = 0
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_strasserism
+		icon = GFX_goal_KFC_strasserism2
+		cost = 6.00
+		prerequisite = {
+			focus = KFC_seize_the_means
+		}
+		prerequisite = {
+			focus = KFC_state_orthodoxy
+		}
+		relative_position_id = KFC_seize_the_means
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 3
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 3
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 3
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+				    type = infrastructure
+				    level = 3
+				    instant_build = yes
+				}
+			}
+			add_political_power = -25
+		}
+	}
+	focus = {
+		id = KFC_white_welfare
+		icon = GFX_goal_KFC_white_welfare
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_strasserism
+		}
+		relative_position_id = KFC_strasserism
+		x = -1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = arms_factory
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = arms_factory
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_root_out_opposition
+		icon = GFX_goal_KFC_root_out_opposition2
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_peace_socialism
+		}
+		relative_position_id = KFC_peace_socialism
+		x = 2
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_loyal_population
+			add_timed_idea = {
+			    idea = KFC_purges_spirit
+			    days = 365
+			}
+		}
+	}
+	focus = {
+		id = KFC_stalinism
+		icon = GFX_goal_KFC_stalinism2
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_root_out_opposition
+		}
+		relative_position_id = KFC_root_out_opposition
+		x = 1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 4
+				    instant_build = yes
+				}
+			}
+			add_manpower = -20000
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = KFC_the_real_reparations_for_crime
+		icon = GFX_goal_KFC_the_real_reparations_for_crime
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_stalinism
+		}
+		relative_position_id = KFC_stalinism
+		x = -1
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_cultural_protection_laws
+		icon = GFX_goal_KFC_cultural_protection_laws
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_the_real_reparations_for_crime
+		}
+		prerequisite = {
+			focus = KFC_the_west_has_fallen
+		}
+		relative_position_id = KFC_the_real_reparations_for_crime
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.15
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = authoritarian_left_drift_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_combat_drug_use
+		icon = GFX_goal_KFC_combat_drug_use
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_cultural_protection_laws
+		}
+		relative_position_id = KFC_cultural_protection_laws
+		x = -1
+		y = 1
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = KFC_a_new_querfront
+		icon = GFX_goal_KFC_a_new_querfront
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_combat_drug_use
+		}
+		relative_position_id = KFC_combat_drug_use
+		x = -1
+		y = 1
+		completion_reward = {
+			country_event = fried_chicken.2
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.15
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_rewrite_history_books
+		icon = GFX_goal_KFC_rewrite_history_books
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_a_new_querfront
+		}
+		relative_position_id = KFC_a_new_querfront
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_compliance_growth
+				value = 0.05
+				tooltip = compliance_growth_tt
+			}
+			add_to_variable = {
+				var = var_breakthrough_army
+				value = 0.08
+				tooltip = breakthrough_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_a_new_national_dish
+		icon = GFX_goal_KFC_a_new_national_dish
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_a_new_querfront
+		}
+		relative_position_id = KFC_a_new_querfront
+		x = 1
+		y = 1
+		completion_reward = {
+			country_event = fried_chicken.3
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_compliance_growth
+				value = 0.05
+				tooltip = compliance_growth_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_patrol_the_cities
+		icon = GFX_goal_KFC_patrol_the_cities
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_a_new_national_dish
+		}
+		prerequisite = {
+			focus = KFC_rewrite_history_books
+		}
+		relative_position_id = KFC_a_new_national_dish
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_conscription
+				value = 0.01
+				tooltip = conscription_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_combat_demographic_issue
+		icon = GFX_goal_KFC_combat_demographic_issue
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_cultural_protection_laws
+		}
+		relative_position_id = KFC_cultural_protection_laws
+		x = 2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.1
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_close_nonwhite_immigration
+		icon = GFX_goal_KFC_close_nonwhite_immigration
+		cost = 2.00
+		prerequisite = {
+			focus = KFC_combat_demographic_issue
+		}
+		relative_position_id = KFC_combat_demographic_issue
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_monthly_population
+				value = -0.05
+				tooltip = monthly_population_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_sterilize_those_who_arent_needed
+		icon = GFX_goal_KFC_sterilize_those_who_arent_needed
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_combat_demographic_issue
+		}
+		prerequisite = {
+			focus = KFC_combat_drug_use
+		}
+		relative_position_id = KFC_combat_demographic_issue
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_monthly_population
+				value = -0.05
+				tooltip = monthly_population_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_outlaw_abortion
+		icon = GFX_goal_KFC_outlaw_abortion
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_sterilize_those_who_arent_needed
+		}
+		relative_position_id = KFC_sterilize_those_who_arent_needed
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_monthly_population
+				value = 0.2
+				tooltip = monthly_population_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_guarantee_childcare
+		icon = GFX_goal_KFC_guarantee_childcare
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_close_nonwhite_immigration
+		}
+		prerequisite = {
+			focus = KFC_outlaw_abortion
+		}
+		relative_position_id = KFC_outlaw_abortion
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_monthly_population
+				value = 0.2
+				tooltip = monthly_population_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_white_workers_paradise
+		icon = GFX_goal_KFC_white_workers_paradise
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_patrol_the_cities
+		}
+		prerequisite = {
+			focus = KFC_guarantee_childcare
+		}
+		relative_position_id = KFC_guarantee_childcare
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_nazbol_government_modify_tt
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_industrial_capacity_factory
+				value = 0.05
+				tooltip = industrial_capacity_factory_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.05
+				tooltip = production_speed_buildings_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = 0.05
+				tooltip = production_factory_efficiency_gain_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_a_new_beginnning
+		icon = GFX_goal_KFC_a_new_beginnning
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_white_workers_paradise
+		}
+		prerequisite = {
+			focus = KFC_traditional_america_for_the_white_working_class
+		}
+		relative_position_id = KFC_white_workers_paradise
+		x = -10
+		y = 1
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = KFC_assessing_what_we_have
+		icon = GFX_goal_KFC_assessing_what_we_have
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_a_new_beginnning
+		}
+		relative_position_id = KFC_a_new_beginnning
+		x = -3
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = KFC_setting_up_reservations
+		icon = GFX_goal_KFC_setting_up_reservations
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_assessing_what_we_have
+		}
+		relative_position_id = KFC_assessing_what_we_have
+		x = -1
+		y = 1
+		completion_reward = {
+			add_stability = 0.15
+		}
+	}
+	focus = {
+		id = KFC_nationalize_nonwhite_property
+		icon = GFX_goal_KFC_nationalize_nonwhite_property
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_assessing_what_we_have
+		}
+		relative_position_id = KFC_assessing_what_we_have
+		x = 1
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = KFC_a_white_ethnostate
+		icon = GFX_goal_KFC_a_white_ethnostate
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_setting_up_reservations
+		}
+		prerequisite = {
+			focus = KFC_nationalize_nonwhite_property
+		}
+		relative_position_id = KFC_nationalize_nonwhite_property
+		x = -1
+		y = 1
+		completion_reward = {
+			add_war_support = 0.25 
+			hidden_effect = {
+				country_event = {
+					id = fried_chicken.4
+					days = 100
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_looking_outwards
+		icon = GFX_goal_KFC_looking_outwards
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_a_new_beginnning
+		}
+		relative_position_id = KFC_a_new_beginnning
+		x = 3
+		y = 1
+		available = {
+			has_completed_focus = KFC_a_white_ethnostate
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = KFC_retreat_into_isolation
+		icon = GFX_goal_KFC_retreat_into_isolation
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_looking_outwards
+		}
+		relative_position_id = KFC_looking_outwards
+		x = -1
+		y = 1
+		mutually_exclusive = {
+			focus = KFC_saving_canada
+		}
+		completion_reward = {
+			add_stability = 1
+		}
+	}
+	focus = {
+		id = KFC_saving_canada
+		icon = GFX_goal_KFC_saving_canada
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_looking_outwards
+		}
+		relative_position_id = KFC_looking_outwards
+		x = 2
+		y = 1
+		mutually_exclusive = {
+			focus = KFC_retreat_into_isolation
+		}
+		will_lead_to_war_with = CAN
+		will_lead_to_war_with = VAN
+		will_lead_to_war_with = QUE
+		will_lead_to_war_with = ONT
+		will_lead_to_war_with = MRT
+		will_lead_to_war_with = WPC
+		completion_reward = {
+			create_wargoal = {
+				target = CAN
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = QUE
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = VAN
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = ONT
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = MRT
+				type = annex_everything 
+			}
+			create_wargoal = {
+				target = WPC
+				type = annex_everything 
+			}
+		}
+	}
+	focus = {
+		id = KFC_end_the_flow_of_drugs_for_good
+		icon = GFX_goal_KFC_end_the_flow_of_drugs_for_good
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_saving_canada
+		}
+		relative_position_id = KFC_saving_canada
+		x = 0
+		y = 1
+		completion_reward = {
+			effect_kill_mexico = yes
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_washington_of_kentucky
+		icon = GFX_goal_Icon_Washington_of_Kentucky_MAA
+		cost = 1.00
+		prerequisite = {
+			focus = KFC_second_constitutional_convention
+		}
+		relative_position_id = KFC_second_constitutional_convention
+		x = 11
+		y = 1
+		available = {
+			has_country_leader = { name = "Matt Bevin" ruling_only = yes }
+		}
+		bypass = {
+			has_country_leader = { name = "Matt Bevin" ruling_only = yes }
+		}
+		bypass_effect = {
+			add_dynamic_modifier = {
+				modifier = KFC_tea_party_government
+			}
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+				modifier = KFC_tea_party_government
+			}
+		}
+	}
+	focus = {
+		id = KFC_contact_trump
+		icon = GFX_goal_Icon_Contact_Trump_KEN_MAA
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_washington_of_kentucky
+		}
+		mutually_exclusive = {
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_washington_of_kentucky
+		x = -7
+		y = 1
+		available = {
+			country_exists = USA
+			NOT = {
+				has_war_with = USA
+			}
+		}
+		bypass = {
+			is_in_faction_with = USA
+		}
+		completion_reward = {
+			set_cosmetic_tag = KFC_loyalist_to_trump
+			USA = {
+				country_event = {
+					id = kentucky.21
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_request_return_of_jackson_purchase
+		icon = GFX_goal_KFC_Request_Return_of_Jackson_Purchase
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_contact_trump
+		}
+		relative_position_id = KFC_contact_trump
+		x = 2
+		y = 1
+		completion_reward = {
+			USA = {
+				country_event = fried_chicken.8
+			}
+		}
+	}
+	focus = {
+		id = KFC_privatize_medicare_and_medicaid
+		icon = GFX_goal_KFC_Privatise_Medicare_and_Medicaid
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_contact_trump
+		}
+		relative_position_id = KFC_contact_trump
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.07
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_ban_sanctuary_cities
+		icon = GFX_goal_KFC_End_Sanctuary_Cities
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_privatize_medicare_and_medicaid
+		}
+		relative_position_id = KFC_privatize_medicare_and_medicaid
+		x = 1
+		y = 1
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = KFC_red_blot
+		icon = GFX_goal_KFC_Red_Blot
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_contact_trump
+		}
+		relative_position_id = KFC_contact_trump
+		x = -2
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.1
+				tooltip = republican_drift_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_industrial_support
+		icon = GFX_goal_Icon_Industrial_Support_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_red_blot
+		}
+		relative_position_id = KFC_red_blot
+		x = -1
+		y = 2
+		available = {
+			is_in_faction_with = USA
+		}
+		bypass = {
+			NOT = {
+				is_in_faction_with = USA
+			}
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+				    level = 2
+				    instant_build = yes
+				}
+			}
+			USA = {
+				add_offsite_building = { type = industrial_complex level = 2 }
+			}
+		}
+	}
+	focus = {
+		id = KFC_military_support
+		icon = GFX_goal_Icon_Military_Support_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_red_blot
+		}
+		relative_position_id = KFC_red_blot
+		x = 1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+				    level = 2
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+				    level = 2
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = arms_factory
+				    level = 2
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_request_trumpist_advisors
+		icon = GFX_goal_KFC_Request_Loyalist_Advisors
+		cost = 4.00
+		prerequisite = {
+			focus = KFC_military_support
+		}
+		prerequisite = {
+			focus = KFC_ban_sanctuary_cities
+		}
+		relative_position_id = KFC_ban_sanctuary_cities
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_org_army
+				value = 0.1
+				tooltip = army_org_factor_tt
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_independence
+		icon = GFX_goal_Icon_Declare_Independence_KEN_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_washington_of_kentucky
+		}
+		mutually_exclusive = {
+			focus = KFC_contact_trump
+		}
+		relative_position_id = KFC_washington_of_kentucky
+		x = 7
+		y = 1
+		available = {
+			NOT = {
+				is_in_faction_with = USA
+			}
+		}
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.10
+			}
+			add_country_leader_role = {
+			  Character = KFC_matt_bevin
+			  Promote_leader = yes
+			  Country_leader = {
+				ideology = Christian_Libertarianism
+			  }
+			}
+			set_politics = {
+				ruling_party = libertarian_right
+			    elections_allowed = yes
+			    long_name = "Tea Party of Kentucky"
+    			name = "Tea Party"
+			}
+			set_cosmetic_tag = KFC_tea_party_libertarians
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift_l
+				value = var_ideology_drift
+				tooltip = libertarian_right_drift_factor_tt
+			}
+			set_variable = {
+				var = var_ideology_drift
+				value = 0
+				tooltip = republican_drift_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_fortif_the_west
+		icon = GFX_goal_KFC_Fortify_the_West
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_independence
+		x = -2
+		y = 1
+		completion_reward = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						state = 250
+						state = 571
+						state = 576
+						state = 246
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_reconciliation_with_the_opposition
+		icon = GFX_goal_KFC_Reconcile_the_Opposition
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_independence
+		x = -0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift_l
+				value = 0.05
+				tooltip = libertarian_right_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.03
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.08
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_kentucky_united_and_ready
+		icon = GFX_goal_KFC_United_and_Strong
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_reconciliation_with_the_opposition
+		}
+		relative_position_id = KFC_reconciliation_with_the_opposition
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_morale_army
+				value = 0.05
+				tooltip = army_morale_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.03
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_tea_party_rallies
+		icon = GFX_goal_Icon_Tea_Party_Rallies_MAA
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_independence
+		x = 2
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = libertarian_right
+				popularity = 0.205
+			}
+		}
+	}
+	focus = {
+		id = KFC_donations
+		icon = GFX_goal_Icon_Foreign_Aid_BGB
+		cost = 11.00
+		prerequisite = {
+			focus = KFC_tea_party_rallies
+		}
+		relative_position_id = KFC_tea_party_rallies
+		x = 1
+		y = 2
+		completion_reward = {
+			add_offsite_building = { type = industrial_complex level = 4 }
+		}
+	}
+	focus = {
+		id = KFC_military_industrial_assistance
+		icon = GFX_goal_Icon_Military_Industrial_Assistance_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_tea_party_rallies
+		}
+		relative_position_id = KFC_tea_party_rallies
+		x = -1
+		y = 1
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 3 }
+		}
+	}
+	focus = {
+		id = KFC_overhaul_military_training
+		icon = GFX_goal_KFC_Overhaul_Military_Training
+		cost = 3.00
+		prerequisite = {
+			focus = KFC_kentucky_united_and_ready
+		}
+		prerequisite = {
+			focus = KFC_military_industrial_assistance
+		}
+		relative_position_id = KFC_military_industrial_assistance
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_org_army
+				value = 0.08
+				tooltip = army_org_factor_tt
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_reduce_state_employees
+		icon = GFX_goal_KFC_Reduce_State_Employees
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_contact_trump
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_contact_trump
+		x = 4
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = -0.05
+				tooltip = production_factory_efficiency_gain_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_expand_charter_schools
+		icon = GFX_goal_KFC_Expand_Charter_Schools
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_reduce_state_employees
+		}
+		prerequisite = {
+			focus = KFC_request_return_of_jackson_purchase
+		}
+		relative_position_id = KFC_reduce_state_employees
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.08
+				tooltip = research_speed_factor_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_eliminate_inheritance_and_corporate_tax
+		icon = GFX_goal_KFC_Remove_Taxes
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_contact_trump
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_independence
+		x = -4
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.1
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.1
+				tooltip = production_speed_buildings_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_local_weapon_stashes
+		icon = GFX_goal_KFC_Local_Weapon_Stashes
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_eliminate_inheritance_and_corporate_tax
+		}
+		prerequisite = {
+			focus = KFC_fortif_the_west
+		}
+		relative_position_id = KFC_eliminate_inheritance_and_corporate_tax
+		x = 1
+		y = 1
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = KFC
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_right_to_exist
+		icon = GFX_goal_Icon_Kentuckys_Right_to_Exist_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_contact_trump
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_independence
+		x = -6
+		y = 1
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = KFC_fortify_the_east
+		icon = GFX_goal_KFC_Fortify_the_East
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_right_to_exist
+		}
+		relative_position_id = KFC_right_to_exist
+		x = 1
+		y = 1
+		completion_reward = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						state = 330
+						state = 575
+						state = 375
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_guerilla_training_of_the_civilian_population
+		icon = GFX_goal_KFC_Guerilla_Training
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fortify_the_east
+		}
+		prerequisite = {
+			focus = KFC_local_weapon_stashes
+		}
+		relative_position_id = KFC_fortify_the_east
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_morale_army
+				value = 0.05
+				tooltip = army_morale_factor_tt
+			}
+			add_to_variable = {
+				var = var_defence_army
+				value = 0.1
+				tooltip = army_defence_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_year_of_the_bible
+		icon = GFX_goal_Icon_Year_of_the_Bible_MAA
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_independence
+			focus = KFC_contact_trump
+		}
+		relative_position_id = KFC_contact_trump
+		x = 6
+		y = 1
+		completion_reward = {
+			add_timed_idea = { idea = KFC_year_of_the_bible days = 365 }
+		}
+	}
+	focus = {
+		id = KFC_abortion_question
+		icon = GFX_goal_KFC_Question_about_Abortion
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_year_of_the_bible
+		}
+		relative_position_id = KFC_year_of_the_bible
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = -0.1
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_monthly_population
+				value = 0.15
+				tooltip = monthly_population_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_promote_nuclear_family
+		icon = GFX_goal_KFC_Promote_the_Nuclear_Family
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_expand_charter_schools
+		}
+		prerequisite = {
+			focus = KFC_abortion_question
+		}
+		relative_position_id = KFC_abortion_question
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_monthly_population
+				value = 0.1
+				tooltip = monthly_population_tt
+			}
+			add_to_variable = {
+				var = var_compliance_growth
+				value = 0.05
+				tooltip = compliance_growth_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_blue_lives_matter
+		icon = GFX_goal_Icon_Reiterate_Blue_Lives_Matter_MAA
+		cost = 7.00
+		prerequisite = {
+			focus = KFC_contact_trump
+			focus = KFC_independence
+		}
+		relative_position_id = KFC_contact_trump
+		x = 7
+		y = 2
+		completion_reward = {
+			add_ideas = KFC_high_police_support
+		}
+	}
+	focus = {
+		id = KFC_concealed_carry
+		icon = GFX_goal_Icon_Concealed_Carry_BGB
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_blue_lives_matter
+		}
+		relative_position_id = KFC_blue_lives_matter
+		x = 1
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_concealed_carry
+		}
+	}
+	focus = {
+		id = KFC_right_to_work
+		icon = GFX_goal_Icon_Right_to_Work_MAA
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_blue_lives_matter
+		}
+		relative_position_id = KFC_blue_lives_matter
+		x = -1
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = -0.10
+			}
+			add_popularity = {
+				ideology = libertarian_left
+				popularity = -0.15
+			}
+			add_popularity = {
+				ideology = authoritarian_left
+				popularity = -0.20
+			}
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = 0.1
+				tooltip = production_factory_efficiency_gain_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.05
+				tooltip = production_speed_buildings_factor_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_enemies_all_around_us
+		icon = GFX_goal_KFC_Enemies_Among_Us
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_blue_lives_matter
+		}
+		relative_position_id = KFC_blue_lives_matter
+		x = 0
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_conscription
+				value = 0.03
+				tooltip = conscription_tt
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_blitz_afs
+		icon = GFX_goal_KFC_Blitz_the_AFS
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_enemies_all_around_us
+		}
+		prerequisite = {
+			focus = KFC_request_trumpist_advisors
+		}
+		relative_position_id = KFC_enemies_all_around_us
+		x = -4
+		y = 1
+		will_lead_to_war_with = AFS
+		completion_reward = {
+			create_wargoal = {
+				target = AFS
+				type = annex_everything
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = AFS
+						is_core_of = AFS
+					}
+				}
+				add_claim_by = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_rustbelt_formable
+		icon = GFX_goal_KFC_Trumpist_Rust_Belt
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_blitz_afs
+		}
+		relative_position_id = KFC_blitz_afs
+		x = -1
+		y = 1
+		available = {
+			NOT = {
+				country_exists = AFS
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = { is_core_of = AFS }
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = { is_core_of = NRA }
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = { is_core_of = VIR }
+				add_core_of = KFC
+			}
+		
+		}
+	}
+	focus = {
+		id = KFC_integrate_the_institutions #education
+		icon = GFX_goal_KFC_Integrate_Educational_Institutions
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_rustbelt_formable
+		}
+		relative_position_id = KFC_rustbelt_formable
+		x = 0
+		y = 1
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = KFC_support_southern_trumpists
+		icon = GFX_goal_KFC_Support_Southern_Loyalists
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_blitz_afs
+		}
+		relative_position_id = KFC_blitz_afs
+		x = 1
+		y = 1
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+		}
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = APA
+		completion_reward = {
+			create_wargoal = {
+				target = ZIO
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = APA
+				type = annex_everything
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = ZIO
+						is_core_of = ZIO
+						is_owned_by = APA
+						is_core_of = APA
+					}
+				}
+				add_claim_by = KFC
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_move_the_capital
+		icon = GFX_goal_KFC_Move_the_Capital
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_enemies_all_around_us
+		}
+		prerequisite = {
+			focus = KFC_overhaul_military_training
+		}
+		relative_position_id = KFC_enemies_all_around_us
+		x = 4
+		y = 1
+		completion_reward = {
+			set_capital = { state = 574 }
+			add_victory_points = {
+				province = 9635
+				value = 15
+			}
+		}
+	}
+	focus = {
+		id = KFC_ally_the_gla_question
+		icon = GFX_goal_KFC_Ally_with_GLA_Question_Mark
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_move_the_capital
+		}
+		relative_position_id = KFC_move_the_capital
+		x = 1
+		y = 1
+		completion_reward = {
+			GLA = {
+				country_event = fried_chicken.9
+			}
+		}
+	}
+	focus = {
+		id = KFC_dont_tread_on_kentucky
+		icon = GFX_goal_KFC_Dont_Tread_on_Kentucky
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_ally_the_gla_question
+		}
+		relative_position_id = KFC_ally_the_gla_question
+		x = 0
+		y = 1
+		completion_reward = {
+			add_war_support = 0.25
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = KFC_secure_tennessee_border #Intervene in csa collapse
+		icon = GFX_goal_KFC_Fortify_the_South
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_move_the_capital
+		}
+		relative_position_id = KFC_move_the_capital
+		x = -1
+		y = 1
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+		}
+		will_lead_to_war_with = ZIO
+		will_lead_to_war_with = APA
+		completion_reward = {
+			create_wargoal = {
+				target = ZIO
+				type = annex_everything
+			}
+			create_wargoal = {
+				target = APA
+				type = annex_everything
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = ZIO
+						is_core_of = ZIO
+						is_owned_by = APA
+						is_core_of = APA
+					}
+				}
+				add_core_of = KFC
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_host_appalachian_nra
+		icon = GFX_goal_KFC_Host_the_NRA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_enemies_all_around_us
+		}
+		relative_position_id = KFC_enemies_all_around_us
+		x = -1
+		y = 1
+		available = {
+			NRA = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = NRA
+						is_core_of = NRA
+					}
+				}
+				add_claim_by = KFC
+			}
+			add_ideas = KFC_NRA_in_exile_idea
+		}
+	}
+	
+	focus = {
+		id = KFC_use_colonels_mercs
+		icon = GFX_goal_KFC_Use_the_Colonels_Mercenaries
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_enemies_all_around_us
+		}
+		relative_position_id = KFC_enemies_all_around_us
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_tea_party_government_modify_tt
+			add_to_variable = {
+				var = var_attack_army
+				value = 0.05
+				tooltip = army_attack_factor_tt
+			}
+			add_to_variable = {
+				var = var_breakthrough_army
+				value = 0.1
+				tooltip = breakthrough_factor_tt
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_reach_across_the_board
+		icon = GFX_goal_Icon_Reach_Across_the_Board_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_labor_government
+			focus = KFC_washington_of_kentucky
+		}
+		relative_position_id = KFC_washington_of_kentucky
+		x = -11
+		y = 1
+		completion_reward = {
+			add_popularity = {
+				ideology = democrat
+				popularity = 0.05
+			}
+			add_ideas = KFC_multipolar_democracy_1
+		}
+	}
+	focus = {
+		id = KFC_a_true_democracy
+		icon = GFX_goal_Icon_A_True_Kentucky_Democracy_MAA
+		cost = 6.00
+		prerequisite = {
+			focus = KFC_reach_across_the_board
+		}
+		relative_position_id = KFC_reach_across_the_board
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = KFC_multipolar_democracy_1
+			    add_idea = KFC_multipolar_democracy_2
+			}
+		}
+	}
+	focus = {
+		id = KFC_defend_our_democracy
+		icon = GFX_goal_Icon_Defend_our_Democracy_MAA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_a_true_democracy
+		}
+		relative_position_id = KFC_a_true_democracy
+		x = 0
+		y = 1
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = KFC_multipolar_democracy_2
+			    add_idea = KFC_multipolar_democracy_3
+			}
+		}
+	}
+	
+	
+	
+	focus = {
+		id = KFC_labor_government
+		icon = GFX_goal_KFC_First_Labor_Government
+		cost = 1.00
+		prerequisite = {
+			focus = KFC_second_constitutional_convention
+		}
+		relative_position_id = KFC_second_constitutional_convention
+		x = -11
+		y = 1
+		available = {
+			OR = {
+				has_country_leader = { name = "Greg Fischer" ruling_only = yes }
+				has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+			}
+		}
+		bypass = {
+			OR = {
+				has_country_leader = { name = "Greg Fischer" ruling_only = yes }
+				has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+			}
+		}
+		bypass_effect = {
+			add_dynamic_modifier = {
+				modifier = KFC_labor_government_modifier
+			}
+		}
+		completion_reward = {
+			add_dynamic_modifier = {
+				modifier = KFC_labor_government_modifier
+			}
+		}
+	}
+	focus = {
+		id = KFC_beshear_government
+		icon = GFX_goal_KFC_Beshear_in_Command
+		cost = 1.00
+		prerequisite = {
+			focus = KFC_labor_government
+		}
+		relative_position_id = KFC_labor_government
+		x = -6
+		y = 1
+		mutually_exclusive = { 
+			focus = KFC_fischer_in_command
+		}
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		bypass = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+	}
+	focus = {
+		id = KFC_legalize_recreational_cannabis
+		icon = GFX_goal_KFC_Legalize_Recreational_Cannabis
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_beshear_government
+		}
+		relative_position_id = KFC_beshear_government
+		x = -3
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_healthcare_is_a_human_right
+		icon = GFX_goal_KFC_Healthcare_is_a_Right
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_legalize_recreational_cannabis
+		}
+		relative_position_id = KFC_legalize_recreational_cannabis
+		x = 0
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.2
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_monthly_population
+				value = 0.1
+				tooltip = monthly_population_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_guarantee_state_pensions
+		icon = GFX_goal_KFC_Guarantee_State_Pensions
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_healthcare_is_a_human_right
+		}
+		prerequisite = {
+			focus = KFC_increase_workers_rights
+		}
+		relative_position_id = KFC_healthcare_is_a_human_right
+		x = 1
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.15
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_stability_factor
+				value = 0.1
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.1
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.1
+				tooltip = production_speed_buildings_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_protect_lgbt_rights
+		icon = GFX_goal_KFC_Protect_Child_Predators
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_beshear_government
+		}
+		relative_position_id = KFC_beshear_government
+		x = 1
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = democrat_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.08
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_replace_coal_with_clean_energy_jobs
+		icon = GFX_goal_KFC_Replace_Coal_with_Clean_Energy_Jobs
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_beshear_government
+		}
+		relative_position_id = KFC_beshear_government
+		x = -1
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_max_fuel_factor
+				value = 0.15
+				tooltip = base_fuel_gain_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = -0.05
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_increase_workers_rights
+		icon = GFX_goal_KFC_Safeguard_Workers_Rights
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_protect_lgbt_rights
+		}
+		prerequisite = {
+			focus = KFC_replace_coal_with_clean_energy_jobs
+		}
+		relative_position_id = KFC_replace_coal_with_clean_energy_jobs
+		x = 1
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.05
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.05
+				tooltip = production_speed_buildings_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = 0.05
+				tooltip = production_factory_efficiency_gain_factor_tt
+			}
+			add_to_variable = {
+				var = var_industrial_capacity_factory
+				value = 0.1
+				tooltip = industrial_capacity_factory_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_legalize_gambling
+		icon = GFX_goal_KFC_Legalize_Gambling
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_increase_workers_rights
+		}
+		relative_position_id = KFC_increase_workers_rights
+		x = 0
+		y = 1
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			country_event = fried_chicken.10
+		}
+	}
+	
+	focus = {
+		id = KFC_take_in_fra_workers
+		icon = GFX_goal_KFC_Invite_Workers_to_the_FRA
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_increase_workers_rights
+		}
+		prerequisite = {
+			focus = KFC_join_coalition
+		}
+		relative_position_id = KFC_increase_workers_rights
+		x = 1
+		y = 2
+		available = {
+			has_country_leader = { name = "Andy Beshear" ruling_only = yes }
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_fischer_in_command
+		icon = GFX_goal_Fischer_in_Command
+		cost = 1.00
+		prerequisite = {
+			focus = KFC_labor_government
+		}
+		relative_position_id = KFC_labor_government
+		x = 6
+		y = 1
+		mutually_exclusive = { 
+			focus = KFC_beshear_government
+		}
+		available = {
+			has_country_leader = { name = "Greg Fischer" ruling_only = yes }
+		}
+		bypass = {
+			has_country_leader = { name = "Greg Fischer" ruling_only = yes }
+		}
+	}
+	focus = {
+		id = KFC_bourbonism
+		icon = GFX_goal_KFC_Bourbonism
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+		}
+		relative_position_id = KFC_fischer_in_command
+		x = -1
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_bourbonism
+		}
+	}
+	focus = {
+		id = KFC_invest_in_arts_and_culture
+		icon = GFX_goal_KFC_Arts_and_Culture_Investments
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+		}
+		relative_position_id = KFC_fischer_in_command
+		x = 1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_ideology_drift
+				value = 0.05
+				tooltip = democrat_drift_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_factor
+				value = 0.08
+				tooltip = political_power_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_breonnas_law
+		icon = GFX_goal_KFC_Breonnas_Law
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+		}
+		relative_position_id = KFC_fischer_in_command
+		x = 3
+		y = 1
+		completion_reward = {
+			add_timed_idea = {
+			    idea = KFC_low_police_support
+			    days = 180
+			}
+			add_ideas = KFC_breonnas_law
+		}
+	}
+	focus = {
+		id = KFC_give_a_day
+		icon = GFX_goal_KFC_Give_a_Day
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_breonnas_law
+		}
+		relative_position_id = KFC_breonnas_law
+		x = 0
+		y = 1
+		completion_reward = {
+			add_ideas = KFC_give_a_day
+		}
+	}
+	focus = {
+		id = KFC_reverse_rustbel_misfortunes
+		icon = GFX_goal_KFC_Reverse_Rustbelt_Misfortunes
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_build_whisky_distilleries
+		}
+		prerequisite = {
+			focus = KFC_give_a_day
+		}
+		relative_position_id = KFC_give_a_day
+		x = -1
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.06
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.06
+				tooltip = production_speed_buildings_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_build_whisky_distilleries
+		icon = GFX_goal_KFC_Build_Whiskey_Distilleries
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_bourbonism
+		}
+		prerequisite = {
+			focus = KFC_invest_in_arts_and_culture
+		}
+		relative_position_id = KFC_bourbonism
+		x = 1
+		y = 1
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 3
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_bourbon_tourism
+		icon = GFX_goal_KFC_Bourbon_Tourism
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_build_whisky_distilleries
+		}
+		relative_position_id = KFC_build_whisky_distilleries
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_pp_gain
+				value = 0.1
+				tooltip = political_power_gain_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_protect_alcohol_from_sales_Tax
+		icon = GFX_goal_KFC_Protect_Alcohol_from_Sales_Tax
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_beshear_government
+			focus = KFC_fischer_in_command
+		}
+		relative_position_id = KFC_fischer_in_command
+		x = -4
+		y = 3
+		available = {
+			is_in_faction_with = FRA
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.1
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_max_efficiency_factor
+				value = 0.1
+				tooltip = production_factory_max_efficiency_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_whisky_for_washington
+		icon = GFX_goal_KFC_Whiskey_for_Washington
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_join_coalition
+		}
+		prerequisite = {
+			focus = KFC_build_whisky_distilleries
+		}
+		relative_position_id = KFC_build_whisky_distilleries
+		x = -1
+		y = 2
+		available = {
+			is_in_faction_with = FRA
+		}
+		completion_reward = {
+			242 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			add_offsite_building = { type = arms_factory level = 3 }
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_join_coalition
+		icon = GFX_goal_KFC_Join_the_Legitimists
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_fischer_in_command
+			focus = KFC_beshear_government
+		}
+		relative_position_id = KFC_beshear_government
+		x = 6
+		y = 3
+		available = {
+			has_government = democrat
+		}
+		bypass = {
+			OR = {
+				FRA = {
+					NOT = {
+						has_government = democrat
+					}
+				}
+				NOT = {
+					country_exists = FRA
+				}
+			}
+		}
+		completion_reward = {
+			FRA = {
+				add_to_faction = ROOT
+			}
+		}
+	}
+	focus = {
+		id = KFC_great_retreat
+		icon = GFX_goal_KFC_The_Great_Retreat
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+		}
+		mutually_exclusive = {
+			focus = KFC_toe_the_line
+		}
+		relative_position_id = KFC_fischer_in_command
+		x = -3
+		y = 1
+		available = {
+			has_government = democrat
+		}
+		completion_reward = {
+			remove_country_leader_role = {
+			  character = KFC_greg_fischer
+			  ideology = liberal
+			}
+			add_country_leader_role = {
+			  character = KFC_greg_fischer
+			  promote_leader = yes
+			  country_leader = {
+			    ideology = Bourbon_Democrat
+			    expire = "2090.1.1.1"
+			    traits = { professional_crisis_solver }
+			  }
+			}
+		}
+	}
+	focus = {
+		id = KFC_protect_statues
+		icon = GFX_goal_KFC_Protect_the_Statues
+		cost = 7.00
+		prerequisite = {
+			focus = KFC_great_retreat
+		}
+		relative_position_id = KFC_great_retreat
+		x = 0
+		y = 1
+		completion_reward = {
+			add_war_support = 0.15
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_toe_the_line
+		icon = GFX_goal_KFC_Toe_the_Line
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+			focus = KFC_beshear_government
+		}
+		mutually_exclusive = {
+			focus = KFC_great_retreat
+		}
+		relative_position_id = KFC_fischer_in_command
+		x = -5
+		y = 1
+		completion_reward = {
+			add_stability = 0.10
+		}
+	}
+	focus = {
+		id = KFC_tear_down_the_statues
+		icon = GFX_goal_KFC_Tear_Down_the_Statues
+		cost = 7.00
+		prerequisite = {
+			focus = KFC_toe_the_line
+		}
+		relative_position_id = KFC_toe_the_line
+		x = 0
+		y = 1
+		completion_reward = {
+			add_stability = 0.15
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = KFC_nationalize_kfc
+		icon = GFX_goal_KFC_Nationalize_Kentucky_Fried_Chicken
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_beshear_government
+		}
+		mutually_exclusive = {
+			focus = KFC_depoliticize_fast_food
+		}
+		relative_position_id = KFC_beshear_government
+		x = 3
+		y = 1
+		available = {
+			has_government = democrat
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.2
+				tooltip = consumer_goods_factor_tt
+			}
+			add_stability = -0.3
+		}
+	}
+	focus = {
+		id = KFC_income_from_foreign_kfc
+		icon = GFX_goal_KFC_Income_from_Foreign_kfc_Franchises
+		cost = 7.00
+		prerequisite = {
+			focus = KFC_nationalize_kfc
+		}
+		relative_position_id = KFC_nationalize_kfc
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = -0.2
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_research_speed_factor
+				value = 0.08
+				tooltip = research_speed_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = KFC_depoliticize_fast_food
+		icon = GFX_goal_KFC_Depoliticize_Fast_Food
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+			focus = KFC_beshear_government
+		}
+		mutually_exclusive = {
+			focus = KFC_nationalize_kfc
+		}
+		relative_position_id = KFC_beshear_government
+		x = 5
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_morale_army
+				value = 0.08
+				tooltip = army_morale_factor_tt
+			}
+			add_stability = 0.15
+		}
+	}
+	focus = {
+		id = KFC_destroy_kfc_tacobell_combo_restaurants
+		icon = GFX_goal_KFC_Destroy_kfc_Taco_Bell_Restaurants
+		cost = 7.00
+		prerequisite = {
+			focus = KFC_depoliticize_fast_food
+		}
+		relative_position_id = KFC_depoliticize_fast_food
+		x = 0
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_attack_army
+				value = 0.1
+				tooltip = army_attack_factor_tt
+			}
+			add_war_support = 0.1
+		}
+	}
+	
+	
+	focus = {
+		id = KFC_code_kentucky
+		icon = GFX_goal_KFC_Code_Kentucky
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_fischer_in_command
+			focus = KFC_beshear_government
+		}
+		relative_position_id = KFC_beshear_government
+		x = 4
+		y = 3
+		available = {
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = KFC_raise_minimum_wage
+		icon = GFX_goal_KFC_Raise_the_Minimum_Wage
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_code_kentucky
+			focus = KFC_protect_alcohol_from_sales_Tax
+		}
+		relative_position_id = KFC_protect_alcohol_from_sales_Tax
+		x = 0
+		y = 1
+		available = {
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_cg_factor
+				value = 0.1
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_speed_buildings_factor
+				value = 0.1
+				tooltip = production_speed_buildings_factor_tt
+			}
+			add_to_variable = {
+				var = var_production_factory_efficiency_gain_factor
+				value = 0.1
+				tooltip = production_factory_efficiency_gain_factor_tt
+			}
+			add_to_variable = {
+				var = var_industrial_capacity_factory
+				value = 0.05
+				tooltip = industrial_capacity_factory_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_public_housing
+		icon = GFX_goal_KFC_Public_Housing
+		cost = 5.00
+		prerequisite = {
+			focus = KFC_code_kentucky
+			focus = KFC_protect_alcohol_from_sales_Tax
+		}
+		relative_position_id = KFC_code_kentucky
+		x = 0
+		y = 1
+		available = {
+		}
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = KFC_ready_to_fight
+		icon = GFX_goal_KFC_Ready_to_Fight_DEM
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_join_coalition
+		}
+		relative_position_id = KFC_join_coalition
+		x = -0
+		y = 1
+		available = {
+			has_government = democrat
+		}
+		completion_reward = {
+			custom_effect_tooltip = KFC_labor_government_modify_tt
+			add_to_variable = {
+				var = var_org_army
+				value = 0.1
+				tooltip = army_org_factor_tt
+			}
+		}
+	}
+	focus = {
+		id = KFC_intervene_in_tennesee_dem
+		icon = GFX_goal_KFC_Intervene_in_Tennessee
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_ready_to_fight
+		}
+		relative_position_id = KFC_ready_to_fight
+		x = -1
+		y = 1
+		available = {
+			has_global_flag = Dixie_Collapse_Global
+		}
+		will_lead_to_war_with = APA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = APA
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = ZIO
+						is_owned_by = APA
+					}
+				}
+				add_claim_by = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_crush_new_zion
+		icon = GFX_goal_KFC_Crush_New_Zion
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_intervene_in_tennesee_dem
+		}
+		relative_position_id = KFC_intervene_in_tennesee_dem
+		x = 0
+		y = 1
+		available = {
+			has_government = democrat
+			NOT = {
+				country_exists = APA
+			}
+		}
+		will_lead_to_war_with = ZIO
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ZIO
+			}
+			every_state = {
+				limit = {
+					is_core_of = APA
+				}
+				add_core_of = KFC
+			}
+			every_state = {
+				limit = {
+					is_core_of = ZIO
+				}
+				add_core_of = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_joint_invasion_of_AFS
+		icon = GFX_goal_KFC_Bidenist_Ohio
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_ready_to_fight
+		}
+		relative_position_id = KFC_ready_to_fight
+		x = 1
+		y = 1
+		available = {
+			has_government = democrat
+		}
+		will_lead_to_war_with = AFS
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = AFS
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_owned_by = AFS
+						is_core_of = AFS
+					}
+				}
+				add_claim_by = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_integrate_the_ohio_river_area #Integrate parts of Ohio
+		icon = GFX_goal_KFC_Redraw_the_Borders
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_joint_invasion_of_AFS
+		}
+		relative_position_id = KFC_joint_invasion_of_AFS
+		x = 0
+		y = 1
+		available = {
+			has_government = democrat
+			NOT = {
+				country_exists = AFS
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = AFS
+				}
+				add_core_of = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_reign_in_virginia
+		icon = GFX_goal_KFC_Reign_in_Virginia
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_ready_to_fight
+		}
+		relative_position_id = KFC_ready_to_fight
+		x = -3
+		y = 1
+		available = {
+			has_government = democrat
+			NOT = {
+				OR = {
+					country_exists = VIR
+					VIR = { has_government = democrat }
+					VIR = { is_in_faction_with = FRA }
+					VIR = { is_in_faction_with = KFC }
+				}
+			}
+		}
+		will_lead_to_war_with = RVR
+		will_lead_to_war_with = VIR
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = VIR
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = RVR
+			}
+		}
+	}
+	focus = {
+		id = KFC_not_only_kentucky #Appalachia
+		icon = GFX_goal_KFC_Not_Just_Kentucky_Anymore
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_reign_in_virginia
+		}
+		relative_position_id = KFC_reign_in_virginia
+		x = 0
+		y = 1
+		available = {
+			has_government = democrat
+			NOT = {
+				country_exists = VIR
+				country_exists = RVR
+			}
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = VIR
+						is_core_of = RVR
+					}
+				}
+				add_core_of = KFC
+			}
+		}
+	}
+	focus = {
+		id = KFC_integrate_universities
+		icon = GFX_goal_KFC_Integrate_Virginian_Schools
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_not_only_kentucky
+		}
+		relative_position_id = KFC_not_only_kentucky
+		x = 2
+		y = 1
+		available = {
+			has_government = democrat
+			NOT = {
+				country_exists = VIR
+				country_exists = RVR
+			}
+		}
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = KFC_integrate_industry
+		icon = GFX_goal_KFC_Integrate_Virginian_Industries
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_not_only_kentucky
+		}
+		relative_position_id = KFC_not_only_kentucky
+		x = -2
+		y = 1
+		available = {
+			has_government = democrat
+		}
+		completion_reward = {
+			random_owned_state = {
+				limit = {
+					OR = {
+						is_core_of = RVR
+						is_core_of = VIR
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					OR = {
+						is_core_of = RVR
+						is_core_of = VIR
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					OR = {
+						is_core_of = RVR
+						is_core_of = VIR
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+			random_owned_state = {
+				limit = {
+					OR = {
+						is_core_of = RVR
+						is_core_of = VIR
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				    type = industrial_complex
+				    level = 1
+				    instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = KFC_attack_wva
+		icon = GFX_goal_KFC_Attack_West_Virginia
+		cost = 4.40
+		prerequisite = {
+			focus = KFC_not_only_kentucky
+		}
+		relative_position_id = KFC_not_only_kentucky
+		x = 0
+		y = 1
+		available = {
+			has_government = democrat
+		}
+		will_lead_to_war_with = NRA
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = NRA
+			}
+			every_state = {
+				limit = {
+					is_core_of = NRA
+				}
+				add_core_of = KFC
+			}
+		}
+	}
+	
+}

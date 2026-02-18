@@ -1,0 +1,107 @@
+capital = 580
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		improved_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		improved_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+set_politics = {
+	ruling_party = autocratic
+	last_election = "2020.11.3"
+	election_frequency = 30
+	elections_allowed = no
+}
+set_popularities = {
+	autocratic = 60
+	republican = 20
+	democrat = 5
+	authoritarian_left = 0
+	libertarian_right = 10
+	libertarian_left = 5
+}
+
+set_variable = {
+    var = super_event
+    value = token:GKJ_super_event
+}
+ 
+### Country Leaders ###
+recruit_character = GKJ_john_ellis_bush
+recruit_character = GKJ_vacant_leader
+recruit_character = GKJ_greg_locke
+recruit_character = GKJ_matt_shea
+recruit_character = GKJ_timothy_phelps
+recruit_character = GKJ_jhg
+recruit_character = GKJ_steven_anderson
+recruit_character = GKJ_george_bush
+recruit_character = GKJ_Grand_Prior_XXII_Chev_Jeffrey_Peter_Agnes
+#flavour leaders- these shouldn't ever actually take power - added by merfipoos
+recruit_character = GKJ_charlie_crist
+recruit_character = GKJ_laura_loomer 
+recruit_character = GKJ_alfred_adrian_wyllie 
+recruit_character = GKJ_black_rose_federation 
+recruit_character = GKJ_josh_leclair
+
+#advisors (added by merf)
+recruit_character = GKJ_james_cloudis_smith
+recruit_character = GKJ_chase_tramont 
+recruit_character = GKJ_paula_dockery 
+recruit_character = GKJ_manny_diaz_jr 
+recruit_character = GKJ_joseph_abiodun_ladapo 
+recruit_character = GKJ_alberto_remigio_cardenas_pardo 
+recruit_character = GKJ_manuel_a_morales 
+#high command (also merfinator)
+recruit_character = GKJ_rosie_cordero_stutz #chief
+recruit_character = GKJ_mark_thieme #chief
+recruit_character = GKJ_joe_sanchez 
+recruit_character = GKJ_mario_knapp 
+recruit_character = GKJ_gary_l_howze 
+recruit_character = GKJ_robert_chandler 
+recruit_character = GKJ_mark_brown 
+recruit_character = GKJ_anthony_restaino #air chief
+recruit_character = GKJ_clay_d_mckinney #navy chief
+recruit_character = GKJ_dennis_j_maher #theorist
+
+#LEAVE A SPACE

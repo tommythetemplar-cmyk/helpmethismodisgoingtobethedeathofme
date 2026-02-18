@@ -1,0 +1,389 @@
+add_namespace = lgb_events
+
+
+#Crypton Future Media, Inc. acquires major holdings in new orleans
+country_event = {
+	id = lgb_events.1
+	title = lgb_events.1.t
+	desc = lgb_events.1.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # allow them
+		name = lgb_events.1.a
+		set_country_flag = LGB_mikue_possible_flag
+		add_stability = -0.1
+		add_political_power = -50
+		custom_effect_tooltip = LGB_miku_warning_flag
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = { # could pose trouble
+		name = lgb_events.1.b
+		add_stability = 0.1
+		add_political_power = 50
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#radicalization of white gays and trans - black/colored ppl are too conservative
+country_event = {
+	id = lgb_events.2
+	title = lgb_events.2.t
+	desc = lgb_events.2.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # we are all humans
+		name = lgb_events.2.a
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = { # when have they fought for our rights?
+		name = lgb_events.2.b
+		hidden_effect = {
+			country_event = {
+				id = lgb_events.3
+				days = 5
+			}
+		}
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.05
+		}
+		custom_effect_tooltip = LGB_homofascism_warning_flag
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#captured gay klan soldier gunned down
+country_event = {
+	id = lgb_events.3
+	title = lgb_events.3.t
+	desc = lgb_events.3.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # punish the hater
+		name = lgb_events.3.a
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = { # what happened to a fair trial?
+		name = lgb_events.3.b
+		hidden_effect = {
+			country_event = {
+				id = lgb_events.4
+				days = 5
+			}
+		}
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.05
+		}
+		custom_effect_tooltip = LGB_homofascism_warning_flag
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#radicals question rupaul's leadership
+country_event = {
+	id = lgb_events.4
+	title = lgb_events.4.t
+	desc = lgb_events.4.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # they are just ants
+		name = lgb_events.4.a
+		hidden_effect = {
+			country_event = {
+				id = lgb_events.5
+				days = 2
+			}
+		}
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.05
+		}
+		custom_effect_tooltip = LGB_homofascism_warning_flag
+	}
+}
+
+#radicals join forces with right-wing extremists
+country_event = {
+	id = lgb_events.5
+	title = lgb_events.5.t
+	desc = lgb_events.5.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # look into the matter
+		name = lgb_events.5.a
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = { # nothing to worry about
+		name = lgb_events.5.b
+		hidden_effect = {
+			country_event = {
+				id = lgb_events.6
+				days = 5
+			}
+		}
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.05
+		}
+		custom_effect_tooltip = LGB_homofascism_warning_flag
+		ai_chance = {
+			factor = 70
+		}
+	}
+}
+
+#radicals coup rupaul!
+country_event = {
+	id = lgb_events.6
+	title = lgb_events.6.t
+	desc = lgb_events.6.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # a new group in charge
+		name = lgb_events.6.a
+		hidden_effect = {
+			country_event = {
+				id = lgb_events.7
+				days = 10
+			}
+		}
+		set_politics = {
+			ruling_party = autocratic
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = autocratic
+			popularity = 0.2
+		}
+		swap_ideas = {
+			remove_idea = LGB_csawar_tolerance2
+			add_idea = LGB_csawar_tolerance_hate
+		}
+	}
+}
+
+#resistance to nazi gays
+country_event = {
+	id = lgb_events.7
+	title = lgb_events.7.t
+	desc = lgb_events.7.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # find who is in charge!
+		name = lgb_events.7.a
+		hidden_effect = {
+			if = { 
+				limit = { has_country_flag = LGB_mikue_possible_flag }
+				country_event = {
+					id = lgb_events.8
+					days = 2
+				}
+			}
+		}
+	}
+}
+
+#securing Crypton Future Media, Inc.'s loyalty
+country_event = {
+	id = lgb_events.8
+	title = lgb_events.8.t
+	desc = lgb_events.8.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # pay for their loyalty
+		name = lgb_events.8.a
+		add_stability = -0.1
+		add_political_power = -150
+		ai_chance = {
+			factor = 99
+		}
+	}
+	option = { # nationalize their property
+		name = lgb_events.8.b
+		hidden_effect = {
+			country_event = {
+				id = lgb_events.9
+				days = 10
+			}
+		}
+		clr_country_flag = LGB_mikue_possible_flag
+		ai_chance = {
+			factor = 1
+		}
+		custom_effect_tooltip = LGB_miku_warning_flag
+	}
+}
+
+#hatsune miku coup
+country_event = {
+	id = lgb_events.9
+	title = lgb_events.9.t
+	desc = lgb_events.9.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # what the fuck
+		name = lgb_events.9.a
+		set_politics = {
+			ruling_party = authoritarian_left
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = authoritarian_left
+			popularity = 0.3
+		}
+		if = {
+			limit = { has_idea = LGB_csawar_tolerance_hate }
+			swap_ideas = {
+				remove_idea = LGB_csawar_tolerance_hate
+				add_idea = LGB_csawar_tolerance_miku
+			}
+		}
+		if = {
+			limit = { has_idea = LGB_csawar_tolerance_hate2 }
+			swap_ideas = {
+				remove_idea = LGB_csawar_tolerance_hate2
+				add_idea = LGB_csawar_tolerance_miku
+			}
+		}
+		custom_effect_tooltip = LGB_new_advisors_miku_tt
+		set_cosmetic_tag = LGB_hatsunia
+		set_country_flag = LGB_miku_takeover_flag
+		news_event = {
+			id = lgb_events.13
+			hours = 3
+		}
+	}
+}
+
+#gay fascism congress
+country_event = {
+	id = lgb_events.10
+	title = lgb_events.10.t
+	desc = lgb_events.10.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # support the orthodox LGB_felix_cipher
+		name = lgb_events.10.a
+	}
+	option = { # the more extreme members LGB_jessica_yaniv + LGB_lily_tino
+		name = lgb_events.10.b
+		country_event = lgb_events.11
+	}
+	option = { # seek help from outsiders LGB_Janusz_Korwin_Mikke + fuentes
+		name = lgb_events.10.c
+		country_event = lgb_events.12
+	}
+}
+
+#gay fascism congress - extremists
+country_event = {
+	id = lgb_events.11
+	title = lgb_events.11.t
+	desc = lgb_events.11.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	#option = { # LGB_nazi_furry
+	#	name = lgb_events.11.a
+	#	promote_character = LGB_nazi_furry
+	#}
+	option = { # LGB_jessica_yaniv
+		name = lgb_events.11.b
+		promote_character = LGB_jessica_yaniv
+	}
+	option = { # LGB_lily_tino
+		name = lgb_events.11.c
+		promote_character = LGB_lily_tino
+	}
+}
+
+#gay fascism congress - outsider
+country_event = {
+	id = lgb_events.12
+	title = lgb_events.12.t
+	desc = lgb_events.12.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # LGB_Janusz_Korwin_Mikke
+		name = lgb_events.12.a
+		promote_character = LGB_Janusz_Korwin_Mikke
+	}
+	option = { # fuentes
+		name = lgb_events.12.b
+		#promote_character = 
+	}
+}
+
+#miku news event
+news_event = {
+	id = lgb_events.13
+	title = lgb_events.13.t
+	desc = lgb_events.13.d
+	picture = news_event_LGB_miku_1
+	is_triggered_only = yes
+	option = { # 
+		name = lgb_events.13.a
+		if = {
+			limit = {NOT = {is_ai = yes}}
+			set_country_flag = {
+    				flag = super_event
+    				value = 49
+			}
+			if = { 
+				limit = { has_global_flag = SuperEventsWillBePlayed_flag }
+				if = { limit = { NOT= { any_other_country = {has_country_flag = super_event}}}
+					sound_effect = "miku_coup_track"
+					play_song = "one_minute_of_silence"
+				}
+			}
+		}
+	}
+}
+
+#neru/miku/teto debug
+country_event = {
+	id = lgb_events.14
+	title = lgb_events.14.t
+	desc = lgb_events.14.d
+	#picture =
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # 
+		name = lgb_events.14.a
+		promote_character = LGB_hatsune_miku
+	}
+	option = { # 
+		name = lgb_events.14.b
+		promote_character = LGB_teto
+	}
+	option = { # 
+		name = lgb_events.14.c
+		promote_character = LGB_neru
+	}
+}

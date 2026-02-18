@@ -1,0 +1,45 @@
+
+state={
+	id=379
+	name="STATE_379"
+	resources={
+		oil=28.000
+	}
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+		victory_points = {
+			11731 25 
+		}
+		victory_points = {
+			710 12 
+		}
+		victory_points = {
+			2152 24 
+		}
+		victory_points = {
+			11649 10 
+		}
+		victory_points = {
+			4297 7 
+		}
+		victory_points = {
+			1937 6 
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			dockyard = 2
+		}
+
+	}
+
+	provinces={
+		596 710 1937 2000 2152 2246 3722 3791 4297 4467 4713 5770 6085 6462 11649 11660 11667 11681 11696 11712 11713 11718 11731 11782 
+	}
+	manpower=5867483
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

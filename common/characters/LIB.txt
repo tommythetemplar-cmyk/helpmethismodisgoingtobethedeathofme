@@ -1,0 +1,333 @@
+characters={
+
+	### Country Leaders ###
+	LIB_matt_shea = {
+		name = LIB_matt_shea
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LIB/shea_2.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/LIB/Matt_Shea_General.dds"
+				large = "gfx/leaders/LIB/shea_2.dds"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_MATT_SHEA"
+			traits = { pastor trait_terrifying_presence controversial }
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			desc = "DESC_LEADER_MATT_SHEA"
+			traits = { pastor trait_terrifying_presence controversial }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Matt_Shea_Advisor_1
+			cost = 150
+			allowed = {
+				original_tag = LIB	
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				sharp_tongued_lawyer 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = IDA_Matt_Shea_Theorist
+			cost = 150
+			ledger = army
+			allowed = {
+				original_tag = LIB	
+			}
+			visible = {
+				
+			}
+			available = {
+
+			}
+			traits = {
+				military_theorist 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = IDA_Matt_Shea_Army_Chief
+			cost = 80
+			allowed = {
+				original_tag = LIB
+			}
+			visible = {
+			
+			}
+			available = {
+			
+			}
+			traits = {
+				army_chief_organizational_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = IDA_Matt_Shea_Air_Chief
+			cost = 50
+			allowed = {
+				original_tag = LIB
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_combat_training_1 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = IDA_Matt_Shea_Navy_Chief
+			cost = 50
+			allowed = {
+				original_tag = LIB
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				navy_chief_decisive_battle_1
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Matt_Shea_Command_1
+			cost = 80
+			ledger = army
+			allowed = {
+				original_tag = LIB
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				army_infantry_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected harsh_leader guerilla_fighter } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 19600
+		}
+	}
+	LIB_matt_shea_2 = {
+		name = LIB_matt_shea
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Matt_Shea_General.dds"
+				large = "gfx/leaders/LIB/shea.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Matt_Shea_Advisor_2
+			cost = 150
+			allowed = {
+				original_tag = LIB	
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				irredentist_academic 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Matt_Shea_Command_2
+			cost = 80
+			ledger = army
+			allowed = {
+				original_tag = LIB
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				army_logistics_2 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	LIB_matt_shea_3 = {
+		name = LIB_matt_shea
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Matt_Shea_General.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = IDA_Matt_Shea_Advisor_3
+			cost = 150
+			allowed = {
+				original_tag = LIB	
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				theocratic_diplomat 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = IDA_Matt_Shea_Command_3
+			cost = 50
+			ledger = army
+			allowed = {
+				original_tag = LIB
+			}
+			visible = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_superiority_1 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	LIB_jospeh_rice = {
+		name = LIB_jospeh_rice
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Joseph_Rice_General.dds"
+				large = "gfx/leaders/LIB/Joseph_Rice.dds"
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer expert_improviser guerilla_fighter } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 19601
+		}
+	}
+	LIB_joey_gibson = {
+		name = LIB_joey_gibson
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Joey_Gibson_General.dds"
+				large = "gfx/leaders/LIB/Joey_Gibson.dds"
+			}
+		}
+		corps_commander = {
+			traits = { ambusher expert_improviser guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 19602
+		}
+	}
+	LIB_matt_marshall = {
+		name = LIB_matt_marshall
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Matt_Marshall_General.dds"
+				large = "gfx/leaders/LIB/Matt_Marshal.dds"
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox expert_improviser guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 19603
+		}
+	}
+	LIB_ethan_nordean = {
+		name = LIB_ethan_nordean
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/LIB/Ethan_Nordean_General.dds"
+				large = "gfx/leaders/LIB/nordean.dds"
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless organizer guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+}

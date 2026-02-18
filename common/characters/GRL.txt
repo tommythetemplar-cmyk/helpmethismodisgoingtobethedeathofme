@@ -1,0 +1,374 @@
+characters={
+
+	### Country Leaders ###
+	GRL_mute_bourup_egede = {
+		name = "Mute Bourup Egede"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/mute_bourup_egede.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_mette_frederiksen = {
+		name = "Mette Frederiksen"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/mette_frederiksen.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_DEN_QueenMargarethe = {
+		name = "Queen Margarethe II"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/DEN_QueenMargarethe.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_DEN_FrederikX = {
+		name = "King Frederik X"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/DEN_FrederikX.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_ingolf_christian = {
+		name = "Ingolf Christian"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/DEN_IngolfChristian.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = absolute_monarchy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_Aqqalu_Jeremiassen = {
+		name = "Aqqalu Jeremiassen"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/DEN_AqqaluJeremiassen.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_NATO_leader = {
+		name = "NATO Council"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRL/GRL_NATO_leader.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	GRL_donald_trump_jr = {
+		name = USA_donald_trump_jr
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_don_jr_advisor"
+			}
+			civilian = {
+				large = "gfx/leaders/USA/Donald_Trump_Jr.dds"
+			}
+		}
+		country_leader = {
+			traits = {
+				GRL_humiliated_trait
+			}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		#advisor = {
+		#	slot = political_advisor
+		#	idea_token = USA_don_jr_advisor
+		#	cost = 150
+		#	removal_cost = -1
+		#	allowed = {
+		#		tag = USA
+		#	}
+		#	can_be_fired = no
+		#	visible = {
+		#		tag = USA
+		#	}
+		#	ai_will_do = {
+		#		factor = 5
+		#	}
+		#	modifier = {
+		#		subjects_autonomy_gain = -0.1
+		#	}
+		#}
+	}
+
+
+
+
+
+
+	#GENERALS#
+	GRL_kim_jorgensen = {
+		name = "Kim Jørgensen"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/kim_jorgensen.tga"
+				small = "gfx/interface/ideas/GRL/kim_jorgensen_general.tga"
+			}
+		}
+		field_marshal = {
+			traits = { air_force_ties organizer winter_specialist winter_expert }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = GRL_kim_jorgensen_adviser
+			cost = 150
+			allowed = {
+				original_tag = GRL
+			}
+			visible = {
+				original_tag = GRL
+			}
+			available = {
+				
+			}
+			traits = {
+				 air_chief_all_weather_3
+			}
+		}		
+	}
+	GRL_soren_andersen = {
+		name = "Søren Andersen"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/soren_andersen.tga"
+				small = "gfx/interface/ideas/GRL/soren_andersen_general.tga"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer winter_specialist }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 4
+		}		
+	}
+	GRL_paul_primdahl = {
+		name = "Paul Primdahl"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/paul_primdahl.tga"
+				small = "gfx/interface/ideas/GRL/paul_primdahl_general.tga"
+			}
+		}
+		corps_commander = {
+			traits = { paratrooper naval_invader winter_specialist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}		
+	}
+
+	#ADMIRALS#
+	GRL_martin_la_cour_andersen = {
+		name = "Martin La Cour-Andersen"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/martin_la_cour_andersen.tga"
+				small = "gfx/interface/ideas/GRL/martin_la_cour_andersen.tga"
+			}
+		}
+		navy_leader={
+			traits={ gunnery_expert bold navy_career_officer blockade_runner superior_tactician }
+			skill=5
+			attack_skill=5
+			defense_skill=4
+			maneuvering_skill=3
+			coordination_skill=4
+		}	
+		advisor = {
+			slot = navy_chief
+			idea_token = GRL_martin_la_cour_andersen_adviser
+			cost = 100
+			allowed = {
+				original_tag = GRL
+			}
+			visible = {
+				original_tag = GRL
+			}
+			available = {
+				
+			}
+			traits = {
+				 navy_chief_maneuver_3
+			}
+		}			
+	}	
+
+	#################################
+	#	NATO GENERALS!		#
+	#################################
+	GRL_petr_pavel = {
+		name = "Petr Pavel"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/petr_pavel.tga"
+				small = "gfx/interface/ideas/GRL/petr_pavel_general.dds"
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected brilliant_strategist brave inspirational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = GRL_NATO_intervention
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GRL_petr_pavel_adviser
+			cost = 150
+			allowed = {
+				original_tag = GRL
+			}
+			visible = {
+				original_tag = GRL
+				has_completed_focus =GRL_NATO_intervention
+			}
+			available = {
+				
+			}
+			traits = {
+				 army_chief_old_guard
+			}
+		}	
+	}
+	GRL_robert_brieger = {
+		name = "Robert Brieger" #this guy might actually be a Nazi btw, lol
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/robert_brieger.tga"
+				small = "gfx/interface/ideas/GRL/robert_brieger_general.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer armor_officer trickster hidden_sympathies }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = GRL_NATO_intervention
+			}
+		}	
+	}
+	GRL_claudio_graziano = {
+		name = "Claudio Graziano"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/claudio_graziano.tga"
+				small = "gfx/interface/ideas/GRL/claudio_graziano_general.dds"
+			}
+		}
+		corps_commander = {
+			traits = { substance_abuser trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = GRL_NATO_intervention
+			}
+		}	
+	}
+	GRL_conny_hansen = {
+		name = "Conny Hansen" #this dude actually played hoi4 on youtube lol
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/conny_hansen.tga"
+				small = "gfx/interface/ideas/GRL/conny_hansen_general.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality infantry_leader }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = GRL_NATO_intervention
+			}
+		}	
+	}
+	GRL_rajmund_andrzejczak = {
+		name = "Rajmund Andrzejczak"
+		portraits = {
+			army = {
+				large = "gfx/leaders/GRL/rajmund_andrzejczak.tga"
+				small = "gfx/interface/ideas/GRL/rajmund_andrzejczak_general.dds"
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist panzer_leader combined_arms_expert }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+				has_completed_focus = GRL_NATO_intervention
+			}
+		}	
+	}
+
+}

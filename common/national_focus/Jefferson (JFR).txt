@@ -1,0 +1,1172 @@
+focus_tree = {
+	id = Jefferson
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = JFR
+			
+		}
+	}
+	
+	default = no
+	focus = {
+		id = Our_Unique_Situation
+		icon = GFX_goal_Jefferson_Meeting
+		cost = 3.00
+		x = 20
+		y = 0
+		ai_will_do = { 
+			factor = 300
+		}
+		completion_reward = {
+			add_ideas = UniqueSituation
+			country_event = { id = California.9 days = 5 }
+		}
+	}
+	focus = {
+		id = Legacy_of_Republicanism
+		icon = GFX_goal_Republic_Triumphant
+		cost = 3.00
+		x = 20
+		y = 1
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Our_Unique_Situation
+		}
+		completion_reward = {
+			country_event = { id = Jefferson.1 days = 5 }
+		}
+	}
+	focus = {
+		id = The_Jefferson_Economy
+		icon = GFX_goal_ReopenMills
+		cost = 5.00
+		x = 20
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Legacy_of_Republicanism
+		}
+		prerequisite = {
+           	focus = The_2nd_Reagan
+           	focus = Republicanism_has_failed
+       	}
+		completion_reward = {
+			add_political_power = 25
+			add_ideas = free_trade
+		}
+	}
+	focus = {
+		id = Scourge_for_Resources
+		icon = GFX_goal_generic_construction2
+		cost = 10.00
+		x = 20
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Jefferson_Economy
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 2
+				technology = excavation1
+				technology = excavation2
+				technology = excavation3
+				technology = excavation4
+				technology = excavation5
+			}
+		}
+	}
+	focus = {
+		id = Outside_Funding
+		icon = GFX_goal_generic_intelligence_exchange
+		cost = 10.00
+		x = 18
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Jefferson_Economy
+		}
+		completion_reward = {
+			custom_effect_tooltip = INS_NegotiateRUM_effect_tooltip
+			hidden_effect = {
+			country_event = { id = ins.1 days = 3 }
+			}
+		}
+	}
+	focus = {
+		id = Lower_unemployment
+		icon = GFX_goal_generic_national_unity
+		cost = 10.00
+		x = 17
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Outside_Funding
+		}
+		completion_reward = {
+			add_stability = 0.05
+			swap_ideas = {
+			    remove_idea = High_unemployment
+			    add_idea = Medium_unemployment
+			}
+		}
+	}
+	focus = {
+		id = Job_Fairs
+		icon = GFX_goal_generic_production
+		cost = 10.00
+		x = 17
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Lower_unemployment
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					is_controlled_by = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			swap_ideas = {
+			    remove_idea = Medium_unemployment
+			    add_idea = Low_unemployment
+			}
+		}
+	}
+	focus = {
+		id = Balance_Inflation
+		icon = GFX_goal_generic_consumer_goods
+		cost = 5.00
+		x = 19
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Outside_Funding
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = High_Inflation
+			    add_idea = Medium_Inflation
+			}
+		}
+	}
+	focus = {
+		id = A_New_Currency
+		icon = GFX_goal_Foundations_of_Economy
+		cost = 7.00
+		x = 20
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Balance_Inflation
+		}
+		prerequisite = {
+			focus = Scourge_for_Resources
+		}
+		bypass = {
+			has_completed_focus = The_Imperial_Currency
+		}
+		available = {
+			NOT = {
+				has_completed_focus = Republicanism_has_failed
+			}
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Medium_Inflation
+			    add_idea = stable_currency
+			}
+		}
+	}
+	focus = {
+		id = Seize_Milsurp
+		icon = GFX_focus_generic_combined_arms
+		cost = 10.00
+		x = 22
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Jefferson_Economy
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+			    type = infantry_equipment
+			    amount = 5000
+			    producer = JFR
+			}
+		}
+	}
+	focus = {
+		id = Eisenhower_Doctrine
+		icon = GFX_goal_Eisenhower
+		cost = 3.00
+		x = 23
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Seize_Milsurp
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = Improve_Highways
+		icon = GFX_goal_generic_construct_infrastructure
+		cost = 6.00
+		x = 24
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Eisenhower_Doctrine
+		}
+		completion_reward = {
+			add_ideas = Infrastructure_Projects
+		}
+	}
+	focus = {
+		id = A_New_New_Deal
+		icon = GFX_goal_Social_Security
+		cost = 10.00
+		x = 22
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Eisenhower_Doctrine
+		}
+		completion_reward = {
+			add_ideas = new_new_deal
+		}
+	}
+	focus = {
+		id = American_Economics
+		icon = GFX_goal_American_Economy
+		cost = 10.00
+		x = 20
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Job_Fairs
+		}
+		prerequisite = {
+			focus = A_New_Currency
+		}
+		prerequisite = {
+			focus = Improve_Highways
+		}
+		prerequisite = {
+			focus = A_New_New_Deal
+		}
+		completion_reward = {
+			add_ideas = free_trade
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+    				type = industrial_complex
+    				level = 2
+    				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = The_2nd_Reagan
+		icon = GFX_goal_Ronnie
+		cost = 3.00
+		x = 10
+		y = 2
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Legacy_of_Republicanism
+		}
+		available = {
+			has_country_flag = RepublicanismSolid
+		}
+		mutually_exclusive = {
+			focus = Republicanism_has_failed
+		}
+		completion_reward = {
+			add_ideas = RepublicanismEntrentched
+		}
+	}
+	focus = {
+		id = Work_Across_the_Isle
+		icon = GFX_goal_generic_improve_relations
+		cost = 4.00
+		x = 8
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_2nd_Reagan
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = {
+				ideology = republican
+				popularity = 0.1
+			}
+		}
+	}
+	focus = {
+		id = Denounce_Radicals
+		icon = GFX_goal_Anti_Trump_Flag
+		cost = 4.00
+		x = 12
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_2nd_Reagan
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = {
+				ideology = autocratic
+				popularity = -0.1
+			}
+		}
+	}
+	focus = {
+		id = Work_Towards_A_Peaceful_Resolve
+		icon = GFX_goal_Make_Peace
+		cost = 2.00
+		x = 10
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_Across_the_Isle
+		}
+		prerequisite = {
+			focus = Denounce_Radicals
+		}
+		completion_reward = {
+			PRA = {
+				country_event = { id = Jefferson.2 days = 5 } #Peace with Bernie
+			}
+		}
+	}
+	focus = {
+		id = Work_With_Bernie
+		icon = GFX_goal_Happy_Bernie
+		cost = 5.00
+		x = 6
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_Towards_A_Peaceful_Resolve
+		}
+		completion_reward = {
+			country_event = { id = Jefferson.3 days = 5 } #work with Bernie
+		}
+	}
+	focus = {
+		id = Work_with_the_Latinos
+		icon = GFX_focus_tex_bilingual
+		cost = 5.00
+		x = 8
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_Towards_A_Peaceful_Resolve
+		}
+		completion_reward = {
+			country_event = { id = Jefferson.4 days = 5 } #Latino Support
+		}
+	}
+	focus = {
+		id = Demand_UN_Action_On_San_Fran
+		icon = GFX_focus_ger_bulwark_against_bolshevism
+		cost = 10.00
+		x = 10
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_Towards_A_Peaceful_Resolve
+		}
+		completion_reward = {
+			PUE = {
+				country_event = { id = Jefferson.5 days = 5 } #UN Pressure
+			}
+		}
+	}
+	focus = {
+		id = Nevada_Military_Manuevers
+		icon = GFX_focus_generic_tank_production
+		cost = 5.00
+		x = 12
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_Towards_A_Peaceful_Resolve
+		}
+		completion_reward = {
+			NVD = {
+				army_experience = 25
+				add_command_power = 25
+				add_war_support = 0.05
+				add_timed_idea = {
+					idea = Army_Manuevers
+					days = 40
+				}
+			}
+			army_experience = 25
+			add_command_power = 25
+			add_war_support = 0.05
+			add_timed_idea = {
+				idea = Army_Manuevers
+				days = 40
+			}
+		}
+	}
+	focus = {
+		id = Work_with_Arizona
+		icon = GFX_goal_Ducey_In_Control
+		cost = 5.00
+		x = 14
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_Towards_A_Peaceful_Resolve
+		}
+		completion_reward = {
+			country_event = { id = Jefferson.6 days = 5 } #Arizona Work
+		}
+	}
+	focus = {
+		id = Look_Over_Founding_Documents
+		icon = GFX_focus_hol_the_foundations_of_defense
+		cost = 10.00
+		x = 10
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Work_With_Bernie
+		}
+		prerequisite = {
+			focus = Work_with_the_Latinos
+		}
+		prerequisite = {
+			focus = Demand_UN_Action_On_San_Fran
+		}
+		prerequisite = {
+			focus = Nevada_Military_Manuevers
+		}
+		prerequisite = {
+			focus = Work_with_Arizona
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = Founding_Documents
+		}
+	}
+	focus = {
+		id = Draft_The_New_Articles
+		icon = GFX_focus_generic_treaty
+		cost = 5.00
+		x = 10
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Look_Over_Founding_Documents
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Founding_Documents
+			    add_idea = Articles_Of_Confederation
+			}
+		}
+	}
+	focus = {
+		id = America_Reborn
+		icon = GFX_goal_Republic_Triumphant
+		cost = 10.00
+		x = 10
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Draft_The_New_Articles
+		}
+		completion_reward = {
+			unlock_decision_category_tooltip = American_reunification
+			unlock_decision_tooltip = integrate_state
+			unlock_decision_tooltip = reunification_ultimatum
+			set_country_flag = {
+    				flag = reunification_start
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = Entrench_State_Sovereignty
+		icon = GFX_goal_generic_construct_military
+		cost = 5.00
+		x = 8
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = America_Reborn
+		}
+		completion_reward = {
+			add_ideas = State_Sovereignty
+		}
+	}
+	focus = {
+		id = Microstate_Representation
+		icon = GFX_goal_MOL_Birth_of_a_Nation
+		cost = 5.00
+		x = 10
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = America_Reborn
+		}
+		completion_reward = {
+			country_event = { id = Jefferson.7 days = 5 } #Microstate time
+		}
+	}
+	focus = {
+		id = Decentralized_Government
+		icon = GFX_focus_generic_self_management
+		cost = 5.00
+		x = 12
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = America_Reborn
+		}
+		completion_reward = {
+			add_ideas = Decentralization
+		}
+	}
+	focus = {
+		id = Make_Jefferson_Proud
+		icon = GFX_goal_Jefferson
+		cost = 15.00
+		x = 10
+		y = 10
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Entrench_State_Sovereignty
+		}
+		prerequisite = {
+			focus = Microstate_Representation
+		}
+		prerequisite = {
+			focus = Decentralized_Government
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Decentralization
+			    add_idea = Jeffersonianism
+			}
+		}
+	}
+	focus = {
+		id = Republicanism_has_failed
+		icon = GFX_goal_Anti_Trump
+		cost = 5.00
+		x = 30
+		y = 2
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Legacy_of_Republicanism
+		}
+		available = {
+			has_country_flag = Monnarchist_Sympathy
+		}
+		mutually_exclusive = {
+			focus = The_2nd_Reagan
+		}
+		completion_reward = {
+			add_stability = -0.25
+			add_ideas = Republicanism_Fell
+			set_autonomy = {
+    			target = NVD
+    			autonomy_state = autonomy_free
+			}
+			Every_state = {
+    			Limit = { 
+    				is_owned_by = NVD
+    			}
+				set_demilitarized_zone = yes
+			}
+		}
+	}
+	focus = {
+		id = Crush_Sacramento
+		icon = GFX_goal_ANTIFA_burn
+		cost = 5.00
+		x = 36
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Republicanism_has_failed
+		}
+		
+		completion_reward = {
+			add_ideas = Anarchist_Push
+		}
+	}
+	focus = {
+		id = Crush_the_Democracies
+		icon = GFX_goal_Anti_Biden
+		cost = 5.00
+		x = 35
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Crush_Sacramento
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Anarchist_Push
+			    add_idea = Full_Push
+			}
+			NVD = {
+				country_event = { id = Jefferson.8 days = 5 }
+			}
+		}
+	}
+	focus = {
+		id = Work_with_Dictatorships
+		icon = GFX_goal_support_fascism
+		cost = 5.00
+		x = 37
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Crush_Sacramento
+		}
+		available = {
+			has_government = Autocratic
+		}
+		completion_reward = {
+			IF = {
+				LIMIT = {
+					ABG = {
+						has_government = Autocratic
+					}
+				}
+				ABG = {
+					country_event = { id = Jefferson.9 days = 5 }
+				}
+			}
+			IF = {
+				LIMIT = {
+					HOP = {
+						has_government = Autocratic
+					}
+				}
+				HOP = {
+					country_event = { id = Jefferson.9 days = 5 }
+				}
+			}
+			IF = {
+				LIMIT = {
+					CAS = {
+						has_government = Autocratic
+					}
+				}
+				CAS = {
+					country_event = { id = Jefferson.9 days = 5 }
+				}
+			}
+			IF = {
+				LIMIT = {
+					HLY = {
+						has_government = Autocratic
+					}
+				}
+				HLY = {
+					country_event = { id = Jefferson.9 days = 5 }
+				}
+				Else = {
+					IF = {
+						LIMIT = {
+							CST = {
+								has_government = Autocratic
+							}
+						}
+						CST = {
+							country_event = { id = Jefferson.9 days = 5 }
+						}
+					}
+				}
+			}
+			IF = {
+				LIMIT = {
+					ACF = {
+						has_government = Autocratic
+					}
+				}
+				ACF = {
+					country_event = { id = Jefferson.9 days = 5 }
+				}
+			}
+		}
+	}
+	focus = {
+		id = Divide_California
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 10.00
+		x = 36
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		available = {
+			NOT = {
+				has_war_with = SAC
+				has_war_with = PRA
+			}
+		}
+		prerequisite = {
+			focus = Work_with_Dictatorships
+		}
+		prerequisite = {
+			focus = Crush_the_Democracies
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = The_Solution_to_Republicanism
+		icon = GFX_focus_CZE_german_puppet
+		cost = 5.00
+		x = 30
+		y = 3
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Republicanism_has_failed
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Republicanism_Fell
+			    add_idea = Republican_Solution
+			}
+		}
+	}
+	focus = {
+		id = The_Empire_Rises
+		icon = GFX_focus_generic_monarchy_2
+		cost = 15.00
+		x = 30
+		y = 4
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Solution_to_Republicanism
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = autocratic
+			}
+			swap_ideas = {
+			    remove_idea = Republican_Solution
+			    add_idea = Imperialism
+			}
+			add_ideas = Regency_council
+		}
+	}
+	focus = {
+		id = The_Regency_Council
+		icon = GFX_goal_Male_Primogeniture
+		cost = 5.00
+		x = 28
+		y = 5
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Empire_Rises
+		}
+		mutually_exclusive = {
+			focus = The_True_Heir
+		}
+		completion_reward = {
+			add_war_support = 0.02
+
+		}
+	}
+	focus = {
+		id = The_True_Heir
+		icon = GFX_goal_A_Fair_Heir
+		cost = 5.00
+		x = 32
+		y = 5
+		ai_will_do = { 
+			factor = 300
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = JFR_path
+             			option = JFR_PATH_NORTON_MALE
+          			}
+      			}
+   			}
+		}
+		prerequisite = {
+			focus = The_Empire_Rises
+		}
+		mutually_exclusive = {
+			focus = The_Regency_Council
+		}
+		completion_reward = {
+			add_stability = 0.02
+			remove_ideas = Regency_council
+		}
+	}
+	focus = {
+		id = The_Eternal_Regency
+		icon = GFX_goal_Eternal_Regency
+		cost = 2.00
+		x = 28
+		y = 6
+		ai_will_do = { 
+			factor = 300
+			modifier = {
+      			factor = 0 
+      			OR = {
+					has_game_rule = {
+              			rule = JFR_path
+             			option = JFR_PATH_NORTON_NO_MALE
+          			}
+      			}
+   			}
+		}
+		prerequisite = {
+			focus = The_Regency_Council
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Regency_council
+			    add_idea = Eternal_Regency
+			}
+		}
+	}
+	focus = {
+		id = Abolish_Congress
+		icon = GFX_focus_usa_voter_registration_act
+		cost = 5.00
+		x = 28
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Eternal_Regency
+		}
+		completion_reward = {
+			remove_country_leader_trait = cabinet_crisis
+			add_ideas = No_More_Cabinet
+		}
+	}
+	focus = {
+		id = End_those_who_laughed
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		cost = 5.00
+		x = 28
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Abolish_Congress
+		}
+		completion_reward = {
+			add_ideas = No_Trust
+		}
+	}
+	focus = {
+		id = Crown_Norton_II
+		icon = GFX_goal_Norton_II
+		cost = 2.00
+		x = 32
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_True_Heir
+		}
+		completion_reward = {
+			retire_character = JFR_regency_council
+			JFR_norton_II = {
+				promote_character = yes
+			}
+			swap_ideas = {
+			    remove_idea = Imperialism
+			    add_idea = Norton_Imperialism
+			}
+		}
+	}
+	focus = {
+		id = Reunite_California
+		icon = GFX_goal_End_California
+		cost = 5.00
+		x = 32
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Crown_Norton_II
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			if = {
+				limit = {
+					JFR_norton_II = { is_country_leader = yes }
+				}
+				add_country_leader_trait = Emperor_Norton_of_California
+				else = {
+					add_country_leader_trait = Californian_Council
+				}
+			}
+			hidden_effect = {
+				create_wargoal = {
+					type = annex_everything
+					target = ABG
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ACF
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = HLY
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CST
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PRC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PRA
+				}
+			}
+		}
+	}
+	focus = {
+		id = JFR_2nd_Protector_of_Mexico
+		icon = GFX_focus_mex_jefe_maximo
+		cost = 5.00
+		x = 32
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Reunite_California
+		}
+		completion_reward = {
+			remove_country_leader_trait = inexperienced_imperialist
+			add_country_leader_trait = Protector_of_Mexico
+			hidden_effect = {
+				create_wargoal = {
+					type = annex_everything
+					target = MEX
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = BJC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ZAP
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = RMX
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CAR
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = YUC
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = ADF
+				}
+			}
+
+		}
+	}
+	focus = {
+		id = The_Imperial_Currency
+		icon = GFX_goal_Unlimited_money
+		cost = 7.00
+		x = 30
+		y = 6
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_True_Heir
+			focus = The_Regency_Council
+		}
+		available = {
+			has_completed_focus = Balance_Inflation
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Medium_Inflation
+			    add_idea = stable_currency
+			}
+		}
+	}
+	focus = {
+		id = Hawaiian_ties
+		icon = GFX_goal_Norton_Diplomacy
+		cost = 5.00
+		x = 30
+		y = 7
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = The_Imperial_Currency
+		}
+		completion_reward = {
+			create_faction = Nortonist_America
+			add_ideas = Norton_Diplomacy
+		}
+	}
+	focus = {
+		id = Legacy_of_Norton
+		icon = GFX_goal_Norton_I
+		cost = 10.00
+		x = 30
+		y = 8
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Hawaiian_ties
+		}
+		completion_reward = {
+			swap_ideas = {
+			    remove_idea = Norton_Imperialism
+			    add_idea = Norton_Imperialism_better
+			}
+		}
+	}
+	focus = {
+		id = Empire_of_America
+		icon = GFX_focus_spa_the_war_of_vengeance
+		cost = 15.00
+		x = 30
+		y = 9
+		ai_will_do = { 
+			factor = 300
+		}
+		prerequisite = {
+			focus = Legacy_of_Norton
+		}
+		prerequisite = {
+			focus = JFR_2nd_Protector_of_Mexico
+			focus = End_those_who_laughed
+		}
+		completion_reward = {
+			set_cosmetic_tag = Emperor_Norton_America
+			unlock_decision_category_tooltip = American_reunification
+			unlock_decision_tooltip = integrate_state
+			set_country_flag = {
+    			flag = reunification_start
+				value = 2
+			}
+		}
+	}
+}

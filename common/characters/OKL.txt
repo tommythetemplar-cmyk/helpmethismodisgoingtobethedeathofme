@@ -1,0 +1,46 @@
+characters={
+
+	### Country Leaders ###
+	OKL_joe_exotic = {
+		name = OKL_joe_exotic
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/OKL/exotic.dds"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_capitalism
+			traits = { tiger_king }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	OKL_michael_c_thompson = {
+		name = OKL_michael_c_thompson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/OKL/Thompson.tga"
+			}
+		}
+		country_leader = {
+			ideology = establishment
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	OKL_markwayne_mullin = {
+		name = "Markwayne Mullin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/OKL/markwayne_mullin_1.tga"
+			}
+		}
+		country_leader = {
+			ideology = trumpist
+			traits = {
+				stout_defender
+			}
+		}
+	}
+}

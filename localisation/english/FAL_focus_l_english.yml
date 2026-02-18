@@ -1,0 +1,824 @@
+﻿l_english:
+ #CIVIL WAR
+ FAL_raise_the_phalanx:0 "Raise the Phalanx"
+ FAL_raise_the_phalanx_desc:0 "Mis amigos, the time is now! Our homeland of Tejas is in ruins and the gringos can no longer shackle us. Reconquista must begin! We will see that the Phalanx triumphs over the Star!"
+ FAL_brown_berets_integration:0 "Integrate the Brown Berets"
+ FAL_brown_berets_integration_desc:0 "Carlos Montes commands a great deal of respect among the Brown Berets for his past activism. Many do wish to assist our cause, but there has been friction in their more leftist beliefs and our traditionalist stance. They are especially scorned by Graebener and vice versa. However, we need all the men we can get."
+ FAL_rally_the_camisas_azules:0 "Rally the Camisas Azules"
+ FAL_rally_the_camisas_azules_desc:0 "The Blue Shirts once functioned as a paramilitary wing of the original Falangists. We can scrounge up additional manpower and guns by organizing our supporters in a similar way. The Camisas Azules will once again fight!"
+ FAL_seccion_femenina:0 "Sección Femenina"
+ FAL_seccion_femenina_desc:0 "In the Spanish Civil War, the Sección Femenina rallied the wives of brave soldiers fighting to become nurses on the battlefield. The wives of Tejas will follow suit and help our victory."
+ FAL_crush_the_rojos:0 "Crush the Rojos"
+ FAL_crush_the_rojos_desc:0 "Cornel West truly believes his Judeo-Marxist ideology is endorsed by God! What blasphemy! We will see who God really supports when the Phalanx flies over Laredo!"
+ FAL_smash_the_white_imperialists:0 "Smash the White Imperialists"
+ FAL_smash_the_white_imperialists_desc:0 "Of course the White imperialists cannot win through popular support from the workers and must rely on the military. We will send those criminals straight to hell!"
+ FAL_second_battle_of_the_alamo:0 "Second Battle of the Alamo"
+ FAL_second_battle_of_the_alamo_desc:0 "The Mexicans once again descend on the Alamo, this time to wipe away the White myth once and for all."
+ FAL_reclaim_the_shore:0 "Trample On Snakes"
+ FAL_reclaim_the_shore_desc:0 "'Behold, I give you the authority to trample on serpents and scorpions, and over all the power of the enemy, and nothing shall by any means hurt you.' - Luke 10:19"
+ FAL_bandits_and_soldiers:0 "Bandits and Soldiers"
+ FAL_bandits_and_soldiers_desc:0 "Anarchists do battle with soldiers in the North, but neither realize that it will be the Falangists that come out victorious. Onwards, to victory!"
+ FAL_reverse_santa_anna_mistake:0 "Reverse Santa Anna's Mistake"
+ FAL_reverse_santa_anna_mistake_desc:0 "The only mistake Santa Anna made was getting captured. We will not make that same mistake."
+ FAL_ejercito_de_el_paso:0 "Ejército de El Paso"
+ FAL_ejercito_de_el_paso_desc:0 "El Paso has been the center of rampant drug crimes for decades, creating a battle hardened police force. By integrating them into our military, we could create multiple divisions of highly trained and equipped divisions, echoing the prestigious Army of Africa."
+ FAL_brown_terror:0 "Brown Terror"
+ FAL_brown_terror_desc:0 "The Whites have governed us for too long and the Mexicans have fully awoken to their weakness and cowardliness. We will burn down their monuments and homes, and make way for the real inhabitants of Tejas."
+ FAL_guernica_lessons:0 "Learn From Guernica"
+ FAL_guernica_lessons_desc:0 "During the Spanish Civil War, the Francoists relied on German bombers to destroy the morale of Basque holdouts in the city of Guernica. Around 90 years later, we can learn from these tactics and adopt terror style bombing campaigns on the enemy. Let us refurbish the old jets in the stockpiles abandoned by the Texan government."
+ FAL_emergency_production:0 "Emergency Production"
+ FAL_emergency_production_desc:0 "Our regime has not been as proactive as it should be in controlling the production in our territories. We must make sure every single piece of metal, labor, and machinery is dedicated to the war effort. Nothing can be taken for granted."
+ FAL_our_galicia:0 "Our Galicia"
+ FAL_our_galicia_desc:0 "New Mexico and Tejas are brothers, yet they try so hard to maintain their flimsy independence while unknowingly assisting the liberals and marxists. They must be shown the error of their ways."
+ FAL_our_basque:0 "Our Basque"
+ FAL_our_basque_desc:0 "There is no place more miserable than Oklahoma. We will wipe them off the map once again."
+ FAL_our_catalonia:0 "Our Catalonia"
+ FAL_our_catalonia_desc:0 "Louisiana cannot remain independent lest they become subjugated by the South. We will march once again to assert our rightful claim over them."
+ FAL_our_unification_decree:0 "Our Unification Decree"
+ FAL_our_unification_decree_desc:0 "We have succeeded in unifying Tejas under the Phalanx, but some people still carry on their pathetic resistance movements. We will publicly address the nation, and announce our complete victory over the enemies!"
+ FAL_cara_al_sol:0 "Cara Al Sol"
+ FAL_cara_al_sol_desc:0 "With the Tejas Civil War over and our victory cemented, Gutiérrez's age is slowly creeping into Falangist discussion. We must rectify this sooner rather than later."
+ #RAMIRO LEDESMA
+ FAL_modern_ramiro_ledesma:0 "Stonetoss' Tejas"
+ FAL_modern_ramiro_ledesma_desc:0 "We are now living in even stranger times. Hans Christian Graebener, known as his online alias Stonetoss, has assumed control over our country. People are baffled that this seemingly unqualified and ardent White supremacist has taken control. However, he has tried to temper these concerns by showcasing his Puerto Rican descent and his desire to mend Hispanic-White relations. Nonetheless, it will be a lengthy process for him to build his legitimacy in the eyes of Hispanic-Americans."
+ FAL_industrial_modernism:0 "Industrial Modernism"
+ FAL_centrally_planned_economics:0 "La Conqusita del Estado"
+ FAL_industrial_modernism_desc:0 "The Texan Civil War has set us back significantly in terms of industrial growth. We must recoup our losses and begin the process of modernizing old an decrepit sectors of our industry. At the same time, we will look to the future and advance the Texan economy in a way never seen before under the old United States."
+ FAL_centrally_planned_economics_desc:0 "'La Conqusita del Estado' was a magazine created by Ledesma in order to describe the creation of a corporatist top-down approach to the economy. We will learn from his findings."
+ FAL_nationalize_our_resources:0 "Secure the Black Gold"
+ FAL_nationalize_our_resources_desc:0 "Oil, while dirty and old-fashioned, is the life blood of our industry. Unfortunately most of it is tied up in coprorations who still believe we will play by their rules. They are mistakened. We will nationalize their assets and bring them under the umbrella of the state."
+ FAL_sindicato_vertical:0 "Sindicato Vertical"
+ FAL_sindicato_vertical_desc:0 "The Sindicato Veritical was the state controlled union which managed the entire Spanish industry during the Francoist era. We shall adopt this idea as our own, and begin restructuring the economy to fit this new paradigm. The state will oversee everything."
+ FAL_hitlerism:0 "Hitlerism"
+ FAL_hitlerism_desc:0 "Hitler was a genius in both his ideas and his mannerisms. Graebener, despite whatever feelings you might get when you look at him, can perhaps model himself after him and take the mantle of supreme leader of the state."
+ FAL_jus_sanguinis:0 "Jus Sanguinis"
+ FAL_jus_sanguinis_desc:0 "Only through the right of blood does anyone have a claim in Tejas. Birth right citizenship was a mistake, and has only dilluted our culture and tradition."
+ FAL_work_the_soil:0 "Work the Soil"
+ FAL_cleanse_the_academia:0 "Purge Degeneracy from Schools"
+ FAL_cleanse_the_academia_desc:0 "It is no secret that Jews have infiltrated our universities and have infected the teachings of our people. Wokeness is a Jewish concept meant to undermine the state, and it must be destroyed."
+ FAL_the_judeo_bolshevik_threat:0 "¡Atención! Judios"
+ FAL_the_judeo_bolshevik_threat_desc:0 "Jews are everywhere, and are seeking to undermine not only the state, but your personal life. Your car's check engine light came on? Jews. You can't get a girlfriend? Jews. Everything is the Jews!"
+ FAL_embrace_visigothic_heritage:0 "The Hispanic-White Alliance"
+ FAL_embrace_visigothic_heritage_desc:0 "The Hispanics are as Aryan as any White person, owing their lineage to the Visigothic people. The Jew is afraid when Hispanics and Whites work together!"
+ FAL_hunt_down_degenerates:0 "Retvrn to Tradition"
+ FAL_hunt_down_degenerates_desc:0 "It's all about the birth rates! The Jews have pushed plenty of issues which seek to undermine family values so that we can become demoralized and servile, with the ultimate plan of total replacement by a untermensch mongrel race. We shall reinvigorate the populace through unapologetic natalism and promotion of the family above all else."
+ FAL_work_the_foreigner:0 "Work the State Dissidents"
+ FAL_work_the_foreigner_desc:0 "Through great efforts, we have imprisoned many radicals and enemies of the state. The only problem is that now they've become useless feeders, sucking up our nation's funds. It is time they repay their debt to us."
+ FAL_proletarianism:0 "Proletarianism"
+ FAL_proletarianism_desc:0 "Tejas is the land of blue collared workers, where an individual's worth is based on how much he can provide for his community. While Graebener has little experience in this subject, given his past work, we may be able to transform him into a proletarian darling. He should just talk to the locals, it will be easy... right?"
+ FAL_mexican_cultural_dominance:0 "Appeal to Hispanic Culture"
+ FAL_mexican_cultural_dominance_desc:0 "We must begrudgingly cooperate with the Hispanic community. Therefore we should utilize the most positive aspects of their culture, such as their work ethic. While it is undoubtedly cynical, at least it will improve economic output."
+ FAL_spanish_as_primary_language:0 "Promote Bilingualism"
+ FAL_spanish_as_primary_language_desc:0 "Texas is a land of two languages, English and Spanish. While we would rather have everyone speak in Spanish, the Falangist movement is primarily dependent on the Hispanic community's support. Instead, we can promote "bilingualism" as a whole. Hopefully then, they will begin to learn English, the true tongue of Texas."
+ FAL_court_the_red_mexicans:0 "Stamp Out the Ideological Enemy"
+ FAL_court_the_red_mexicans_desc:0 "There is no room for any other ideology than Falangism. The most insidious Jewish subversion must be the modern communist movement, which seeks to dismantle tradition and culture for progress. They must be cleansed from our nation."
+ FAL_crush_conservative_elites:0 "Root Out Cuckservatives"
+ FAL_crush_conservative_elites_desc:0 "The two parties are a front for Jewish interests primarily. This includes the supposedly "based" MAGA Republicans, who are too blind to see who really pulls the strings. We must rid ourselves of these pests."
+ FAL_violence_as_policy:0 "Squadrist Doctrine"
+ FAL_violence_as_policy_desc:0 "By creating a doctrine of violence, stylized after Mussolini, we can indoctrinate a population to enforce the state's will on its own."
+ FAL_true_fascism:0 "Falangism is Fascist!"
+ FAL_true_fascism_desc:0 "Make no mistake, Falangism has always been a fascist ideology, and it will always remain as such."
+ FAL_revolutionary_falangism:0 "Revolutionary Falangism"
+ FAL_revolutionary_falangism_desc:0 "Falangism is a revolutionary ideology intended on liberating the working class from both the liberals and Marxists. Anyone else saying otherwise is a Jew."
+ FAL_the_collective_ascendant:0 "The Collective Ascendant"
+ FAL_the_collective_ascendant_desc:0 "The state exists because of the collective and for the collective. Now, whether or not certain people would be classified as part of it is another question. For sure, we know that the Jews, Marxists, and liberals are not."
+ FAL_centralized_unitarianism:0 "The Totalitarian Model"
+ FAL_centralized_unitarianism_desc:0 "Hans Kristian Graebener's authority must remain unquestioned if he is to lead our glorious race to victory. All will answer to him, for he is our führer. Hail Graebener!"
+ FAL_syndical_republic:0 "A Syndical Republic"
+ FAL_syndical_republic_desc:0 "The perfect republic is syndical in its very nature, where everyone is organized under unions which represents them best. "
+ FAL_prevalence_of_the_state:0 "All Under the Phalanx"
+ FAL_prevalence_of_the_state_desc:0 "Everything within the state, nothing outside the state, nothing against the state!"
+ FAL_ramiro_ledesma_redeemed:0 "Legitimacy Secured"
+ FAL_ramiro_ledesma_redeemed_desc:0 "Few said it could be done, but it seems like like our glorious leader Hans Kristian Graebener has begun to win over the people of Tejas! His absolute authority has been completely secured and his cult of personality has been shaped. Glory to Graebener! Glory to Falangism!"
+ #CW RECOVERY
+ FAL_tejas_torn_apart:0 "The Struggle for Tejas"
+ FAL_tejas_torn_apart_desc:0 "Tejas is in ruins from the civil war. Most of our once great cities have been reduced to rubble and in that rubble, guerilla fighters continue to fight against the Falangist regime. Something must be done quickly."
+ FAL_seize_control_of_tv:0 "Control the Airwaves"
+ FAL_seize_control_of_tv_desc:0 "We must seize control of the TV stations across Tejas and begin broadcasting official state sponsored news to the masses. The sooner this happens, the more quickly people will recognize our new regime."
+ FAL_propaganda_through_twitter:0 "Utilize Twitter"
+ FAL_propaganda_through_twitter_desc:0 "Twitter, the bastion of free speech, is the prime landscape to spread our ideals across, not only the country, but the entire world. We will expose the international Jewry for all the world to see."
+ FAL_hispanidad:0 "Hispanidad"
+ FAL_hispanidad_desc:0 "One of the core beliefs of the Falange is 'Hispanidad',the shared mutual culture of all Hispanic people. By embracing this concept, we can bridge the divides between our people and perhaps realize a Pan-Hispanic state."
+ FAL_falangist_economic_aid:0 "Falangist Economic Aid"
+ FAL_falangist_economic_aid_desc:0 "The people are hurting, cities are starving, and the crop fields are destroyed. By giving aid to those who need it, we can start to rebuild the economy and country."
+ FAL_nationalize_the_banks:0 "Nationalize the Banks"
+ FAL_nationalize_the_banks_desc:0 "Banks are one of the biggest perpetrators of exploitation, by nationalizing them we can put an end to this... and fill our coffers."
+ FAL_seize_public_services:0 "Seize Public Services"
+ FAL_seize_public_services_desc:0 "As the country remains in ruins, the public services are on life support. If they completely collapse, this nation may not be through the worst of it. The government must take action swiftly and take control, lest we slip back into anarchy."
+ FAL_end_economic_exploitation:0 "End Economic Exploitation"
+ FAL_end_economic_exploitation_desc:0 "The slate has been cleared and now we can push through with our grand plan to destroy the capitalist chains that bind. No more will the worker bend to the knees of corporations!"
+ FAL_lapienza:0 "Lapienza"
+ FAL_lapienza_desc:0 "Radicals infest every crevice of our country, only through deep cleaning will be purge these terrorists."
+ FAL_rout_the_liberal_gringos:0 "Rout the Liberal Gringos"
+ FAL_rout_the_liberal_gringos_desc:0 "White liberals still resist our rule in the cities, our soldiers will be tasked with destroying them."
+ FAL_target_the_black_communists:0 "Target the Black Marxists"
+ FAL_target_the_black_communists_desc:0 "Cornel West's ilk still carry on their pitiful attempts at revolution in Southern Tejas. They must be rooted out."
+ FAL_separatist_show_trials:0 "Separatist Show Trials"
+ FAL_separatist_show_trials_desc:0 "Those who thought they could break away from Tejas, whether it be in Louisiana, Oklahoma, or New Mexico, they will all meet the penalty of treason!"
+ FAL_the_phalanx_triumphant:0 "The Phalanx Triumphant"
+ FAL_the_phalanx_triumphant_desc:0 "The country has been mostly rebuilt and stabilized. Still there is much work to still be done."
+ #JOSE ANTONIO
+ FAL_modern_jose_antonio:0 "An Old Steady Hand"
+ FAL_modern_jose_antonio_desc:0 "José Antonio was the father of the Falange and its ultimate marytr. We do not need revolution nor fascism, but a return to tradition to nurture the state back to health."
+ FAL_strengthen_the_falange:0 "Strengthen the Falange"
+ FAL_strengthen_the_falange_desc:0 "The Falange is in a time of great division, where more radical factions threaten to tear us apart. Consolidating power is a must!"
+ FAL_exalt_the_individual:0 "Exalt Frontiersmanship"
+ FAL_exalt_the_individual_desc:0 "Tejas was founded through frontiersmanship and the ideals of the past still live on through the identity of the Tejan people. Make no mistake, liberty is the reason for many of society's problem, but we must make sure the individuality of people is maintained. Without it, the rich cultural identity of Tejas dies."
+ FAL_a_unitary_tejas:0 "Power to Gutiérrez"
+ FAL_a_unitary_tejas_desc:0 "The scars of separatism which have been inflicted on our great nation necessitates a unitary government. All will answer to the Capital."
+ FAL_a_dose_of_regionalism:0 "The Oklahoman Compromise"
+ FAL_a_dose_of_regionalism_desc:0 "Regionalism is valuable, both from a state and cultural perspective. It will also alleviate separatist tensions in our country."
+ FAL_a_mexican_aristocracy:0 "Revive the Mexican Aristocracy"
+ FAL_a_mexican_aristocracy_desc:0 "Tejas has been dominated by the gringo elite ever since it was pried from Mexico's hands by the Americans. It is time to turn the tables and re-establish a long forgotten aristocracy that once controlled these lands."
+ FAL_decentralize_the_administration:0 "The Pawns of the State"
+ FAL_decentralize_the_administration_desc:0 "Delegating some of the administration to the lesser regions in our country will reduce the administrative burden and increase efficiency."
+ FAL_political_nationalism:0 "Enshrine the Political Nation"
+ FAL_political_nationalism_desc:0 "Tejas is a nation that shares a unifying historical political message. Our traditions, our way of life, everything comes from the political nation, and we will make sure it stands for a thousand years."
+ FAL_coalition_with_the_republicans:0 "Cozy Up to Cruz"
+ FAL_coalition_with_the_republicans_desc:0 "While we may despise the Republicans for the division they've caused, they do represent the core traditionalist base of the country. Perhaps it is time to extend an olive branch and meet with Ted Cruz, the leader of the Republicans."
+ FAL_lip_service_antisemitism:0 "Antisemetic Lip Service"
+ FAL_lip_service_antisemitism_desc:0 "Antisemetism is a good tool to create a unifying enemy that the country can band together in opposing. Although in reality, the Jew is a minor problem when compared to Marxists and liberals."
+ FAL_shun_mexican_supremacy:0 "Shun Mexican Supremacy"
+ FAL_shun_mexican_supremacy_desc:0 "A core part of rebellion was driven by Hispanic pride, but over the course of war, it was morphed and evolved into something worse. We have to crack down on it now before it swallows Tejas whole."
+ FAL_fervent_natalism:0 "Preserve the Sanctity of Family"
+ FAL_fervent_natalism_desc:0 "Traditionalism is family, and without the family, traditionalism dies. No more abortions or contraceptions, it is the duty of the women to deliver children!"
+ FAL_enshrine_integralism:0 "Revive the Catholic Mission"
+ FAL_enshrine_integralism_desc:0 "Much to the chagrin of the predominantly White Protestant Republicans, Tejas is firmly a Catholic country, originating from a Catholic people. We will carry on the Catholic mission and show the way to those who have been misled by televangelists and other bad actors."
+ FAL_secular_but_catholic:0 "Maintain a Secular Tejas"
+ FAL_secular_but_catholic_desc:0 "We cannot ignore the fact Tejas is a Catholic country, but secularism is a more stable way of governance and will please our Republican allies."
+ FAL_crack_down_on_degeneracy:0 "Realize the Democrat's Worst Nightmare"
+ FAL_crack_down_on_degeneracy_desc:0 "LGBTQ, an ideology both perpetrated by Marxists and liberals, has begun to infest in our society. Luckily, Falangism is the cure to all of these ills."
+ FAL_unity_of_destiny:0 "Unity of Destiny"
+ FAL_unity_of_destiny_desc:0 "Tejas must move as one in lockstep unison in order to thrive. All people, whether it be Hispanics or Whites, must contribute their share to the nation. Our destinies are intertwined."
+ FAL_la_raza:0 "Viva La Raza"
+ FAL_la_raza_desc:0 "Historically, Tejas was ripped away from its homeland by white slavers and subjugated. Segregation and redlining was also used to attempt to break the spirit of the Mexicans. Then came the mass deportations in a desperate attempt to cleanse the lands of its rightful inhabitants. And despite all of the oppression and terror, we are still here and still willing to fight. Viva la Raza!"
+ FAL_traditionalism_not_fascism:0 "Tradicionalismo! No Fascismo!"
+ FAL_traditionalism_not_fascism_desc:0 "Falangism has been misconstrued as a fascist ideology, by both opponents and the more radical sect of our ideology. They are wrong, and in reality, our ideology enshrines traditionalism above all else."
+ FAL_agrarian_vision:0 "Cattle, Cotton, Corn"
+ FAL_agrarian_vision_desc:0 "Tejas is one of the major agricultural centers in the United States, known for its three exports of cattle, corn, and cotton. We will focus on a balanced agrarian-industrial economy that will stick to the basics of what Tejans know."
+ FAL_seize_corporate_farmland:0 "Absorb Corporate Farmland"
+ FAL_seize_corporate_farmland_desc:0 "Too long have corporate farmers hurt families by buying up land and hoarding it for their own profits, their estates will be liquidated."
+ FAL_socialize_production:0 "Socialize Production"
+ FAL_socialize_production_desc:0 "Workers must realize their work is created by the collective for the collective. When the collective is strong, so is the country."
+ FAL_tackle_industrial_blight:0 "Tackle Industrial Blight"
+ FAL_tackle_industrial_blight_desc:0 "Industrial capitalism in many ways has been Tejas's doing and undoing. Many in the cities are disaffected with industrial living and working in the factories, mostly due to the poor wages and working conditions. We must rectify these issues."
+ FAL_tejas_land_reform:0 "Tejas Land Reform"
+ FAL_tejas_land_reform_desc:0 "By redistributing corporate land to small farmers, we can create a large and loyal agrarian base who will gladly support our nation."
+ FAL_create_farming_cooperatives:0 "Create Farming Cooperatives"
+ FAL_create_farming_cooperatives_desc:0 "Cooperatives are the best way to create a strong sense of community and common cause among farmers, increasing output and efficiency."
+ FAL_promote_small_business:0 "Protect Small Business"
+ FAL_promote_small_business_desc:0 "Small businesses are often undercut and outsold by corporations, they need the protection of the state to survive."
+ FAL_form_the_syndicates:0 "Form the Syndicates"
+ FAL_form_the_syndicates_desc:0 "The syndicate structure is the best way to protect the workers from capitalist exploitation. We will begin delegating more power to unions."
+ FAL_instituto_nacional_de_colonizacion:0 "Instituto Nacional de Colonización"
+ FAL_instituto_nacional_de_colonizacion_desc:0 "There is farmland that has been untapped due to lack of fundings or technology. Now that we have both, we can begin the costly process of creating new arable land for farmers to work."
+ FAL_support_what_we_have:0 "Support What We Have"
+ FAL_support_what_we_have_desc:0 "There is no need to expand our agricultural base, lest we overstretch ourselves. By supporting the existing farmers, output will be increased."
+ FAL_prevent_accumulation_of_capital:0 "Gut the Tejan Elite"
+ FAL_prevent_accumulation_of_capital_desc:0 "One of the few things Marx got right was about preventing capital accumulation. By increasing taxes on the wealthy, we can reduce wealth inequality and use that money to strengthen the working class."
+ FAL_autonomy_of_workers:0 "Autonomy of Workers"
+ FAL_autonomy_of_workers_desc:0 "Worker autonomy is important for reducing capitalist exploitation and for bolstering the working class."
+ FAL_jose_antonio_presente:0 "José Gutiérrez ¡Presente!"
+ FAL_jose_antonio_presente_desc:0 "José Antonio is no longer absent but very much here and embued by the very foundations of the state. Falangism has succeeded where both Marxism and Capitalism have failed the people."
+ #FOREIGN POLICY
+ FAL_continue_reconquista:0 "Continue the Reconquista"
+ FAL_continue_reconquista_desc:0 "The sole reason we rose up and took power in Tejas was because of the glorious Reconquista. We won't stop until all Hispanics are liberated."
+ FAL_terminate_the_larpers:0 "Terminate the False Fascists"
+ FAL_terminate_the_larpers_desc:0 "These so called "neo-Nazis" have embraced all of the gangsterisms of fascism without actually embracing tradition. They just want an excuse to murder anyone slightly darker than them. We will crush them."
+ FAL_break_the_hammer:0 "Break the Hammer"
+ FAL_break_the_hammer_desc:0 "To the north of Tejas lays a black settlement known as Hammer City. Its a pitiful ethnostate and will be crushed under the might of the Falange."
+ FAL_save_the_false_natives:0 "Save the Natives"
+ FAL_save_the_false_natives_desc:0 "The fact of the matter is, the Natives lack the capabilities to defend themselves from outside threats. They will collapse under the weight of the West and inturn leave us exposed. We must prevent this from happening."
+ FAL_clear_out_the_mountains:0 "Clear Out the Mountains"
+ FAL_clear_out_the_mountains_desc:0 "There is nothing good in the Rockies but mad men and cartels, we must wipe them out. "
+ FAL_convert_the_latino_nazis:0 "Convert the Latino Nazis"
+ FAL_convert_the_latino_nazis_desc:0 "Some misguided Latinos have embraced White supremacy as a way to fit in with their surroundings. We will teach them to embrace their Hispanic heritage and realize they are better off that way."
+ FAL_weaponize_the_drug_trade:0 "Weaponize the Drug Trade"
+ FAL_weaponize_the_drug_trade_desc:0 "After crushing the Sinaloa Cartel, we have found an enormous supply of drugs. Now we would never let this circulate in our own country, but we can begin trafficking them across our enemies' border."
+ FAL_cross_the_colorado_river:0 "Cross the Colorado River"
+ FAL_cross_the_colorado_river_desc:0 "It is time to march across the Colorado River and liberate our oppressed brothers."
+ FAL_rally_mexican_farmers:0 "Rally Mexican Farmers"
+ FAL_rally_mexican_farmers_desc:0 "Mexicans make up a significant amount of farmers in California, if we slip in some funds and propaganda, we can agitate a farmers strike short term to cripple their economy."
+ FAL_sow_chicano_unrest:0 "Sow Chicano Unrest"
+ FAL_sow_chicano_unrest_desc:0 "The liberation of the Chicanos from their white masters is nearly at hand. If we slip in some guns, we can sow rebellion behind their ranks."
+ FAL_sabotage_phoenix_supply_lines:0 "Sabotage Phoenix Supplies"
+ FAL_sabotage_phoenix_supply_lines_desc:0 "Phoenix is connected rather narrowly in terms of supply to the rest of California. All it would take is a couple agents slipping through and bombing depots and roads to cripple their supply."
+ FAL_strike_while_the_iron_is_hot:0 "Strike the Hot Iron"
+ FAL_strike_while_the_iron_is_hot_desc:0 "Our plans have been set in motion and there is no turning back. Our righteous and God-ordained goal of liberation will succeed!"
+ FAL_aztlan_restored:0 "Aztlan Restored"
+ FAL_aztlan_restored_desc:0 "Our foes lay beneath our feet and the Phalanx flies from Houston to San Francisco, it is only right that we proclaim ourselves the true successors to Aztlan."
+ FAL_hispanic_politics:0 "Hispanic Politics" 
+ FAL_hispanic_politics_desc:0 "There are plenty of Hispanic countries untouched by the fury of the American collapse who can aid us. We shall reach out to them."
+ FAL_shake_hands_in_south_america:0 "Shake Hands with the Bolivarians"
+ FAL_shake_hands_in_south_america_desc:0 "South America is hope to many valuable minerals and materials which Tejas desperately needs. It would probably be a good idea to reach out to them."
+ FAL_reach_out_to_the_homeland:0 "Reach Out to the Homeland"
+ FAL_reach_out_to_the_homeland_desc:0 "Mexico is our homeland and we have to respect that fact. Opening up our two countries to one another can only bring prosperity."
+ FAL_envoys_to_central_america:0 "Envoys to Central America"
+ FAL_envoys_to_central_america_desc:0 "Central America has perhaps gotten the brunt of American imperialism, we will reach out to them and resist imperialism together."
+ FAL_economic_council_of_hispanidad:0 "Economic Council of Hispanidad"
+ FAL_economic_council_of_hispanidad_desc:0 "The stage has been set, and we are confident in unveiling the Economic Council of Hispanidad to our allies."
+ FAL_open_borders:0 "Open Borders"
+ FAL_open_borders_desc:0 "Open borders have long been scorned by racists across the country, but now that they've been silenced, we can move with our plans."
+ FAL_bring_in_the_caribbean:0 "Bring in the Carribean"
+ FAL_bring_in_the_caribbean_desc:0 "We have not forgotten the Carribean in our endeavor to unite the Hispanic countries. We hope they will join us."
+ FAL_formalize_the_hispanic_alliance:0 "Formalize the Hispanic Alliance"
+ FAL_formalize_the_hispanic_alliance_desc:0 "Now that we are economically bound to one another, we should propose a formal alliance that will unite us militarily as well."
+ FAL_dissolve_minnesota:0 "Dissolve Minnesota"
+ FAL_dissolve_minnesota_desc:0 "Minnesota was once apart of Spanish Louisiana therefore we have a direct claim to the territory. It will once again be ours!"
+ FAL_eliminate_the_racist:0 "Eliminate the Racist"
+ FAL_eliminate_the_racist_desc:0 "Donald Trump and his ilk are racist irredeemable bastards, the worst that the Whites have to offer. He is a representation if all of the oppression that the Hispanic people have endured through the centuries. They will repay their crimes in blood!"
+ FAL_gut_the_south:0 "Gut the South"
+ FAL_gut_the_south_desc:0 "The Southerners have always been the most backward bigots in the United States. Whether it be slavery or segregation, their land is soaked with the crimes of their ancestors. We have no qualms in destroying their pathetic state."
+ FAL_wipe_the_slate_clean:0 "Wipe the Slate Clean"
+ FAL_wipe_the_slate_clean_desc:0 "The core of America is in our hands! The Trumpists have been scattered into the wind and now we must divy up the spoils of the war. Since we do not care to take all of the territory, we will need to establish some new boundaries."
+ FAL_carve_the_south:0 "Tear Up the Adams-Onis Treaty"
+ FAL_carve_the_south_desc:0 "The Southern menace is under our boot, which means we can reclaim the lost territory of Spanish Florida. We can also establish a puppet state to make sure the rowdy Southerners stay in line."
+ FAL_dominate_economics:0 "Dominate Their Economics"
+ FAL_dominate_economics_desc:0 "The Economic Council of Hispanidad is primarily dominated by our powerful economy. The other members cannot escape our orbit and therefore are easily influenced by us. We will go a step further and utilize this position to turn the E.C.H. into a tool to control the other nations."
+ FAL_bring_into_fold:0 "Bring Them Into the Fold"
+ FAL_bring_into_fold_desc:0 "The Central American nations may not realize it now, but we are building something truly grand. Unfortunately they stand in our way and must be brought into the fold."
+ FAL_hispanidad_realized:0 "Hispanidad Realized"
+ FAL_hispanidad_realized_desc:0 "We are triumphant! Our glorious banner flies over the ruins of our enemies. One people, one nation, forever and for always!"
+ FAL_bring_exiles_home:0 "Return the Exiles"
+ FAL_bring_exiles_home_desc:0 "The time is ripe to prepare the glorious liberation of Mexico. The rightful government will rule from Mexico City!"
+ #FP Mexico Civil War
+ FAL_stay_out_of_it:0 "Policy of Peace"
+ FAL_stay_out_of_it_desc:0 "Mexico is a shit storm right now, getting directly involved would be a disaster and pull resources away from defending against legitimate threats."
+ FAL_intervention_in_mexico:0 "Intervention in México"
+ FAL_intervention_in_mexico_desc:0 "Mexico is collapsing, with the Revolucionarios on their last legs. If we are going to strike, we better do it soon."
+ FAL_join_the_catholic_front:0 "Join the Catholics"
+ FAL_join_the_catholic_front_desc:0 "Our Catholic brothers in Mexico are fighting for their lives against the communists and cartels and need our help. We cannot shirk our responsibilities and let them fall."
+ FAL_consolidate_the_revolucionarios:0 "Consolidate the Revolucionarios"
+ FAL_consolidate_the_revolucionarios_desc:0 "The Revolucionarios are currently divided among different factions, but with our mediation, we can force them to form a proper front."
+ FAL_strengthen_supply_lines:0 "Strengthen Supply Lines"
+ FAL_strengthen_supply_lines_desc:0 "Mexico is a hell hole to fight in and supply lines are scarce. If we want any chance of winning this war, we need to allocate resources to strengthening our supply routes."
+ FAL_onwards_to_victory:0 "Hacía la Victoria!"
+ FAL_onwards_to_victory_desc:0 "The communists are on the backfoot and the war has turned around! Onwards brothers, to victory!"
+ FAL_a_grateful_ally:0 "The Rio Grande Agreement"
+ FAL_a_grateful_ally_desc:0 "With Mexico united under the Catholic banner, they no longer need our help, but the bonds forged between our two countries are strong. Viva Mexico and Tejas!"
+ FAL_a_loyal_puppet:0 "A Loyal Puppet"
+ FAL_a_loyal_puppet_desc:0 "We spent a lot of blood and equipment uniting Mexico and we will not see this effort go to waste. They will be better off under our management."
+ FAL_mop_up_the_mess:0 "Mop Up the Mess"
+ FAL_mop_up_the_mess_desc:0 "Mexico cannot exist as an independent state, lest it falls into anarchy. They need guidance quickly."
+ FAL_destroy_silicon_republic:0 "Crush the Corporate State"
+ FAL_destroy_silicon_republic_desc:0 "The Corporates in Baja California have been raping and plundering the land for the last dollar, we will have their heads on pikes."
+ FAL_mexico_saved_from_itself:0 "Direct Rule From El Paso"
+ FAL_mexico_saved_from_itself_desc:0 "No independence or autonomy, Mexico and Tejas will be united once again!"
+ FAL_towards_greater_aztlan:0 "Towards Greater Aztlan"
+ FAL_towards_greater_aztlan_desc:0 "Spain once ruled vast amounts of North America before the colonies revolted. We will stake our claim to those lands once again."
+ FAL_take_in_refugees:0 "Take In Refugees"
+ FAL_take_in_refugees_desc:0 "The civil war is currently butchering the Mexican people and many flee north for a better life. We would be hypocrites to reject them."
+ FAL_condemn_silicon:0 "Infiltrate the Corporates"
+ FAL_condemn_silicon_desc:0 "The Corporates are wildly unpopular and unstable, smuggling some men and guns into the country will further destabilize them."
+ FAL_organize_volunteers:0 "División Azul"
+ FAL_organize_volunteers_desc:0 "There is a strong desire to get involved somehow in the Mexico Civil War and with full intervention off the table, forming volunteers seems like the best bet. The only question that remains is how many?"
+ FAL_economic_aid_for_catholics:0 "Economic Aid to Catholic Mexico"
+ FAL_economic_aid_for_catholics_desc:0 "Mexico is burning with little to no industrial might to rebuild. We can spare the money from our coffers to help our Fatherland."
+ #Isolation
+ FAL_tejas_first:0 "Tejas First"
+ FAL_tejas_first_desc:0 "The Reconquista has to face the harsh reality. We are far too weak to take on the powers that are around and our efforts would best be utilized preserving what we already have. Tejas will be a bastion."
+ FAL_fortify_tejas:0 "Fortaleza Tejas"
+ FAL_fortify_tejas_desc:0 "Tejas is stretched out on far too many fronts, any hope of us surviving an onslaught would require heavy fortifications."
+ FAL_sell_off_louisiana:0 "The Louisiana Sale"
+ FAL_sell_off_louisiana_desc:0 "Attempting to hold Acadiana against the Confederates in the event of a war would be futile. It's mostly marshes that we could care less about. If we can avoid a war by selling it off, we should take it."
+ FAL_detente_with_the_grays:0 "Detente With the Grays"
+ FAL_detente_with_the_grays_desc:0 "While the Confederates may represent everything we stand against, we can turn our attention elsewhere by signing a nonaggression pact."
+ FAL_to_the_east:0 "Racist Confederates in the East"
+ FAL_to_the_east_desc:0 "As the Confederates undoubtedly prepare for war against us, we should take the time to reinforce our border against them."
+ FAL_lafayette_frontline:0 "Lafayette Line"
+ FAL_lafayette_frontline_desc:0 "The Lafayette Line will be the first line of defense against the Confederates."
+ FAL_beaumont_fallback:0 "Beaumont Fallback"
+ FAL_beaumont_fallback_desc:0 "If we have to retreat from Louisiana, we can utilize the riverline along with heavy fortifications to hold them off."
+ FAL_never_confederate:0 "Never Confederate!"
+ FAL_never_confederate_desc:0 "Tejas will never be Confederate again, and we will fight tooth and nail to make sure of it."
+ FAL_to_the_north:0 "Yanqui Imperialists in the North"
+ FAL_to_the_north_desc:0 "The Federals and the Trumpist factions are two peas in a pod, old white people vying for power no matter the costs. We will make sure we are not a victim of either of their ambitions."
+ FAL_arbuckle_line:0 "Arbuckle Line"
+ FAL_arbucle_line_desc:0 "Oklahoma is vital for any future defense plans in the North, protecting our strongholds there is top priority."
+ FAL_against_giants:0 "The Bigger They Are"
+ FAL_against_giants_desc:0 "The harder they fall."
+ FAL_to_the_west:0 "Commies and Mormons in the West"
+ FAL_to_the_west_desc:0 "Different factions stir in the West, all with a desire to pull their forces Eastward and conquer. They will have to go through us first."
+ FAL_secure_el_paso:0 "Secure El Paso"
+ FAL_secure_el_paso_desc:0 "El Paso, our Capital, is not fortified which leaves us quite vulnerable if anyone is to attack from the East. It needs to become a stronghold."
+ FAL_strengthen_albuquerque:0 "Strengthen Albuquerque"
+ FAL_strengthen_albuquerque_desc:0 "Fortunately, a riverline helps divide Albuquerque from the East, making it far easier to defend, but some forts can't hurt."
+ FAL_stop_the_west:0 "Stop the Western Hordes"
+ FAL_stop_the_west_desc:0 "Not a single boot will step on our soil!"
+ FAL_viva_tejas:0 "¡Viva Tejas!"
+ FAL_viva_tejas_desc:0 "Tejas will live on for a thousand years!"
+ FAL_bulwark_against_imperialism:0 "Bulwark Against Imperialism"
+ FAL_bulwark_against_imperialism_desc:0 "We have made our preparations and have cultivated a strong defense line and alliance. Let any imperialist know, Hispanidad is united and ready to fight."
+ FAL_host_mexican_exiles:0 "Welcome the Exiles"
+ FAL_host_mexican_exiles_desc:0 "The Christian government of Mexico has unfortunately fallen. However, we currently control the Rio Grande which is a ripe spot for an exiled government. It will help lower the burden of taking care of Rio Grande and the refugees, while allowing for us to take future action in Mexico."
+ FAL_one_currency:0 "One Currency"
+ FAL_one_currency_desc:0 ""
+ FAL_integrated_high_command:0 "Integrated High Command"
+ FAL_integrated_high_command_desc:0 ""
+
+ FAL_an_unthinkable_deal:0 "An Unthinkable Deal"
+ FAL_an_unthinkable_deal_desc:0 "We cannot defend ourselves unless we ally ourselves with one of the major factions. Biden is obviously out of the question, which leads us bitterly to the other option. A deal with Donald Trump, or the Devil if you want, might just be our best bet."
+ FAL_republican_synthesis:0 "Falangist-Republican Synthesis"
+ FAL_republican_synthesis_desc:0 "Hegel, one of the great philosophers, described the dialectical progress of development where a thesis clashes with its antithesis, resulting in the creation of a synthesis. In many respects, falangism is the thesis, republicanism is the antithesis, and now we have the ability to synthesize both into one strong idea."
+ FAL_stake_our_claims:0 "Stake Our Claims"
+ FAL_stake_our_claims_desc:0 "We must make our claims to Trump clear, so there can be no confusion."
+ FAL_coax_into_attack:0 "Coax Trump Into Conflict"
+ FAL_coax_into_attack_desc:0 "Attacking the South without the support of Trump would be suicidal to say the least. We have to sell them on the idea so they will support us. Maybe we can fabricate some reports and scare them into action?"
+ FAL_trump_caudillo:0 "Trump Is Our Caudillo"
+ FAL_trump_caudillo_desc:0 "We have grown too reliant on Trump to maintain our own independence. We must take the plunge and pledge loyalty to Trump, and maybe then we can preserve our Falangist legacy."
+ FAL_unity_without_union:0 "Unity Without Union"
+ FAL_unity_without_union_desc:0 "We must keep our distance from Trump. Perhaps we can make some promises of some future reunification, but for now, we will maintain our own government and policies. This may anger Trump, but he will have to just accept it until the civil war is over... right?"
+ FAL_a_suitable_heir:0 "Finding a Suitable Heir"
+ FAL_a_suitable_heir_desc:0 "Skepticism of Gutiérrez from the Trumpist faction, and his old age, have made his continued rule untennable. We must look for alternatives to take his place."
+
+ FAL_central_industrial_strategy:0 "Central Industrial Strategy"
+ FAL_central_industrial_strategy_desc:0 "We must adopt a forward thinking strategy on where to place our core industrial base. Enemies exist on all sides, and being too careless can result in heavy machinery being captured if we are to lose ground in a conflict. Therefore, we will center our industry around the Austin area and will make plans to relocate factories from New Mexico, Lousiana, and Oklahoma in an event of war."
+ FAL_political_social_brigade:0 "Brigada Político-Social"
+ FAL_political_social_brigade_desc:0 "Bunkers can keep out external foes, but there are enemies within that must be rooted out also. We will create an elaborate system of secret police networks under the "Political-Social Brigade" banner, which will monitor dissident civilians."
+ FAL_prepare_for_the_worst:0 "Prepare for the Worst"
+ FAL_prepare_for_the_worst_desc:0 "It is impossible to remain at peace while so many factions crave our territory. We must stockpile guns, ammunition, and train reserves in the event of conflict. We cannot risk being taken by surprise."
+ FAL_international_phalanx:0 "Falange Internacional"
+ FAL_international_phalanx_desc:0 "The Phalanx is not alone in its struggle. There are contacts abroad which we can reach out to for support."
+ FAL_spanish_contacts:0 "Spanish Contacts"
+ FAL_spanish_contacts_desc:0 "What better place to look for support than the birth place of Falangism? There are still those, after all these years, still carry on the Falangist spirit and are quite excited with the work we are doing."
+ FAL_polish_contacts:0 "Support the Polish Falanga"
+ FAL_polish_contacts_desc:0 "Poland has a strange history with the Falangist movement, which still lives on in the country today. Establish contacts will help broaden our support and maybe even boost Falangism's popularity on the world stage."
+ FAL_broach_the_new_powers:0 "Broach the New Powers"
+ FAL_broach_the_new_powers_desc:0 "After the collapse of the United States, it is obvious that the last remaining super powers are Russia and China. Both of them have a vested interest in making sure America remains divided. Maybe we can work out some mutual deals?"
+ FAL_chinese_contractors:0 "Chinese Contractors"
+ FAL_chinese_contractors_desc:0 "China has been shown to be quite ready in making deals with the different factions. Increased economic cooperation can only be beneficial, as long as we ignore the mild political meddling."
+ FAL_wagner_contacts:0 "Wagner Contacts"
+ FAL_wagner_contacts_desc:0 "Asking Russia to directly support us seems untennable from an international perspective. However, we can facilitate a deal utilizing Wagner PMC as a middle man. Both of us get what we want, it's a win-win!"
+ FAL_total_war:0 "Guerra Total"
+ FAL_total_war_desc:0 "The enemy has broken through our frontlines and all of our progress risks falling into the abyss. The Tejan people cannot stand being made subjects again, and so we will call upon all to resist the encroaching threat. Viva Tejas! Viva la Raza!"
+ #EVENTS
+
+ stonetoss.1.t:0 "The Phalanx Ascendant"
+ stonetoss.1.d:0 ""The history of the United States has shown time and time again, that the people who have helped build this country will continue to be trampled upon. The only conclusion that can be surmised is that they view us as anything less than inferior." \n\n Gutiérrez's eyes scanned the crowd which had formed. Grandfathers who know the pain of gringo imperialism all too well, fathers who have been crushed by generational trauma, and the sons who hope for change. All had come to support the Falange in its time of need, Gutiérrez could not help but crack a smile to it all, but he continued. \n\n "But now our time has come. The last vestage of gringo democracy has collapsed here in Tejas and the chains around our neck have loosened. Grandfathers, fathers, and sons, hear me when I say, we can finally break the chains!" \n\n The crowd erupted into cheers and eventually into a chant of "Viva la Raza!" The white conservatives and liberals could only help but look on from the sidelines nervously. Gutiérrez, satisfied with his conclusion, stepped off the stage to greet his supporters. \n\n However before he could, his confidant and officer, Hans Graebener quickly pulled him off to the side. The situation had escalated and evolved, with splinters of the Texan Army launching an assault. New reports had also shown communist troop movement as well. No matter the case, now was not the time to be resting on our laurels. There is a war to be won."
+ stonetoss.1.a:0 "Victory at all costs!"
+
+ stonetoss.2.t:0 "Tejas Unified"
+ stonetoss.2.d:0 "We have come out victorious and our phalanx flies proudly over the corpses of our enemies. We will never again be slaves to imperialists and capitalists!"
+ stonetoss.2.a:0 "For Tejas, for Falangism!"
+
+ stonetoss.3.t:0 "Facing the Sun"
+ stonetoss.3.d:0 "It is no secret that José Angel Gutiérrez, our leader and the savior of Tejas, is getting up there in age. The civil war has undoubtedly put a lot of stress on him, and the potential onset of a wider war to reclaim Aztlan may be too much for him to handle. \n\n A growing faction of Falangists, known as the 'Stone Guard', have begun openly calling for Gutiérrez to step down and allow their leader, Hans Kristian Graebener to succeed him. Although he is considered a wildcard, with limited history with Gutiérrez and the Reconquista movement has a whole, he may have that youthful revolutionary fervor which is desperately needed right now. \n\n On the otherhand, more traditional elements of our ideology think him more of a grifter than someone actually devoted to our cause. Either way, Gutiérrez must either step down or affirm himself as leader."
+ stonetoss.3.a:0 "We do not need this radical upstart!"
+ stonetoss.3.b:0 "It is time to pass the baton to a younger generation of Falangists"
+
+ stonetoss.4.t:0 "A Fish Out Of Water"
+ stonetoss.4.d:0 "A family gathered around the television set to tune into the state news. On the TV, the headline read, "Glorious Leader Hans Graebener Meets With Locals", with the cameras focused on Graebener from multiple directions. In theory, it was supposed to be a puff piece to make Graebener look good by having him meet farmers, factory workers, and other blue collared workers and listening to issues and giving responses.\n\nWhat the people got instead was a very dejected and uncomfortable Hans Graebener, who seemed like he couldn't care less about the people he talked to. It didn't help that many of these workers were Latinos, which Graebener seemed even more disinterested in. Reportedly, most viewers came away with strong negative opinions of Graebener, with the entire segment pulled off the air shortly after. However, it did not stop certain dissenters from posting clips of it all over social media, mocking him."
+ stonetoss.4.a:0 "Damn it!"
+ 
+ stonetoss.5.t:0 "Broken Glass in Dallas"
+ stonetoss.5.d:0 "A couple days after Hans Graebener broadcasted one of his tirades against the Jews, a group of Falangists and Neo-Nazis organized a march through Dallas, more specifically the Jewish part of Dallas to terrorize the locals. While this is exactly what happened and was expected, what was not expected was the extreme uproar that many citizens had to this event. Both conservatives and liberals were equally horrified at the events that unfolded in Dallas, resulting in backlash from every aisle of the political spectrum. Even the mayor of Dallas, hand picked by the Falangist party, was forced to denounce the events. While we have already moved to deny any involvement in the march, many people are pointing the blame at Graebener's recent rhetoric. It seems like despite it all, the Tejan people have no stomach for violence or Antisemetism, resulting in this near catastrophic response."
+ stonetoss.5.a:0 "Not good..."
+
+ stonetoss.6.t:0 "Intervention Size Debate"
+ stonetoss.6.d:0 "The matter of intervention of Mexico has been settled, we have decided to support our Catholic allies. However, our general staff is debating how large of an intervention force should be sent into Mexico. Each option has its pros and cons, and some worry that sending too large of a force will dampen public support for such an operation."
+ stonetoss.6.a:0 "Only a small intervention force."
+ stonetoss.6.b:0 "Organize something a bit bigger."
+ stonetoss.6.c:0 "Mexico needs all the help we can get!"
+
+ stonetoss.8.t:0 "The Great Speech"
+ stonetoss.8.d:0 "You aren't supposed to see this crakkka!"
+ stonetoss.8.a:0 "Oops"
+
+ stonetoss.9.t:0 "Shame in El Paso"
+ stonetoss.9.d:0 "Graebener walked up to the podium to address the crowd. A swarm of people all stood blankly waiting for him to speak, with multiple cameras fixed on him. The sweltering heat beat down on his face and sweat trickled down his bloated face. \n\n 'H-hello El Paso' Graebener looked down at the podium and back at the crowd. 'This nation has been through, uhm hard times.' \n\n He looked back down and picked up his script, stacking it before placing back on the podium. He nervously scanned the crowd only to see disinterested faces staring blankly at him. \n\n In desperation he blurted out, 'It's the Jews! The Jews are the one's responsible for everything! They.. they are coming for our families and uh, try to dilute our Aryanism with immigrants!' \n\n One of the guards received a messaged, presumably from Gutiérrez, and intervened. They whispered something in his ears and quickly escorted him off stage. The official reason was that he was 'needed some place else', but it was quite obvious what had happened. Overall the speech was a disaster, and has been immediately censored. However, word of mouth still gets around..." 
+ stonetoss.9.a:0 "Maybe he should have stuck with comics."
+
+ stonetoss.10.t:0 "Republican Resistance Boils Over!"
+ stonetoss.10.d:0 "The Republican resistance movement has been dormant ever since the end of the Texan Civil War. However, our attitudes towards them have seemingly sparked a full blown revolt against us. It seem's we have severely underestimated their continued popularity in the rural areas and many farms have become fortresses against us. While we don't expect this resistance to last long, it will be bloody."
+ stonetoss.10.a:0 "They will be crushed!"
+ 
+ stonetoss.11.t:0 "A Deal for Lousiana?"
+ stonetoss.11.d:0 "Texas, or how the Falangists would say, Tejas, has approached us for deal regarding Lousiana. It is no question that we lay a heavy claim over those lands that were taken from us. However, there is a chance to peacefully resolve this as Texas is offering to sell off the remainder of Lousiana."
+ stonetoss.11.a:0 "We won't let this opportunity slip through our fingers"
+ stonetoss.11.b:0 "No deal."
+ 
+ stonetoss.12.t:0 "A Turbulent Day"
+ stonetoss.12.d:0 "Hans Graebener, the black sheep of the Tejan Falangist movement, sat in his 'presidential' office vindicated over his numerous enemies. The old man Gutiérrez was mostly out of the picture, and the few Brown Berets in the movement were scattered into the wind. Victory was his! And his only. That was until a officer busted through the doors to deliver him the bad news.\n\nMost of Tejas was completely in ruins, torn apart by the bloody civil war. On top of that, holdouts from the remnant factions remained dug in like splinters across the nation. Even worse, many in the movement he now controlled resented him as a 'gringo larping as a Hispanic'. His reputation was dead on arrival and the whole country seemed to be tilting headfirst into another collapse. Perhaps a final collapse.\n\nThe harsh reality of control washed over him and for a second he became pale. Any failures would fall on his head, like a guillotine. He quickly recomposed himself and looked up at the slightly crooked picture of Adolf Hitler that he had hung on the wall the day he took power. This Austrian vagabond came from dirt and went on to lead a mighty nation, why couldn't he? Reinvigorated, he worked on his plans to give the people what they want..."
+ stonetoss.12.a:0 "Authority."
+
+ stonetoss.13.t:0 "When the Jew is SUS!"
+ stonetoss.13.d:0 "Graebener walked over to his PC and logged into Twitter. His account had long been abandonded since the start of the Second American Civil War, when surviving the conflict was his main goal. Now he had control over one of the largest states in the now destroyed Union. He smirked at the thought of a leader posting memes on Twitter, but to him, that was the future. He had long realized the power of propaganda through that medium. \n\n His latest creation attacked the Jews, the primary target of his hatred. They had to be exposed for their mingling of Capitalist and Marxist degeneracy. He imported and posted it. \n\n A couple hours later, he came back and checked. To his delight, it was a success. It was promoted through the algorithm and got millions of unique views and over hundred thousand likes. The landscape of Twitter had changed dramatically throughout the civil war, and now he could use it to his advantage. All he had to do is outsource the account to his propaganda department."
+ stonetoss.13.a:0 "Another Stonetoss Classic!"
+ 
+ stonetoss.14.t:0 "Brain Drain in Tejas"
+ stonetoss.14.d:0 "Our efforts to purge the Academia has been successful, but perhaps we've been too zealous. R&D has severely been hampered by a culture of fear cultivated by our regime, many high ranking positions remain vacant after months with few eligble to take them up. Scientists and researchers have decided to flee the state rather than help it prosper, leading to a dire brain drain. While this might just be the price we have to pay to cleanse academia, it will be years until we recover from this mess."
+ stonetoss.14.a:0 "We don't need their Jewish science anyways!"
+
+ stonetoss.15.t:0 "Communists Organize in Secret"
+ stonetoss.15.d:0 "Despite our efforts to crack down on communists throughout Tejas, reports have come out that organized resistance persists underground. People have been arrested distributing pro-communist propaganda, with others martyring themselves by openly denouncing the government. Even certain elements that would normally be opposed to the communists, like liberals and conservatives, have refused to cooperate against them. It seems like we still have an uphill battle with the communist menace, and unfortunately many Falangists have pointed to the weakness of leadership as a primary cause."
+ stonetoss.15.a:0 "Communists are roaches!"
+ 
+ stonetoss.16.t:0 "Fear and Loathing in Tejas"
+ stonetoss.16.d:0 "These past couple of weeks have shown that the government has lost all control over the newly created Blueshirt militias. Despite their loyalty to our regime, they have begun to act increasingly rabid. Reports of looting, robbing, and beating have been connected with these Blueshirts. While this can be chalked up to young and angry men joining the ranks, it has gotten out of control! It seems like they act with impunity and target people randomly for shakedowns or sometimes just plain robbery. This has serious implications to the stability and popularity of our government and we must take steps to reel them in!"
+ stonetoss.16.a:0 "What's wrong with cracking a few skulls?"
+ stonetoss.16.b:0 "Rein them in!"
+
+ stonetoss.17.t:0 "Death From Above"
+ stonetoss.17.d:0 "A couple of Falangist officers stared at the map of the offensive. Lines were scribbled about, but no clear plan had been drawn out. The situation seemed like an impossible one to solve. The enemies had become dug in into a vital city, with any attack expected to become protracted and cost massive amounts of materiel and lives.\n\nOne of the officers drearly stated, "We have to bite the bullet and begin our attack. Waiting any longer could risk the situation changing drastically. Command is expecting us to attack any day now... no matter the cost."\n\nJust when the plan, despite its costly nature, seemed to be put into place, another officer ran through the door to deliver some important news.\n\n "Command has allocated some much needed air support to the operation. We expect them to begin pounding the city any moment now."\n\n Troops stationed a couple miles away from the city sat anxiously awaiting the order to begin the offensive. Many were just kids, freshly 18 and with limited training. Now they were expected to jump headfirst into a meat grinder.\n\nHowever, the anxious waiting was interrupted by roaring overhead. Everyone's heart sank, believing that the enemy had struck first in an arial blitz. But this was quickly relieved when one lieutenant shouted, "THOSE ARE OUR PLANES!"\n\nThe jets passed by the city in the flash, and it only took a short couple of seconds for their payload to hit. Explosions lit up the city scape much to the awe of everyone who gazed at it."
+ stonetoss.17.a:0 "A deadly spectacle!"
+
+ stonetoss.18.t:0 "Graebener Struck By Assassin!"
+ stonetoss.18.d:0 "The news spread quickly to ever corner of Texas. Hans Kristian Graebener, supreme leader of the state, was shot shortly after visiting a new statue in Dallas which was commissioned in his honor. The assassin managed to break through security and make a clear dash for Graebener, getting off a couple rounds from a revolver before being dispatched by officers. It's clear that the assassin was a member of the Brown Berets, an organization deemed as a communist terror organization by Graebener's regime.\n\nNone the less, Graebener was rushed to the hospital with gunshot wounds to the chest, with some reports leaking out about a supposed wound to the face. The nation stood on edge and after hours of the best care that money could buy, it was finally announced..."
+ stonetoss.18.a:0 "He's in stable condition!"
+ stonetoss.18.b:0 "He's dead... its over, billions must die."
+
+ stonetoss_cruz.1.t:0 "An Olive Branch to Cruz"
+ stonetoss_cruz.1.d:0 "Ever since we united Tejas under the Falangist banner, there has been resistance to our control from the Republicans. They have decried us falsely as fascists, sometimes even communists! This is just a plain misunderstanding of what we seek to accomplish. In an act of grace, we have extended an olive branch to Ted Cruz, the current leader of the Republican faction. While to Gutiérrez, Cruz represents the worst of Hispanics, those who forsake their own identity to please their gringo masters, sometimes you must shelve your own personal vendettas for the betterment of the country. Now we must wait for their response."
+ stonetoss_cruz.1.a:0 "We shall see..."
+
+ stonetoss_cruz.2.t:0 "Cruz Accepts Our Invitation!"
+ stonetoss_cruz.2.d:0 "After waiting with anticipation, it seems Ted Cruz has accepted our offer to reconcile our two movements. If successful, it could mean a new era of traditionalism that will unify the nation as a whole. While some of our Hispanic-American friends will not be happy at this transpiring, it is for the greater good of Tejas. They will see it in due time."
+ stonetoss_cruz.2.a:0 "Unity is nearly at hand!"
+
+ stonetoss_cruz.3.t:0 "A Successful Meeting!"
+ stonetoss_cruz.3.d:0 "Gutiérrez and Cruz met with one another to discuss the potential for a wider coalition against the liberals and socialists. A couple of terms and conditions were agreed to. Some of them included: \n\n1. The release of all Republican prisoners \n2. The disavowing of Hispanic supremacy \n3. The removal of all radical falangists from positions of power, including Hans Graebener \n4. The re-establishment of the Republican party as a coalition member \n\n These were the main stipulations, with many minor ones detailing a more rigorous plan to maintain stability between the two power blocs. Nonetheless, a new era of unity has washed over Tejas, with many conservatives breathing a sigh of relief."
+ stonetoss_cruz.3.a:0 "A new era dawns."
+
+ hispanic_alliance.1.t:0 "A Pan-Hispanic Alliance?"
+ hispanic_alliance.1.d:0 "The Texan government has reached out to us for a truly astonishing initiative. The formation of a Pan-Hispanic alliance, in which we would be expected to come to the defense of all other Hispanic nations and vice versa. While we have been formally integrated into the E.C.H. already, this is deemed by critics as a step too far. However, others point to the fact we can no longer depend on the United States for our defense. Do we want to end up as another African nation, plundered and exploited by the European powers? Nonetheless, the question still remains."
+ hispanic_alliance.1.a:0 "Hispanidad must be united!"
+ hispanic_alliance.1.b:0 "We have no interest in this initiative."
+
+ hispanic_alliance.1.t:0 "[FROM.GetName] Joins!"
+ hispanic_alliance.1.d:0 "We have met with military leaders and representatives of [FROM.GetName] and now formally recognize them as a part of the Pact of Hispanidad. This is a major win, and hopefully will encourage others to join."
+ hispanic_alliance.1.a:0 "For Hispanidad!"
+
+ stonetoss_ech.1.t:0 "Tejas Invites Us to the E.C.H.!"
+ stonetoss_ech.1.d:0 "Tejas, in their efforts to unite all Hispanic countries economically, have invited us to their new project, the Economic Council of Hispanidad. It is an economic union very similar to the European Union, with open borders between our countries and a singular currency, the Panamerican Peso. This is a major move and only offers us a chance to be stronger as one. However, such a union will be politically straining to our country, despite whatever economic benefits we may get from it."
+ stonetoss_ech.1.a:0 "A great initiaitve!"
+ stonetoss_ech.1.b:0 "We must be self-sufficient"
+
+ stonetoss_ech.2.t:0 "[FROM.GetName] Joins the E.C.H.!"
+ stonetoss_ech.2.d:0 "Our meeting with [FROM.GetAdjective] diplomats have proven a resounding success! They've agreed to join the E.C.H. and obey the standarnization policies, and the promotion of free trade between our nations. They will also join the single market, also known as the Hispanic Community."
+ stonetoss_ech.2.a:0 "Maravilloso!"
+
+ stonetoss_ech.3.t:0 "Talks With [FROM.GetName] Break Down!"
+ stonetoss_ech.3.d:0 "Unfortunately, talks with [FROM.GetAdjective] diplomats have resulted in failure. They are not confident in the current framing of the system and point to the idea that the economic union will be dominated by us. Ultimately, they have stated that they need to become self-sufficient and not rely on any foreign power."
+ stonetoss_ech.3.a:0 "Short-sighted pendejos!"
+ 
+ stonetoss_trump.1.t:0 "The Phalanx and the Elephant?"
+ stonetoss_trump.1.d:0 "A strange request has come from Texas. The Falangist government, which for the most part has shown hostility towards the Republicans, have reached out for an alliance. They promise our access to key oil and mineral deposits in exchange for us vacating Oklahoma, while promising military support in any of our ventures in the Civil War. While some remain skeptical of their true intentions, Texas is still a powerful player and it may be best to have them on our side rather than the enemy's."
+ stonetoss_trump.1.a:0 "Tell them we will accept, but that we will be keeping an eye on them!"
+ stonetoss_trump.1.b:0 "We won't ally with far-left fascist lunatics!"
+ 
+ stonetoss_trump.2.t:0 "Under the Banner of Trump"
+ stonetoss_trump.2.d:0 "Despite it being called a long-shot, both from Republican detractors and those in the party, the Trumpist government has agreed to the offer. While this means we will have to follow through with our promise of giving resource rights, this also means we gain the rest of Oklahoma, plus a powerful ally. However, radical Falangists are enraged at this. They claim we have sold out our ideology for safety and that is only a matter of time we are a puppet of the Denver government."
+ stonetoss_trump.2.a:0 "Better than being alone!"
+
+ stonetoss_trump.3.t:0 "A Stinging Refusal"
+ stonetoss_trump.3.d:0 ""
+ stonetoss_trump.3.a:0 "We can't trust anyone!"
+
+ stonetoss_trump.4.t:0 "A Contradictory Puzzle"
+ stonetoss_trump.4.d:0 "Gutiérrez sat at his desk, pondering. He habitually clicked his pen as he thought up of a way to bring together Republican conservatism and falangism. At times, they meshed well together and at others seemed entirely opposed. How could he completely win the trust of Trumpist republicans? Academics pointed out that the two ideas were contradictory and that such a synthesis would risk becoming muddled and satisfactory to neither party.\n\nHowever, a thought began creeping through. Why did he actually have to synthesize anything? It would be an easy sell to the Republicans by proclaiming falangism as anti-woke. He wouldn't be lying necessarily. By taking the plunge into the culture war, Falangism might just become more palitable to the moderate conservatives. He looked back at his notes and crumpled them, tossing them into the trash can. He began to write quickly and messily.\n\nFalangism was not just anti-woke, but was bringing traditionalism back to Hispanic communities! Or so he wrote. He sprinkled in some anti-Democrat rhetoric for good measures, while posturing as pro-Trump. Looking at the rough draft, a smile couldn't help but form across his face."
+ stonetoss_trump.4.a:0 ""This will definitely work""
+
+ stonetoss_trump.5.t:0 "Alarming Reports from Tejas"
+ stonetoss_trump.5.d:0 "We have received classified intel from Texas about an imminent threat coming from the South. While the details are shoddy, to the say the least, some hawkish Republicans are advocating for a preemptive strike. Texas is also in agreement, and pledges full support in any attack. "
+ stonetoss_trump.5.a:0 "Give them the greenlight and mobilize as well"
+ stonetoss_trump.5.b:0 "This sounds like fake news!"
+
+ stonetoss_trump.6.t:0 "Trump Greenlights Invasion!"
+ stonetoss_trump.6.d:0 "The Trumpist government has deemed our reports as sufficient evidence to take action in the South. They have already begun preparations to attack immediately, suggesting we do the same. No matter what, we are in this invasion together."
+ stonetoss_trump.6.a:0 "Cowabunga it is!"
+
+ stonetoss_trump.7.t:0 "Trump Refuses to Support Us!"
+ stonetoss_trump.7.d:0 "Unfortunately, the Trumpist government has waved off our report as "highly speculatory" and that no further action will be taken at the time. While this is a blow to our plans, we can always force their hand by attacking anyways. But the blowback could be devastating."
+ stonetoss_trump.7.a:0 "We have to stand down..."
+ stonetoss_trump.7.b:0 "We'll force their hand!"
+
+ stonetoss_trump.8.t:0 "Carving Up the South"
+ stonetoss_trump.8.d:0 "Trumpist and Texan forces march hand in hand through the streets of Atlanta. The Southern seccessionists are no more, with the Blue Stripe flying proudly overhead. It is time to honor the pact we have made with the Trumpist government, and carve up the lands amongst ourselves in a fair and equitable manner."
+ stonetoss_trump.8.a:0 "To the victor go the spoils"
+
+ stonetoss_trump.9.t:0 "Finding A Successor"
+ stonetoss_trump.9.d:0 "Gutiérrez has served Texas well, however his age continues to be a liability for the country. The alliance with Trump has also put further strain on his rule, as Republicans clamor for someone more favorable to Trump and vice versa. What further complicates the problem is the Hispanic community's radicalization against supposed "gringos", which makes picking a successor all the more difficult.\n\n Still, we have a couple of options that solve both issues.\n\nFirst is the most obvious option, Ted Cruz. He has already been well acquainted with the Falangist movement and is widely credited with facilitating the alliance with Trump. He is still disliked by a good chunk of the Hispanic community, but he would definitely be accepted by the Republicans.\n\nAnother option is Monica De La Cruz, a failed congressional candidate during the 2020 election. She is a Trumpist Republican through and through, and her lack of a past in politics may prove useful.\n\nThe third is veteran and politican, Tony Gonzales. With Trump endorsing him during the 2020 election, he also seems like a safe bet for Republicans. His more moderate conservatism also makes him more of a stabilizing force for the nation as well."
+ stonetoss_trump.9.a:0 "Ted Cruz!"
+ stonetoss_trump.9.b:0 "Monica De La Cruz!"
+ stonetoss_trump.9.c:0 "Tony Gonzales!"
+ stonetoss_trump.9.e:0 "Trump assumes control!"
+ stonetoss_trump.9.f:0 "Valentina Gomez?!"
+ 
+ stonetoss_trump.10.t:0 "A Strange Arrival"
+ stonetoss_trump.10.d:0 "Valentina Gomez, a little known Missourian politician with Hispanic heritage, has petitioned our government to allow her to live in Tejas. Apparently this comes after her disagreements with the Trumpist government, specifically over the pardoning of the NPA members and the rise of the moderate VP, John Thune. A quick overview of her history has shown she is quite a radical, even for a MAGA Republican, with a specific vitriol for the LGBTQ community.\n\nHer brief, albeit unsuccessful, stint in local politics might make her useful though. The fact that she's also a Republican could play well into our coalition. "
+ stonetoss_trump.10.a:0 "We don't need a z-list Republican"
+ stonetoss_trump.10.b:0 "Give her a cabinet position!"
+
+ falangist_biden.1.t:0 "Señor Biden Offers His Leadership"
+ falangist_biden.1.d:0 "In an incredibly baffling event, Joe Biden, the long thought dead 46th President of the United States, has re-emerged back in Tejas. However, it seems like his dementia has progressed to the point where he has forgotten his past, despite persistent efforts to remind him. In an even more baffling development, he has filled in his past with a fictional story of being born and raised Mexican, with him going by the name "José Biden" but known colliqually as "Señor Biden". He only speaks in Spanish with surprising fluency in the language. Any efforts to communicate to him in English only yields one resposne, "No habla inglés."\n\nBizarrely, he seems perfectly healthy and spry for his advanced age, with the Falangist Council seriously considering giving him the role of Supreme Leader. This is mostly due to his years spent as president, making him technically the most qualified for the job."
+ falangist_biden.1.a:0 "Ridin' with Biden"
+ falangist_biden.1.b:0 "What the hell is wrong with you people?"
+
+ #IDEAS
+ FAL_conservative_rebellion:0 "Conservative Rebellion"
+
+ FAL_seccion_femenina:0 "Sección Femenina"
+ 
+ FAL_fervent_production:0 "Production Above All Else"
+
+ FAL_terror_bombing:0 "Terror Bombings"
+
+ FAL_better_dead_than_red:0 "Better Dead Than Red!"
+
+ FAL_down_with_gringo_imperialism:0 "Down With Gringo Imperialism!"
+
+ FAL_army_of_africa_legacy:0 "Army of Africa Legacy"
+
+ FAL_liberal_resistance:0 "Liberal Resistance"
+
+ FAL_communist_cells:0 "Westite Cells"
+
+ FAL_conservative_uneasiness:0 "Conservative Uneasiness"
+
+ FAL_tattered_industry_0:0 "Tattered Industry"
+
+ FAL_tattered_industry_1:0 "Tattered Industry"
+
+ FAL_tattered_industry_2:0 "Economic Assistance"
+
+ FAL_tattered_industry_3:0 "Nationalized Banks"
+
+ FAL_tattered_industry_4:0 "Ending Economic Exploitation"
+
+ FAL_tattered_industry_5:0 "The Great Recovery"
+
+ FAL_state_television:0 "Phalanx News"
+
+ FAL_state_television_1:0 "Stonetoss Comics"
+
+ FAL_glorify_hispanidad:0 "Glorify Hispanidad"
+
+ FAL_protect_hispanidad:0 "Protect Hispanidad"
+
+ FAL_bulwark_hispanidad:0 "Hispanidad Bulwark"
+
+ FAL_hispanidad_close_0:0 "Grow the Hispanidad"
+
+ FAL_hispanidad_close_1:0 "Grow the Hispanidad"
+
+ FAL_hispanidad_here:0 "Hispanidad United"
+
+ FAL_cleanse:0 "The Cleansing"
+
+ FAL_cleanse_1:0 "Intensified Cleansing"
+
+ FAL_cleanse_2:0 "Indiscriminate Cleansing"
+
+ FAL_national_revolution:0 "National Revolution"
+
+ FAL_collectivist_ethos:0 "National Revolution"
+
+ FAL_ethical_state:0 "'Ethical' State"
+
+ FAL_powerful_statism:0 "The Eye of the State"
+
+ FAL_proletarian_appeal:0 "Proletarian Appeal"
+
+ FAL_proletarian_appeal_1:0 "Hispanic Work Ethic"
+
+ FAL_ideological_transcendence:0 "Ideological Transcendence"
+
+ FAL_doctrine_of_violence:0 "Blueshirt Militias"
+
+ FAL_doctrine_of_violence_rabid:0 "Blueshirt Militias"
+
+ FAL_republic_without_representation:0 "Syndical Representation"
+
+ FAL_academic_reset:0 "Academic Purge"
+ 
+ FAL_brain_drain:0 "Brain Drain"
+
+ FAL_right_of_blood:0 "Right of Blood"
+
+ FAL_visigoths:0 "Visigothic Blood"
+
+ FAL_nationalise_resources:0 "Nationalized Resources"
+
+ FAL_state_capitalism:0 "State Capitalism"
+
+ FAL_corporatism:0 "Top-Down Management"
+
+ FAL_corporatism_1:0 "The Vertical Syndicate"
+
+ FAL_gringo_camps:0 "Work Camps"
+
+ FAL_illegitimate:0 "The Illegitimate Hispanic"
+ FAL_illegitimate_desc:0 "Did you really think being half Puerto-Rican would save you from scrutiny?"
+ FAL_drug_trade_bad:0 "Illegal Drug Trade"
+
+ FAL_drug_trade_good:0 "Drug Profiteering"
+
+ FAL_more_recruits:0 "Erasing Latino White Supremacy"
+
+ FAL_supplies_sabotaged:0 "Supplies Sabotaged"
+
+ FAL_rebellious_chicanos:0 "Rebellious Chicanos"
+
+ FAL_farmer_strike:0 "Farmers' Strike!"
+
+ FAL_regionalism:0 "Regionalism"
+
+ FAL_unitarianism:0 "Gutiérrez's Guiding Hand"
+
+ FAL_decentralized_unitarianism:0 "Decentralized Unitarianism"
+
+ FAL_mexican_aristocracy:0 "Mexican 1%"
+
+ FAL_individualism:0 "New Frontiersmanship"
+
+ FAL_traditionalism:0 "New Frontiersmanship"
+
+ FAL_conservative_coalition:0 "Conservative Coalition"
+
+ FAL_abortion_banned:0 "Family Values"
+
+ FAL_integralism:0 "Powerful Church"
+
+ FAL_lgbt_banned:0 "LGBTQ+ Banned"
+
+ FAL_lgbt_hunted:0 "Radical Traditionalism"
+
+ FAL_corporate_farmers_angry:0 "Corporate Farmer Pullout"
+
+ FAL_land_reform:0 "Popular Land Reform"
+
+ FAL_land_reform_1:0 "Popular Land Reform"
+
+ FAL_syndical_management:0 "Syndical Management"
+
+ FAL_syndical_management_1:0 "Syndical Management"
+
+ FAL_agrarian_vision_0:0 "Sticking to the Basics"
+
+ FAL_agrarian_vision_1:0 "Sticking to the Basics"
+ 
+ FAL_agrarian_vision_2:0 "Sticking to the Basics"
+
+ FAL_agrarian_vision_3:0 "Sticking to the Basics"
+
+ FAL_inc:0 "I.N.C."
+
+ FAL_the_absent_one:0 "The Absent One"
+
+ FAL_the_absent_one_1:0 "José Antonio, ¡Presente!"
+
+ FAL_intervention_small:0 "Small Intervention Group"
+
+ FAL_intervention_medium:0 "Medium Intervention Group"
+
+ FAL_intervention_large:0 "Large Intervention Group"
+
+ FAL_supply_lines:0 "Supply Lines Secured"
+
+ FAL_towards_victory:0 "Onwards, to Victory!"
+
+ FAL_economic_aid:0 "Foreign Economic Aid"
+
+ FAL_spanish_primary:0 "Spanish Primacy"
+
+ FAL_fortress_tejas_0:0 "Fortress Tejas"
+
+ FAL_fortress_tejas_1:0 "Fortress Tejas"
+
+ FAL_fortress_tejas_2:0 "Fortress Tejas"
+
+ FAL_fortress_tejas_3:0 "Fortress Tejas"
+
+ FAL_fortress_tejas_4:0 "Fortress Tejas"
+
+ FAL_fortress_tejas_5:0 "Fortress Tejas"
+
+ FAL_lousiana_sold:0 "Louisiana Sold"
+
+ FAL_lousiana_sold_CSA:0 "Louisiana Sold"
+
+ FAL_western_horde:0 "Holding the West"
+
+ FAL_giants:0 "Against Goliath"
+
+ FAL_anti_confederate:0 "Anti-Confederate Army"
+
+ FAL_hispanic_politics:0 "Hispanic Politics"
+
+ FAL_open_borders_hispanic:0 "Open Borders for Hispanics"
+
+ FAL_pure_academia:0 "Pure Academia"
+ 
+ FAL_ECH_0:0 "E.C.H."
+
+ FAL_ECH_1:0 "E.C.H."
+
+ FAL_ECH_2:0 "E.C.H."
+
+ FAL_mexican_exiles:0 "Rival Government in Exile"
+
+ FAL_universal_peso:0 "Universal Peso"
+
+ FAL_integrated_command:0 "E.C.H. Command Integration"
+
+ FAL_social_brigade:0 "Political-Social Brigade"
+
+ FAL_chinese_connections:0 "Chinese Connections"
+
+ FAL_guerra_total:0 "Total War"
+ FAL_guerra_total_desc:0 "DO YOU WANT §RTOTAL WAR?§R\n\n§RSI!!!§R"
+
+ FAL_chaos:0 "§RComplete Collapse§!"
+ #TRAITS
+ FAL_el_jefe:0 "El Jefe"
+ stonetoss:0 "The Man Behind Stonetoss"
+ fal_diplomacy:0 "Pan-Hispanic Diplomacy"
+ local_lawyer:0 "Local Lawyer"
+ FAL_powerless:0 "Powerless Authority"
+ FAL_biden:0 "Cuarenta y Seis"
+ punished_stonetoss:0 "Punished Stonetoss"
+ FAL_lgbt_scourge:0 "§RScourge of the §!§RL§!§OG§!§YB§!§GT§!§BQ§!"
+ FAL_caudillo:0 "Caudillo"
+ FAL_cruz:0 "The Tortoise"
+ FAL_trumpite:0 "MAGA Loyalist"
+ FAL_moderate:0 "The Last Texan Moderate"
+ FAL_culture_crusader:0 "Culture Crusader"
+ FAL_healthcare_reformer:0 "Healthcare Reformer"
+ #TT
+ tt_antonio:0 "We will begin shaping our nation around §CJosé Antonio's§! Falangism!"
+ FAL_csa_event_tt:0 "If they agree, we get the following:"
+ FAL_usa_event_tt:0 "If they agree, they gain the following:\nResource Rights in §YMedina§!\nResource Rights in §YWechita Hills§!\nResource Rights in §YTexan Gulf§!"
+ FAL_brown_beret_warning_tt:0 "\nThe §8Brown Berets§! will be §Rhostile§! to Hans Graebener."
+ 
+ FAL_blueshirts_tt:0 "Will Spawn §Y8§! Blueshirt Divisions\n\n"
+
+ FAL_ECH_tt:0 "Unlocks Decision: §YInvite Countries to the ECH§!"
+ FAL_ECH_puppet_tt:0 "All countries under the §CE.C.H.§! will be puppeted by us!"
+ strength_ech_1_tt:0 "Strengthens the §CE.C.H.§! by §G1!§!"
+ FAL_ECH_buffs_tt:0 "\n§YCurrent§! and §Yfuture§! §CE.C.H.§! members will get these buffs!"
+ FAL_ech_strength_tt:0 "More Than §Y3§! Members in the §CE.C.H.§!"
+ FAL_ech_25_unity_tt:0 "More Than §Y25%§! §CE.C.H.§! Integrity"
+ FAL_ech_30_unity_tt:0 "More Than §Y30%§! §CE.C.H.§! Integrity"
+ FAL_ech_50_unity_tt:0 "More Than §Y50%§! §CE.C.H.§! Integrity"
+ FAL_ech_80_unity_tt:0 "More Than §Y80%§! §CE.C.H.§! Integrity"
+
+ FAL_ech_reduce_unity_10_tt:0 "Reduces §CE.C.H.§! Integrity by §R10%§!"
+ FAL_ech_reduce_unity_20_tt:0 "Reduces §CE.C.H.§! Integrity by §R20%§!"
+ FAL_ech_reduce_unity_30_tt:0 "Reduces §CE.C.H.§! Integrity by §R30%§!"
+
+ FAL_ech_add_unity_5_tt:0 "Increases §CE.C.H.§! Integrity by §G5%§!"
+
+ FAL_consumer_decrease_5_tt:0 "Decreases §YConsumer Goods§! By §G5%§!"
+ FAL_factory_increase_5_tt:0 "Increases §YFactory Output§! By §G5%§!"
+ FAL_construction_increase_5_tt:0 "Increases §YConstruction Speed§! By §G5%§!"
+
+ FAL_need_10_integrity:0 "£stability_texticon §Y10§! §CE.C.H.§!"
+ FAL_need_10_integrity_blocked:0 "£stability_texticon §Y10§! §CE.C.H.§!"
+
+ FAL_usa_csa_warning_tt:0 "§RWe will declare war on the South with Texas!§!"
+ FAL_csa_attack_tt:0 "\n§RWe will declare war on the South with Trump if they agree!§!"
+ FAL_claimed_territory_tt:0 "\nOutside of our claims, we will relinquish all other territory to Trump!"
+ FAL_need_10_cp:0 "£command_power §Y10§!"
+ FAL_need_10_cp_blocked:0 "£command_power §Y10§!"
+ FAL_wagner_tt:0 "Will Spawn §Y2§! Wagner Divisions"
+
+ stonetoss_warning_tt:0 "\n§RGraebener is unlikely to be a competent leader...§!"
+ stonetoss_death_warning_tt:0 "\n§RA revolution is sure to break out!\n\nSurrounding nations will take advantage of the situation!§!"
+ #CHARACTERS
+ FAL_jose_angel_gutierrez_desc:0 "José Angel Gutiérrez never imagined himself taking part in the reconquista he clammored for. Especially becoming an integral figure in a self-proclaimed "Falangist" movement in America. What did that even mean? Do the members even know what that entails? These were all questions Gutiérrez could shirk around as he focused on his real goal, the liberation of the Hispanic people from White oppression. He just didn't realize there would be so much blood shed though. He's a professor after all, not a warrior. But sometimes you have to get your hands dirty."
+ FAL_stonetoss:0 "Hans Kristian Graebener"
+ FAL_stonetoss_desc:0 "How the hell did this man rise to become the leader of a Hispanic irredentist movement? I don't think that's a question even Graebener himself could answer clearly. Was he just the wrong man in the right place at the right time? It didn't matter now, he was in control, but even he would admit the foundations are a bit shaky. He's a White supremacist after all, although he's done his best to mask it. Still, that doesn't stop Hispanic-Americans from being highly skeptical of him. If he didn't at least appease them, wouldn't he find his head next on the chopping block? So many questions, and so little time to find the right answers..."
+ FAL_carlos_montes:0 "Carlos Montes"
+ FAL_juan_miguel_martinez:0 "Juan Miguel Martinez"
+ FAL_carnal_juan_aguirre:0 "Carnal Juan Aguirre"
+ FAL_belinda_roman:0 "Belinda Roman"
+ FAL_hector_yanez:0 "Hector Yanez"
+ FAL_ernesto_fraga:0 "Ernesto Fraga"
+ FAL_eduardo_mendez:0 "Eduardo Valdivia Mendez"
+ FAL_valentina_gomez:0 "Valentina Gomez"
+ FAL_jose_gomez_iii:0 "José Gomez III"
+ FAL_mauricio_garcia:0 "Mauricio Garcia"
+ FAL_leticia_van_de_putte:0 "Leticia van de Putte"
+ 
+ #DECISIONS
+ FAL_ECH_cat:0 "Economic Council of Hispanidad"
+ FAL_ECH_cat_desc:0 "For too long the Hispanic countries of Central and South America have been exploited and plundered by the White powers that be. It is our duty to bring a free and fair economic union to our brothers for the mutual benefit of all Hispanics. It will become a new economic bloc to rival the European Union and BRICS. \n\n The current strength of the §CE.C.H.§!: \n\n §YNumber of Members§!: [?ech_strength|G0] \n\n §YConsumer Goods Factor§!: [?ech_consumer|%G] \n\n §YFactory Output§!: [?ech_factory|%G] \n\n §YConstruction Speed§!: [?ech_construction|%G] \n\n§YE.C.H. Integrity§!: [?ech_integrity|%C]\n\nCountries are more likely to join the §Yhigher opinion§! they have of us!"
+ FAL_invite_ech:0 "Invite §Y[FROM.GetName]§!" 
+ FAL_ech_investment:0 "Invest In §Y[FROM.GetName]§!" 
+ FAL_ech:0 "§CE.C.H.§!"
+ FAL_ech_desc:0 "The Economic Council of Hispanidad, or §CE.C.H.§! for short, will be able to unite Hispanidad economically, rather than militarily. However, if we want to see our buffs increased, we need more members."
+ FAL_ech_promote_coop:0 "Promote Economic Cooperation"
+ FAL_ech_promote_expertise:0 "Promote Sharing Expertise"
+ FAL_ech_promote_construction:0 "Promote Construction"
+ FAL_factory_relocation_cat:0 "Defense of the Phalanx"
+ FAL_factory_relocation_cat_desc:0 "Despite our claims of neutrality, we cannot expect the other factions to respect that. Our oil and industry is far too valuable to be ignored by our enemies. Dixie desperately seeks to reclaim the old borders of 1861, while the Federalists and Trumpists seek to unite the United States, and alongside them, California seeks to spread the revolution further East. We are caught in the crossfire of all of these opposing interests, and therefore we must prepare to shed blood to defend the fatherland, our patria. "
+ FAL_relocate_oklahoma:0 "Relocate Factories From [From.GetName]"
+ FAL_relocate_louisiana:0 "Relocate Factories From [From.GetName]"
+ FAL_relocate_new_mexico:0 "Relocate Factories From [From.GetName]"
+ FAL_put_preparations_into_effect:0 "Utilize Our Stockpile"
+ FAL_war_games:0 "War Games"
+ #FLAGS
+ ech_doing_shit:0 "Currently Inviting to the §CE.C.H.§!"
+ FAL_economic_stuff:0 "Improving §CE.C.H.§!"
+ #Brown Berets
+ TEX_brown_berets_in_control:0 "Brown Berets in Control"

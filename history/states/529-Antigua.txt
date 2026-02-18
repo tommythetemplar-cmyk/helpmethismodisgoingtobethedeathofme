@@ -1,0 +1,26 @@
+state={
+	id=529
+	name="STATE_529"
+	provinces={
+		11878
+	}
+	history={
+		owner = ENG
+		#add_core_of = BEF
+		add_core_of = ENG
+		add_core_of = AGB
+		buildings={
+			infrastructure = 4
+			industrial_complex = 3
+			11878 = {
+				naval_base = 4
+			}
+		}
+		victory_points = {
+			11878 4
+		}
+	}
+	manpower=95882
+	buildings_max_level_factor=1.000
+	state_category=large_town
+}

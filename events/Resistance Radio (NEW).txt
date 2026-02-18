@@ -1,0 +1,1015 @@
+add_namespace = Resistance
+add_namespace = Invasion
+
+#Mills Execution
+news_event = {
+	id = Resistance.1
+	title = Resistance.1.t
+	desc = Resistance.1.d
+	picture = event_news_janet_mills_01 
+	is_triggered_only = yes
+	major = yes
+	#Mills Shot
+	option = {
+		name = Resistance.1.a
+	}
+}
+country_event = {
+	id = Resistance.2
+	title = Resistance.2.t
+	desc = Resistance.2.d
+	picture = event_shablon_2 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Resistance Radio formed
+	option = {
+		name = Resistance.2.a
+	}
+}
+country_event = {
+	id = Resistance.3
+	title = Resistance.3.t
+	desc = Resistance.3.d
+	picture = event_barron_01 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Marry Me
+	option = {
+		name = Resistance.3.a
+	}
+}
+country_event = {
+	id = Resistance.4
+	title = Resistance.4.t
+	desc = Resistance.4.d
+	picture = event_shablon_2 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#King Me
+	option = {
+		name = Resistance.4.a
+	}
+}
+country_event = {
+	id = Resistance.5
+	title = Resistance.5.t
+	desc = Resistance.5.d
+	picture = event_shablon_4 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Collins
+	option = {
+		name = Resistance.5.a
+		retire_country_leader = yes
+		#complete_national_focus = Susan_Collins
+		#create_country_leader = {
+		#	name = "Susan Collins"
+		#	picture = "gfx/leaders/NEW/Collins.dds"
+		#	expire = "2060.1.1"
+		#	ideology = rino
+		#	traits = {
+		#		Turncoat
+		#	}
+		#}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	#LePage
+	option = {
+		name = Resistance.5.b
+		retire_country_leader = yes
+		#complete_national_focus = Paul_Lepage
+		#create_country_leader = {
+		#	name = "Paul LePage"
+		#	picture = "gfx/leaders/NEW/Lepage.dds"
+		#	expire = "2060.1.1"
+		#	ideology = trumpist
+		#	traits = {
+		#		Trumps_Bitch
+		#		Alcoholic
+		#	}
+		#}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	#Jones
+	option = {
+		name = Resistance.5.c
+		retire_country_leader = yes
+		#complete_national_focus = AlexJones
+		#set_politics = {
+		#	ruling_party = autocratic
+		#}
+		#create_country_leader = {
+		#	name = "Alex Jones"
+		#	picture = "gfx/leaders/NEW/jones.dds"
+		#	expire = "2060.1.1"
+		#	ideology = corporatocracy
+		#	traits = {
+		#		infowar 
+		#		propaganda_expert
+		#	}
+		#}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	#Bennet
+	option = {
+		name = Resistance.5.e
+		retire_country_leader = yes
+		#complete_national_focus = Young_Officers_Coup
+		#create_country_leader = {
+		#	name = "Kaitlin Bennet"
+		#	picture = "gfx/leaders/NEW/Kaitlin_Bennet.tga"
+		#	expire = "2060.1.1"
+		#	ideology = trumpist
+		#	traits = {
+		#		Annoying_Bitch
+		#	}
+		#}
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+news_event = {
+	id = Resistance.6
+	title = Resistance.6.t
+	desc = Resistance.6.d
+	picture = event_news_A_Coronation 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Mad Kait Crowned
+	option = {
+		name = Resistance.6.a
+	}
+}
+country_event = {
+	id = Resistance.7
+	title = Resistance.7.t
+	desc = Resistance.7.d
+	picture = event_Bush_Mansion 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = {
+		name = Resistance.7.a
+		142 = {
+			set_building_level = {
+  				type = infrastructure
+  				level = 8
+   				instant_build = yes
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = Resistance.7.b
+		179 = {
+			set_building_level = {
+  				type = infrastructure
+  				level = 8
+   				instant_build = yes
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+country_event = {
+	id = Resistance.8
+	title = Resistance.8.t
+	desc = Resistance.8.d
+	picture = event_Boogaloo_Event 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#King Me
+	option = {
+		name = Resistance.8.a
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = libertarian_right
+		}
+		create_country_leader = {
+			name = "Maine Target"
+			picture = "gfx/leaders/NEW/Maine_Target.tga"
+			expire = "2060.1.1"
+			ideology = anarcho_capitalism
+			traits = {
+						
+			}
+		}
+		remove_unit_leader = 42061
+		remove_unit_leader = 42062
+		remove_unit_leader = 42063
+		remove_unit_leader = 42064
+		remove_unit_leader = 42065
+		remove_unit_leader = 42066
+		remove_unit_leader = 42067
+		create_field_marshal = {
+			name = "Duncan Lemp"
+			portrait_path="gfx/leaders/NEW/Boog_FM.dds"
+			traits={ guerilla_fighter thorough_planner politically_connected } 
+			skill = 5
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 5
+			logistics_skill = 5
+		}
+		create_corps_commander = {
+			name = "Duncan Lemp"
+			portrait_path="gfx/leaders/NEW/Boog_Gen.dds"
+			traits={ urban_assault_specialist politically_connected } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		create_corps_commander = {
+			name = "Duncan Lemp"
+			portrait_path="gfx/leaders/NEW/Boog_Gen2.dds"
+			traits={ guerilla_fighter politically_connected substance_abuser } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		create_corps_commander = {
+			name = "Duncan Lemp"
+			portrait_path="gfx/leaders/NEW/Boog_Gen3.dds"
+			traits={ guerilla_fighter politically_connected } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		set_party_name = { ideology = libertarian_right long_name = NEW_Boogaloo_Party name = NEW_Boogaloo_Party }
+		set_cosmetic_tag = NEW_Boog
+		#load_focus_tree = BoogalooCoup
+	}
+}
+country_event = {
+	id = Resistance.9
+	title = Resistance.9.t
+	desc = Resistance.9.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #YES
+		name = Resistance.9.a
+		NEW = {
+			transfer_state = 168
+			transfer_state = 178
+			transfer_state = 171
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = { #NO
+		name = Resistance.9.b
+		NEW = {
+			country_event = { id = Resistance.91 hours = 12 }
+		}
+		ai_chance = {
+			factor = 90
+		}
+	}
+}
+country_event = {
+	id = Resistance.91
+	title = Resistance.91.t
+	desc = Resistance.91.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #To War
+		name = Resistance.91.a
+		NEW = {
+			set_truce = {
+    			target = FRA
+			    days = 30
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = FRA
+			}
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+	option = { #Concessions
+		name = Resistance.91.b
+		FRA = {
+			country_event = { id = Resistance.92 hours = 12 }
+		}
+		ai_chance = {
+			factor = 80
+		}
+	}
+}
+country_event = {
+	id = Resistance.92
+	title = Resistance.92.t
+	desc = Resistance.92.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Accept Concessions
+		name = Resistance.92.a
+		NEW = {
+			transfer_state = 168
+			transfer_state = 178
+			transfer_state = 171
+			168 = { set_demilitarized_zone = yes }
+			178 = { set_demilitarized_zone = yes }
+			171 = { set_demilitarized_zone = yes }
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = { #Deny Southern Maine
+		name = Resistance.92.b
+		NEW = {
+			country_event = { id = Resistance.93 hours = 12 }
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+country_event = {
+	id = Resistance.93
+	title = Resistance.93.t
+	desc = Resistance.93.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #To War
+		name = Resistance.93.a
+		NEW = {
+			set_truce = {
+    			target = FRA
+			    days = 30
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = FRA
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = { #Bring in U.N. 
+		name = Resistance.93.b
+		PUE = {
+			country_event = { id = Resistance.94 hours = 12 }
+		}
+		ai_chance = {
+			factor = 60
+		}
+	}
+}
+country_event = {
+	id = Resistance.94
+	title = Resistance.94.t
+	desc = Resistance.94.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Demand Bidenist Concession
+		name = Resistance.94.a
+		FRA = {
+			country_event = { id = Resistance.951 hours = 12 }
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = { #Demand Resistance Standdown
+		name = Resistance.94.b
+		NEW = {
+			country_event = { id = Resistance.952 hours = 12 }
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+country_event = {
+	id = Resistance.951
+	title = Resistance.951.t
+	desc = Resistance.951.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Accept U.N offer
+		name = Resistance.951.a
+		NEW = {
+			transfer_state = 168
+			transfer_state = 178
+			transfer_state = 171
+		}
+		ai_chance = {
+			factor = 90
+		}
+	}
+	option = { #To War
+		name = Resistance.951.b
+		PUE = {
+			give_guarantee = NEW
+		}
+		ENG = {
+			give_guarantee = NEW
+		}
+		BEF = {
+			give_guarantee = NEW
+		}
+		HOL = {
+			give_guarantee = NEW
+		}
+		FFR = {
+			give_guarantee = NEW
+		}
+		FRA = {
+			set_truce = {
+    			target = NEW
+			    days = 30
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = NEW
+			}
+			add_ideas = Squandered_International_Image
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+country_event = {
+	id = Resistance.952
+	title = Resistance.952.t
+	desc = Resistance.952.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Stand Down
+		name = Resistance.952.a
+		NEW = {
+			add_ideas = SnuffedExpansion
+			#load_focus_tree = Bidenist_Coup
+		}
+		ai_chance = {
+			factor = 90
+		}
+		
+	}
+	option = { #To War
+		name = Resistance.952.b
+		PUE = {
+			give_guarantee = FRA
+		}
+		ENG = {
+			give_guarantee = FRA
+		}
+		BEF = {
+			give_guarantee = FRA
+		}
+		HOL = {
+			give_guarantee = FRA
+		}
+		FFR = {
+			give_guarantee = FRA
+		}
+		NEW = {
+			set_truce = {
+    			target = FRA
+			    days = 30
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = FRA
+			}
+			add_ideas = Squandered_International_Image
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+country_event = {
+	id = Resistance.10
+	title = Resistance.10.t
+	desc = Resistance.10.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Nothing we can do
+		name = Resistance.10.a
+		NEW = {
+			transfer_state = 174
+			transfer_state = 172
+			174 = { set_demilitarized_zone = no }
+			172 = { set_demilitarized_zone = no }
+
+		}
+	}
+}
+country_event = {
+	id = Resistance.11
+	title = Resistance.11.t
+	desc = Resistance.11.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.11.a
+		start_border_war = {
+			change_state_after_war = no
+			attacker = {
+				state = 172
+				num_provinces = 2
+				on_win = Resistance.111
+				on_lose = Resistance.112
+				on_cancel = Resistance.113
+			}
+			defender = {
+				state = 180
+				num_provinces = 2
+				on_win = Resistance.121
+				on_lose = Resistance.122
+				on_cancel = Resistance.123
+			}
+		}
+	}
+}
+country_event = {
+	id = Resistance.111
+	title = Resistance.111.t
+	desc = Resistance.111.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #ResistanceVictory
+		name = Resistance.111.a
+		NEW = {
+			transfer_state = 180
+			add_stability = 0.15
+			add_war_support = 0.2
+		}
+		FRA = {
+			add_stability = -0.2
+			add_war_support = -0.2
+		}
+	}
+}
+country_event = {
+	id = Resistance.112
+	title = Resistance.112.t
+	desc = Resistance.112.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #ResistanceLose
+		name = Resistance.112.a
+		FRA = {
+			transfer_state = 180
+			add_stability = 0.15
+			add_war_support = 0.2
+
+		}
+		NEW = {
+			add_stability = -0.2
+			add_war_support = -0.2
+			174 = { set_demilitarized_zone = yes }
+			172 = { set_demilitarized_zone = yes }
+		}
+	}
+}
+country_event = {
+	id = Resistance.113
+	title = Resistance.113.t
+	desc = Resistance.113.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Stalemate
+		name = Resistance.113.a
+		NEW = {
+			transfer_state = 180
+			180 = { set_demilitarized_zone = yes }
+			add_stability = -0.05
+			add_war_support = -0.2
+		}
+		FRA = {
+			add_stability = -0.05
+			add_war_support = -0.2
+		}
+	}
+}
+country_event = {
+	id = Resistance.121
+	title = Resistance.121.t
+	desc = Resistance.121.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #ResistanceVictory
+		name = Resistance.2_1.a
+		NEW = {
+			transfer_state = 180
+			add_stability = 0.15
+			add_war_support = 0.2
+		}
+		FRA = {
+			add_stability = -0.2
+			add_war_support = -0.2
+		}
+	}
+}
+country_event = {
+	id = Resistance.122
+	title = Resistance.122.t
+	desc = Resistance.122.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #ResistanceLose
+		name = Resistance.2_2.a
+		FRA = {
+			transfer_state = 180
+			add_stability = 0.15
+			add_war_support = 0.2
+
+		}
+		NEW = {
+			add_stability = -0.2
+			add_war_support = -0.2
+			174 = { set_demilitarized_zone = yes }
+			172 = { set_demilitarized_zone = yes }
+		}
+	}
+}
+country_event = {
+	id = Resistance.123
+	title = Resistance.123.t
+	desc = Resistance.123.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { #Stalemate
+		name = Resistance.2_3.a
+		NEW = {
+			transfer_state = 180
+			180 = { set_demilitarized_zone = yes }
+			add_stability = -0.05
+			add_war_support = -0.2
+		}
+		FRA = {
+			add_stability = -0.05
+			add_war_support = -0.2
+		}
+	}
+}
+country_event = {
+	id = Resistance.13
+	title = Resistance.13.t
+	desc = Resistance.13.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.13.a
+		BOS = {
+			transfer_state = 221
+			transfer_state = 181
+			transfer_state = 212
+			transfer_state = 210
+			transfer_state = 214
+			transfer_state = 216
+			add_ideas = ReinvigoratedMonarchy
+		}
+		FRA = {
+			declare_war_on = {
+			    target = BOS
+			    type = annex_everything
+			}
+			add_ideas = Call_For_Peace
+		}
+		ARC = {
+			transfer_state = 211
+			transfer_state = 202
+			transfer_state = 203
+			transfer_state = 192
+		}
+		211 = { set_demilitarized_zone = yes }
+		202 = { set_demilitarized_zone = yes }
+		203 = { set_demilitarized_zone = yes }
+		192 = { set_demilitarized_zone = yes }
+	}
+}
+country_event = {
+	id = Resistance.14
+	title = Resistance.14.t
+	desc = Resistance.14.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.14.a
+		BOS = {
+			transfer_state = 221
+			add_ideas = ReinvigoratedMonarchy
+		}
+		FRA = {
+			declare_war_on = {
+			    target = BOS
+			    type = annex_everything
+			}
+			add_ideas = Call_For_Peace
+		}
+		ARC = {
+			transfer_state = 181
+			transfer_state = 212
+			transfer_state = 211
+			transfer_state = 192
+		}
+		181 = { set_demilitarized_zone = yes }
+		212 = { set_demilitarized_zone = yes }
+		211 = { set_demilitarized_zone = yes }
+		192 = { set_demilitarized_zone = yes }
+	}
+}
+country_event = {
+	id = Resistance.15
+	title = Resistance.15.t
+	desc = Resistance.15.d
+	picture = event_New_England_Map 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#Cede Allagash
+	option = { 
+		name = Resistance.15.a
+		NEW = {
+		 	transfer_state = 132
+		 	add_war_support = 0.1
+		}
+		CAN = {
+			add_war_support = 0.05
+			remove_ideas = ResistanceRadio2
+		}
+		ai_chance = {
+			factor = 90
+		}
+	}
+	option = { #WAR!
+		name = Resistance.15.b
+		NEW = {
+			add_war_support = 0.2
+			set_truce = {
+    			target = CAN
+			    days = 30
+			}
+			create_wargoal = {
+			    type = annex_everything
+			    target = CAN
+			}
+		}
+		CAN = {
+			add_war_support = -0.2
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+country_event = {
+	id = Resistance.16
+	title = Resistance.16.t
+	desc = Resistance.16.d
+	picture = event_fascists_01 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.16.a
+		FRA = {
+			add_manpower = -3000
+			add_stability = -0.15
+		}		
+	}
+}
+country_event = {
+	id = Resistance.17
+	title = Resistance.17.t
+	desc = Resistance.17.d
+	picture = event_fascists_01 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.17.a
+		add_stability = -0.05	
+	}
+}
+country_event = {
+	id = Resistance.18
+	title = Resistance.18.t
+	desc = Resistance.18.d
+	picture = event_Robert_Kennedy 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.18.a
+		add_stability = -0.01
+	}
+}
+country_event = {
+	id = Resistance.19
+	title = Resistance.19.t
+	desc = Resistance.19.d
+	picture = event_Boogaloo_Event 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.19.a
+		complete_national_focus = The_Frontier
+	}
+	option = { 
+		name = Resistance.19.b
+		complete_national_focus = Permanent_Boogaloo
+	}
+	option = { 
+		name = Resistance.19.c
+		complete_national_focus = Anarchist_Coalition
+	}
+	option = { 
+		name = Resistance.19.e
+		complete_national_focus = Hippity_Hoppean
+	}
+}
+country_event = {
+	id = Resistance.20
+	title = Resistance.20.t
+	desc = Resistance.20.d
+	picture = event_Civic_League 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.20.a
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "Michael Heath"
+			picture = "gfx/leaders/NEW/Heath.tga"
+			expire = "2060.1.1"
+			ideology = theocracy
+			traits = {
+				
+			}
+		}
+		set_cosmetic_tag = NEW_Christian
+	}
+	option = { 
+		name = Resistance.20.b
+		retire_country_leader = yes
+		set_politics = {
+			ruling_party = republican
+		}
+		create_country_leader = {
+			name = "Carroll Conley"
+			picture = "gfx/leaders/NEW/Conley.tga"
+			expire = "2060.1.1"
+			ideology = conservative
+			traits = {
+				
+			}
+		}
+		set_cosmetic_tag = NEW_Christian
+	}
+	option = { 
+		name = Resistance.20.c
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "General Assembly of Priests"
+			picture = "gfx/leaders/NEW/Christian_Civic.tga"
+			expire = "2060.1.1"
+			ideology = theocracy
+			traits = {
+				
+			}
+		}
+		set_cosmetic_tag = NEW_Christian
+	}
+}
+country_event = {
+	id = Resistance.21
+	title = Resistance.21.t
+	desc = Resistance.21.d
+	picture = event_Badge_of_Maine 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.21.a
+		country_event = { id = Resistance.22 hours = 12 }
+	}
+}
+country_event = {
+	id = Resistance.22
+	title = Resistance.22.t
+	desc = Resistance.22.d
+	picture = event_Badge_of_Maine 
+	is_triggered_only = yes
+	fire_only_once = yes
+	#
+	option = { 
+		name = Resistance.22.a
+		set_country_flag = Found_Jesus
+	}
+	option = { 
+		name = Resistance.22.b
+		set_country_flag = Sided_With_Business
+	}
+}
+country_event = {
+	id = Resistance.23
+	title = Resistance.23.t
+	desc = Resistance.23.d
+	picture = event_Badge_of_Maine 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = Resistance.23.a
+		FLO = {
+			annex_country = {
+				target = NEW
+				transfer_troops = no
+			}
+		}
+	}
+	option = { 
+		name = Resistance.23.b
+			FLO = {
+				declare_war_on = {
+					target = NEW
+					type = annex_everything
+				}
+				country_event = florida.36
+			}
+	}
+}
+
+## Freedom
+country_event = {
+	id = Resistance.24
+	title = Resistance.24.t
+	desc = Resistance.24.d
+	picture = event_Badge_of_Maine 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = Resistance.24.a
+		USA = { 
+			remove_from_faction = NEW 
+			set_autonomy = {
+				target = NEW
+				autonomous_state = autonomy_free
+				end_wars = yes
+				end_civil_wars = yes
+			}
+		}
+	}
+}

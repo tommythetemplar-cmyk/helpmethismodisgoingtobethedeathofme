@@ -1,0 +1,136 @@
+capital = 650
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	 
+	 
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+}
+
+### Civil war
+
+country_event = {
+	id = Canada.1
+	days = 314
+}
+country_event = {
+	id = Canada.11
+	days = 393
+}
+
+
+add_to_array = {
+    array = global.CAN_collapse
+    value = QUE.id
+    index = 0
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = MRT.id
+    index = 1
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = NUN.id
+    index = 2
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = ONT.id
+    index = 3
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = PTR.id
+    index = 4
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = WPC.id
+    index = 5
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = BRC.id
+    index = 6
+}
+add_to_array = {
+    array = global.CAN_collapse
+    value = VAN.id
+    index = 7
+}
+
+
+add_ideas = NATO_NATO_idea
+oob = "CAN_2021"
+set_politics = {
+	ruling_party = democrat
+	last_election = "2019.10.21"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 0
+	republican =34
+	democrat = 33
+	authoritarian_left = 4
+	libertarian_right = 7
+	libertarian_left = 22
+}
+
+add_ideas = {
+	Queen_Elizabeth_II
+	CAN_Separatism_Intensifies
+	CAN_Toronto_Stock_Market_Crash
+	CAN_Unemployment_Crisis
+	International_Vaccines
+}
+give_guarantee = DET
+
+### Country Leaders ###
+recruit_character = CAN_justin_trudeau
+recruit_character = CAN_erin_otoole
+recruit_character = CAN_pierre_poilievre
+recruit_character = CAN_jagmeet_singh
+recruit_character = CAN_tim_moen
+recruit_character = CAN_queen_anne
+recruit_character = CAN_janice_charette
+recruit_character = CAN_stephen_garvey
+recruit_character = CAN_elizabeth_rowley
+recruit_character = CAN_steve_guilbeault
+
+### Generals ###
+recruit_character = CAN_brenda_lucki
+recruit_character = CAN_wayne_eyre
+recruit_character = CAN_andrew_leslie
+recruit_character = CAN_michel_henri_stlouis
+recruit_character = CAN_conrad_mialkowski
+recruit_character = CAN_josh_major
+recruit_character = CAN_chris_ayotte
+recruit_character = CAN_nic_stanton
+recruit_character = CAN_william_fletcher
+recruit_character = CAN_peter_scott
+recruit_character = CAN_paul_peyton
+
+#For Canadian civil war
+every_core_state = {
+	set_state_flag = part_of_canada
+}

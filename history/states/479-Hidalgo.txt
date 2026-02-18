@@ -1,0 +1,33 @@
+
+state={
+	id=479
+	name="STATE_479"
+
+	history={
+		owner = MEX
+		add_core_of = MEX
+		victory_points = {
+			1896 12 
+		}
+		victory_points = {
+			2914 5 
+		}
+		victory_points = {
+			461 9 
+		}
+		buildings = {
+			arms_factory = 2
+			infrastructure = 2
+
+		}
+
+	}
+
+	provinces={
+		461 1509 1896 2914 4714 5159 5403 11597 11617 11643 
+	}
+	manpower=3082841
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

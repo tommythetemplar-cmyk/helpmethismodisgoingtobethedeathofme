@@ -1,0 +1,1816 @@
+characters={
+
+	### Country Leaders ###
+	# Communists #
+	PRA_authleft_bernie_sanders = {
+		name = PRA_bernie_sanders
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Evil_Bernie.tga"
+			}
+		}
+		country_leader = {
+			traits = { american_Maoist }
+			ideology = maoism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_american_politburo = {
+		name = PRA_american_politburo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Politburo.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_joe_sims = {
+		name = PRA_joe_sims
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Joe_Sims.tga"
+			}
+			army = {
+				small = "GFX_idea_PRA_Sims_advisor"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = nazbol
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = Joe_Sims
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			visible = { 
+				has_completed_focus = Tow_the_line 
+			}
+			available = {
+				has_country_flag = CommieVP
+			}
+			traits = {
+				Communist_VP 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	PRA_jason_unruhe = {
+		name = PRA_jason_unruhe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Unruhe.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = maoism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_lobotomized_jason_unruhe = {
+		name = PRA_jason_unruhe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Unruhe_Scar.tga"
+			}
+		}
+		country_leader = {
+			traits = { Debilitated Loyal_to_Xi }
+			ideology = maoism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_gennady_stolyarov_II = {
+		name = PRA_gennady_stolyarov_II
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Gennady_Stolyarov_II.tga"
+			}
+		}
+		country_leader = {
+			traits = { Transhumanist }
+			ideology = technocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_anthony_fauci = { #DOCTAAAAAAAAA
+		name = PRA_anthony_fauci
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/fauci.dds"
+			}
+		}
+		country_leader = {
+			traits = { PRA_vaccinator PRA_reluctant_collaborator }
+			ideology = juche
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Democratic #
+	PRA_bernie_sanders = {
+		name = PRA_bernie_sanders
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/New_Bernie.png"
+			}
+		}
+		country_leader = {
+			traits = { american_socialist }
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = { Grandpa_Bernie }
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_californian_congress = {
+		name = PRA_californian_congress
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Califonia_Congress.tga"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_andrew_yang = {
+		name = PRA_andrew_yang
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/yang.tga"
+			}
+			army = {
+				small = "GFX_idea_PRA_Yang_advisor"
+			}
+		}
+		country_leader = {
+			traits = { Yang_Gang_Trait }
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = Andrew_Yang
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			visible = { 
+				has_completed_focus = Tow_the_line 
+			}
+			available = {
+				OR = {
+					has_country_flag = DemocratVP
+					has_country_flag = VP_Abandonment
+				}
+			}
+			traits = {
+				Yang_Gang 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	PRA_gavin_newsom = {
+		name = PRA_gavin_newsom
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Newsom.tga"
+			}
+		}
+		country_leader = {
+			traits = { greed_is_good unpopular_governor }
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_eleni_kounalakis = {
+		name = PRA_eleni_kounalakis
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Kounalakis.tga"
+			}
+		}
+		country_leader = {
+			traits = { greed_is_good }
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_karren_bass = { #Post-Democratic Bernie leader
+		name = PRA_karren_bass
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Karen_Bass.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = progressive
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	
+	PRA_duf_sundheim = {
+		name = PRA_duf_sundheim
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Duf_Sundheim.tga"
+			}
+		}
+		country_leader = {
+			traits = { Anti_Trump_Republican }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_arnold_schwarzenegger = {
+		name = PRA_arnold_schwarzenegger
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Arnold.tga"
+			}
+		}
+		country_leader = {
+			traits = { governator shadow_of_reagan }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_adam_laxalt = {
+		name = PRA_adam_laxalt
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Laxalt.tga"
+			}
+		}
+		country_leader = {
+			traits = { The_Nevadan_Kennedy }
+			ideology = conservative
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_scott_schmidt = {
+		name = PRA_scott_schmidt
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Scott_Schmidt.tga"
+			}
+		}
+		country_leader = {
+			traits = { Young_Liberatarian NEW_Libertarian }
+			ideology = libertarian_ideology
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Anarchists # 
+	PRA_peter_lamborn_wilson = {
+		name = PRA_peter_lamborn_wilson
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Peter_Wilson.tga"
+			}
+			army = {
+				small = "GFX_idea_PRA_Wilson_advisor"
+			}
+		}
+		country_leader = {
+			traits = { anarchist_zeal }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = Peter_Lamborn_Wilson
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			visible = { 
+				has_completed_focus = Tow_the_line 
+			}
+			available = {
+				has_country_flag = AnarchistVP
+			}
+			traits = {
+				Anarchist_Gang 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	PRA_robert_evans = {
+		name = PRA_robert_evans
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Robert_Evans_Beret.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/PRA/Robert_Evans_General.dds"
+				large = "gfx/leaders/PRA/Robert_Evans_Beret.tga"
+			}
+		}
+		country_leader = {
+			traits = { revolutionary_general anarchist_zeal }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { anarchist_ally media_personality guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_shanta_driver = {
+		name = PRA_shanta_driver
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Shanta_Driver.dds"
+			}
+		}
+		country_leader = {
+			traits = { anarchist_zeal APRA_Militant_Anarchist }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	PRA_debbie_bookchin = {
+		name = PRA_debbie_bookchin
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/Debbie_Bookchin.dds"
+			}
+		}
+		country_leader = {
+			traits = { anarchist_zeal APRA_Daughter_Of_Communalism }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	# Miscellaneous #
+	PRA_patrick_henry_jones = { #WCZ Uprising Leader
+		name = PRA_patrick_henry_jones
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Patrick_Henry_Jones.png"
+			}
+		}
+		country_leader = {
+			traits = { Law_Experience }
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = { Law_Experience }
+			ideology = libertarian_ideology
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	PRA_vancant_vice_president = {
+		name = PRA_vancant_vice_president
+		portraits = {
+			army = {
+				small = "GFX_idea_Vacant_VP"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = Generic_Vacant_Vice_President
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				OR = {
+					original_tag = PRA
+					original_tag = USA
+					original_tag = AFS
+					original_tag = CSA
+					original_tag = FRA
+				}
+			}
+			available = {
+				
+			}
+			traits = {
+				Vacant_Vice_President 
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	PRA_fatima_iqbal_zubair = {
+		name = PRA_fatima_iqbal_zubair
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_Zubair"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = Fatima_Iqbal_Zubair
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			visible = { 
+				has_completed_focus = Finish_His_Reforms
+			}
+			available = {
+				has_completed_focus = Finish_His_Reforms
+			}
+			traits = {
+				social_reformer 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	PRA_starchild = { #The fact that this dude is actually named "Starchild" is the best thing I've seen all day
+		name = PRA_starchild
+		portraits = {
+			army = {
+				small = "GFX_idea_Starchild"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_StarChild
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			visible = { 
+				has_completed_focus = Schmidt_Libertarian
+			}
+			available = {
+				has_completed_focus = Schmidt_Libertarian
+			}
+			traits = {
+				staunch_constitutionalist 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	PRA_shawn_steel = {
+		name = PRA_shawn_steel
+		portraits = {
+			army = {
+				small = "GFX_idea_Shawn_Steel"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = Shawn_Steel
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			visible = { 
+				has_completed_focus = Duf_Sundheim_Presidency
+			}
+			available = {
+				has_completed_focus = Duf_Sundheim_Presidency
+			}
+			traits = {
+				conservative_grandee 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	PRA_ian_kochinski = {
+		name = PRA_ian_kochinski
+		portraits = {
+			army = {
+				small = "GFX_idea_Vaush_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_vaush_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			available = {
+				OR = {
+					has_government = libertarian_left
+					has_government = authoritarian_left
+				}
+			}
+			traits = {
+				propaganda_expert 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	PRA_rossana_cambron = {
+		name = PRA_rossana_cambron
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_Rossana_Cambron_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_Rossana_Cambron_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			available = {
+				has_government = authoritarian_left
+			}
+			traits = {
+				communist_revolutionary 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	PRA_john_becker = {
+		name = PRA_john_becker
+		portraits = {
+			army = {
+				small = "GFX_idea_John_Becker_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_John_Becker_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			available = {
+				
+			}
+			traits = {
+				education_reformer 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	PRA_jane_sanders = {
+		name = PRA_jane_sanders
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_Jane_Sanders_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_Jane_Sanders_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			available = {
+				OR = {
+					PRA_bernie_sanders = { is_country_leader = yes }
+					PRA_authleft_bernie_sanders = { is_country_leader = yes }
+				}
+			}
+			traits = {
+				first_lady 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	PRA_bob_wieckowski = {
+		name = PRA_bob_wieckowski
+		portraits = {
+			army = {
+				small = "GFX_idea_Bob_Wieckowski_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_Bob_Wieckowski_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			available = {
+				
+			}
+			traits = {
+				financial_expert 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	PRA_dwayne_johnson = {
+		name = PRA_dwayne_johnson
+		portraits = {
+			army = {
+				small = "GFX_idea_Dwayne_The_Rock_Johnson_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_Dwayne_Johnson_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA
+			}
+			available = {
+				NOT = {
+					country_exists = HLY
+				}
+			}
+			traits = {
+				adventurous_daredevil 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	PRA_kristi_johnson = {
+		name = PRA_kristi_johnson
+		portraits = {
+			army = {
+				small = "GFX_idea_Kristi_Koons_Johnson_ADV"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRA_Kristi_Johnson_adviser
+			cost = 150
+			removal_cost = 0
+			allowed = {
+				tag = PRA 
+				has_dlc = "La Resistance" 
+			}
+			available = {
+				has_intelligence_agency = yes
+			}
+			traits = {
+				head_of_intelligence 
+			}
+			ai_will_do = {
+				factor = 3
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	# Communists 
+	PRA_zhang_youxia = {
+		name = PRA_zhang_youxia
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Zhang_Youxia_General.dds"
+				large = "gfx/leaders/PRC/youxia.dds"
+			}
+		}
+		field_marshal = {
+			traits = { communist_ally old_guard politically_connected }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 1901
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = The_Chinese_Fascists
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+					}
+				}
+			}
+		}
+	}
+	PRA_li_zuocheng = {
+		name = PRA_li_zuocheng
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Li_Zuocheng_General.dds"
+				large = "gfx/leaders/PRC/zuocheng.dds"
+			}
+		}
+		field_marshal = {
+			traits = { communist_ally old_guard politically_connected }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 1902
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = The_Chinese_Fascists
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+					}
+				}
+			}
+		}
+	}
+	PRA_jarvis_tyner = {
+		name = PRA_jarvis_tyner
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Jarvis_Tyner_General.dds"
+				large = "gfx/leaders/PRA/Jarvis_Tyner.tga"
+			}
+		}
+		corps_commander = {
+			traits = { communist_ally infantry_officer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = The_Chinese_Fascists
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+					}
+				}
+			}
+		}
+	}
+	PRA_angela_davis = {
+		name = PRA_angela_davis
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Angela_Davis_General.dds"
+				large = "gfx/leaders/PRA/Angela_Davis.tga"
+			}
+		}
+		corps_commander = {
+			traits = { communist_ally harsh_leader politically_connected }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = The_Chinese_Fascists
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+					}
+				}
+			}
+		}
+	}
+	PRA_jonah_deocampo = {
+		name = PRA_jonah_deocampo
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Jonah_Deocampo_General.dds"
+				large = "gfx/leaders/PRA/Jonah_Deocampo.tga"
+			}
+		}
+		corps_commander = {
+			traits = { communist_ally trait_reckless politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = The_Chinese_Fascists
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+					}
+				}
+			}
+		}
+	}
+	PRA_fang_fenghui = {
+		name = PRA_fang_fenghui
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Fang_Fenghui_General.dds"
+				large = "gfx/leaders/PRC/Fang_Fenghui.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	PRA_wang_ning = {
+		name = PRA_wang_ning
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Wang_Ning_General.dds"
+				large = "gfx/leaders/PRC/Wang_Ning.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	PRA_wei_fenghe = {
+		name = PRA_wei_fenghe
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Wei_Fenghe_General.dds"
+				large = "gfx/leaders/PRC/Wei_Fenghe.tga"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	PRA_xu_qiling = {
+		name = PRA_xu_qiling
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Xu_Qiling_General.dds"
+				large = "gfx/leaders/PRC/Xu_Qiling.png"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	PRA_wang_haijiang = {
+		name = PRA_wang_haijiang
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Wang_Haijiang_General.dds"
+				large = "gfx/leaders/PRC/Wang_Haijiang.png"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	PRA_lin_xiangyang = {
+		name = PRA_lin_xiangyang
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Lin_Xiangyang_General.dds"
+				large = "gfx/leaders/PRC/Lin_Xiangyang.png"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	PRA_li_qiaoming = {
+		name = PRA_li_qiaoming
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRC/Li_Qiaoming_General.dds"
+				large = "gfx/leaders/PRC/Li_Qiaoming.png"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+	## Democratic ##
+	# California (will remain loyal during Bernie Collapse) #
+	PRA_laura_yeager = {
+		name = PRA_laura_yeager
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Laura_Yeager_General.dds"
+				large = "gfx/leaders/PRA/Laura_Yeager.tga"
+			}
+		}
+		field_marshal = {
+			traits = { american_loyalist career_officer infantry_officer } 
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_louis_antonetti = {
+		name = PRA_louis_antonetti
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Louis_Antonetti_General.dds"
+				large = "gfx/leaders/PRA/Louis_Antonetti.png"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist anarchist_ally career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	# Jefferson #
+	PRA_scott_m_witt = {
+		name = PRA_scott_m_witt
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Scott_M_Witt_General.dds"
+				large = "gfx/leaders/PRA/Scott_Witt.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist career_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	# Alta California #
+	PRA_angela_salinas = {
+		name = PRA_angela_salinas
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Angela_Salinas_General.dds"
+				large = "gfx/leaders/PRA/Angela_Salinas.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist career_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_joseph_medina = {
+		name = PRA_joseph_medina
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/PRA/Joseph_Medina_General.dds"
+				large="gfx/leaders/PRA/Joseph_Medina.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist career_officer war_hero } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_juan_ayala = {
+		name = PRA_juan_ayala
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Juan_Ayala_General.dds"
+				large = "gfx/leaders/PRA/Juan_Ayala.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist career_officer trait_cautious } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	# Nevada #
+	PRA_ondra_berry = {
+		name = PRA_ondra_berry
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Ondra_Berry_General.dds"
+				large = "gfx/leaders/PRA/Ondra_Berry.tga"
+			}
+		}
+		field_marshal = {
+			traits = { american_loyalist career_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_david_baldwin = {
+		name = PRA_david_baldwin
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/David_Baldwin_General.dds"
+				large = "gfx/leaders/PRA/Baldwin.tga"
+			}
+		}
+		corps_commander = {
+			traits={ american_loyalist career_officer infantry_officer } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_evan_l_morrison = {
+		name = PRA_evan_l_morrison
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Evan_L_Morrison_General.dds"
+				large = "gfx/leaders/PRA/Morrison.tga"
+			}
+		}
+		corps_commander = {
+			traits={ american_loyalist career_officer naval_invader naval_liason } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_jason_soto = {
+		name = PRA_jason_soto
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Jason_Soto_General.dds"
+				large = "gfx/leaders/PRA/Soto.tga"
+			}
+		}
+		corps_commander = {
+			traits={ american_loyalist career_officer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_michael_hanifan = {
+		name = PRA_michael_hanifan
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Michael_Hanifan_General.dds"
+				large = "gfx/leaders/PRA/Michael_Hanifan.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist career_officer infantry_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_troy_armstrong = {
+		name = PRA_troy_armstrong
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Troy_Armstrong_General.dds"
+				large = "gfx/leaders/PRA/Troy_Armstrong.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist trait_cautious commando } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	# Arizona #
+	PRA_sheryl_dickinson = {
+		name = PRA_sheryl_dickinson
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Sheryl_Dickinson_General.dds"
+				large = "gfx/leaders/PRA/Sheryl_Dickenson.tga"
+			}
+		}
+		field_marshal = {
+			traits={ american_loyalist infantry_officer career_officer } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_rodney_scott = {
+		name = PRA_rodney_scott
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Rodney_Scott_General.dds"
+				large = "gfx/leaders/PRA/Scott_leader.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist desert_fox infantry_officer } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_carla_provost = {
+		name = PRA_carla_provost
+		gender = female
+		portraits = {
+			army={
+				small = "gfx/interface/ideas/PRA/Carla_Provost_General.dds"
+				large="gfx/leaders/PRA/Provost.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist desert_fox career_officer } 
+			skill = 3
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_vicente_paco = {
+		name = PRA_vicente_paco
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Vicente_Paco_General.dds"
+				large = "gfx/leaders/PRA/Paco.tga"
+			}
+		}
+		corps_commander = {
+			traits={ american_loyalist desert_fox } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_joesph_r_baldwin = {
+		name = PRA_joesph_r_baldwin
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Joesph_R_Baldwin_General.dds"
+				large = "gfx/leaders/PRA/Joseph_Baldwin.tga"
+			}
+		}
+		corps_commander = {
+			traits = { american_loyalist career_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	PRA_scott_flint = {
+		name = PRA_scott_flint
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Scott_Flint_General.dds"
+				large = "gfx/leaders/PRA/Scott_Flint.tga"
+			}
+		}
+		corps_commander = {
+			traits={ american_loyalist desert_fox } 
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Replace_the_Old_Man
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Chairman_Sanders
+					}
+				}
+			}
+		}
+	}
+	## Anarchists ##
+	PRA_eric_clanton = {
+		name = PRA_eric_clanton
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PRA/Eric_Clanton_General.dds"
+				large = "gfx/leaders/PRA/Eric_Clanton.tga"
+			}
+		}
+		field_marshal = {
+			traits = { anarchist_ally harsh_leader guerilla_fighter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1913
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_alec_booker = {
+		name = PRA_alec_booker
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1903
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_alayah_owen = {
+		name = PRA_alayah_owen
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_5.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1904
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_jay_atkinson = {
+		name = PRA_jay_atkinson
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_6.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 1905
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_ashton_anderson = {
+		name = PRA_ashton_anderson
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_7.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1906
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_jon_stewie = {
+		name = PRA_jon_stewie
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/ANTIFA_Generic_8.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 1907
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_xuzev_foxkin = {
+		name = PRA_xuzev_foxkin
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 1908
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_gary_jeffreys = {
+		name = PRA_gary_jeffreys
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_4.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 1909
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_axon_mobil = {
+		name = PRA_axon_mobil
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_2.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 1910
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_lexx_loother = {
+		name = PRA_lexx_loother
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Generic_ANTIFA_3.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1911
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	PRA_carson_nonce = {
+		name = PRA_carson_nonce
+		portraits = {
+			army = {
+				small = "GFX_idea_USA_generic_1"
+				large = "gfx/leaders/PRA/Carson_Nonce.tga"
+			}
+		}
+		corps_commander = {
+			traits = { anarchist_ally guerilla_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 1912
+			visible = {
+				NOT = {
+					OR = {
+						has_completed_focus = Push_them_out_slowly
+						has_completed_focus = Force_them_out_now
+						has_completed_focus = Purge_Anarchists
+					}
+				}
+			}
+		}
+	}
+	# Navy #
+	PRA_jody_a_breckenridge = {
+		name = PRA_jody_a_breckenridge
+		gender = female
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/PRA/Jody_A_Breckenridge_Admiral.dds"
+				large = "gfx/leaders/PRA/Jody_Breckinridge.png"
+			}
+		}
+		navy_leader = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+	}
+	PRA_sun_jianguo = {
+		name = PRA_sun_jianguo
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/PRC/Sun_Jianguo_Admiral.dds"
+				large = "gfx/leaders/PRC/Admiral_Sun_Jianguo.tga"
+			}
+		}
+		navy_leader = {
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 1
+			visible = { has_completed_focus = Invite_Chinese_Generals }
+		}
+	}
+}

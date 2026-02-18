@@ -1,0 +1,889 @@
+ideas = {
+	aircraft_manufacturer = { 
+			
+			designer = yes
+			
+			piper_aircraft = { 
+			
+				picture = piper_aircraft
+			
+				cost = 150
+
+				allowed = {
+					original_tag = FLO
+				}
+				available = {
+					OR = {
+						has_completed_focus = FLO_aircraft_production
+						has_completed_focus = FLO_dominate_the_skies
+					}
+				}
+				research_bonus = {
+					air_equipment = 0.15
+				}
+				traits = { 
+					light_aircraft_manufacturer  
+				}
+				equipment_bonus = {
+					fighter = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+					jet_fighter_equipment = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+				}
+				ai_will_do = {
+					factor = 1
+				}
+			}
+	}
+	naval_manufacturer = { 
+			
+			designer = yes 
+			
+			saint_john_shipbuilding = { 
+			
+				picture = piper_aircraft
+			
+				cost = 250
+
+				allowed = {
+					original_tag = FLO
+				}
+				available = {
+					controls_state = 579
+					OR = {
+						has_completed_focus = FLO_naval_buildup 					
+						has_completed_focus = FLO_green_water_navy
+					}
+				}
+				research_bonus = {
+					naval_equipment = 0.50
+				}
+				traits = { 
+					saint_john_idea
+				}
+				equipment_bonus = {
+					destroyer = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+					carrier = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+					capital_ship = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+					light_cruiser = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+					submarine = {
+						instant = yes
+						build_cost_ic = 1
+					}
+				}
+				ai_will_do = {
+					factor = 1
+				}
+			}
+	}
+	industrial_concern = {
+		
+		publix_designer = { 
+			
+			picture = publix_designer
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = FLO
+			}
+			available = {
+				has_completed_focus = FLO_publix
+			}
+			research_bonus = {
+				industry = 0.15
+			}
+			traits = { 
+				FLO_publix_idea
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		nasa_designer = { 
+			
+			picture = publix_designer
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = FLO
+			}
+			available = {
+				has_completed_focus = FLO_invest_in_NASA
+			}
+			research_bonus = {
+				electronics = 0.15
+				rocketry = 0.15
+			}
+			traits = { 
+				FLO_nasa_designer_idea
+			}
+			equipment_bonus = {
+				rocket = {
+					instant = yes
+					build_cost_ic = -0.10
+				}
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	materiel_manufacturer = {
+		
+		designer = yes
+
+		st_petersburg_motor = { 
+		
+			picture = st_petersburg_motor
+			
+			cost = 150
+			
+			allowed = {
+				original_tag = FLO
+			}
+			available = {
+				controls_state = 353
+				has_completed_focus = FLO_st_petersburg_motor
+			}
+			equipment_bonus = {
+					motorized = {
+						instant = yes
+						build_cost_ic = -0.10
+					}
+				}
+			traits = { 
+				motorized_equipment_manufacture 
+			}
+		}
+	}
+	country = {
+
+
+		FLO_trumpism = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				consumer_goods_factor = 0.01
+				industrial_capacity_factory = 0.15
+			}
+		}
+		FLO_trumpism_without_trump = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				industrial_capacity_factory = 0.10
+			}
+		}
+
+		barronian_system = {
+			allowed = { original_tag = FLO }
+			picture = Barronianism
+			modifier = {
+				consumer_goods_factor = -0.10
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.10
+				global_building_slots_factor = 0.20
+				political_power_factor = -0.15
+				stability_factor = -0.10
+			}
+		}
+		Romanov_Purchase = {
+			picture = leningrad_polytechnical_institute
+			modifier = {
+				consumer_goods_factor = -0.25
+			}
+		}
+
+		FLO_modern_slavery = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				conscription = -0.001
+				conscription_factor = -0.04
+				industrial_capacity_dockyard = 0.2
+				industrial_capacity_factory = 0.2
+			}
+		}
+
+		FLO_army_nationalguard_split = {
+			allowed = { original_tag = FLO NOT = { country_exists = JEB } }
+			modifier = {
+				conscription_factor = -0.25
+				experience_gain_army_factor = -0.4
+				army_morale_factor = -0.15
+				land_reinforce_rate = -0.3
+				production_speed_bunker_factor = -1.0
+				production_speed_coastal_bunker_factor = -0.5
+				production_speed_anti_air_building_factor = -0.75
+			}
+		}
+		
+		FLO_army_nationalguard_split_2 = {
+			allowed = { original_tag = FLO NOT = { country_exists = JEB } }
+			modifier = {
+				conscription_factor = -0.10
+				experience_gain_army_factor = -0.2
+				army_morale_factor = -0.10
+				land_reinforce_rate = -0.2
+				production_speed_bunker_factor = -0.50
+				production_speed_coastal_bunker_factor = -0.25
+				production_speed_anti_air_building_factor = -0.50
+			}
+		}
+		
+		FLO_army_nationalguard_split_3 = {
+			allowed = { original_tag = FLO NOT = { country_exists = JEB } }
+			modifier = {
+				conscription_factor = -0.05
+				experience_gain_army_factor = -0.1
+				army_morale_factor = -0.05
+				land_reinforce_rate = -0.1
+				production_speed_bunker_factor = -0.25
+				production_speed_coastal_bunker_factor = -0.10
+				production_speed_anti_air_building_factor = -0.25
+			}
+		}
+
+		FLO_spartanism_idea = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			}
+		}
+
+		FLO_super_saiyan = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				special_forces_attack_factor = 0.1
+				special_forces_defence_factor = 0.1
+				special_forces_cap = 0.05
+			}
+		}
+
+		FLO_we_all_go_up_to_dixie = { #LOCALISATION NOT NEEDED
+			allowed = { original_tag = FLO }
+				targeted_modifier = { tag = CSA attack_bonus_against = 0.1 }
+		}
+
+		FLO_anti_zionism = { #LOCALS NOT NEEDED HERE EITHER
+			allowed = { original_tag = FLO }
+			modifier = {
+				political_power_factor = 0.15
+				opinion_gain_monthly_factor = -0.75
+			}
+		}
+
+		flo_kill_jeb = {
+			allowed = { original_tag = FLO }
+				targeted_modifier = { tag = JEB attack_bonus_against = 0.15 }
+		}
+
+		florida_african_american_autonomy = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				consumer_goods_factor = 0.05
+				industrial_capacity_factory = -0.05
+				stability_factor = 0.05
+			}
+		}
+
+		floridian_panhandle_purchase = {
+			allowed = { original_tag = CSA }
+			modifier = {
+				consumer_goods_factor = -0.25
+			}
+		}
+
+		florida_versus_joe_biden = {
+			allowed = { original_tag = FLO }
+				targeted_modifier = { tag = FRA attack_bonus_against = 0.15 }
+		}
+
+		barron_trump_kills_ted_cruz_lol = {
+			allowed = { original_tag = FLO }
+				targeted_modifier = { tag = TEX attack_bonus_against = 0.05 }
+		}
+
+		independent_florida_defence_biden = {
+			allowed = { original_tag = FLO }
+				targeted_modifier = { tag = FRA defense_bonus_against = 0.10 }
+		}
+
+		FLO_war_plan_red = { #NO LOCALS NEEDED
+			allowed = { original_tag = FLO }
+				targeted_modifier = { tag = USA attack_bonus_against = 0.10 }
+		}
+		
+		FLO_Barron_the_baron = { 
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.125
+				political_power_factor = -0.15
+			}
+		}
+		
+		FLO_groypers = { 
+			allowed = { original_tag = FLO }
+			modifier = { 
+				recruitable_population_factor = 0.02
+				war_support_factor = 0.01
+				autocratic_drift = 0.05
+			}
+		}
+		
+		FLO_trump_dynasty_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.15
+				conscription_factor = 0.05
+				army_morale = 0.10
+			}
+		}
+		
+		FLO_traditonal_roles = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.05
+				consumer_goods_factor = -0.05
+				line_change_production_efficiency_factor = 0.10
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		
+		FLO_internet = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				research_speed_factor = 0.10
+			}
+		}
+		
+		FLO_nuclear_family = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.15
+				weekly_manpower = 5
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+		
+		FLO_pro_western_culture = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.10
+				training_time_factor = -0.10
+				local_non_core_manpower = 0.05
+			}
+		}
+		
+		FLO_pro_western_culture2 = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.10
+				training_time_factor = -0.10
+				local_non_core_manpower = 0.05
+				global_building_slots_factor = 0.25
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		
+		FLO_fuentes_autarky_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				local_resources_factor = 0.25
+				min_export = -0.15
+				fuel_gain_factor_from_states = 0.30
+				
+			}
+		}
+		
+		FLO_infra_plan = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				production_speed_infrastructure_factor = 0.25				
+			}
+		}
+		
+		FLO_speed_and_strength_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				army_attack_factor = 0.05
+				army_speed_factor = 0.05
+			}
+		}
+		
+		FLO_army = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				army_attack_factor = 0.10
+				army_speed_factor = 0.10
+				army_defence_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
+		
+		FLO_stag_1 = {
+			allowed = { original_tag = FLO }
+			picture = FLO_stag_1_idea 
+			modifier = { 
+				stability_factor = -0.15
+				consumer_goods_factor = 0.10
+				production_speed_buildings_factor = -0.20
+				political_power_factor = -0.15
+			}
+		}
+		
+		FLO_stag_2 = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = -0.15
+				consumer_goods_factor = 0.10
+				production_speed_buildings_factor = -0.20
+				war_support_factor = -0.25
+				offensive_war_stability_factor = -0.50
+				justify_war_goal_time = 0.50
+				political_power_factor = -0.30
+			}
+		}
+		
+		FLO_stag_3 = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = -0.20
+				consumer_goods_factor = 0.15
+				production_speed_buildings_factor = -0.25
+				war_support_factor = -0.50
+				offensive_war_stability_factor = -0.50
+				justify_war_goal_time = 0.80
+				ai_focus_aggressive_factor = -1
+				ai_focus_defense_factor = 1
+				political_power_factor = -0.50
+			}
+		}
+		
+		FLO_punished_military = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25
+				army_speed_factor = -0.10
+			}
+		}
+		
+		FLO_gov_spying = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				encryption = 2
+				airforce_intel_to_others = -75
+				civilian_intel_to_others = -75
+				navy_intel_to_others = -75
+				army_intel_to_others = -75
+				recruitable_population_factor = -0.05
+				stability_factor = -0.10
+			}
+		}
+		
+		FLO_tourism = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = 0.10
+				production_speed_buildings_factor = -0.25
+				stability_factor = -0.10
+				research_speed_factor = -0.15
+			}
+		}
+		
+		FLO_tourism_2 = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = 0.08
+				production_speed_buildings_factor = -0.10
+				stability_factor = -0.08
+				research_speed_factor = -0.10
+			}
+		}
+		
+		FLO_tourism_3 = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.05
+				stability_factor = -0.05
+				research_speed_factor = -0.05
+			}
+		}
+		
+		FLO_america_first_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				justify_war_goal_time = -0.27
+				war_support_factor = 0.10
+				consumer_goods_factor = -0.05
+			}
+		}
+		
+		FLO_jim_crow = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = -0.10
+				stability_factor = -0.05
+				production_speed_buildings_factor = 0.10
+				recruitable_population_factor = -0.05
+			}
+		}
+		FLO_banned_vaccines = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = -0.05
+				monthly_population = -0.1
+				democrat_acceptance = -25
+				libertarian_left_acceptance = -25
+			}
+		}
+		FLO_GOP_econ = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				fuel_gain_factor = 0.50
+				production_factory_max_efficiency_factor = 0.20
+			}
+		}
+		FLO_admiralty = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				navy_leader_cost_factor = -0.20
+				navy_leader_start_level = 1
+				naval_doctrine_cost_factor = -0.25
+			}
+		}
+		FLO_generals = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				army_leader_cost_factor = -0.20
+				army_leader_start_level = 1
+				land_doctrine_cost_factor = -0.25
+			}
+		}
+		FLO_USMC = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				special_forces_attack_factor = 0.05
+				special_forces_defence_factor = 0.05
+				special_forces_cap = 0.50
+				naval_invasion_capacity = 10
+				invasion_preparation = -0.05
+			}
+		}
+		FLO_weed_taxed = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = -0.05
+			}
+		}
+		FLO_weed_untaxed = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.10
+				consumer_goods_factor = 0.05
+			}
+		}
+		FLO_reduced_wellfare_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = -0.10
+				production_speed_buildings_factor = -0.05
+				recruitable_population_factor = -0.01
+			}
+		}
+		FLO_voting = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				republican_drift = 0.03
+				democrat_drift = -0.02
+				libertarian_left_drift = -0.02
+			}
+		}
+		FLO_mental_screen = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.05
+				war_support_factor = -0.10
+				research_speed_factor = 0.10
+				consumer_goods_factor = 0.05
+			}
+		}
+		FLO_obamacare = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = 0.10
+				consumer_goods_factor = 0.05
+				weekly_manpower = 150
+				democrat_drift = 0.01
+			}
+		}
+		FLO_scholarships = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				consumer_goods_factor = 0.05
+				research_speed_factor = 0.10
+			}
+		}
+		FLO_rail = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				production_speed_infrastructure_factor = 0.20
+				production_speed_rail_way_factor = 0.20
+			}
+		}
+		FLO_blue_collar = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				republican_drift = 0.02
+				consumer_goods_factor = 0.10
+				production_speed_buildings_factor = 0.10
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		FLO_banned_CRT = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				research_speed_factor = -0.05
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.05
+			}
+		}
+		FLO_banned_abort = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				monthly_population = 0.20
+				recruitable_population_factor = 0.01
+				stability_factor = 0.05
+			}
+		}
+		FLO_logic = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				republican_drift = 0.03
+				democrat_drift = -0.01
+				libertarian_left_drift = -0.01
+				autocratic_drift = -0.01
+				libertarian_right_drift = -0.01
+				authoritarian_left_drift = -0.01
+			}
+		}
+		FLO_riot_act = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				political_power_factor = 0.10
+				required_garrison_factor = -0.50
+				resistance_growth = -0.75
+				resistance_damage_to_garrison = -0.25
+				recruitable_population_factor = -0.02
+			}
+		}
+		FLO_ban_porn = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				political_power_factor = -0.05
+				recruitable_population_factor = 0.02
+				monthly_population = 0.15
+			}
+		}
+		FLO_balance = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				political_power_factor = -0.05
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		FLO_checks = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				political_power_factor = -0.05
+				stability_factor = 0.10
+				republican_drift = 0.05
+			}
+		}
+		FLO_hispanic_unity = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				war_support_factor = 0.10
+				conscription_factor = 0.05
+				justify_war_goal_time = -0.25
+				army_core_attack_factor = 0.10
+				autocratic_drift = 0.01
+			}
+		}
+		FLO_bilingual = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = 0.05
+			}
+		}
+		FLO_judges = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				war_support_factor = 0.10
+				army_attack_factor = 0.05
+				army_defence_factor = 0.10
+				resistance_growth = -0.50
+			}
+		}
+		FLO_judges2 = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				war_support_factor = 0.17
+				army_morale_factor = 0.03
+				army_org_factor = 0.06
+				army_attack_factor = 0.08
+				army_defence_factor = 0.13
+				resistance_growth = -0.69
+			}
+		}
+		FLO_fuentes_tour_idea = {
+			allowed = { original_tag = USA }
+			modifier = {
+				war_support_factor = 0.01
+				stability_weekly_factor = 0.01
+				weekly_manpower = 50
+			}
+		}
+		FLO_trumps_finest_idea = {
+			allowed = { original_tag = FLO }
+			modifier = {
+				war_support_factor = 0.05
+				army_defence_factor = 0.05
+				resistance_growth = -0.50
+			}
+		}
+		FLO_workers = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = -0.05
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				recruitable_population_factor = 0.01
+			}
+		}
+		FLO_lost_cause_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				stability_factor = -0.05
+				non_core_manpower = 0.15
+				autocratic_drift = 0.01
+			}
+		}
+		FLO_fcw_idea = {
+			allowed = { original_tag = FLO }
+			modifier = { 
+				army_speed_factor = -0.10
+				stability_factor = -0.10
+				enemy_justify_war_goal_time = 200
+				offensive_war_stability_factor = 0.30
+				surrender_limit = 0.05
+				consumer_goods_factor = -0.05
+			}
+		}
+		#Conch Republic stuff
+		RMV_offshore_tax_haven = {
+			picture = generic_economic_increase
+			allowed = { original_tag = RMV }
+			modifier = {
+				consumer_goods_factor = -0.25
+				industrial_factory_donations = 7
+			}
+		}
+		RMV_mercenary_base = {
+			picture = Wagner
+			allowed = { original_tag = RMV }
+			modifier = {
+				military_factory_donations = 5
+				dockyard_donations = 3
+				political_power_factor = -0.5
+				stability_factor = -0.45
+				conscription = 0.10
+				conscription_factor = 0.50
+			}
+		}
+		RMV_conch_republic = {
+			picture = generic_oppression
+			allowed = { original_tag = RMV }
+			modifier = {
+				dockyard_donations = 1
+				libertarian_right_drift = 0.05
+				democrat_drift = 0.05
+			}
+		}
+		RMV_conch_empire = {
+			picture = bra_monarchist_uprising
+			allowed = { original_tag = RMV }
+			modifier = {
+				military_factory_donations = 1
+				industrial_factory_donations = 1
+				autocratic_drift = 0.05
+				republican_drift = 0.05
+				war_support_factor = -0.10
+			}
+		}
+		RMV_nicholas_iii = {
+			allowed = { original_tag = RMV }
+			modifier = {
+				libertarian_right_drift = 0.02
+				autocratic_drift = 0.02
+				stability_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		
+		FLO_corporate_tax_reduce = {
+			allowed = { original_tag = FLO }
+			picture = SPR_seize_the_gold_reserves
+			modifier = { 
+				consumer_goods_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+		FLO_mfga = {
+			allowed = { original_tag = FLO }
+			#picture = GFX_idea_FLO_gen_logo
+			modifier = { 
+				army_attack_factor = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+	}
+}

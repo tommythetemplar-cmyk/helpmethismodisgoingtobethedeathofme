@@ -1,0 +1,1705 @@
+characters={
+
+	### Military Leaders ###
+	# Army #
+	TCY_merc_1 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_2 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_3 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_4 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_5 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_6 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_7 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_8 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_9 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_10 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_11 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_12 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_13 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_14 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_15 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_16 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_17 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_18 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_19 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_20 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_21 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_22 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_23 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_24 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_25 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_26 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_27 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_28 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_29 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_30 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_31 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_32 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_33 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_34 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_35 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_36 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_37 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_38 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_39 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_40 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_41 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_42 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_43 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_44 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_45 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_46 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_47 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_48 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_49 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_50 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_51 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_52 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_53 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_54 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_55 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_56 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_57 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_58 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_59 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_60 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_61 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_62 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_63 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_64 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_65 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_66 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_67 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_68 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_69 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_70 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_71 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_72 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_73 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_74 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_75 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_76 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_77 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_78 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_79 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_80 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_81 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_82 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_83 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_84 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_85 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_86 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_87 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_88 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_89 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_90 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_91 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_92 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_93 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_94 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_95 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_96 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_97 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_98 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_99 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_1.tga"
+			}
+		}
+		corps_commander = {
+			traits = { Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	TCY_merc_100 = {
+		name = TCY_merc
+		portraits = {
+			army = {
+				small = "GFX_idea_GER_generic_land_1"
+				large = "gfx/leaders/mercenaries/Triple_Canopy_2.tga"
+			}
+		}
+		corps_commander = {
+			traits={ Triple_Canopy_group_trait } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+}

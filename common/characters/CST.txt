@@ -1,0 +1,182 @@
+characters={
+
+	### Country Leaders ###
+	CST_david_miscavige = {
+		name = CST_david_miscavige
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CST/miscavige.tga"
+			}
+			army = {
+				small = "gfx/interface/ideas/CST/David_Miscavige_General.dds"
+				large = "gfx/leaders/CST/miscavige.tga"
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			traits = { ideological_crusader socialite_connections trait_terrifying_presence }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { career_officer harsh_leader politically_connected guerilla_fighter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 20121
+			visible = { NOT = { has_cosmetic_tag = San_Diego_AZ } }
+		}
+	}
+	CST_michael_aquino = {
+		name = CST_michael_aquino
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CST/aquino.dds"
+			}
+			army = {
+				small = "gfx/interface/ideas/CST/Michael_Aquino_General.dds"
+				large = "gfx/leaders/CST/aquino.dds"
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = {}
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { old_guard war_hero fast_planner inspirational_leader guerilla_fighter } 
+			skill = 2
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			visible = { has_completed_focus = CST_black_flame }
+		}
+	}
+	CST_ramesses_XII = {
+		name = CST_ramesses_XII
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CST/aquino_pharoah.dds"
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { CST_pharoah }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	CST_jon_stewie = { #PRA Anarchist Collapse Leader
+		name = CST_jon_stewie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRA/ANTIFA_Generic_8.tga"
+			}
+		}
+		country_leader = {
+			ideology = anarcho_communism
+			traits = { revolutionary_general anarchist_zeal }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	CST_tom_cruise = {
+		name = CST_tom_cruise
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CST/Tom_Cruise_General.dds"
+				large = "gfx/leaders/CST/tom_cruise.tga"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality trait_reckless guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 20122
+			visible = { NOT = { has_cosmetic_tag = San_Diego_AZ } }
+		}
+	}
+	CST_john_travolta = {
+		name = CST_john_travolta
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CST/John_Travolta_General.dds"
+				large = "gfx/leaders/CST/travolta.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality trait_cautious guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = 20123
+			visible = { NOT = { has_cosmetic_tag = San_Diego_AZ } }
+		}
+	}
+	CST_david_nisleit = {
+		name = CST_david_nisleit
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CST/David_Nisleit_General.dds"
+				large = "gfx/leaders/CST/nisleit.dds"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard urban_assault_specialist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 1
+			legacy_id = 20124
+			visible = { NOT = { has_cosmetic_tag = San_Diego_AZ } }
+		}
+	}
+	CST_stephen_flowers = {
+		name = CST_stephen_flowers
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CST/Stephen_Flowers_General.dds"
+				large = "gfx/leaders/CST/stephen_flowers.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality politically_connected guerilla_fighter } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			visible = { has_completed_focus = CST_black_flame }
+		}
+	}
+	CST_kim_petersen = {
+		name = CST_kim_petersen
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/CST/King_Diamond_General.dds"
+				large = "gfx/leaders/CST/king_diamond.dds"
+			}
+		}
+		corps_commander = {
+			traits = { media_personality guerilla_fighter } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = CST_black_flame }
+		}
+	}
+}

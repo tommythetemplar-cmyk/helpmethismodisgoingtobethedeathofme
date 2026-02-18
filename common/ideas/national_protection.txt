@@ -1,0 +1,608 @@
+ideas = {
+	country = {
+
+		#NPA_national_protection_war = {
+		#	allowed = { original_tag = NPA }
+		#	modifier = {
+		#		mobilization_speed = 0.3
+		#		recruitable_population = 0.07
+		#		army_core_defence_factor = -0.05
+		#		army_attack_factor = 0.5
+		#		stability_weekly = -0.05
+		#		war_support_weekly = -0.02
+		#	}
+		#	rule = {
+		#		can_join_factions = no
+		#	}
+		#}
+		NPA_Motivation_High = {
+			allowed = { original_tag = NPA }
+			picture = GFX_idea_NPA_Motivation_High
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.4
+				defense_bonus_against = 0.5
+				hidden_modifier = {
+					#breakthrough_bonus_against = 0.3
+				}
+			}
+			modifier = {
+				#army_org_Factor = 0.3
+			}
+			cancel = {
+				NOT = { has_war_with = USA }
+			}
+		}
+		NPA_Motivation_Medium = {
+			allowed = { original_tag = NPA }
+			picture = GFX_idea_NPA_Motivation_Medium
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.3
+				defense_bonus_against = 0.4
+				hidden_modifier = {
+					#breakthrough_bonus_against = 0.1
+				}
+			}
+			modifier = {
+				hidden_modifier = {
+					#army_org_Factor = 0.3
+				}
+			}
+			cancel = {
+				NOT = { has_war_with = USA }
+			}
+
+		}
+		NPA_Motivation_Low = {
+			allowed = { original_tag = NPA }
+			picture = GFX_idea_NPA_Motivation_Low
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.25
+			}
+			modifier = {
+				hidden_modifier = {
+					#army_org_Factor = 0.3
+				}
+			}
+			cancel = {
+				NOT = { has_war_with = USA }
+			}
+		}
+		NPA_Motivation_Soldified = {
+			allowed = { original_tag = NPA }
+			picture = GFX_idea_NPA_Motivation_Medium
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.35
+				hidden_modifier = {
+					#breakthrough_bonus_against = 0.1
+				}
+			}
+			modifier = {
+				hidden_modifier = {
+					#army_org_Factor = 0.3
+				}
+			}
+			cancel = {
+				NOT = { has_war_with = USA }
+			}
+		}
+		NPA_all_or_nothing = {
+			picture = NPA_Final_Stand
+			allowed = { original_tag = NPA }
+			modifier = {
+				surrender_limit = 0.2
+				war_support_weekly = 0.02
+				max_dig_in_factor = -0.6
+				army_core_defence_factor = 0.05
+			}
+			rule = {
+				can_join_factions = no
+			}
+			cancel = { 
+				OR = {
+					NOT = { 
+						country_exists = USA 
+						has_war_with = USA 
+					}
+					207 = { is_controlled_by = USA }
+				}
+			}
+			on_remove = {
+				if = {
+					limit = { 207 = { is_controlled_by = USA } }
+					news_event = city_conquest.1
+				}
+				if = {
+					limit = { 
+						NOT = { 
+							has_war_with = USA 
+							country_exists = USA
+						} 
+					}
+					news_event = {
+						id = maga.3
+						days = 1
+					}
+					NPA = {
+						country_event = {
+							id = maga.2
+							days = 2
+						}
+					}
+				}
+			}
+		}
+		
+		NPA_American_Crusade = {
+			picture = GFX_idea_NPA_American_Crusade_idea
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.05
+				war_support_factor = 0.05
+				army_attack_factor = 0.05
+			}
+		}
+		NPA_American_Crusade2 = {
+			picture = GFX_idea_NPA_American_Crusade_idea
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.1
+				war_support_factor = 0.1
+				army_attack_factor = 0.1
+			}
+		}
+		
+		NPA_supporting_partisants = {
+			picture = TEX_debt_payment
+			allowed = { original_tag = NPA }
+			modifier = { 
+			    consumer_goods_factor = 0.45
+			}
+		}
+		
+		NPA_Bad_MAGA = {
+			##picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				justify_war_goal_time = -0.15
+				army_org_Factor = 0.05
+				army_attack_factor = 0.05
+				army_defence_factor = 0.1
+				land_reinforce_rate = 0.05
+				war_support_factor = 0.1
+			}
+		}
+		
+		NPA_Cursed_MAGA = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				justify_war_goal_time = -0.5
+				army_org_Factor = 0.05
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				land_reinforce_rate = 0.1
+				war_support_factor = 0.2
+			}
+		}
+		
+		NPA_We_The_Liberators = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = { 
+			    justify_war_goal_time = -0.3
+				surrender_limit = 0.2
+				army_org_Factor = 0.05
+			}
+		}
+		
+		NPA_agricultural_machinery_monopoly = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+			}
+		}
+		
+		#NPA_dollar_above_all = {
+		#	#picture = HUN_secret_rearmament
+		#	allowed = { original_tag = NPA }
+		#	modifier = {
+		#		consumer_goods_factor = -0.05
+		#		production_speed_buildings_factor = 0.15
+		#	}
+		#}
+		
+		NPA_wave_1 = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			available = { has_war_with = USA }
+			modifier = {
+				weekly_manpower = 125
+				war_support_factor = 0.05
+				army_attack_factor = 0.1
+				army_org_Factor = 0.15
+				land_reinforce_rate = 0.05
+				surrender_limit = -0.1
+			}
+		}
+		
+		NPA_wave_2 = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			available = { has_war_with = USA }
+			modifier = {
+				weekly_manpower = 250
+				army_attack_factor = 0.05
+				army_org_Factor = 0.05
+				breakthrough_factor = 0.05
+				land_reinforce_rate = 0.05
+				libertarian_right_drift = 0.05
+				autocratic_drift = 0.05
+			}
+		}
+		
+		NPA_wave_3 = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			available = { has_war_with = USA }
+			modifier = {
+				weekly_manpower = 375
+				democrat_drift = 0.05
+				compliance_growth = 0.05
+				breakthrough_factor = 0.1
+				libertarian_left_drift = 0.05
+				libertarian_right_drift = 0.05
+			}
+		}
+		
+		NPA_wave_4 = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			available = { has_war_with = USA }
+			modifier = {
+				weekly_manpower = 500
+				democrat_drift = 0.05
+				army_org_Factor = -0.1
+				war_support_factor = 0.1
+				compliance_growth = 0.15
+				breakthrough_factor = 0.15
+				libertarian_left_drift = 0.05
+				libertarian_right_drift = 0.05
+				authoritarian_left_drift = 0.05
+			}
+		}
+		
+		NPA_hardliners_disapproval = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				political_power_gain = -0.15
+				#disabled_ideas = 1
+			}
+		}
+		
+		NPA_siding_with_democrats = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				democrat_drift = 0.05
+			}
+		}
+		
+		NPA_public_arsenal = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+			modifier = {
+				training_time_factor = -0.1
+			}
+			
+		}
+		NPA_turning_point = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				conscription_factor = 0.3
+				political_power_gain = 0.1
+			}
+		}
+		
+		NPA_war_spoils_economy = {
+			#picture = HUN_secret_rearmament
+			allowed = { original_tag = NPA }
+			modifier = {
+				equipment_capture_factor = 0.6
+				equipment_conversion_speed = 0.8
+				max_dig_in = 10
+			}
+		}
+		
+		
+		
+		NPA_pp_gain_buff = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				political_power_factor = 0.25
+			}
+		}
+		
+		NPA_true_gop = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.05
+				army_org_Factor = 0.05
+			}
+		}
+		NPA_true_gop2 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.05
+				army_org_Factor = 0.1
+			}
+		}
+		NPA_true_gop3 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.1
+				army_org_Factor = 0.1
+				army_attack_factor = 0.05
+			}
+		}
+		NPA_true_gop4 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.15
+				army_org_Factor = 0.1
+				army_attack_factor = 0.1
+			}
+		}
+		NPA_tolerant_right = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				research_speed_factor = 0.1
+				compliance_growth = 0.1
+			}
+		}
+		NPA_true_traditionalism = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				stability_weekly = 0.005
+				army_defence_factor = 0.05
+			}
+		}
+		
+		NPA_new_roman_senate = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				stability_factor = 0.5
+				war_support_factor = 0.5
+			}
+		}
+		NPA_roman_military = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.1
+			}
+		}
+		NPA_roman_military2 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_morale_factor = 0.15
+				army_org_Factor = 0.05
+			}
+		}
+		NPA_sixth_rome = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				political_power_factor = 0.1
+				autocratic_drift = 0.2
+			}
+		}
+		NPA_sixth_rome2 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				political_power_factor = 0.1
+				autocratic_drift = 0.25
+				army_attack_factor = 0.1
+			}
+		}
+		NPA_united_faith = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				stability_factor = 0.2
+				army_morale_factor = 0.05
+			}
+		}
+		NPA_united_faith2 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				stability_factor = 0.25
+				army_morale_factor = 0.1
+			}
+		}
+		NPA_christian_state = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		NPA_christian_state2 = {
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		NPA_god_is_all_powerful = { #NO LOCALS NEEDED
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_attack_factor = 0.1
+			}
+		}
+		NPA_televangalism = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				resistance_growth = -0.1
+			}
+		}
+		NPA_aggressivenesss = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				army_attack_factor = 0.1
+				experience_loss_factor = 0.5
+			}
+		}
+		NPA_spy_merger = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				operative_slot = 1
+				agency_upgrade_time = -0.25
+			}
+		}
+		NPA_spy_merger2 = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				operative_slot = 2
+				agency_upgrade_time = -0.3
+			}
+		}
+		NPA_more_cover_operations = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				intel_network_gain = 0.2
+				operation_cost = -0.25
+				boost_resistance_factor = 0.25
+				propaganda_mission_factor = 0.25
+			}
+		}
+		NPA_more_cover_operations2 = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				intel_network_gain = 0.5
+				operation_cost = -0.75
+				boost_resistance_factor = 0.4
+				propaganda_mission_factor = 0.4
+			}
+		}
+		NPA_illuminate = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				operative_slot = 3
+			}
+		}
+		NPA_iron_dome = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				enemy_army_bonus_air_superiority_factor = -0.5
+			}
+		}
+		NPA_secret_polices = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				operative_slot = 1
+				stability_factor = 0.25
+			}
+		}
+		NPA_militarized_police = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				resistance_growth = -0.05
+				resistance_decay = 0.05
+			}
+		}
+		NPA_militarized_police2 = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				resistance_growth = -0.15
+				resistance_decay = 0.15
+			}
+		}
+		NPA_militarized_police3 = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				resistance_growth = -0.15
+				resistance_decay = 0.15
+				compliance_growth = 0.05
+				compliance_gain = 0.05
+			}
+		}
+		NPA_militarized_police4 = { 
+			#picture = 
+			allowed = { original_tag = NPA }
+			modifier = {
+				resistance_growth = -0.15
+				resistance_decay = 0.15
+				compliance_growth = 0.2
+				compliance_gain = 0.1
+			}
+		}
+		NPA_rogue_police = {
+			#picture = 
+			#allowed = { original_tag = NPA }
+			modifier = {
+				stability_factor = -0.15
+				army_attack_factor = -0.1
+				army_defence_factor = -0.1
+			}
+		}
+	}
+	
+	
+	
+	
+	hidden_ideas = {
+		NPA_NRAH = {
+			modifier = {
+				political_advisor_cost_factor = -1
+           }
+		}
+		NPA_AMC = {
+			modifier = {
+				justify_war_goal_time = -0.9
+			}
+		}
+	}
+}

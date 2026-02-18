@@ -1,0 +1,27 @@
+
+state={
+	id=477
+	name="STATE_477"
+	provinces={
+		2886 3418 3904 9539 9559 6082
+	}
+		history={
+		owner = VIR
+		add_core_of = VIR
+
+		buildings = {
+			infrastructure = 7
+		}
+
+		victory_points = {
+			9559 12 #Roanoke
+		}
+		victory_points = {
+			2886 3 #Roanoke
+		}
+
+	}
+	state_category = rural
+	manpower = 191780
+	buildings_max_level_factor=1.000
+}

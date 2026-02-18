@@ -1,0 +1,19 @@
+characters={
+
+	### Country Leaders ###
+	GEO_stacy_abrams = {
+		name = GEO_stacy_abrams
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFR/Abrams.dds"
+			}
+		}
+		country_leader = {
+			traits = { }
+			ideology = liberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

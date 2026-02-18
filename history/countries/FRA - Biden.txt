@@ -1,0 +1,514 @@
+capital = 242
+
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_train = 1
+	tech_mountaineers = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	early_fighter = 1
+	fighter1 = 1
+	strategic_bomber1 = 1
+	CAS1 = 1
+	naval_bomber1 = 1
+	infantry_AT_equipment_1 = 1
+	formation_flying = 1
+	synth_oil_experiments = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	#For navy ( ammo)
+	experimental_rockets = 1
+	cruise_missile_equipment_0 = 1
+	cruise_missile_equipment_1 = 1
+	improve_war_heads = 1
+	sam_missile_equipment = 1
+	anti_ship_missile_equipment_1 = 1
+	anti_ship_missile_equipment_2 = 1
+}
+set_convoys = 1000
+set_stability = 0.20
+set_war_support = 0.25
+set_research_slots = 4
+complete_special_project = sp:sp_naval_rocket_launching_submarine
+#Missile ammo stockpile.
+add_equipment_to_stockpile = {
+    type = anti_ship_missile_equipment
+    amount = 90
+}
+add_equipment_to_stockpile = {
+    type = cruise_missile_equipment
+    amount = 135
+}
+add_equipment_to_stockpile = {
+    type = sam_missile_equipment
+    amount = 200
+}
+add_equipment_to_stockpile = {
+    type = nav_bomber_equipment_1
+    amount = 50
+}
+
+complete_national_focus = FRA_biden_admin
+set_country_flag = FRA_trumpist_resistance
+every_state = {
+	limit = { has_dynamic_modifier = { modifier = FRA_rural_rebels } }
+	add_to_array = {
+		array = FRA.rebel_states
+		value = THIS.id
+	}
+}
+every_owned_state = {
+	add_to_array = {
+		array = global.FRA_array_collapse_coring_states
+		value = THIS.id
+	}
+}
+set_country_flag = vice_president_kamala
+activate_advisor = FRA_kamala_harris
+set_country_flag = {
+    flag = reunification_start
+    value = 2
+}
+
+
+## Dostum offers support!
+country_event = {
+	id = biden.5
+	days = 129
+}
+
+
+## response to crisis
+country_event = {
+	id = bidone.106
+	days = 50
+}
+
+
+## Biden Sick Event - May 2022
+country_event = {
+	id = biden.2
+	days = 394
+}
+
+
+## midterms - November 8 2022
+country_event = {
+	id = bidone.102
+	days = 585
+}
+
+## Dem pres nomination - May 2024
+country_event = {
+	id = bidone.15
+	days = 1125
+}
+
+## gop pres nomination - june 2024
+country_event = {
+	id = bidone.18
+	days = 1156
+}
+
+## 2024 election - Nov 5 2024
+country_event = {
+	id = bidone.19
+	days = 1313
+}
+
+#THE PROVISIONAL GOVERNMENT
+set_cosmetic_tag = FRA_prov_govt_ct
+
+diplomatic_relation = {
+    country = USA
+    relation = embargo
+    active = yes
+}
+diplomatic_relation = {
+    country = CSA
+    relation = embargo
+    active = yes
+}
+diplomatic_relation = {
+    country = AFS
+    relation = embargo
+    active = yes
+}
+diplomatic_relation = {
+    country = GLA
+    relation = embargo
+    active = yes
+}
+
+
+set_politics = {
+	ruling_party = democrat
+	last_election = "2020.11.3"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	autocratic = 0
+	republican = 5
+	democrat = 70
+	authoritarian_left = 20
+	libertarian_right = 0
+	libertarian_left = 5
+}
+
+
+
+add_opinion_modifier = {
+    target = USA
+    modifier = illegitimate_successor_opinion
+}
+add_opinion_modifier = {
+    target = CSA
+    modifier = illegitimate_successor_opinion
+}
+create_faction = Legitimists
+add_to_faction = FRA
+add_to_faction = VIR
+#add_to_faction = FME
+oob = "FRA_2021"
+
+
+
+
+
+add_to_array = {
+    array = global.FRA_new_england_collapse
+    value = WMS.id
+    index = 0
+}
+add_to_array = {
+    array = global.FRA_new_england_collapse
+    value = PVD.id
+    index = 1
+}
+add_to_array = {
+    array = global.FRA_new_england_collapse
+    value = NHC.id
+    index = 2
+}
+add_to_array = {
+    array = global.FRA_new_england_collapse
+    value = BRA.id
+    index = 3
+}
+
+add_to_array = {
+    array = global.FRA_upper_new_england_collapse
+    value = DMA.id
+    index = 0
+}
+add_to_array = {
+    array = global.FRA_upper_new_england_collapse
+    value = VER.id
+    index = 1
+}
+add_to_array = {
+    array = global.FRA_upper_new_england_collapse
+    value = NHR.id
+    index = 2
+}
+
+add_to_array = {
+    array = global.FRA_new_york_collapse
+    value = SYR.id
+    index = 0
+}
+add_to_array = {
+    array = global.FRA_new_york_collapse
+    value = UTC.id
+    index = 1
+}
+add_to_array = {
+    array = global.FRA_new_york_collapse
+    value = TNY.id
+    index = 2
+}
+
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_autonomy = {
+		target = VIR
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.2
+	}
+	else = {
+		puppet = VIR
+	}
+}
+
+### Country Leaders ###
+recruit_character = FRA_joe_biden
+recruit_character = FRA_mitch_mcconnell
+recruit_character = FRA_hillary_rodham_clinton
+recruit_character = FRA_kamala_harris
+recruit_character = FRA_theodore_roosevelt_IV
+#recruit_character = FRA_j_d_vance
+recruit_character = FRA_michelle_obama
+recruit_character = FRA_alexandria_ocasio_cortez
+recruit_character = FRA_cia
+recruit_character = FRA_hogan
+recruit_character = FRA_lindsey_graham
+recruit_character = FRA_josh_shapiro
+recruit_character = FRA_amaryllis_fox_kennedy
+recruit_character = FRA_jon_ossoff
+recruit_character = FRA_dean_withers
+recruit_character = FRA_logan_paul
+recruit_character = FRA_MRBEAST
+### Political Advisors ###
+# Vice Presidents #
+recruit_character = FRA_nancy_pelosi
+recruit_character = FRA_daniel_mckee
+# Presidential Cabinet  #
+recruit_character = FRA_antony_blinken
+recruit_character = FRA_janet_yellen
+recruit_character = FRA_lloyd_austin
+recruit_character = FRA_merrick_garland
+recruit_character = FRA_deb_haaland
+recruit_character = FRA_tom_vilsack
+recruit_character = FRA_gina_raimondo
+recruit_character = FRA_marty_walsh
+recruit_character = FRA_xavier_becerra
+recruit_character = FRA_marcia_fudge
+recruit_character = FRA_pete_buttigieg
+recruit_character = FRA_jennifer_granholm
+recruit_character = FRA_miguel_cardona
+recruit_character = FRA_denis_mcdonough
+recruit_character = FRA_alejandro_mayorkas
+recruit_character = FRA_avril_haines
+# Other Advisors #
+recruit_character = FRA_devin_stone
+recruit_character = FRA_zohran_mamdani
+
+# Theorists #
+recruit_character = FRA_stephen_townsend
+recruit_character = FRA_robert_abrams
+recruit_character = FRA_stuart_munsch
+recruit_character = FRA_daryl_caudle
+recruit_character = FRA_tod_wolters
+recruit_character = FRA_mark_d_kelly
+
+### Military Staff ###
+# Army #
+recruit_character = FRA_mark_milley
+recruit_character = FRA_kenneth_f_mckenzie_jr
+recruit_character = FRA_paul_m_nakasone
+recruit_character = FRA_james_mcconville
+recruit_character = FRA_bryan_fenton
+# Navy #
+recruit_character = FRA_christopher_grady
+recruit_character = FRA_james_kilby
+recruit_character = FRA_robert_p_burke
+recruit_character = FRA_thomas_ishee
+recruit_character = FRA_linda_fagan
+# Air Force #
+recruit_character = FRA_james_hecker
+recruit_character = FRA_russell_mack
+recruit_character = FRA_john_lamontagne
+recruit_character = FRA_joel_d_jackson
+
+### Generals ###
+recruit_character = FRA_joseph_martin
+recruit_character = FRA_christopher_cavoli
+recruit_character = FRA_michael_langley
+recruit_character = FRA_michael_kurilla
+#recruit_character = FRA_abdul_rashid_dostum
+recruit_character = FRA_volodymyr_zelensky
+## National Guard ##
+recruit_character = FRA_timothy_gowen #Maryland
+recruit_character = FRA_michael_r_berry #Delaware
+recruit_character = FRA_mark_j_schindler #Pennsylvania
+recruit_character = FRA_lisa_hou #New Jersey
+recruit_character = FRA_ray_shields_jr #New York
+recruit_character = FRA_francis_evon_jr #Connecticut
+recruit_character = FRA_christopher_p_callahan #Rhode Island
+recruit_character = FRA_gary_keefe #Massachusetts
+recruit_character = FRA_gregory_c_knight #Vermont
+recruit_character = FRA_david_mikolaities #New Hampshire
+recruit_character = FRA_douglas_farnham #Maine
+
+#Scientists
+recruit_character = FRA_f_todd_davidson
+
+#spy
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Bill 'Big Guy' Wilson"
+		GFX = GFX_portrait_bill_big_guy_wilson
+		traits = { operative_master_interrogator operative_tough }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { FRA }
+	}
+}
+
+
+add_ideas = {
+	International_Vaccines
+	#FRA_biden_holds_dc
+	FRA_eternal_senators
+	FRA_civilian_disarmament
+	FRA_boston_dynamics	
+	FRA_kamala_harris_vp
+	#laws
+
+}
+add_timed_idea = {
+	idea = FRA_adjusting_to_new_normal
+	days = 300
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		early_ship_hull_carrier = 1
+		basic_ship_hull_carrier = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_secondary_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		improved_secondary_battery = 1
+		basic_fire_control_system = 1
+		ship_hull_coast_1 = 1
+		ship_hull_coast_2 = 1
+		ship_hull_assult_1 = 1
+		ship_hull_assult_2 = 1
+	}
+
+	create_equipment_variant = {
+		name = "Arleigh Burke"				
+		type = ship_hull_light_1
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = missile_pod_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = empty
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}	
+	create_equipment_variant = {
+		name = "Ticonderoga class Cruiser"
+		type = ship_hull_cruiser_1
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_2
+			fixed_ship_anti_air_slot = AA_missile_pod_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = missile_pod_1
+			rear_1_custom_slot = ship_airplane_launcher_1
+		}
+	}	
+	create_equipment_variant = {
+		name = "US Carrier Class"
+		type = ship_hull_carrier_1
+		parent_version = 0
+		modules = {
+			fixed_ship_deck_slot_1 = ship_deck_space
+			fixed_ship_deck_slot_2 = ship_deck_space
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = carrier_ship_engine_1
+			fixed_ship_secondaries_slot = empty
+			front_1_custom_slot = ship_anti_air_1
+				
+		}
+	}
+
+	create_equipment_variant = {
+		name = "virginia Class" #attack sub
+		type = ship_hull_submarine_1
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+			rear_1_custom_slot = empty
+				
+		}
+	}
+
+	create_equipment_variant = { #Omg if Ohio was a submarine (I am pretty sure it can carry enough nukes to destroy every major city in Russia)
+		name = "Ohio Class" #Missile sub
+		type = ship_hull_submarine_1
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = sub_missile_launcher
+			fixed_ship_engine_slot = sub_ship_nuclear_engine_1
+			rear_1_custom_slot = empty
+				
+		}
+	}
+
+	create_equipment_variant = { 
+		name = "Wasp Class"
+		type = ship_hull_assult_1
+		parent_version = 0
+		modules = {
+			fixed_ship_deck_slot_1 = heli_deck
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = assult_ship_engine_1
+			front_1_custom_slot = ship_anti_air_1
+				
+		}
+	}
+
+	create_equipment_variant = { #FREEEEEEEEEEOM 
+		name = "Freedom Class"
+		type = ship_hull_coast_1
+		parent_version = 0
+		modules = {
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = coast_ship_engine_1
+			mid_1_custom_slot = missile_pod_1
+				
+		}
+	}
+	set_naval_oob = "FRA_navy_mtg"
+}

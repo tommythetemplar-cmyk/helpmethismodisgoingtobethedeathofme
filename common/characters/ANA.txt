@@ -1,0 +1,19 @@
+characters={
+
+	### Country Leaders ###
+	ANA_ann_hansen = {
+		name = ANA_ann_hansen
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ANA/hansen.dds"
+			}
+		}
+		country_leader = {
+			traits = { }
+			ideology = anarcho_communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+}

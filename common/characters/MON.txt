@@ -1,0 +1,960 @@
+characters={
+
+	### Country Leaders ###
+	MON_stephen_bullock = {
+		name = MON_stephen_bullock
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Stephen_Bullock.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {}
+			ideology = despotism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_the_regency_council = {
+		name = MON_the_regency_council
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Regency.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_paul_r_mullet = {
+		name = MON_paul_r_mullet
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Paul_Mullet.dds"
+			}
+		}
+		country_leader = {
+			traits = { northwest_heir }
+			ideology = fascism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_greg_gianforte = {
+		name = MON_greg_gianforte
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Greg_Gianforte.dds"
+			}
+			army = {
+				small = "GFX_idea_MON_Greg_Gianforte_advisor"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = trumpist
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Greg_Gianforte_advisor
+			cost = 150
+			removal_cost = -1
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_Greg_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_kathleen_williams = {
+		name = MON_kathleen_williams
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Kathleen_Williams.dds"
+			}
+		}
+		country_leader = {
+			traits = { biden_puppet }
+			ideology = neoliberal
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_jon_tester = {
+		name = MON_jon_tester
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Jon_Tester.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_sid_daoud = {
+		name = MON_sid_daoud
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Sid_Daoud.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = libertarian_ideology
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_danny_tenebaum = {
+		name = MON_danny_tenebaum
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Tenenbaum.png"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = democratic_socialism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_creig_falcon = {
+		name = MON_creig_falcon
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Creig_Falcon.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = communism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_Edward_Erickson = {
+		name = "Edward Erickson"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = kemalism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_Matt_Rosendale = { ## Make Advisor later
+		name = "Matt Rosendale"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+			army = {
+				small = "GFX_idea_MON_Matt_Rosendale_advisor"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Authoritative_Democracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Matt_Rosendale_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_Matt_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_Janice_McGeachin = { 
+		name = "Janice McGeachin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = Authoritative_Democracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_John_Abarr = { ### The Weird KKK Guy
+		name = "John Abarr"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = neonazism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_Morris_Gulett = { 
+		name = "Morris Gulett"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = neonazism
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_Wayne_Eyre = { 
+		name = "Wayne Eyre"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = military_dictatorship
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_Mike_Crapo = { 
+		name = "Mike Crapo"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = theocracy
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_Cameron_Sholly = { 
+		name = "Cameron Sholly"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Edward_Erickson.dds"
+			}
+		}
+		country_leader = {
+			traits = {}
+			ideology = establishment
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	MON_chuck_baldwin = { #Baldwin is used for a WCZ backed uprising, due to the new character system, he has to be a leader here as well
+		name = MON_chuck_baldwin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IDA/Chuck_Baldwin.png"
+			}
+		}
+		country_leader = {
+			desc = "DESC_LEADER_CHUCK_BALDWIN"
+			ideology = trumpist
+			traits = { pastor }
+			expire = "2060.1.1.1"
+			id = -1
+		}
+	}
+	### Military Staff and Political Advisors ###
+	# Political Advisors #
+	MON_dennis_washington = {
+		name = MON_dennis_washington
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Dennis_Washington_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Dennis_Washington_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_Washington_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_kristen_juras = {
+		name = MON_kristen_juras
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Kristen_Juras_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Kristen_Juras_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_Juras_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_mark_racicot = {
+		name = MON_mark_racicot
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Mark_Racicot_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Mark_Racicot_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_Racicot_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_mike_cooney = {
+		name = MON_mike_cooney
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Mike_Cooney_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Mike_Cooney_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_Cooney_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_thomas_mcguane = {
+		name = MON_thomas_mcguane
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Thomas_McGuane_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Thomas_McGuane_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				MON_McGuane_trait 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_steve_daines = {
+		name = MON_steve_daines
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Steve_Daines_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Steve_Daines_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				war_industrialist 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	MON_bradley_livingston = {
+		name = MON_bradley_livingston
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Bradley_Livingston_advisor"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Bradley_Livingston_advisor
+			cost = 150
+			allowed = {
+				tag = MON	
+			}
+			visible = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				financial_expert 
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	# Military Staff (Some double as military leaders) #
+	MON_renea_dorvall = { 
+		name = MON_renea_dorvall
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Renea_Dorvall"
+				large = "gfx/leaders/MON/dorvall.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MON_Renea_Dorvall_Chief
+			cost = 150
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_offensive_1 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_Renea_Dorvall_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_organizational_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer } 
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+	}
+	MON_matthew_t_quinn = { 
+		name = MON_matthew_t_quinn
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Matthew_Quinn"
+				large = "gfx/leaders/MON/Matthew_Quinn.dds"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MON_Matthew_Quinn_Chief
+			cost = 150
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_defensive_1 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = MON_Matthew_Quinn_Theorist
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				military_theorist 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_Matthew_Quinn_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_planning_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		field_marshal = {
+			traits = { trait_mountaineer trait_cautious } 
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	MON_john_e_prendergast = { 
+		name = MON_john_e_prendergast
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_John_Prendergast"
+				large = "gfx/leaders/MON/prendergast.dds"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = MON_John_Prendergast_Chief
+			cost = 150
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				air_close_air_support_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = MON_John_Prendergast_Theorist
+			cost = 150
+			ledger = air
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				air_warfare_theorist 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_John_Prendergast_COmmand
+			cost = 150
+			ledger = air
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_superiority_1 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_leader } 
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	MON_buel_dickinson = { 
+		name = MON_buel_dickinson
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Buel_Dickinson"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = MON_Buel_Dickinson_Chief
+			cost = 150
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				air_chief_all_weather_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_Buel_Dickinson_Command
+			cost = 150
+			ledger = air
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				air_air_combat_training_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	MON_grant_morrison = { 
+		name = MON_grant_morrison
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Grant_Morrison"
+				large = "gfx/leaders/MON/morrison.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_Grant_Morrison_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_morale_1 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { war_hero } 
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	MON_jenna_schaack = { 
+		name = MON_jenna_schaack
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Jenna_Schaack"
+				large = "gfx/leaders/MON/schaack.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_Jenna_Schaack_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_artillery_1 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+		corps_commander = {
+			traits = { guerilla_fighter cavalry_officer } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	MON_janel_wiese = { 
+		name = MON_janel_wiese
+		gender = female
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_Janel_Wiese"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_Janel_Wiese_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_logistics_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	MON_john_hronek = { 
+		name = MON_john_hronek
+		portraits = {
+			army = {
+				small = "GFX_idea_MON_John_Hronek"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_John_Hronek_Command
+			cost = 150
+			ledger = army
+			allowed = {
+				tag = MON
+			}
+			available = {
+				
+			}
+			traits = {
+				army_entrenchment_2 
+			}
+			ai_will_do = {
+				factor = 5
+			}
+		}
+	}
+	### Military Leaders ###
+	# Army #
+	MON_robert_j_oneill = {
+		name = MON_robert_j_oneill
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/MON/Robert_J_ONeill_General.dds"
+				large = "gfx/leaders/MON/Rob_ONeill.dds"
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox war_hero } 
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 3
+		}
+	}
+	MON_chad_roudebush = {
+		name = MON_chad_roudebush
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/MON/Chad_Roudebush_General.dds"
+				large = "gfx/leaders/MON/Chad_Roudebush.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	MON_jon_bodgen = {
+		name = MON_jon_bodgen
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/MON/Jon_Bodgen_General.dds"
+				large = "gfx/leaders/MON/Jon_Bodgen.dds"
+			}
+		}
+		corps_commander = {
+			traits = { commando } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	MON_kaleigh_koeppen = {
+		name = MON_kaleigh_koeppen
+		gender = female
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/MON/Kaleigh_Koeppen_General.dds"
+				large = "gfx/leaders/MON/Kaleigh_Koeppen.dds"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	MON_ben_garrison = {
+		name = MON_ben_garrison
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/NEW/Ben_Garrison_General.dds"
+				large = "gfx/leaders/NEW/garrison.dds"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected media_personality guerilla_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 42063 
+		}
+	}
+}

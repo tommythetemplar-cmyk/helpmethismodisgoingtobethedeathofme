@@ -1,0 +1,154 @@
+AFS_vermin_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+	original_tag = AFS
+	}
+	
+	priority = 90
+	
+	visible = {
+	}
+}
+
+AFS_hawkins_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+	original_tag = AFS
+	}
+	
+	priority = 90
+	
+	visible = {
+	}
+}
+
+AFS_mattis_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+	original_tag = AFS
+	}
+	
+	priority = 90
+	
+	visible = {
+	}
+}
+
+AFS_individualist_collectivist_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+	original_tag = AFS
+	}
+	
+	priority = 90
+	
+	visible = {
+	}
+}
+
+AFS_vermin_political_decisions = {
+	icon = GFX_decision_category_AFS_vermin_political_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_vermin_economic_decisions = {
+	icon = GFX_decision_category_AFS_vermin_economic_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_saving_terra_decisions = {
+	icon = GFX_decision_category_AFS_saving_terra_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_hawkins_political_decisions = {
+	icon = GFX_decision_category_AFS_hawkins_political_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_hawkins_economic_decisions = {
+	icon = GFX_decision_category_AFS_hawkins_economic_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_mattis_political_decisions = {
+	icon = GFX_decision_category_AFS_mattis_political_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_mattis_economic_decisions = {
+	icon = GFX_decision_category_AFS_mattis_economic_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_decaying_savior = {
+	icon = GFX_decision_category_AFS_decaying_savior
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_vance_political_decisions = {
+	icon = GFX_decision_category_AFS_vance_political_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}
+
+AFS_ohio_republican_government_balance_of_power_category = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+	original_tag = AFS
+	}
+	
+	priority = 90
+	
+	visible = {
+	}
+}
+
+AFS_enlighten_vance_political_decisions = {
+	icon = GFX_decision_category_AFS_enlighten_vance_political_decisions
+	
+	allowed = {
+    original_tag = AFS
+	}
+
+}

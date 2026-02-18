@@ -1,0 +1,26 @@
+add_namespace = nasa
+
+country_event = {
+	id = nasa.1
+	title = nasa.1.t
+	desc = nasa.1.d
+	picture = NASA_1
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = nasa.1.a
+	}
+}
+
+country_event = {
+	id = nasa.2
+	title = nasa.2.t
+	desc = nasa.2.d
+	picture = nasa_wins_image
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = nasa.2.a
+		news_event = { id = News_Events.105 hours = 4 }
+	}
+}

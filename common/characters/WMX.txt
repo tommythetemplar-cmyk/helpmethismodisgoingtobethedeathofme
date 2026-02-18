@@ -1,0 +1,18 @@
+characters={
+
+	### Country Leaders ###
+	WMX_jaime_rodriguez_calderon = {
+		name = WMX_jaime_rodriguez_calderon
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MEX/dem_rebels/Jaime_Rodriguez_Calderon.dds"
+			}
+		}
+		country_leader = {
+			ideology = fundamentalism
+			traits = {
+				WMX_el_bronco assassination_survivor
+			}
+		}
+	}
+}
