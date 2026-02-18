@@ -90,3 +90,7 @@ PGN = {
 	color = rgb {255  255  51}
 	color_ui = rgb {255  255  51}
 }
+SNJ = {
+	color = rgb { 153  0  0 }
+	color_ui = rgb { 153  0  0 }
+}

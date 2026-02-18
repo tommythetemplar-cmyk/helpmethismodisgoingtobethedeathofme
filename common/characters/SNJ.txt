@@ -1,0 +1,18 @@
+characters={
+	TCC_Chris_Christie = {
+		name = TCC_Jeff_VanDrew
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SNJ/JeffV.tga"
+			}
+		}
+
+		country_leader = {
+			ideology = GOP
+			traits = { dictator }
+			expire = "2060.1.1.1"
+			id = -1
+			
+		}
+	}
+}

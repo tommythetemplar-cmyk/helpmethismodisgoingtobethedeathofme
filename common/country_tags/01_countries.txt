@@ -1,2 +1,3 @@
 TCC = "countries/TheCCommonwealth.txt"
 PGN = "countries/ProvGovNJ.txt"
+SNJ = "countires/51stState.txt"
