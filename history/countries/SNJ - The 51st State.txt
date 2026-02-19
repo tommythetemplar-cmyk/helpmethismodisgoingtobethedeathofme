@@ -84,10 +84,14 @@ diplomatic_relation = {
     relation = embargo
     active = yes
 }
-
+diplomatic_relation = {
+    country = TCC
+    relation = embargo
+    active = yes
+}
 
 set_politics = {
-	ruling_party = GOP
+	ruling_party = Progressive_Republicans
 	last_election = "2020.11.3"
 	election_frequency = 48
 	elections_allowed = no

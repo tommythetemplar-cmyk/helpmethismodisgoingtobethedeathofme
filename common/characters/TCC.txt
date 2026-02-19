@@ -9,7 +9,7 @@ characters={
 
 		country_leader = {
 			ideology = Authoritative_Democracy
-			traits = { dictator }
+			traits = { the_great_consumer, perpetual_press_conference }
 			expire = "2060.1.1.1"
 			id = -1
 			

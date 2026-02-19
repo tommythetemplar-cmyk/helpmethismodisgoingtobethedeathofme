@@ -40,6 +40,23 @@
 
 
 leader_traits = {
+
+	the_great_consumer = {
+		random = no
+		political_power_factor = -0.20
+		war_support_factor = -0.1
+		stability_factor = -0.3
+
+		}
+	}
+
+		perpetual_press_conference = {
+		random = no
+		political_power_factor = 0.1
+		consumer_goods_factor = -0.10
+
+		}
+	}
 	
 	dictator = {
 		random = no

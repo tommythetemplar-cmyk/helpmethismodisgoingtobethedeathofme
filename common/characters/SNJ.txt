@@ -1,14 +1,14 @@
 characters={
-	TCC_Chris_Christie = {
-		name = TCC_Jeff_VanDrew
+	SNJ_Jeff_VanDrew = {
+		name = SNJ_Jeff_VanDrew
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/SNJ/JeffV.tga"
+				large = "gfx/leaders/SNJ/Jeff.dds"
 			}
 		}
 
 		country_leader = {
-			ideology = GOP
+			ideology = Progressive_Republicans
 			traits = { dictator }
 			expire = "2060.1.1.1"
 			id = -1
